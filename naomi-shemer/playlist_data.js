@@ -553,7 +553,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 6,
-      "chrono_n": 677,
+      "chrono_n": 678,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -2746,7 +2746,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 31,
-      "chrono_n": 668,
+      "chrono_n": 669,
       "canon_score": 751.9,
       "acum_v": 111,
       "layer": 1,
@@ -3299,7 +3299,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 37,
-      "chrono_n": 687,
+      "chrono_n": 688,
       "canon_score": 709.3,
       "acum_v": 82,
       "layer": 1,
@@ -3449,7 +3449,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 39,
-      "chrono_n": 666,
+      "chrono_n": 667,
       "canon_score": 668.6,
       "acum_v": 67,
       "layer": 1,
@@ -3878,7 +3878,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 44,
-      "chrono_n": 689,
+      "chrono_n": 690,
       "canon_score": 627.9,
       "acum_v": 101,
       "layer": 1,
@@ -4333,7 +4333,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 49,
-      "chrono_n": 662,
+      "chrono_n": 663,
       "canon_score": 622.5,
       "acum_v": 2,
       "layer": 1,
@@ -5862,7 +5862,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 67,
-      "chrono_n": 670,
+      "chrono_n": 671,
       "canon_score": 504.9,
       "acum_v": 90,
       "layer": 1,
@@ -6303,7 +6303,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 72,
-      "chrono_n": 647,
+      "chrono_n": 648,
       "canon_score": 484.8,
       "acum_v": 80,
       "layer": 1,
@@ -6638,7 +6638,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 76,
-      "chrono_n": 644,
+      "chrono_n": 645,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -7112,7 +7112,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 81,
-      "chrono_n": 673,
+      "chrono_n": 674,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -7494,7 +7494,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 86,
-      "chrono_n": 690,
+      "chrono_n": 691,
       "canon_score": 364.0,
       "acum_v": 50,
       "layer": 1,
@@ -7568,7 +7568,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 87,
-      "chrono_n": 657,
+      "chrono_n": 658,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -7664,7 +7664,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 88,
-      "chrono_n": 658,
+      "chrono_n": 659,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -8268,7 +8268,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 95,
-      "chrono_n": 652,
+      "chrono_n": 653,
       "canon_score": 326.8,
       "acum_v": 35,
       "layer": 1,
@@ -11619,7 +11619,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 135,
-      "chrono_n": 681,
+      "chrono_n": 682,
       "canon_score": 200.4,
       "acum_v": 22,
       "layer": 1,
@@ -11696,7 +11696,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 136,
-      "chrono_n": 646,
+      "chrono_n": 647,
       "canon_score": 198.1,
       "acum_v": 40,
       "layer": 1,
@@ -12761,7 +12761,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 150,
-      "chrono_n": 633,
+      "chrono_n": 634,
       "canon_score": 12.2,
       "acum_v": 0,
       "layer": 2,
@@ -13832,7 +13832,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 166,
-      "chrono_n": 645,
+      "chrono_n": 646,
       "canon_score": 92.2,
       "acum_v": 7,
       "layer": 2,
@@ -16532,7 +16532,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 211,
-      "chrono_n": 654,
+      "chrono_n": 655,
       "canon_score": 40.1,
       "acum_v": 2,
       "layer": 2,
@@ -16925,7 +16925,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 216,
-      "chrono_n": 653,
+      "chrono_n": 654,
       "canon_score": 75.5,
       "acum_v": 17,
       "layer": 2,
@@ -17308,7 +17308,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 222,
-      "chrono_n": 655,
+      "chrono_n": 656,
       "canon_score": 46.3,
       "acum_v": 7,
       "layer": 2,
@@ -17877,7 +17877,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 231,
-      "chrono_n": 656,
+      "chrono_n": 657,
       "canon_score": 8.4,
       "acum_v": 1,
       "layer": 2,
@@ -18284,7 +18284,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 238,
-      "chrono_n": 659,
+      "chrono_n": 660,
       "canon_score": 60.6,
       "acum_v": 7,
       "layer": 2,
@@ -18557,7 +18557,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 241,
-      "chrono_n": 660,
+      "chrono_n": 661,
       "canon_score": 48.9,
       "acum_v": 7,
       "layer": 2,
@@ -20094,7 +20094,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 266,
-      "chrono_n": 632,
+      "chrono_n": 633,
       "canon_score": 12.8,
       "acum_v": 0,
       "layer": 2,
@@ -20841,7 +20841,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 276,
-      "chrono_n": 664,
+      "chrono_n": 665,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
@@ -21501,7 +21501,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 286,
-      "chrono_n": 595,
+      "chrono_n": 596,
       "canon_score": 107.6,
       "acum_v": 22,
       "layer": 2,
@@ -21561,7 +21561,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 287,
-      "chrono_n": 667,
+      "chrono_n": 668,
       "canon_score": 97.5,
       "acum_v": 4,
       "layer": 2,
@@ -22359,7 +22359,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 300,
-      "chrono_n": 674,
+      "chrono_n": 675,
       "canon_score": 33.9,
       "acum_v": 1,
       "layer": 2,
@@ -22502,7 +22502,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 302,
-      "chrono_n": 672,
+      "chrono_n": 673,
       "canon_score": 25.2,
       "acum_v": 1,
       "layer": 2,
@@ -24055,7 +24055,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 324,
-      "chrono_n": 678,
+      "chrono_n": 679,
       "canon_score": 58.7,
       "acum_v": 2,
       "layer": 2,
@@ -24157,7 +24157,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 326,
-      "chrono_n": 679,
+      "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
@@ -24217,7 +24217,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 327,
-      "chrono_n": 680,
+      "chrono_n": 681,
       "canon_score": 28.8,
       "acum_v": 1,
       "layer": 2,
@@ -24966,7 +24966,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 337,
-      "chrono_n": 683,
+      "chrono_n": 684,
       "canon_score": 38.5,
       "acum_v": 9,
       "layer": 2,
@@ -25045,7 +25045,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 338,
-      "chrono_n": 610,
+      "chrono_n": 611,
       "canon_score": 10.2,
       "acum_v": 2,
       "layer": 2,
@@ -25093,7 +25093,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 339,
-      "chrono_n": 684,
+      "chrono_n": 685,
       "canon_score": 14.5,
       "acum_v": 1,
       "layer": 2,
@@ -25152,7 +25152,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 340,
-      "chrono_n": 598,
+      "chrono_n": 599,
       "canon_score": 25.5,
       "acum_v": 3,
       "layer": 2,
@@ -25230,7 +25230,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 341,
-      "chrono_n": 685,
+      "chrono_n": 686,
       "canon_score": 20.9,
       "acum_v": 1,
       "layer": 2,
@@ -28567,7 +28567,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 396,
-      "chrono_n": 600,
+      "chrono_n": 601,
       "canon_score": 25.1,
       "acum_v": 1,
       "layer": 2,
@@ -30602,7 +30602,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 427,
-      "chrono_n": 639,
+      "chrono_n": 640,
       "canon_score": 17.4,
       "acum_v": 2,
       "layer": 2,
@@ -31133,7 +31133,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 435,
-      "chrono_n": 615,
+      "chrono_n": 616,
       "canon_score": 10.2,
       "acum_v": 2,
       "layer": 2,
@@ -31243,7 +31243,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 437,
-      "chrono_n": 629,
+      "chrono_n": 630,
       "canon_score": 20.3,
       "acum_v": 2,
       "layer": 2,
@@ -31822,7 +31822,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 445,
-      "chrono_n": 624,
+      "chrono_n": 625,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
@@ -31886,7 +31886,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 446,
-      "chrono_n": 631,
+      "chrono_n": 632,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
@@ -31950,14 +31950,14 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 447,
-      "chrono_n": 691,
+      "chrono_n": 592,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
       "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "blk": "e1",
       "ch_lbl": "",
-      "title": "על כל אלה [ביצוע: תיאודור ביקל] (שיר מ־1980)",
+      "title": "על כל אלה [ביצוע: תיאודור ביקל] (2003)",
       "raw_title": "על כל אלה",
       "alt_titles": [
         "על כל אלה (על הדבש ועל העוקץ)",
@@ -31965,19 +31965,19 @@ window.PLAYLIST_DATA = {
       ],
       "ver_idx": 6,
       "ver_total": 7,
-      "year": "",
-      "rec_year": "",
+      "year": "2003",
+      "rec_year": "2003",
       "song_year": "1980",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "ayYtqUQCYas",
-      "vtitle": "על כל אלה -תיאודור ביקל בעברית ובאנגלית בהופעה חיה",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "1:28",
+      "year_src": "topic_album",
+      "decade": "1990s+",
+      "vid": "_lIQdZryBCs",
+      "vtitle": "Al Kol Eyle",
+      "ch": "Theodore Bikel - Topic",
+      "dur": "3:12",
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "תיאודור ביקל",
-      "alb": "",
+      "alb": "Celebrate Peace: Songs of Peace and Freedom",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -32001,8 +32001,15 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027898"
         }
       ],
-      "alts": [],
-      "perf_detail": "עברית ואנגלית, הופעה חיה"
+      "alts": [
+        {
+          "vid": "ayYtqUQCYas",
+          "vtitle": "על כל אלה -תיאודור ביקל בעברית ובאנגלית בהופעה חיה",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "1:28",
+          "src": "direct_alternative"
+        }
+      ]
     },
     {
       "n": 448,
@@ -32291,7 +32298,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 451,
-      "chrono_n": 593,
+      "chrono_n": 594,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -32351,7 +32358,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 452,
-      "chrono_n": 635,
+      "chrono_n": 636,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -32697,7 +32704,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 456,
-      "chrono_n": 643,
+      "chrono_n": 644,
       "canon_score": 1746.4,
       "acum_v": 157,
       "layer": 1,
@@ -32759,7 +32766,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 457,
-      "chrono_n": 594,
+      "chrono_n": 595,
       "canon_score": 1682.2,
       "acum_v": 194,
       "layer": 1,
@@ -32819,7 +32826,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 458,
-      "chrono_n": 638,
+      "chrono_n": 639,
       "canon_score": 1682.2,
       "acum_v": 194,
       "layer": 1,
@@ -32880,7 +32887,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 459,
-      "chrono_n": 628,
+      "chrono_n": 629,
       "canon_score": 1682.2,
       "acum_v": 194,
       "layer": 1,
@@ -32940,7 +32947,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 460,
-      "chrono_n": 601,
+      "chrono_n": 602,
       "canon_score": 1601.4,
       "acum_v": 200,
       "layer": 1,
@@ -33026,7 +33033,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 461,
-      "chrono_n": 620,
+      "chrono_n": 621,
       "canon_score": 1601.4,
       "acum_v": 200,
       "layer": 1,
@@ -33354,7 +33361,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 465,
-      "chrono_n": 625,
+      "chrono_n": 626,
       "canon_score": 1455.1,
       "acum_v": 117,
       "layer": 1,
@@ -33677,7 +33684,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 469,
-      "chrono_n": 627,
+      "chrono_n": 628,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -33800,7 +33807,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 471,
-      "chrono_n": 599,
+      "chrono_n": 600,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -33858,7 +33865,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 472,
-      "chrono_n": 636,
+      "chrono_n": 637,
       "canon_score": 1272.9,
       "acum_v": 66,
       "layer": 1,
@@ -33934,7 +33941,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 473,
-      "chrono_n": 602,
+      "chrono_n": 603,
       "canon_score": 1272.9,
       "acum_v": 66,
       "layer": 1,
@@ -34326,7 +34333,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 478,
-      "chrono_n": 651,
+      "chrono_n": 652,
       "canon_score": 1130.8,
       "acum_v": 108,
       "layer": 1,
@@ -34654,7 +34661,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 482,
-      "chrono_n": 634,
+      "chrono_n": 635,
       "canon_score": 1042.4,
       "acum_v": 284,
       "layer": 1,
@@ -35050,7 +35057,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 487,
-      "chrono_n": 611,
+      "chrono_n": 612,
       "canon_score": 847.5,
       "acum_v": 119,
       "layer": 1,
@@ -35299,7 +35306,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 490,
-      "chrono_n": 637,
+      "chrono_n": 638,
       "canon_score": 832.0,
       "acum_v": 103,
       "layer": 1,
@@ -35439,7 +35446,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 492,
-      "chrono_n": 619,
+      "chrono_n": 620,
       "canon_score": 826.2,
       "acum_v": 80,
       "layer": 1,
@@ -35500,7 +35507,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 493,
-      "chrono_n": 626,
+      "chrono_n": 627,
       "canon_score": 826.2,
       "acum_v": 80,
       "layer": 1,
@@ -35568,7 +35575,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 494,
-      "chrono_n": 676,
+      "chrono_n": 677,
       "canon_score": 756.8,
       "acum_v": 127,
       "layer": 1,
@@ -35919,7 +35926,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 498,
-      "chrono_n": 663,
+      "chrono_n": 664,
       "canon_score": 710.2,
       "acum_v": 65,
       "layer": 1,
@@ -36209,7 +36216,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 501,
-      "chrono_n": 618,
+      "chrono_n": 619,
       "canon_score": 710.2,
       "acum_v": 65,
       "layer": 1,
@@ -38005,7 +38012,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 523,
-      "chrono_n": 617,
+      "chrono_n": 618,
       "canon_score": 601.1,
       "acum_v": 72,
       "layer": 1,
@@ -38267,7 +38274,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 526,
-      "chrono_n": 609,
+      "chrono_n": 610,
       "canon_score": 594.8,
       "acum_v": 92,
       "layer": 1,
@@ -38919,7 +38926,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 534,
-      "chrono_n": 623,
+      "chrono_n": 624,
       "canon_score": 513.7,
       "acum_v": 39,
       "layer": 1,
@@ -39303,7 +39310,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 539,
-      "chrono_n": 640,
+      "chrono_n": 641,
       "canon_score": 504.0,
       "acum_v": 58,
       "layer": 1,
@@ -39384,7 +39391,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 540,
-      "chrono_n": 621,
+      "chrono_n": 622,
       "canon_score": 504.0,
       "acum_v": 58,
       "layer": 1,
@@ -39536,7 +39543,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 542,
-      "chrono_n": 608,
+      "chrono_n": 609,
       "canon_score": 497.8,
       "acum_v": 73,
       "layer": 1,
@@ -39952,7 +39959,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 547,
-      "chrono_n": 630,
+      "chrono_n": 631,
       "canon_score": 466.0,
       "acum_v": 39,
       "layer": 1,
@@ -40031,7 +40038,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 548,
-      "chrono_n": 613,
+      "chrono_n": 614,
       "canon_score": 466.0,
       "acum_v": 39,
       "layer": 1,
@@ -40587,7 +40594,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 554,
-      "chrono_n": 616,
+      "chrono_n": 617,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -40686,7 +40693,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 555,
-      "chrono_n": 649,
+      "chrono_n": 650,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -40893,7 +40900,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 557,
-      "chrono_n": 648,
+      "chrono_n": 649,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -41259,7 +41266,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 562,
-      "chrono_n": 612,
+      "chrono_n": 613,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -41327,7 +41334,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 563,
-      "chrono_n": 604,
+      "chrono_n": 605,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -41461,7 +41468,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 565,
-      "chrono_n": 605,
+      "chrono_n": 606,
       "canon_score": 409.4,
       "acum_v": 1,
       "layer": 1,
@@ -41680,7 +41687,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 568,
-      "chrono_n": 607,
+      "chrono_n": 608,
       "canon_score": 375.6,
       "acum_v": 22,
       "layer": 1,
@@ -41754,7 +41761,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 569,
-      "chrono_n": 641,
+      "chrono_n": 642,
       "canon_score": 375.6,
       "acum_v": 22,
       "layer": 1,
@@ -43267,7 +43274,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 586,
-      "chrono_n": 665,
+      "chrono_n": 666,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -43348,7 +43355,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 587,
-      "chrono_n": 592,
+      "chrono_n": 593,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -43482,7 +43489,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 589,
-      "chrono_n": 642,
+      "chrono_n": 643,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -43812,7 +43819,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 593,
-      "chrono_n": 688,
+      "chrono_n": 689,
       "canon_score": 279.6,
       "acum_v": 23,
       "layer": 1,
@@ -44415,7 +44422,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 601,
-      "chrono_n": 650,
+      "chrono_n": 651,
       "canon_score": 254.7,
       "acum_v": 31,
       "layer": 1,
@@ -45021,7 +45028,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 608,
-      "chrono_n": 614,
+      "chrono_n": 615,
       "canon_score": 238.3,
       "acum_v": 19,
       "layer": 1,
@@ -46344,7 +46351,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 624,
-      "chrono_n": 661,
+      "chrono_n": 662,
       "canon_score": 70.0,
       "acum_v": 9,
       "layer": 1,
@@ -47406,7 +47413,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 638,
-      "chrono_n": 603,
+      "chrono_n": 604,
       "canon_score": 125.5,
       "acum_v": 23,
       "layer": 2,
@@ -50379,7 +50386,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 678,
-      "chrono_n": 669,
+      "chrono_n": 670,
       "canon_score": 126.7,
       "acum_v": 5,
       "layer": 2,
@@ -50523,7 +50530,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 680,
-      "chrono_n": 671,
+      "chrono_n": 672,
       "canon_score": 25.3,
       "acum_v": 3,
       "layer": 2,
@@ -50653,7 +50660,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 682,
-      "chrono_n": 675,
+      "chrono_n": 676,
       "canon_score": 42.7,
       "acum_v": 5,
       "layer": 2,
@@ -50790,7 +50797,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 684,
-      "chrono_n": 682,
+      "chrono_n": 683,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
@@ -51016,7 +51023,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 687,
-      "chrono_n": 686,
+      "chrono_n": 687,
       "canon_score": 76.5,
       "acum_v": 16,
       "layer": 2,
@@ -51349,7 +51356,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 691,
-      "chrono_n": 606,
+      "chrono_n": 607,
       "canon_score": 108.2,
       "acum_v": 8,
       "layer": 2,
@@ -52156,7 +52163,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 702,
-      "chrono_n": 596,
+      "chrono_n": 597,
       "canon_score": 27.4,
       "acum_v": 4,
       "layer": 2,
@@ -52219,7 +52226,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 703,
-      "chrono_n": 597,
+      "chrono_n": 598,
       "canon_score": 23.8,
       "acum_v": 2,
       "layer": 2,
@@ -52596,7 +52603,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 708,
-      "chrono_n": 622,
+      "chrono_n": 623,
       "canon_score": 15.0,
       "acum_v": 1,
       "layer": 2,
