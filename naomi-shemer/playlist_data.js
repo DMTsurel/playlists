@@ -30996,7 +30996,8 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1229037"
         }
       ],
-      "alts": []
+      "alts": [],
+      "perf_detail": "דקלום · מוזיקה: רמי הראל"
     },
     {
       "n": 433,
