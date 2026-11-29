@@ -52412,6 +52412,138 @@
         "דע לך שכל רועה ורועה יש לו ניגון"
       ],
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
+      "year": "2002",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "dual_role": "additional_performance",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
+      "co_creators_heb": "עם נחמן בן שמחה",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041560205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52389"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם #1034546",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034546"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "ספי ריבלין ודינה גולן",
+        "דנדן ויאן",
+        "תזמורת שפיה",
+        "דודו זכאי",
+        "דינה גולן",
+        "מקהלת העפרוני",
+        "מזי כהן ומירי אלוני",
+        "רבקה רז",
+        "אופירה גלוסקא ודני גולן",
+        "אסתי כץ",
+        "גולן אזולאי",
+        "דודי פרישמן ויוני גנוט",
+        "יהודה לויכטר וביני לנדאו",
+        "סופי והבלאדים",
+        "משתתפי מסעות בנימין השלישי",
+        "חבורת זמר מבארות יצחק"
+      ],
+      "catalog_albums": [
+        "על הדבש ועל העוקץ, 1981",
+        "1 נעמי שמר - אסיף",
+        "דנדן ויאן-נעמי שמר והביטלס",
+        "משירי נעמי שמר",
+        "נעמי שמר חורשת האקליפטוס",
+        "1 אצלנו בחצר",
+        "1 בואו לגני הפיוט בגן הילדים",
+        "1 כי אתה עמדי",
+        "1 שירת נעמי דיסק",
+        "1 שלישיית המעפיל חוגגת חמישים",
+        "1- פזמונעציון",
+        "2 אצלנו בחצר",
+        "2 הכפתור",
+        "בדרך אל הלב",
+        "מסעות בנימין השלישי (1976)",
+        "על הדבש ועל העוקץ (1981)",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "מסעות בנימין השלישי",
+        "על הדבש ועל העוקץ (Naomi Shemer Sings Her Own Works)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "סימני דרך = Road Signs",
+        "על הדבש ועל העוקץ",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - ספר גימל"
+      ],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "sFfgH0oJdwE",
+        "url": "https://www.youtube.com/watch?v=sFfgH0oJdwE",
+        "video_title": "שירת העשבים-אתי אנקרי",
+        "channel": "alon eingev",
+        "duration": "3:33",
+        "description": "",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "אתי אנקרי",
+        "matched_album": "",
+        "score": 950
+      },
+      "alternative_videos": [
+        {
+          "video_id": "jk6lOLldgT4",
+          "url": "https://www.youtube.com/watch?v=jk6lOLldgT4",
+          "video_title": "מסעות בנימין השלישי -8- שירת העשבים",
+          "channel": "Release - Topic",
+          "duration": "2:48",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 588,
+      "canonical_score": 1601.4,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 200,
+      "ver_idx": 3,
+      "ver_total": 6,
+      "song_year": "1976",
+      "recording_year": "2002",
+      "year_source": "archive_desc",
+      "musical": "המחזמר \"מסעות בנימין השלישי\""
+    },
+    {
+      "index": 454,
+      "title": "שירת העשבים",
+      "alt_titles": [
+        "ניגון מיוחד משלו",
+        "שיירת העשבים",
+        "דע לך שכל רועה ורועה יש לו ניגון"
+      ],
+      "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "year": "2009",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
@@ -52555,7 +52687,7 @@
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 200,
-      "ver_idx": 3,
+      "ver_idx": 4,
       "ver_total": 6,
       "song_year": "1976",
       "recording_year": "2009",
@@ -52563,7 +52695,7 @@
       "musical": "המחזמר \"מסעות בנימין השלישי\""
     },
     {
-      "index": 454,
+      "index": 455,
       "title": "שירת העשבים",
       "alt_titles": [
         "ניגון מיוחד משלו",
@@ -52687,143 +52819,11 @@
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 200,
-      "ver_idx": 4,
+      "ver_idx": 5,
       "ver_total": 6,
       "song_year": "1976",
       "recording_year": "2017",
       "year_source": "manual_verified",
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
-    },
-    {
-      "index": 455,
-      "title": "שירת העשבים",
-      "alt_titles": [
-        "ניגון מיוחד משלו",
-        "שיירת העשבים",
-        "דע לך שכל רועה ורועה יש לו ניגון"
-      ],
-      "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
-      "year": "2002",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "dual_role": "additional_performance",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators_heb": "עם נחמן בן שמחה",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041560205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52389"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם #1034546",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034546"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "pizmonet",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "ספי ריבלין ודינה גולן",
-        "דנדן ויאן",
-        "תזמורת שפיה",
-        "דודו זכאי",
-        "דינה גולן",
-        "מקהלת העפרוני",
-        "מזי כהן ומירי אלוני",
-        "רבקה רז",
-        "אופירה גלוסקא ודני גולן",
-        "אסתי כץ",
-        "גולן אזולאי",
-        "דודי פרישמן ויוני גנוט",
-        "יהודה לויכטר וביני לנדאו",
-        "סופי והבלאדים",
-        "משתתפי מסעות בנימין השלישי",
-        "חבורת זמר מבארות יצחק"
-      ],
-      "catalog_albums": [
-        "על הדבש ועל העוקץ, 1981",
-        "1 נעמי שמר - אסיף",
-        "דנדן ויאן-נעמי שמר והביטלס",
-        "משירי נעמי שמר",
-        "נעמי שמר חורשת האקליפטוס",
-        "1 אצלנו בחצר",
-        "1 בואו לגני הפיוט בגן הילדים",
-        "1 כי אתה עמדי",
-        "1 שירת נעמי דיסק",
-        "1 שלישיית המעפיל חוגגת חמישים",
-        "1- פזמונעציון",
-        "2 אצלנו בחצר",
-        "2 הכפתור",
-        "בדרך אל הלב",
-        "מסעות בנימין השלישי (1976)",
-        "על הדבש ועל העוקץ (1981)",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "מסעות בנימין השלישי",
-        "על הדבש ועל העוקץ (Naomi Shemer Sings Her Own Works)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "על הדבש ועל העוקץ",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - ספר גימל"
-      ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "selected_video": {
-        "video_id": "sFfgH0oJdwE",
-        "url": "https://www.youtube.com/watch?v=sFfgH0oJdwE",
-        "video_title": "שירת העשבים-אתי אנקרי",
-        "channel": "alon eingev",
-        "duration": "3:33",
-        "description": "",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
-        "matched_performer": "אתי אנקרי",
-        "matched_album": "",
-        "score": 950
-      },
-      "alternative_videos": [
-        {
-          "video_id": "jk6lOLldgT4",
-          "url": "https://www.youtube.com/watch?v=jk6lOLldgT4",
-          "video_title": "מסעות בנימין השלישי -8- שירת העשבים",
-          "channel": "Release - Topic",
-          "duration": "2:48",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 588,
-      "canonical_score": 1601.4,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 200,
-      "ver_idx": 5,
-      "ver_total": 6,
-      "song_year": "1976",
-      "recording_year": "2002",
-      "year_source": "archive_desc",
       "musical": "המחזמר \"מסעות בנימין השלישי\""
     },
     {

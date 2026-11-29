@@ -32511,6 +32511,71 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 453,
+      "chrono_n": 588,
+      "canon_score": 1601.4,
+      "acum_v": 200,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "שירת העשבים [ביצוע: אתי אנקרי] (2002)",
+      "raw_title": "שירת העשבים",
+      "alt_titles": [
+        "ניגון מיוחד משלו",
+        "שיירת העשבים",
+        "דע לך שכל רועה ורועה יש לו ניגון"
+      ],
+      "ver_idx": 3,
+      "ver_total": 6,
+      "year": "2002",
+      "rec_year": "2002",
+      "song_year": "1976",
+      "year_src": "archive_desc",
+      "decade": "1990s+",
+      "vid": "sFfgH0oJdwE",
+      "vtitle": "שירת העשבים-אתי אנקרי",
+      "ch": "alon eingev",
+      "dur": "3:33",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "אתי אנקרי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
+      "co_creators": "עם נחמן בן שמחה",
+      "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041560205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52389"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם #1034546",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034546"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "jk6lOLldgT4",
+          "vtitle": "מסעות בנימין השלישי -8- שירת העשבים",
+          "ch": "Release - Topic",
+          "dur": "2:48",
+          "src": "same_song_performance"
+        }
+      ],
+      "musical": "המחזמר \"מסעות בנימין השלישי\""
+    },
+    {
+      "n": 454,
       "chrono_n": 601,
       "canon_score": 1601.4,
       "acum_v": 200,
@@ -32525,7 +32590,7 @@ window.PLAYLIST_DATA = {
         "שיירת העשבים",
         "דע לך שכל רועה ורועה יש לו ניגון"
       ],
-      "ver_idx": 3,
+      "ver_idx": 4,
       "ver_total": 6,
       "year": "2009",
       "rec_year": "2009",
@@ -32596,7 +32661,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"מסעות בנימין השלישי\""
     },
     {
-      "n": 454,
+      "n": 455,
       "chrono_n": 620,
       "canon_score": 1601.4,
       "acum_v": 200,
@@ -32611,7 +32676,7 @@ window.PLAYLIST_DATA = {
         "שיירת העשבים",
         "דע לך שכל רועה ורועה יש לו ניגון"
       ],
-      "ver_idx": 4,
+      "ver_idx": 5,
       "ver_total": 6,
       "year": "2017",
       "rec_year": "2017",
@@ -32625,71 +32690,6 @@ window.PLAYLIST_DATA = {
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "אברהם פריד",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
-      "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041560205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52389"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם #1034546",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034546"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "jk6lOLldgT4",
-          "vtitle": "מסעות בנימין השלישי -8- שירת העשבים",
-          "ch": "Release - Topic",
-          "dur": "2:48",
-          "src": "same_song_performance"
-        }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
-    },
-    {
-      "n": 455,
-      "chrono_n": 588,
-      "canon_score": 1601.4,
-      "acum_v": 200,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "שירת העשבים [ביצוע: אתי אנקרי] (2002)",
-      "raw_title": "שירת העשבים",
-      "alt_titles": [
-        "ניגון מיוחד משלו",
-        "שיירת העשבים",
-        "דע לך שכל רועה ורועה יש לו ניגון"
-      ],
-      "ver_idx": 5,
-      "ver_total": 6,
-      "year": "2002",
-      "rec_year": "2002",
-      "song_year": "1976",
-      "year_src": "archive_desc",
-      "decade": "1990s+",
-      "vid": "sFfgH0oJdwE",
-      "vtitle": "שירת העשבים-אתי אנקרי",
-      "ch": "alon eingev",
-      "dur": "3:33",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "אתי אנקרי",
       "alb": "",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
