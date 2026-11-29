@@ -29537,10 +29537,10 @@ window.PLAYLIST_DATA = {
       "song_year": "1990",
       "year_src": "video_title",
       "decade": "1990s+",
-      "vid": "yavA7DK-_Lg",
-      "vtitle": "להקת הנח\"ל - בניך מרחוק",
-      "ch": "alyanni100",
-      "dur": "3:45",
+      "vid": "MMvUubXAI4Y",
+      "vtitle": "להקת הנח\"ל - בנייך מרחוק 1990",
+      "ch": "ארכיוניר",
+      "dur": "3:51",
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
       "perf": "להקת הנח\"ל",
@@ -29577,17 +29577,17 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         },
         {
-          "vid": "MMvUubXAI4Y",
-          "vtitle": "להקת הנח\"ל - בנייך מרחוק 1990",
-          "ch": "ארכיוניר",
-          "dur": "3:52",
-          "src": "direct_alternative"
-        },
-        {
           "vid": "xloIN2cVYOg",
           "vtitle": "בניך מרחוק - אסף נוה שלום / נעמי שמר",
           "ch": "שירי קדושה ותפילה Holy Jewish Songs",
           "dur": "3:52",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "yavA7DK-_Lg",
+          "vtitle": "להקת הנח\"ל - בנייך מרחוק 1990",
+          "ch": "alyanni100",
+          "dur": "3:45",
           "src": "direct_alternative"
         }
       ]

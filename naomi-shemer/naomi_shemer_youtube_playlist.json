@@ -47255,12 +47255,12 @@
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
       "selected_video": {
-        "video_id": "yavA7DK-_Lg",
-        "url": "https://www.youtube.com/watch?v=yavA7DK-_Lg",
-        "video_title": "להקת הנח\"ל - בניך מרחוק",
-        "channel": "alyanni100",
-        "duration": "3:45",
-        "description": "מזהה יוטיוב מתוך מאגרי נעמי שמר (אקו\"ם / סטריאו ומונו / פזמונט)",
+        "video_id": "MMvUubXAI4Y",
+        "url": "https://www.youtube.com/watch?v=MMvUubXAI4Y",
+        "video_title": "להקת הנח\"ל - בנייך מרחוק 1990",
+        "channel": "ארכיוניר",
+        "duration": "3:51",
+        "description": "מילים: מן המקורות · לחן: נעמי שמר · ביצוע של להקת הנח\"ל מודל 1990.",
         "tier": "4_original_performance",
         "tier_label": "4. ביצוע מקורי",
         "matched_performer": "להקת הנח\"ל",
@@ -47278,20 +47278,20 @@
           "source": "direct_alternative"
         },
         {
-          "video_id": "MMvUubXAI4Y",
-          "url": "https://www.youtube.com/watch?v=MMvUubXAI4Y",
-          "video_title": "להקת הנח\"ל - בנייך מרחוק 1990",
-          "channel": "ארכיוניר",
-          "duration": "3:52",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
           "video_id": "xloIN2cVYOg",
           "url": "https://www.youtube.com/watch?v=xloIN2cVYOg",
           "video_title": "בניך מרחוק - אסף נוה שלום / נעמי שמר",
           "channel": "שירי קדושה ותפילה Holy Jewish Songs",
           "duration": "3:52",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "yavA7DK-_Lg",
+          "url": "https://www.youtube.com/watch?v=yavA7DK-_Lg",
+          "video_title": "להקת הנח\"ל - בנייך מרחוק 1990",
+          "channel": "alyanni100",
+          "duration": "3:45",
           "views": "",
           "source": "direct_alternative"
         }
