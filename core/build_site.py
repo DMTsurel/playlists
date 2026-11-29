@@ -1112,6 +1112,7 @@ def _build_songs_and_archive_payloads(
     tv_grp = cfg.tv_album_group
     tail_vids = cfg.tail_video_ids
     tail_kws = cfg.tail_performer_keywords
+    posthumous_vids = cfg.posthumous_video_ids
     trim_bounds = load_overrides(cfg.slug).get("video_trim_bounds") or {}
 
     for idx_item, item in enumerate(matched_entries):
@@ -1157,10 +1158,12 @@ def _build_songs_and_archive_payloads(
         is_tail_blk = (not is_tv_blk) and (
             sel["video_id"] in tail_vids or any(kw in perf_raw_blk for kw in tail_kws)
         )
+        is_posthumous_blk = (not is_tv_blk) and (not is_tail_blk) and (sel["video_id"] in posthumous_vids)
         if not in_extras_section:
             if (
                 is_tv_blk
                 or is_tail_blk
+                or is_posthumous_blk
                 or lyr < prev_primary_lyr
                 or (
                     item["title"] in seen_primary_titles
@@ -1176,6 +1179,8 @@ def _build_songs_and_archive_payloads(
             blk_id = "tv"
         elif is_tail_blk:
             blk_id = "tail"
+        elif is_posthumous_blk:
+            blk_id = "posthumous"
         elif not in_extras_section:
             blk_id = f"p{lyr}"
         else:

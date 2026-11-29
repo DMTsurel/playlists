@@ -7,9 +7,10 @@ https://www.youtube.com/watch?v=9xETAic8buQ
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=61698
 https://www.youtube.com/watch?v=hBlEx2bIRNI
-https://www.youtube.com/watch?v=KaovY--ET14
+https://www.youtube.com/watch?v=PL0HmLqbxpw
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037026720205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=30031
+https://www.youtube.com/watch?v=KaovY--ET14
 https://www.youtube.com/watch?v=cpp8XENcuBk
 https://www.youtube.com/watch?v=V4QSoLFj-NM
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041530205171/NLI
@@ -1060,10 +1061,7 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7414
 https://www.youtube.com/watch?v=H9f2NJOxcz0
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042570205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6725
-https://www.youtube.com/watch?v=K1DBCpPxqeM
 https://www.youtube.com/watch?v=T3qo2SYP52U
-https://www.youtube.com/watch?v=OdYRuoXrHHw
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=50509
 https://www.youtube.com/watch?v=qvBk0IVkKRE
 https://www.youtube.com/watch?v=fCi5ISYIy1U
 https://www.youtube.com/watch?v=aG2s9Sp7tKg
@@ -1074,9 +1072,7 @@ https://www.youtube.com/watch?v=QUF8MiDp4O4
 https://www.youtube.com/watch?v=oxzR9Z-kG6Q
 https://www.youtube.com/watch?v=dWp4KgvyPYw
 https://www.youtube.com/watch?v=_lIQdZryBCs
-https://www.youtube.com/watch?v=PL0HmLqbxpw
 https://www.youtube.com/watch?v=VbIHsjgvE2g
-https://www.youtube.com/watch?v=WBc7IWmf3cs
 https://www.youtube.com/watch?v=dV91YmIuHV4
 https://www.youtube.com/watch?v=Mf7VagPUG50
 https://www.youtube.com/watch?v=_GD1f91Erg8
@@ -1335,6 +1331,11 @@ https://www.youtube.com/watch?v=Pk0mm0ly7Og
 https://www.youtube.com/watch?v=SZhwVVZuRkY
 https://www.youtube.com/watch?v=CwORk-NwrQM
 https://www.youtube.com/watch?v=B7rC1GyPlqM
+https://www.youtube.com/watch?v=K1DBCpPxqeM
+https://www.youtube.com/watch?v=OdYRuoXrHHw
+https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=50509
+https://www.youtube.com/watch?v=3hNGHLD4bCI
+https://www.youtube.com/watch?v=3Kf4rRQEpW0
 https://www.youtube.com/watch?v=YJKhOidPJhc
 https://www.youtube.com/watch?v=Yk82zpkqZjw
 https://www.youtube.com/watch?v=oo8IRR00H30

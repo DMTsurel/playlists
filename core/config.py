@@ -177,6 +177,10 @@ class ComposerConfig:
         return set(self.ranking.get("tail_video_ids", []))
 
     @property
+    def posthumous_video_ids(self) -> set[str]:
+        return set(self.ranking.get("posthumous_video_ids", []))
+
+    @property
     def tail_performer_keywords(self) -> tuple[str, ...]:
         return tuple(self.ranking.get("tail_performer_keywords", ["סקיצה נדירה"]))
 

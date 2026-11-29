@@ -48,7 +48,7 @@ const STORAGE_PREFIX = COMPOSER_CFG.storage_prefix || "playlist_";
 const CREATOR_NAME_HE = COMPOSER_CFG.name_he || "";
 const COLLECTION_PREFIX_HE = COMPOSER_CFG.collection_prefix_he || (CREATOR_NAME_HE ? `משירי ${CREATOR_NAME_HE}` : "פלייליסט");
 const CREATOR_ALBUM_TIERS = new Set(COMPOSER_CFG.creator_album_tiers || ["1_album_naomi", "1_album_creator"]);
-const BLOCK_ORDER = ["p1", "p2", "p3", "e1", "e2", "e3", "tail", "tv"];
+const BLOCK_ORDER = ["p1", "p2", "p3", "e1", "e2", "e3", "posthumous", "tail", "tv"];
 const EXTRAS_BLOCKS = new Set(["e1", "e2", "e3"]);
 const BLOCK_META = Object.assign({
   p1:   { label: "🌟 הקלאסיקות הגדולות", short: "🌟 קלאסיקות" },
@@ -57,6 +57,7 @@ const BLOCK_META = Object.assign({
   e1:   { label: "➕ גרסאות נוספות — הקלאסיקות", short: "➕ ביצועים נוספים" },
   e2:   { label: "➕ גרסאות נוספות — אלבומים והרכבים", short: "➕ ביצועים נוספים" },
   e3:   { label: "➕ גרסאות נוספות — פנינים נדירות", short: "➕ ביצועים נוספים" },
+  posthumous: { label: "🎼 לחנים מאוחרים (לאחר מותה)", short: "🎼 לחנים מאוחרים" },
   tail: { label: "🎙️ סקיצות אולפן וראיונות ארכיוניים", short: "🎙️ סקיצות" },
   tv:   { label: "📺 תוכניות טלוויזיה ומופעים מלאים", short: "📺 תוכניות מלאות" }
 }, COMPOSER_CFG.block_meta || {});

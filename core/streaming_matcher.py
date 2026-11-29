@@ -587,7 +587,7 @@ def match_composer_streaming(
         skipped_rows.append({"row": it, "reason": "סקיצה נדירה / קטע ארכיוני מהאולפן"})
 
     music_rows: list[dict[str, Any]] = []
-    for blk_key in ("p1", "p2", "p3", "e1", "e2", "e3"):
+    for blk_key in ("p1", "p2", "p3", "e1", "e2", "e3", "posthumous"):
         is_primary = blk_key.startswith("p")
         for it in blocks[blk_key]:
             it_copy = dict(it)

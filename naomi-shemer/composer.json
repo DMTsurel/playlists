@@ -908,6 +908,12 @@
       "YJKhOidPJhc",
       "qgyoXwMKJXg"
     ],
+    "posthumous_video_ids": [
+      "K1DBCpPxqeM",
+      "OdYRuoXrHHw",
+      "3hNGHLD4bCI",
+      "3Kf4rRQEpW0"
+    ],
     "tail_performer_keywords": [
       "סקיצה נדירה"
     ],
@@ -937,6 +943,10 @@
     "e2": {
       "label": "➕ גרסאות נוספות — אלבומים ותקופות",
       "short": "➕ ביצועים נוספים"
+    },
+    "posthumous": {
+      "label": "🎼 לחנים מאוחרים (לאחר מותה)",
+      "short": "🎼 לחנים מאוחרים"
     },
     "tail": {
       "label": "🎙️ סקיצות אולפן וראיונות ארכיוניים",
@@ -972,6 +982,14 @@
       ],
       "short": "➕ ביצועים נוספים",
       "title": "גרסאות וביצועים נוספים"
+    },
+    {
+      "id": "posthumous",
+      "blocks": [
+        "posthumous"
+      ],
+      "short": "🎼 לחנים מאוחרים",
+      "title": "מילים של נעמי שמר שהולחנו לאחר מותה"
     },
     {
       "id": "tail",

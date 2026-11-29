@@ -17,7 +17,7 @@ def partition_matched_blocks(
 ) -> dict[str, list[dict[str, Any]]]:
     """Partition matched playlist items into p1..p3, e1..e3, tail, and tv preserving order."""
     blocks: dict[str, list[dict[str, Any]]] = {
-        k: [] for k in ("p1", "p2", "p3", "e1", "e2", "e3", "tail", "tv")
+        k: [] for k in ("p1", "p2", "p3", "e1", "e2", "e3", "posthumous", "tail", "tv")
     }
     in_extras_section = False
     seen_primary_titles: set[str] = set()
@@ -25,6 +25,7 @@ def partition_matched_blocks(
     tv_grp = cfg.tv_album_group
     tail_vids = cfg.tail_video_ids
     tail_kws = cfg.tail_performer_keywords
+    posthumous_vids = cfg.posthumous_video_ids
 
     for idx_item, item in enumerate(matched_entries):
         sel = item["selected_video"]
@@ -37,10 +38,12 @@ def partition_matched_blocks(
         is_tail_blk = (not is_tv_blk) and (
             sel["video_id"] in tail_vids or any(kw in perf_raw for kw in tail_kws)
         )
+        is_posthumous_blk = (not is_tv_blk) and (not is_tail_blk) and (sel["video_id"] in posthumous_vids)
         if not in_extras_section:
             if (
                 is_tv_blk
                 or is_tail_blk
+                or is_posthumous_blk
                 or lyr < prev_primary_lyr
                 or (
                     item["title"] in seen_primary_titles
@@ -56,6 +59,8 @@ def partition_matched_blocks(
             blk_id = "tv"
         elif is_tail_blk:
             blk_id = "tail"
+        elif is_posthumous_blk:
+            blk_id = "posthumous"
         elif not in_extras_section:
             blk_id = f"p{lyr}"
         else:
@@ -219,6 +224,7 @@ def rank_composer_playlist(
         + new_e1
         + new_e2
         + blocks["e3"]
+        + blocks["posthumous"]
         + blocks["tail"]
         + blocks["tv"]
     )
