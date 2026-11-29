@@ -629,7 +629,12 @@ def _match_canonical_album(
             score = 92
         elif kw_in_desc:
             score = 90
-        elif not is_cover and ag_match and "מתוך האלבום" not in full_desc and "מתוך התקליט" not in full_desc:
+        elif (
+            not is_cover
+            and ag_match
+            and "מתוך האלבום" not in full_desc
+            and "מתוך התקליט" not in full_desc
+        ):
             score = 86
         else:
             continue
@@ -936,21 +941,20 @@ def verify_composer_years(
                 if old_rec == sy and old_rec:
                     cleared_cover_rows.append({"index": idx, "title": title, "vid": vid, "perf": sel.get("matched_performer", ""), "old_yr": old_rec})
         elif dual == "original_performance" or ver_total == 1:
-            if existing_valid and existing_valid != sy:
+            if existing_valid and existing_valid != sy and old_src not in ("original_inherited", "unverified_inherited"):
                 new_rec = existing_valid
                 new_src = "existing_curated"
-            elif existing_valid and old_src in ("existing_curated", "unverified_inherited", "original_inherited"):
+            elif existing_valid and old_src == "existing_curated":
                 new_rec = existing_valid
-                new_src = "unverified_inherited" if existing_valid == sy else "existing_curated"
-            elif sy:
-                new_rec = sy
-                new_src = "unverified_inherited"
+                new_src = "existing_curated"
             else:
                 new_rec = ""
                 new_src = ""
         else:
             # Non-cover additional or creator performance with no direct evidence: never inherit song_year
-            if (existing_valid and existing_valid != sy) or (existing_valid and old_src == "existing_curated"):
+            if (existing_valid and existing_valid != sy and old_src not in ("original_inherited", "unverified_inherited")) or (
+                existing_valid and old_src == "existing_curated"
+            ):
                 new_rec = existing_valid
                 new_src = "existing_curated"
             else:

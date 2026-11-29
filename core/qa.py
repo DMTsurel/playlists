@@ -212,6 +212,8 @@ def audit_composer(slug: str) -> dict[str, Any]:
     tail_keys = {id(it) for it in blocks["tail"]}
     norm_ensembles = {_norm_ensemble_key(k): k for k in cfg.ensembles}
 
+    canon_albums = list(cfg.discography.get("canonical_albums", []))
+
     for item in playlist:
         idx = item.get("index")
         title = item.get("title", "")
@@ -381,6 +383,19 @@ def audit_composer(slug: str) -> dict[str, Any]:
             if trim_err:
                 errors.append(_issue("INVALID_TRIM_BOUNDS", idx, title, vid, trim_err))
 
+        item_yr_src = str(item.get("year_source") or "").strip()
+        if vid and item_yr_src in ("original_inherited", "unverified_inherited"):
+            item_rec_str = str(item.get("recording_year") if "recording_year" in item else item.get("year", "") or "").strip()
+            errors.append(
+                _issue(
+                    "INHERITED_RECORDING_YEAR",
+                    idx,
+                    title,
+                    vid,
+                    f"Inherited unverified recording year source '{item_yr_src}' ({item_rec_str}) is forbidden",
+                )
+            )
+
         if not is_tv:
             dur_sec = parse_duration_seconds(sel.get("duration", ""))
             if dur_sec <= 0:
@@ -448,11 +463,21 @@ def audit_composer(slug: str) -> dict[str, Any]:
                     )
                 )
 
-            if rec_yr_num is not None and yr_src not in {"canonical_album", "stereo_ve_mono", "discogs", "manual_verified"}:
+            if rec_yr_num is not None and yr_src not in {"stereo_ve_mono", "discogs", "manual_verified"}:
                 desc_hits = extract_authoritative_desc_years(full_desc, channel, title, comp_kws)
                 if desc_hits:
                     hys = [y for y, _ in desc_hits]
-                    if rec_yr_num not in hys and all(abs(rec_yr_num - hy) >= 2 for hy in hys):
+                    is_canon_cd_reissue = yr_src == "canonical_album" and any(
+                        int(alb.get("year") or 0) == rec_yr_num
+                        and any(str(kw or "") in phrase for kw in (alb.get("keywords") or []) if kw)
+                        for alb in canon_albums
+                        for _, phrase in desc_hits
+                    )
+                    if (
+                        not is_canon_cd_reissue
+                        and rec_yr_num not in hys
+                        and all(abs(rec_yr_num - hy) >= 2 for hy in hys)
+                    ):
                         warnings.append(
                             _issue(
                                 "DESC_YEAR_MISMATCH",
