@@ -29431,7 +29431,7 @@ window.PLAYLIST_DATA = {
       "dur": "3:46",
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי וטוביה צפיר",
+      "perf": "רבקה מיכאלי, מוני מושונוב ושלמה בראבא",
       "alb": "",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
@@ -29456,7 +29456,8 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026228"
         }
       ],
-      "alts": []
+      "alts": [],
+      "perf_detail": "מתוך \"סיבה למסיבה\""
     },
     {
       "n": 410,
