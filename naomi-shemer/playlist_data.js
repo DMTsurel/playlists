@@ -958,8 +958,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "מסעות בנימין השלישי (המחזמר)",
       "alb_trk": 8,
       "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
+      "role_label": "מילים ולחן: נעמי שמר על פי ר' נחמן מברסלב",
+      "co_creators": "על פי ר' נחמן מברסלב",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
@@ -1044,8 +1044,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "על הדבש ועל העוקץ (נעמי שמר)",
       "alb_trk": 6,
       "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
+      "role_label": "מילים ולחן: נעמי שמר על פי ר' נחמן מברסלב",
+      "co_creators": "על פי ר' נחמן מברסלב",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
@@ -32543,8 +32543,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
+      "role_label": "מילים ולחן: נעמי שמר על פי ר' נחמן מברסלב",
+      "co_creators": "על פי ר' נחמן מברסלב",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
@@ -32608,8 +32608,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
+      "role_label": "מילים ולחן: נעמי שמר על פי ר' נחמן מברסלב",
+      "co_creators": "על פי ר' נחמן מברסלב",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
@@ -32694,8 +32694,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם נחמן בן שמחה)",
-      "co_creators": "עם נחמן בן שמחה",
+      "role_label": "מילים ולחן: נעמי שמר על פי ר' נחמן מברסלב",
+      "co_creators": "על פי ר' נחמן מברסלב",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
@@ -52379,8 +52379,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "לחנים מאוחרים (לאחר מותה)",
       "alb_trk": 999,
       "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: יהודה לויכטר",
-      "co_creators": "לחן: יהודה לויכטר",
+      "role_label": "מילים: נעמי שמר על פי ר' נחמן מברסלב · לחן: יהודה לויכטר",
+      "co_creators": "על פי ר' נחמן מברסלב · לחן: יהודה לויכטר",
       "opening_line": "דע לך שכל רועה ורועה יש לו נגון",
       "links": [
         {
