@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:שירי נעמי שמר – האוסף המקיף (729 ביצועים ביוטיוב)
+#PLAYLIST:שירי נעמי שמר – האוסף המקיף (727 ביצועים ביוטיוב)
 #EXTINF:293,שולי נתן - ירושלים של זהב (1967)
 https://www.youtube.com/watch?v=IUxt7faTExY
 #EXTINF:222,נעמי שמר - ירושלים של זהב (1967)
@@ -296,6 +296,8 @@ https://www.youtube.com/watch?v=B7oZ2GPHhEU
 https://www.youtube.com/watch?v=Ba1W41IDnhI
 #EXTINF:220,שמעון בר - מסעות בנימין מטודלה (1965)
 https://www.youtube.com/watch?v=vbG5B1wswQc
+#EXTINF:163,רוחמה רז - שבולת ירוקת העין (1977)
+https://www.youtube.com/watch?v=DZCXER0nGaM
 #EXTINF:90,דינה גרייצר ועפר גביש - הורה נחל עוז (2023)
 https://www.youtube.com/watch?v=ubenw8IJ9dE
 #EXTINF:56,ריקה זראי - בגינה (1956)
@@ -648,8 +650,6 @@ https://www.youtube.com/watch?v=morcvF-aFsg
 https://www.youtube.com/watch?v=piH6EOOP7cY
 #EXTINF:139,צוות אני פשוש - הדוכיפת (1974)
 https://www.youtube.com/watch?v=xam-JFkXggk
-#EXTINF:204,אושיק לוי - ימי הענבים (1981)
-https://www.youtube.com/watch?v=SzfqrHxbpug
 #EXTINF:184,שלומית אהרון - מותי בא לי פתע (1974)
 https://www.youtube.com/watch?v=3a8B5imZV8o
 #EXTINF:245,חנן יובל - סוזאן (1974)
@@ -674,10 +674,14 @@ https://www.youtube.com/watch?v=RqHN-so83M4
 https://www.youtube.com/watch?v=7ziQJmP02M0
 #EXTINF:167,רבקה מיכאלי - כבר מאוחר יונתן ומיכלי (1975)
 https://www.youtube.com/watch?v=zuYjR6RNeIw
-#EXTINF:149,רפי גורן - לבנות שפיה (1975)
+#EXTINF:149,רפי גורן (ביצוע ביתי) - לבנות שפיה (2013)
 https://www.youtube.com/watch?v=mxCqvGI5iu0
 #EXTINF:220,מירי אלוני ודני ליטני - שיר תודה (1975)
 https://www.youtube.com/watch?v=X3GCh50sW8A
+#EXTINF:234,אריאל זילבר - כריש (1978)
+https://www.youtube.com/watch?v=chw7OpsTH1A
+#EXTINF:189,רבקה מיכאלי - פרנואיד (1975)
+https://www.youtube.com/watch?v=Z-JxFdJcoB4
 #EXTINF:78,משתתפי המחזמר מסעות בנימין השלישי - פתיחה (1976)
 https://www.youtube.com/watch?v=hZirnyIx1Tw
 #EXTINF:120,משתתפי המחזמר מסעות בנימין השלישי - שיר לכת (1976)
@@ -712,18 +716,14 @@ https://www.youtube.com/watch?v=X0EHaEth0TQ
 https://www.youtube.com/watch?v=WDQyD0VHt68
 #EXTINF:149,אילנית - יום זה יום יולד בו שיר (1977)
 https://www.youtube.com/watch?v=C-ZXUfY8c4U
-#EXTINF:163,רוחמה רז - שבולת ירוקת העין (1977)
-https://www.youtube.com/watch?v=DZCXER0nGaM
-#EXTINF:234,אריאל זילבר - כריש (1978)
-https://www.youtube.com/watch?v=chw7OpsTH1A
 #EXTINF:154,נעמי שמר - מחרוזת שירי אביב (1978)
 https://www.youtube.com/watch?v=ydCddPTqZmo
-#EXTINF:189,רבקה מיכאלי - פרנואיד (1978)
-https://www.youtube.com/watch?v=Z-JxFdJcoB4
 #EXTINF:261,יוסי בנאי - חד גדיא (1979)
 https://www.youtube.com/watch?v=KXjJoVHJsQw
 #EXTINF:205,אורה זיטנר - סיפור אהבתי לכם (1979)
 https://www.youtube.com/watch?v=6BfneC2-IvA
+#EXTINF:163,הגשש החיוור - יפעת (1979)
+https://www.youtube.com/watch?v=n2t3bDiJcMk
 #EXTINF:151,אריק לביא - יום הולדת מוזר (1981)
 https://www.youtube.com/watch?v=V_AZsXtgxvY
 #EXTINF:183,האחים והאחיות - לטוס אל על (1981)
@@ -736,6 +736,8 @@ https://www.youtube.com/watch?v=Yd63Irvr-Q0
 https://www.youtube.com/watch?v=mzrn0p-yRSM
 #EXTINF:156,נעמי שמר - האיר השחר (1981)
 https://www.youtube.com/watch?v=dsZYpHVPjv0
+#EXTINF:204,אושיק לוי ונעמי שמר (עם זמרי ליווי) - ימי הענבים (1981)
+https://www.youtube.com/watch?v=SzfqrHxbpug
 #EXTINF:158,נעמי שמר - רגע מתוק (1982)
 https://www.youtube.com/watch?v=0XHUVfPJlak
 #EXTINF:120,נעמי שמר וחבורת הזמר בית-אלפא - הכל שטיח (1982)
@@ -744,8 +746,6 @@ https://www.youtube.com/watch?v=QYW7YCydh3s
 https://www.youtube.com/watch?v=sKkBNzdlFvE
 #EXTINF:235,נעמי שמר - על נהרות בבל (1982)
 https://www.youtube.com/watch?v=24JJpjDS8QY
-#EXTINF:205,יגאל בשן - יפעת (1982)
-https://www.youtube.com/watch?v=cmQ9upI0aG8
 #EXTINF:151,האירוסים - פרדס חנה בשבת (1983)
 https://www.youtube.com/watch?v=Jl0WahK00lU
 #EXTINF:182,יהורם גאון - ליל המלאך (1983)
@@ -758,8 +758,6 @@ https://www.youtube.com/watch?v=hZwuhnWXkLE
 https://www.youtube.com/watch?v=E3V70DpK_EI
 #EXTINF:225,להקת הנח"ל - התחדשות אחרת (1985)
 https://www.youtube.com/watch?v=UOD51gynvJQ
-#EXTINF:136,יעל ארנון ורד ובן ורד - ט"ו בשבט שלי (2024)
-https://www.youtube.com/watch?v=OzrUXu1pKkg
 #EXTINF:185,התל אביבים - לאורך הטיילת (1985)
 https://www.youtube.com/watch?v=o9ElrJy3fmk
 #EXTINF:224,רבקה מיכאלי - עולם הפוך (1985)
@@ -806,8 +804,6 @@ https://www.youtube.com/watch?v=WBfuFYdOQT4
 https://www.youtube.com/watch?v=UfIj78lym1I
 #EXTINF:292,ריקי גל - על ראש שמחתי (1988)
 https://www.youtube.com/watch?v=_FhoSjLL61A
-#EXTINF:223,הכל עובר חביבי - פת במלח (2017)
-https://www.youtube.com/watch?v=EZ2zDG6qrJE
 #EXTINF:146,מתי כספי - שובי השולמית (1988)
 https://www.youtube.com/watch?v=8d9khSRpSkk
 #EXTINF:102,נעמי שמר, מתי כספי ואהוד מנור - שובי השולמית (1988)
@@ -860,6 +856,8 @@ https://www.youtube.com/watch?v=l4y16i5NwwQ
 https://www.youtube.com/watch?v=jzNc8KFQ4S4
 #EXTINF:152,נורית גלרון וסימפונט רעננה - דולי (1995)
 https://www.youtube.com/watch?v=WILLlFVs8K4
+#EXTINF:136,יעל ארנון ורד ובן ורד - ט"ו בשבט שלי (2024)
+https://www.youtube.com/watch?v=OzrUXu1pKkg
 #EXTINF:246,נעמי שמר וגידי גוב - יובל (1998)
 https://www.youtube.com/watch?v=AoGcmpu5D4Y
 #EXTINF:193,דורית פרקש - קפה תפארת (1998)
@@ -1396,14 +1394,12 @@ https://www.youtube.com/watch?v=vAT50nuKMh8
 https://www.youtube.com/watch?v=i9KzXu-Nhx0
 #EXTINF:132,משתתפי אצלנו בפסנתר - שיר הכזבים (1993)
 https://www.youtube.com/watch?v=Omn_wSe-dKU
-#EXTINF:163,הגשש החיוור - יפעת (1979)
-https://www.youtube.com/watch?v=n2t3bDiJcMk
+#EXTINF:205,יגאל בשן - יפעת (1982)
+https://www.youtube.com/watch?v=cmQ9upI0aG8
 #EXTINF:453,נעמי שמר - נר ראשון של חנוכה (1984)
 https://www.youtube.com/watch?v=mpPxqJrum-M
 #EXTINF:165,הגבעטרון - את הכי הכי (1988)
 https://www.youtube.com/watch?v=dT5g0VRp7jE
-#EXTINF:199,משה בקר (הופעה חיה) - הכתר השרביט והגלימה (1984)
-https://www.youtube.com/watch?v=_vJ6UtXHybA
 #EXTINF:200,הפרברים - אהבת אשתקד (1989)
 https://www.youtube.com/watch?v=U3xSpmrTgXc
 #EXTINF:152,משתתפי אצלנו בפסנתר (משה בקר) - גיא (1993)
