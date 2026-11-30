@@ -660,7 +660,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 7,
-      "chrono_n": 674,
+      "chrono_n": 675,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -1570,7 +1570,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 17,
-      "chrono_n": 694,
+      "chrono_n": 695,
       "canon_score": 1272.9,
       "acum_v": 66,
       "layer": 1,
@@ -2849,7 +2849,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 32,
-      "chrono_n": 665,
+      "chrono_n": 666,
       "canon_score": 751.9,
       "acum_v": 111,
       "layer": 1,
@@ -3401,7 +3401,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 38,
-      "chrono_n": 684,
+      "chrono_n": 685,
       "canon_score": 709.3,
       "acum_v": 82,
       "layer": 1,
@@ -3551,7 +3551,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 40,
-      "chrono_n": 663,
+      "chrono_n": 664,
       "canon_score": 668.6,
       "acum_v": 67,
       "layer": 1,
@@ -3979,7 +3979,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 45,
-      "chrono_n": 686,
+      "chrono_n": 687,
       "canon_score": 627.9,
       "acum_v": 101,
       "layer": 1,
@@ -4434,7 +4434,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 50,
-      "chrono_n": 659,
+      "chrono_n": 660,
       "canon_score": 622.5,
       "acum_v": 2,
       "layer": 1,
@@ -4536,7 +4536,7 @@ window.PLAYLIST_DATA = {
         "שם הרי גולן הושט היד וגע בם"
       ],
       "ver_idx": 1,
-      "ver_total": 3,
+      "ver_total": 4,
       "year": "1964",
       "rec_year": "1964",
       "song_year": "1964",
@@ -5961,7 +5961,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 68,
-      "chrono_n": 667,
+      "chrono_n": 668,
       "canon_score": 504.9,
       "acum_v": 90,
       "layer": 1,
@@ -6401,7 +6401,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 73,
-      "chrono_n": 645,
+      "chrono_n": 646,
       "canon_score": 484.8,
       "acum_v": 80,
       "layer": 1,
@@ -6736,7 +6736,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 77,
-      "chrono_n": 641,
+      "chrono_n": 642,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -7210,7 +7210,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 82,
-      "chrono_n": 670,
+      "chrono_n": 671,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -7592,7 +7592,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 87,
-      "chrono_n": 687,
+      "chrono_n": 688,
       "canon_score": 364.0,
       "acum_v": 50,
       "layer": 1,
@@ -7666,7 +7666,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 88,
-      "chrono_n": 654,
+      "chrono_n": 655,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -7762,7 +7762,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 89,
-      "chrono_n": 655,
+      "chrono_n": 656,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -8364,7 +8364,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 96,
-      "chrono_n": 649,
+      "chrono_n": 650,
       "canon_score": 326.8,
       "acum_v": 35,
       "layer": 1,
@@ -9720,7 +9720,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 112,
-      "chrono_n": 697,
+      "chrono_n": 698,
       "canon_score": 266.2,
       "acum_v": 30,
       "layer": 1,
@@ -11713,7 +11713,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 136,
-      "chrono_n": 678,
+      "chrono_n": 679,
       "canon_score": 200.4,
       "acum_v": 22,
       "layer": 1,
@@ -11790,7 +11790,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 137,
-      "chrono_n": 644,
+      "chrono_n": 645,
       "canon_score": 198.1,
       "acum_v": 40,
       "layer": 1,
@@ -12587,7 +12587,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 147,
-      "chrono_n": 714,
+      "chrono_n": 715,
       "canon_score": 83.0,
       "acum_v": 14,
       "layer": 1,
@@ -12855,7 +12855,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 151,
-      "chrono_n": 630,
+      "chrono_n": 631,
       "canon_score": 12.2,
       "acum_v": 0,
       "layer": 2,
@@ -13926,7 +13926,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 167,
-      "chrono_n": 643,
+      "chrono_n": 644,
       "canon_score": 92.2,
       "acum_v": 7,
       "layer": 2,
@@ -14954,7 +14954,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 184,
-      "chrono_n": 705,
+      "chrono_n": 706,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -14998,7 +14998,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 185,
-      "chrono_n": 706,
+      "chrono_n": 707,
       "canon_score": 18.7,
       "acum_v": 1,
       "layer": 2,
@@ -15053,7 +15053,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 186,
-      "chrono_n": 707,
+      "chrono_n": 708,
       "canon_score": 42.7,
       "acum_v": 57,
       "layer": 2,
@@ -15249,7 +15249,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 190,
-      "chrono_n": 708,
+      "chrono_n": 709,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -16441,7 +16441,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 209,
-      "chrono_n": 709,
+      "chrono_n": 710,
       "canon_score": 28.1,
       "acum_v": 1,
       "layer": 2,
@@ -16623,7 +16623,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 212,
-      "chrono_n": 651,
+      "chrono_n": 652,
       "canon_score": 40.1,
       "acum_v": 2,
       "layer": 2,
@@ -17016,7 +17016,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 217,
-      "chrono_n": 650,
+      "chrono_n": 651,
       "canon_score": 75.5,
       "acum_v": 17,
       "layer": 2,
@@ -17398,7 +17398,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 223,
-      "chrono_n": 652,
+      "chrono_n": 653,
       "canon_score": 46.3,
       "acum_v": 7,
       "layer": 2,
@@ -17676,7 +17676,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 227,
-      "chrono_n": 710,
+      "chrono_n": 711,
       "canon_score": 10.7,
       "acum_v": 2,
       "layer": 2,
@@ -17966,7 +17966,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 232,
-      "chrono_n": 653,
+      "chrono_n": 654,
       "canon_score": 8.4,
       "acum_v": 1,
       "layer": 2,
@@ -18131,7 +18131,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 235,
-      "chrono_n": 711,
+      "chrono_n": 712,
       "canon_score": 14.0,
       "acum_v": 1,
       "layer": 2,
@@ -18373,7 +18373,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 239,
-      "chrono_n": 656,
+      "chrono_n": 657,
       "canon_score": 60.6,
       "acum_v": 7,
       "layer": 2,
@@ -18645,7 +18645,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 242,
-      "chrono_n": 657,
+      "chrono_n": 658,
       "canon_score": 48.9,
       "acum_v": 7,
       "layer": 2,
@@ -20880,7 +20880,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 276,
-      "chrono_n": 661,
+      "chrono_n": 662,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
@@ -21002,7 +21002,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 278,
-      "chrono_n": 712,
+      "chrono_n": 713,
       "canon_score": 6.3,
       "acum_v": 0,
       "layer": 2,
@@ -21540,7 +21540,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 286,
-      "chrono_n": 595,
+      "chrono_n": 596,
       "canon_score": 107.6,
       "acum_v": 22,
       "layer": 2,
@@ -21600,7 +21600,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 287,
-      "chrono_n": 664,
+      "chrono_n": 665,
       "canon_score": 97.5,
       "acum_v": 4,
       "layer": 2,
@@ -22220,7 +22220,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 297,
-      "chrono_n": 713,
+      "chrono_n": 714,
       "canon_score": 22.6,
       "acum_v": 2,
       "layer": 2,
@@ -22398,7 +22398,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 300,
-      "chrono_n": 671,
+      "chrono_n": 672,
       "canon_score": 33.9,
       "acum_v": 1,
       "layer": 2,
@@ -22541,7 +22541,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 302,
-      "chrono_n": 669,
+      "chrono_n": 670,
       "canon_score": 25.2,
       "acum_v": 1,
       "layer": 2,
@@ -24094,7 +24094,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 324,
-      "chrono_n": 675,
+      "chrono_n": 676,
       "canon_score": 58.7,
       "acum_v": 2,
       "layer": 2,
@@ -24196,7 +24196,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 326,
-      "chrono_n": 676,
+      "chrono_n": 677,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
@@ -24256,7 +24256,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 327,
-      "chrono_n": 677,
+      "chrono_n": 678,
       "canon_score": 28.8,
       "acum_v": 1,
       "layer": 2,
@@ -25003,7 +25003,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 337,
-      "chrono_n": 680,
+      "chrono_n": 681,
       "canon_score": 38.5,
       "acum_v": 9,
       "layer": 2,
@@ -25082,7 +25082,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 338,
-      "chrono_n": 608,
+      "chrono_n": 609,
       "canon_score": 10.2,
       "acum_v": 2,
       "layer": 2,
@@ -25130,7 +25130,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 339,
-      "chrono_n": 681,
+      "chrono_n": 682,
       "canon_score": 14.5,
       "acum_v": 1,
       "layer": 2,
@@ -25189,7 +25189,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 340,
-      "chrono_n": 598,
+      "chrono_n": 599,
       "canon_score": 25.5,
       "acum_v": 3,
       "layer": 2,
@@ -25267,7 +25267,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 341,
-      "chrono_n": 682,
+      "chrono_n": 683,
       "canon_score": 20.9,
       "acum_v": 1,
       "layer": 2,
@@ -26207,7 +26207,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 359,
-      "chrono_n": 715,
+      "chrono_n": 716,
       "canon_score": 8.8,
       "acum_v": 0,
       "layer": 2,
@@ -26260,7 +26260,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 360,
-      "chrono_n": 716,
+      "chrono_n": 717,
       "canon_score": 15.5,
       "acum_v": 3,
       "layer": 2,
@@ -26317,7 +26317,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 361,
-      "chrono_n": 717,
+      "chrono_n": 718,
       "canon_score": 19.3,
       "acum_v": 1,
       "layer": 2,
@@ -26442,7 +26442,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 363,
-      "chrono_n": 688,
+      "chrono_n": 689,
       "canon_score": 14.5,
       "acum_v": 1,
       "layer": 2,
@@ -26628,7 +26628,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 366,
-      "chrono_n": 689,
+      "chrono_n": 690,
       "canon_score": 53.3,
       "acum_v": 12,
       "layer": 2,
@@ -26711,7 +26711,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 367,
-      "chrono_n": 690,
+      "chrono_n": 691,
       "canon_score": 53.3,
       "acum_v": 12,
       "layer": 2,
@@ -27210,7 +27210,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 375,
-      "chrono_n": 691,
+      "chrono_n": 692,
       "canon_score": 24.7,
       "acum_v": 2,
       "layer": 2,
@@ -27348,7 +27348,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 377,
-      "chrono_n": 693,
+      "chrono_n": 694,
       "canon_score": 14.3,
       "acum_v": 1,
       "layer": 2,
@@ -27619,7 +27619,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 381,
-      "chrono_n": 695,
+      "chrono_n": 696,
       "canon_score": 27.9,
       "acum_v": 4,
       "layer": 2,
@@ -27696,7 +27696,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 382,
-      "chrono_n": 696,
+      "chrono_n": 697,
       "canon_score": 22.4,
       "acum_v": 1,
       "layer": 2,
@@ -28602,7 +28602,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 396,
-      "chrono_n": 599,
+      "chrono_n": 600,
       "canon_score": 25.1,
       "acum_v": 1,
       "layer": 2,
@@ -28958,7 +28958,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 402,
-      "chrono_n": 698,
+      "chrono_n": 699,
       "canon_score": 137.7,
       "acum_v": 13,
       "layer": 2,
@@ -29701,7 +29701,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 413,
-      "chrono_n": 700,
+      "chrono_n": 701,
       "canon_score": 24.3,
       "acum_v": 3,
       "layer": 2,
@@ -29775,7 +29775,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 414,
-      "chrono_n": 701,
+      "chrono_n": 702,
       "canon_score": 46.0,
       "acum_v": 46,
       "layer": 2,
@@ -30635,7 +30635,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 427,
-      "chrono_n": 635,
+      "chrono_n": 636,
       "canon_score": 17.4,
       "acum_v": 2,
       "layer": 2,
@@ -30819,7 +30819,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 430,
-      "chrono_n": 702,
+      "chrono_n": 703,
       "canon_score": 104.2,
       "acum_v": 11,
       "layer": 2,
@@ -31167,7 +31167,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 435,
-      "chrono_n": 704,
+      "chrono_n": 705,
       "canon_score": 15.0,
       "acum_v": 1,
       "layer": 2,
@@ -31790,7 +31790,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 444,
-      "chrono_n": 622,
+      "chrono_n": 623,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
@@ -31854,7 +31854,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 445,
-      "chrono_n": 628,
+      "chrono_n": 629,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
@@ -32013,7 +32013,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 447,
-      "chrono_n": 593,
+      "chrono_n": 594,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -32358,7 +32358,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 451,
-      "chrono_n": 639,
+      "chrono_n": 640,
       "canon_score": 1746.4,
       "acum_v": 157,
       "layer": 1,
@@ -32420,7 +32420,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 452,
-      "chrono_n": 594,
+      "chrono_n": 595,
       "canon_score": 1682.2,
       "acum_v": 194,
       "layer": 1,
@@ -32544,7 +32544,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 454,
-      "chrono_n": 600,
+      "chrono_n": 601,
       "canon_score": 1601.4,
       "acum_v": 200,
       "layer": 1,
@@ -32629,7 +32629,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 455,
-      "chrono_n": 618,
+      "chrono_n": 619,
       "canon_score": 1601.4,
       "acum_v": 200,
       "layer": 1,
@@ -32891,7 +32891,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 458,
-      "chrono_n": 623,
+      "chrono_n": 624,
       "canon_score": 1455.1,
       "acum_v": 117,
       "layer": 1,
@@ -33212,7 +33212,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 462,
-      "chrono_n": 625,
+      "chrono_n": 626,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -33276,7 +33276,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 463,
-      "chrono_n": 632,
+      "chrono_n": 633,
       "canon_score": 1272.9,
       "acum_v": 66,
       "layer": 1,
@@ -34010,7 +34010,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 472,
-      "chrono_n": 631,
+      "chrono_n": 632,
       "canon_score": 1042.4,
       "acum_v": 284,
       "layer": 1,
@@ -34075,7 +34075,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 473,
-      "chrono_n": 699,
+      "chrono_n": 700,
       "canon_score": 1038.1,
       "acum_v": 175,
       "layer": 1,
@@ -34406,7 +34406,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 477,
-      "chrono_n": 609,
+      "chrono_n": 610,
       "canon_score": 847.5,
       "acum_v": 119,
       "layer": 1,
@@ -34655,7 +34655,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 480,
-      "chrono_n": 634,
+      "chrono_n": 635,
       "canon_score": 832.0,
       "acum_v": 103,
       "layer": 1,
@@ -34794,7 +34794,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 482,
-      "chrono_n": 617,
+      "chrono_n": 618,
       "canon_score": 826.2,
       "acum_v": 80,
       "layer": 1,
@@ -34854,7 +34854,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 483,
-      "chrono_n": 624,
+      "chrono_n": 625,
       "canon_score": 826.2,
       "acum_v": 80,
       "layer": 1,
@@ -34921,7 +34921,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 484,
-      "chrono_n": 673,
+      "chrono_n": 674,
       "canon_score": 756.8,
       "acum_v": 127,
       "layer": 1,
@@ -35462,7 +35462,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 490,
-      "chrono_n": 616,
+      "chrono_n": 617,
       "canon_score": 710.2,
       "acum_v": 65,
       "layer": 1,
@@ -35526,7 +35526,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 491,
-      "chrono_n": 660,
+      "chrono_n": 661,
       "canon_score": 710.2,
       "acum_v": 65,
       "layer": 1,
@@ -36728,7 +36728,7 @@ window.PLAYLIST_DATA = {
         "שם הרי גולן הושט היד וגע בם"
       ],
       "ver_idx": 2,
-      "ver_total": 3,
+      "ver_total": 4,
       "year": "1968",
       "rec_year": "1968",
       "song_year": "1964",
@@ -36807,7 +36807,7 @@ window.PLAYLIST_DATA = {
         "שם הרי גולן הושט היד וגע בם"
       ],
       "ver_idx": 3,
-      "ver_total": 3,
+      "ver_total": 4,
       "year": "1984",
       "rec_year": "1984",
       "song_year": "1964",
@@ -37379,7 +37379,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 513,
-      "chrono_n": 615,
+      "chrono_n": 616,
       "canon_score": 601.1,
       "acum_v": 72,
       "layer": 1,
@@ -37553,7 +37553,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 515,
-      "chrono_n": 607,
+      "chrono_n": 608,
       "canon_score": 594.8,
       "acum_v": 92,
       "layer": 1,
@@ -38202,7 +38202,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 523,
-      "chrono_n": 621,
+      "chrono_n": 622,
       "canon_score": 513.7,
       "acum_v": 39,
       "layer": 1,
@@ -38583,7 +38583,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 528,
-      "chrono_n": 619,
+      "chrono_n": 620,
       "canon_score": 504.0,
       "acum_v": 58,
       "layer": 1,
@@ -38644,7 +38644,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 529,
-      "chrono_n": 636,
+      "chrono_n": 637,
       "canon_score": 504.0,
       "acum_v": 58,
       "layer": 1,
@@ -38816,7 +38816,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 531,
-      "chrono_n": 606,
+      "chrono_n": 607,
       "canon_score": 497.8,
       "acum_v": 73,
       "layer": 1,
@@ -39232,7 +39232,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 536,
-      "chrono_n": 611,
+      "chrono_n": 612,
       "canon_score": 466.0,
       "acum_v": 39,
       "layer": 1,
@@ -39298,7 +39298,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 537,
-      "chrono_n": 627,
+      "chrono_n": 628,
       "canon_score": 466.0,
       "acum_v": 39,
       "layer": 1,
@@ -39769,7 +39769,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 542,
-      "chrono_n": 614,
+      "chrono_n": 615,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -39868,7 +39868,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 543,
-      "chrono_n": 640,
+      "chrono_n": 641,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -40252,7 +40252,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 548,
-      "chrono_n": 647,
+      "chrono_n": 648,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -40355,7 +40355,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 549,
-      "chrono_n": 646,
+      "chrono_n": 647,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -40539,7 +40539,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 551,
-      "chrono_n": 602,
+      "chrono_n": 603,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -40606,7 +40606,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 552,
-      "chrono_n": 610,
+      "chrono_n": 611,
       "canon_score": 417.3,
       "acum_v": 2,
       "layer": 1,
@@ -40741,7 +40741,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 554,
-      "chrono_n": 603,
+      "chrono_n": 604,
       "canon_score": 409.4,
       "acum_v": 1,
       "layer": 1,
@@ -40960,7 +40960,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 557,
-      "chrono_n": 605,
+      "chrono_n": 606,
       "canon_score": 375.6,
       "acum_v": 22,
       "layer": 1,
@@ -41034,7 +41034,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 558,
-      "chrono_n": 637,
+      "chrono_n": 638,
       "canon_score": 375.6,
       "acum_v": 22,
       "layer": 1,
@@ -42593,7 +42593,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 576,
-      "chrono_n": 592,
+      "chrono_n": 593,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -42674,7 +42674,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 577,
-      "chrono_n": 662,
+      "chrono_n": 663,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -42755,7 +42755,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 578,
-      "chrono_n": 638,
+      "chrono_n": 639,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -43084,7 +43084,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 582,
-      "chrono_n": 685,
+      "chrono_n": 686,
       "canon_score": 279.6,
       "acum_v": 23,
       "layer": 1,
@@ -43686,7 +43686,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 590,
-      "chrono_n": 648,
+      "chrono_n": 649,
       "canon_score": 254.7,
       "acum_v": 31,
       "layer": 1,
@@ -44291,7 +44291,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 597,
-      "chrono_n": 612,
+      "chrono_n": 613,
       "canon_score": 238.3,
       "acum_v": 19,
       "layer": 1,
@@ -45614,7 +45614,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 613,
-      "chrono_n": 658,
+      "chrono_n": 659,
       "canon_score": 70.0,
       "acum_v": 9,
       "layer": 1,
@@ -46675,7 +46675,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 627,
-      "chrono_n": 601,
+      "chrono_n": 602,
       "canon_score": 125.5,
       "acum_v": 23,
       "layer": 2,
@@ -47398,7 +47398,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 637,
-      "chrono_n": 718,
+      "chrono_n": 719,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -49702,7 +49702,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 668,
-      "chrono_n": 666,
+      "chrono_n": 667,
       "canon_score": 126.7,
       "acum_v": 5,
       "layer": 2,
@@ -49774,7 +49774,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 669,
-      "chrono_n": 668,
+      "chrono_n": 669,
       "canon_score": 25.3,
       "acum_v": 3,
       "layer": 2,
@@ -49904,7 +49904,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 671,
-      "chrono_n": 672,
+      "chrono_n": 673,
       "canon_score": 42.7,
       "acum_v": 5,
       "layer": 2,
@@ -50041,7 +50041,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 673,
-      "chrono_n": 679,
+      "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
@@ -50266,7 +50266,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 676,
-      "chrono_n": 683,
+      "chrono_n": 684,
       "canon_score": 76.5,
       "acum_v": 16,
       "layer": 2,
@@ -50599,7 +50599,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 680,
-      "chrono_n": 604,
+      "chrono_n": 605,
       "canon_score": 108.2,
       "acum_v": 8,
       "layer": 2,
@@ -51405,7 +51405,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 691,
-      "chrono_n": 596,
+      "chrono_n": 597,
       "canon_score": 27.4,
       "acum_v": 4,
       "layer": 2,
@@ -51468,7 +51468,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 692,
-      "chrono_n": 597,
+      "chrono_n": 598,
       "canon_score": 23.8,
       "acum_v": 2,
       "layer": 2,
@@ -51768,7 +51768,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 696,
-      "chrono_n": 703,
+      "chrono_n": 704,
       "canon_score": 181.5,
       "acum_v": 14,
       "layer": 2,
@@ -51845,7 +51845,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 697,
-      "chrono_n": 620,
+      "chrono_n": 621,
       "canon_score": 15.0,
       "acum_v": 1,
       "layer": 2,
@@ -51896,7 +51896,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 698,
-      "chrono_n": 613,
+      "chrono_n": 614,
       "canon_score": 10.2,
       "acum_v": 2,
       "layer": 2,
@@ -51956,7 +51956,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 699,
-      "chrono_n": 626,
+      "chrono_n": 627,
       "canon_score": 20.3,
       "acum_v": 2,
       "layer": 2,
@@ -52025,7 +52025,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 700,
-      "chrono_n": 629,
+      "chrono_n": 630,
       "canon_score": 1601.4,
       "acum_v": 200,
       "layer": 1,
@@ -52082,7 +52082,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 701,
-      "chrono_n": 633,
+      "chrono_n": 634,
       "canon_score": 31.9,
       "acum_v": 3,
       "layer": 2,
@@ -53229,7 +53229,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 714,
-      "chrono_n": 692,
+      "chrono_n": 693,
       "canon_score": 151.9,
       "acum_v": 12,
       "layer": 2,
@@ -53431,7 +53431,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 717,
-      "chrono_n": 642,
+      "chrono_n": 643,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 3,
@@ -53540,11 +53540,69 @@ window.PLAYLIST_DATA = {
       ],
       "alts": [],
       "perf_detail": "פסטיבל עין גב · משדר מלא"
+    },
+    {
+      "n": 719,
+      "chrono_n": 592,
+      "canon_score": 622.0,
+      "acum_v": 87,
+      "layer": 3,
+      "layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "blk": "tv",
+      "ch_lbl": "",
+      "title": "כנרת [ביצוע: דודו אלהרר, מירי אלוני ואמני ישראל] (2004)",
+      "raw_title": "כנרת",
+      "alt_titles": [
+        "כנרת (שם הרי גולן)",
+        "כנרת - שם הרי גולן",
+        "שם הרי גולן",
+        "שם הרי גולן הושט היד וגע בם"
+      ],
+      "ver_idx": 4,
+      "ver_total": 4,
+      "year": "2004",
+      "rec_year": "2004",
+      "song_year": "1964",
+      "year_src": "video_title",
+      "decade": "1990s+",
+      "vid": "TrELISx_z3w",
+      "vtitle": "פרידה והלווייתה של נעמי שמר בכנרת – משדר ארכיון מלא (2004)",
+      "ch": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+      "dur": "1:32:59",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "דודו אלהרר, מירי אלוני ואמני ישראל",
+      "alb": "תוכניות טלוויזיה ומופעים מלאים",
+      "alb_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: רחל המשוררת",
+      "co_creators": "מילים: רחל המשוררת",
+      "opening_line": "שם הרי גולן הושט היד וגע בם",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037055990205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1685"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם #1019172",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019172"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "הלוויית נעמי שמר בכנרת · משדר מלא"
     }
   ],
   "archiveSongs": [
     {
-      "n": 719,
+      "n": 720,
       "title": "סביבון סב סב",
       "alt_titles": [
         "באנו חושך לגרש",
@@ -53572,7 +53630,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 720,
+      "n": 721,
       "title": "כחול ים המים, ימך אילת כפליים",
       "alt_titles": [],
       "year": "1947",
@@ -53596,7 +53654,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 721,
+      "n": 722,
       "title": "אנחנו נוער האיחוד",
       "alt_titles": [],
       "year": "1953",
@@ -53626,7 +53684,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 722,
+      "n": 723,
       "title": "מקי הסכינאי",
       "alt_titles": [
         "מקי סכינאי",
@@ -53665,7 +53723,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "גרמנית"
     },
     {
-      "n": 723,
+      "n": 724,
       "title": "בואה נא",
       "alt_titles": [],
       "year": "1955",
@@ -53696,7 +53754,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 724,
+      "n": 725,
       "title": "עת דודים",
       "alt_titles": [
         "כף עת דודים וחן באה סוף סוף"
@@ -53728,7 +53786,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 725,
+      "n": 726,
       "title": "שיר על כפר בדרום",
       "alt_titles": [
         "שממה וחוחים ושמים שממה ומישור"
@@ -53754,7 +53812,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 726,
+      "n": 727,
       "title": "מדינת נדמה לי",
       "alt_titles": [
         "וכששרו איזה פלא על המון במות בידור"
@@ -53781,7 +53839,7 @@ window.PLAYLIST_DATA = {
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "n": 727,
+      "n": 728,
       "title": "כל דבר פריו נותן",
       "alt_titles": [
         "כל דבר נותן פריו",
@@ -53815,7 +53873,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "n": 728,
+      "n": 729,
       "title": "שיר הפעמון",
       "alt_titles": [
         "כבר שש כבר בוקר כבר אור אפור"
@@ -53842,7 +53900,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "n": 729,
+      "n": 730,
       "title": "רביעייה",
       "alt_titles": [
         "קוארטט",
@@ -53870,7 +53928,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 730,
+      "n": 731,
       "title": "מקהלת ילדי החייל",
       "alt_titles": [
         "מקהלת ילדי החיל"
@@ -53901,7 +53959,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 731,
+      "n": 732,
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -53932,7 +53990,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "בוכרית"
     },
     {
-      "n": 732,
+      "n": 733,
       "title": "מרק של שום",
       "alt_titles": [],
       "year": "1970",
@@ -53958,7 +54016,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יידיש"
     },
     {
-      "n": 733,
+      "n": 734,
       "title": "הילדה איילת",
       "alt_titles": [
         "הילדה אילת",
@@ -53988,7 +54046,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יידיש"
     },
     {
-      "n": 734,
+      "n": 735,
       "title": "שם חם ויפת",
       "alt_titles": [],
       "year": "1971",
@@ -54029,7 +54087,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 735,
+      "n": 736,
       "title": "ניר מה לבן",
       "alt_titles": [
         "ניר מה לבן הוא ודיו מה שחורה",
@@ -54065,7 +54123,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יידיש"
     },
     {
-      "n": 736,
+      "n": 737,
       "title": "שיר חוק חינוך חובה",
       "alt_titles": [
         "וביום הראשון בבוקר כשהשמש תצחק טובה"
@@ -54091,7 +54149,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 737,
+      "n": 738,
       "title": "לא פעם בקיץ",
       "alt_titles": [],
       "year": "1978",
@@ -54116,7 +54174,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 738,
+      "n": 739,
       "title": "שמות המקומות",
       "alt_titles": [
         "שמותיהם של מקומות"
@@ -54144,7 +54202,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 739,
+      "n": 740,
       "title": "שיר חדש",
       "alt_titles": [],
       "year": "1985",
@@ -54168,7 +54226,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 740,
+      "n": 741,
       "title": "בלוז ללויה",
       "alt_titles": [],
       "year": "1995",
@@ -54194,7 +54252,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 741,
+      "n": 742,
       "title": "פלוגת יסמין",
       "alt_titles": [],
       "year": "2000",
@@ -54231,7 +54289,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 742,
+      "n": 743,
       "title": "א\"ב של הבריאות",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54255,7 +54313,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 743,
+      "n": 744,
       "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
       "alt_titles": [
         "אוי דארטן... איבער דעם וואסערל"
@@ -54283,7 +54341,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יידיש"
     },
     {
-      "n": 744,
+      "n": 745,
       "title": "אופרטה",
       "alt_titles": [
         "אותלו ודסדמונה"
@@ -54309,7 +54367,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 745,
+      "n": 746,
       "title": "אחד אפס",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54333,7 +54391,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 746,
+      "n": 747,
       "title": "אחרי השיעורים",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54359,7 +54417,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 747,
+      "n": 748,
       "title": "אל הכפר",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54383,7 +54441,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 748,
+      "n": 749,
       "title": "אשכבה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54407,7 +54465,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 749,
+      "n": 750,
       "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54431,7 +54489,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 750,
+      "n": 751,
       "title": "בוקר בגן",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54455,7 +54513,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 751,
+      "n": 752,
       "title": "בים בם בום",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54479,7 +54537,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 752,
+      "n": 753,
       "title": "בירח שבט",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54503,7 +54561,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 753,
+      "n": 754,
       "title": "בכל דור ודור",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54527,7 +54585,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 754,
+      "n": 755,
       "title": "בקול הזה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54551,7 +54609,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 755,
+      "n": 756,
       "title": "ברחוב בתל-אביב",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54575,7 +54633,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 756,
+      "n": 757,
       "title": "ברכת הפרדה לנחל עז",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54599,7 +54657,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 757,
+      "n": 758,
       "title": "דבורת הדבש",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54623,7 +54681,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 758,
+      "n": 759,
       "title": "האדון אופה",
       "alt_titles": [
         "אדון אופה"
@@ -54649,7 +54707,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 759,
+      "n": 760,
       "title": "הבובה הצטננה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54673,7 +54731,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 760,
+      "n": 761,
       "title": "הד",
       "alt_titles": [
         "זכר אזכר מעברים נצבו הרים כנד"
@@ -54699,7 +54757,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 761,
+      "n": 762,
       "title": "הולדת השיר",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54723,7 +54781,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 762,
+      "n": 763,
       "title": "הלילה השנים עשר",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54747,7 +54805,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 763,
+      "n": 764,
       "title": "הנחל זורם",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54771,7 +54829,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 764,
+      "n": 765,
       "title": "העולם העגול",
       "alt_titles": [
         "העולם עגול",
@@ -54798,7 +54856,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 765,
+      "n": 766,
       "title": "העסקן",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54822,7 +54880,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 766,
+      "n": 767,
       "title": "וריאציות על קורל",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54846,7 +54904,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 767,
+      "n": 768,
       "title": "זמר עם",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54870,7 +54928,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 768,
+      "n": 769,
       "title": "זמרת האש",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54894,7 +54952,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 769,
+      "n": 770,
       "title": "חופש",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54918,7 +54976,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 770,
+      "n": 771,
       "title": "לשנה הבאה בירושלים",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54943,7 +55001,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 771,
+      "n": 772,
       "title": "מטריות שרבורג",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54970,7 +55028,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 772,
+      "n": 773,
       "title": "מכתב אל איש צבא המצולם מגבו",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -54994,7 +55052,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 773,
+      "n": 774,
       "title": "מרבה רגלים",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55018,7 +55076,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 774,
+      "n": 775,
       "title": "משחק",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55042,7 +55100,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 775,
+      "n": 776,
       "title": "סוסון קטן",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55066,7 +55124,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 776,
+      "n": 777,
       "title": "סופת ליל חורף",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55090,7 +55148,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 777,
+      "n": 778,
       "title": "סטניסלא",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55116,7 +55174,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 778,
+      "n": 779,
       "title": "על החכה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55140,7 +55198,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 779,
+      "n": 780,
       "title": "פורה ומעכה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55164,7 +55222,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 780,
+      "n": 781,
       "title": "פלאי פלאים",
       "alt_titles": [
         "פלאי פלאים נבקע ענן טיפות טיפות"
@@ -55190,7 +55248,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 781,
+      "n": 782,
       "title": "פרשת וינשל",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55214,7 +55272,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 782,
+      "n": 783,
       "title": "ציפורים נודדות",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55238,7 +55296,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 783,
+      "n": 784,
       "title": "צפון",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55262,7 +55320,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 784,
+      "n": 785,
       "title": "צרות נהדרות",
       "alt_titles": [
         "אוי איך שאני בצרות"
@@ -55294,7 +55352,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 785,
+      "n": 786,
       "title": "קומה אחא סבה סב",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55318,7 +55376,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 786,
+      "n": 787,
       "title": "שבעים שנה לדבר",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55342,7 +55400,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 787,
+      "n": 788,
       "title": "שיח נקבות",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55366,7 +55424,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 788,
+      "n": 789,
       "title": "שיר אקטואלי",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55390,7 +55448,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 789,
+      "n": 790,
       "title": "שיר הכלולות",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55414,7 +55472,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 790,
+      "n": 791,
       "title": "שיר הרועה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55438,7 +55496,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 791,
+      "n": 792,
       "title": "שיר לא רציני יצאתי לדרכי",
       "alt_titles": [
         "שיר לא רציני",
@@ -55466,7 +55524,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 792,
+      "n": 793,
       "title": "שיר לגפן",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55490,7 +55548,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 793,
+      "n": 794,
       "title": "שיר לנטשה",
       "alt_titles": [],
       "year": "ללא שנה",
@@ -55514,7 +55572,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 794,
+      "n": 795,
       "title": "שירו לי שירו לי הוי כלי זמר ולי נגון",
       "alt_titles": [
         "דער נייער שער",
@@ -55543,7 +55601,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יידיש"
     },
     {
-      "n": 795,
+      "n": 796,
       "title": "שלום אידה נודל",
       "alt_titles": [],
       "year": "1979",
@@ -55573,7 +55631,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 796,
+      "n": 797,
       "title": "שלוש פעמים איל",
       "alt_titles": [],
       "year": "ללא שנה",
