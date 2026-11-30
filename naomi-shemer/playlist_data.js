@@ -39864,7 +39864,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "perf_detail": "נכדתה של נעמי שמר"
+      "perf_detail": "אין קשר משפחתי לנעמי שמר"
     },
     {
       "n": 543,
