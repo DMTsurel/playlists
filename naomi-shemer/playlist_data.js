@@ -1093,8 +1093,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:53",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 12,
@@ -1385,8 +1384,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:29",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 15,
@@ -1485,8 +1483,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:29",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 16,
@@ -2318,7 +2315,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 26,
@@ -2399,8 +2396,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 27,
@@ -3210,8 +3206,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:20",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "הסרט \"דליה והמלחים\" (1964)"
+      ]
     },
     {
       "n": 36,
@@ -3800,8 +3795,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      ]
     },
     {
       "n": 43,
@@ -5391,8 +5385,7 @@ window.PLAYLIST_DATA = {
           "dur": "",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 61,
@@ -5477,8 +5470,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 62,
@@ -5556,7 +5548,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 63,
@@ -5964,8 +5956,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:19",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      ]
     },
     {
       "n": 68,
@@ -6057,8 +6048,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:18",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"אמנון ותמר\""
+      ]
     },
     {
       "n": 69,
@@ -7862,8 +7852,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 90,
@@ -8113,7 +8102,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 93,
@@ -8211,8 +8200,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 94,
@@ -9161,8 +9149,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:30",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 105,
@@ -10040,8 +10027,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:58",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 116,
@@ -15061,7 +15047,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"אוקלהומה!\"",
       "orig_title": "Oh, What a Beautiful Mornin'",
       "orig_lang": "אנגלית"
     },
@@ -15123,7 +15108,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "הסרט \"האיש שידע יותר מדי\" (1956)",
       "orig_title": "Que Sera, Sera (Whatever Will Be, Will Be)",
       "orig_lang": "אנגלית",
       "perf_detail": "תזמורת משה אושרוביץ"
@@ -15213,7 +15197,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "הסרט \"הלנה והגברים\" (1956)",
       "orig_title": "Ô nuit",
       "orig_lang": "צרפתית"
     },
@@ -17158,7 +17141,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "הסרט \"Chasing Rainbows\" (1930)",
       "orig_title": "Happy Days Are Here Again",
       "orig_lang": "אנגלית"
     },
@@ -17232,7 +17214,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 220,
@@ -17282,7 +17264,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 221,
@@ -17332,7 +17314,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 222,
@@ -17411,7 +17393,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 223,
@@ -17489,8 +17471,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:13",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 224,
@@ -17567,7 +17548,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 225,
@@ -17642,7 +17623,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 226,
@@ -17690,7 +17671,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"שמש במדבר\""
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "n": 227,
@@ -18573,8 +18554,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 241,
@@ -18743,8 +18723,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:43",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 243,
@@ -19008,8 +18987,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 246,
@@ -19127,8 +19105,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:38",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 248,
@@ -20093,7 +20070,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "הסרט \"לילה של יום מפרך\" (1964)",
       "orig_title": "I'm Happy Just to Dance with You",
       "orig_lang": "אנגלית",
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
@@ -20194,7 +20170,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "הסרט \"לילה של יום מפרך\" (1964)",
       "orig_title": "I Should Have Known Better",
       "orig_lang": "אנגלית",
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
@@ -20739,8 +20714,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:10",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 274,
@@ -20832,8 +20806,7 @@ window.PLAYLIST_DATA = {
           "dur": "1:58",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 275,
@@ -24609,8 +24582,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:35",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 331,
@@ -24918,8 +24890,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:02",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 335,
@@ -25959,7 +25930,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזה \"פאוסט\" (גתה)",
       "orig_title": "Es war einmal ein König (שיר הפרעוש)",
       "orig_lang": "גרמנית"
     },
@@ -26606,7 +26576,7 @@ window.PLAYLIST_DATA = {
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
       "perf": "קבוצת זמרים",
-      "alb": "המכביה (1965)",
+      "alb": "המכביה (1981)",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -27053,8 +27023,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזה \"אסתר המלכה\""
+      ]
     },
     {
       "n": 372,
@@ -28696,7 +28665,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "הסרט \"שערי הלילה\" (1946)",
       "orig_title": "Les Feuilles mortes",
       "orig_lang": "צרפתית"
     },
@@ -29463,7 +29431,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזה \"אותלו\" (שייקספיר)",
       "orig_title": "The Willow Song",
       "orig_lang": "אנגלית"
     },
@@ -32571,8 +32538,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:48",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 454,
@@ -32657,8 +32623,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:35",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 455,
@@ -32722,8 +32687,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:48",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 456,
@@ -33178,7 +33142,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\"",
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
@@ -33243,8 +33206,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:41",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 462,
@@ -33308,8 +33270,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:41",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 463,
@@ -34827,8 +34788,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:22",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"אל בורות המים\" (1982)"
+      ]
     },
     {
       "n": 482,
@@ -34888,8 +34848,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:22",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"אל בורות המים\" (1982)"
+      ]
     },
     {
       "n": 483,
@@ -34956,8 +34915,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:22",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"אל בורות המים\" (1982)"
+      ]
     },
     {
       "n": 484,
@@ -35307,8 +35265,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:06",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"דליה והמלחים\" (1964)"
+      ]
     },
     {
       "n": 488,
@@ -36061,8 +36018,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:37",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      ]
     },
     {
       "n": 497,
@@ -36116,8 +36072,7 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
         }
       ],
-      "alts": [],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      "alts": []
     },
     {
       "n": 498,
@@ -37741,8 +37696,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 517,
@@ -37806,7 +37760,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"שמש במדבר\"",
       "perf_detail": "פסטיבל עין-גב"
     },
     {
@@ -37870,8 +37823,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:43",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 519,
@@ -37927,7 +37879,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"שמש במדבר\"",
       "perf_detail": "באנגלית"
     },
     {
@@ -38505,8 +38456,7 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027818"
         }
       ],
-      "alts": [],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      "alts": []
     },
     {
       "n": 527,
@@ -38598,8 +38548,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:18",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"אמנון ותמר\""
+      ]
     },
     {
       "n": 528,
@@ -38691,8 +38640,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:41",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"אמנון ותמר\""
+      ]
     },
     {
       "n": 529,
@@ -41232,8 +41180,8 @@ window.PLAYLIST_DATA = {
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "הגבעטרון",
-      "alb": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988) (#13)",
-      "alb_group": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988)",
+      "alb": "מקול הלב",
+      "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 13,
       "role_cat": "words_and_music",
       "role_label": "מילים ולחן: נעמי שמר",
@@ -41299,8 +41247,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 561,
@@ -41395,8 +41342,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 562,
@@ -41484,8 +41430,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:11",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 563,
@@ -41660,8 +41605,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 565,
@@ -41759,8 +41703,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:03",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 566,
@@ -41850,8 +41793,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:39",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      ]
     },
     {
       "n": 567,
@@ -41941,8 +41883,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:56",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      ]
     },
     {
       "n": 568,
@@ -43018,8 +42959,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:49",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 581,
@@ -43803,8 +43743,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:58",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 591,
@@ -43858,8 +43797,7 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011421"
         }
       ],
-      "alts": [],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      "alts": []
     },
     {
       "n": 592,
@@ -46707,8 +46645,7 @@ window.PLAYLIST_DATA = {
           "dur": "5:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 627,
@@ -46889,7 +46826,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "musical": "המחזמר \"חמש חמש\"",
       "perf_detail": "הופעה חיה"
     },
     {
@@ -47022,8 +46958,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 631,
@@ -47837,8 +47772,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:14",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 643,
@@ -47919,8 +47853,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:30",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 644,
@@ -48120,7 +48053,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
       "perf_members": "אריק איינשטיין ואילנה רובינא"
     },
     {
@@ -48250,7 +48182,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "הסרט \"Chasing Rainbows\" (1930)",
       "orig_title": "Happy Days Are Here Again",
       "orig_lang": "אנגלית"
     },
@@ -48316,8 +48247,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:09",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 650,
@@ -48395,8 +48325,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:44",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"שמש במדבר\""
+      ]
     },
     {
       "n": 651,
@@ -48544,8 +48473,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 653,
@@ -48637,8 +48565,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 654,
@@ -48730,8 +48657,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 655,
@@ -48814,8 +48740,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:43",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 656,
@@ -48902,8 +48827,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:45",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 657,
@@ -48990,8 +48914,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:45",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 658,
@@ -49074,8 +48997,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 659,
@@ -49158,8 +49080,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 660,
@@ -49221,8 +49142,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 661,
@@ -49538,8 +49458,7 @@ window.PLAYLIST_DATA = {
           "dur": "1:58",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 665,
@@ -50404,8 +50323,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 677,
@@ -50889,8 +50807,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:40",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 683,
@@ -52222,7 +52139,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "musical": "המחזמר \"מסעות בנימין השלישי\"",
       "perf_detail": "לחן חדש"
     },
     {
@@ -53639,7 +53555,6 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2026081"
         }
       ],
-      "musical": "המחזמר \"אופרה בגרוש\"",
       "orig_title": "Die Moritat von Mackie Messer",
       "orig_lang": "גרמנית"
     },
@@ -53671,7 +53586,6 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046520205171/NLI"
         }
       ],
-      "musical": "הסרט \"סנדל הפלאים\" (1955)",
       "orig_title": "Take My Love",
       "orig_lang": "אנגלית"
     },
@@ -54041,7 +53955,6 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025252"
         }
       ],
-      "musical": "המחזה \"מכירת יוסף\"",
       "orig_title": "פאפיר איז דאך ווייס",
       "orig_lang": "יידיש"
     },
@@ -54947,7 +54860,6 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1480980"
         }
       ],
-      "musical": "הסרט המוזיקלי \"מטריות שרבורג\"",
       "orig_title": "Je ne pourrai jamais vivre sans toi (I Will Wait for You)",
       "orig_lang": "צרפתית"
     },

@@ -174,6 +174,7 @@ def audit_composer(slug: str) -> dict[str, Any]:
     strict_perf_only = bool(ov.get("performance_only_strict_creator_match", True))
     excluded_norm = {norm_heb(x) for x in (ov.get("excluded_normalized_songs") or []) if norm_heb(x)}
     creator_tiers = set(cfg.creator_performance_tiers)
+    posthumous_vids = set(cfg.posthumous_video_ids)
 
     meta_videos: dict[str, Any] = {}
     if cfg.metadata_backup_json.exists():
@@ -556,6 +557,17 @@ def audit_composer(slug: str) -> dict[str, Any]:
                         "; ".join(perf_style_reasons),
                     )
                 )
+
+        if item.get("musical") and (item.get("tier") == "5_cover" or vid in posthumous_vids):
+            errors.append(
+                _issue(
+                    "MUSICAL_TAG_ON_COVER",
+                    idx,
+                    title,
+                    vid,
+                    f"Non-production cover/posthumous entry carries musical tag '{item.get('musical')}'",
+                )
+            )
 
     _check_primary_pairing(primary_items, cfg, warnings)
 
