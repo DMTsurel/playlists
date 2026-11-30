@@ -67820,7 +67820,7 @@
         "tier": "5_cover",
         "tier_label": "5. ביצוע מחודש / קאבר",
         "matched_performer": "משתתפי הסרט \"הלהקה\"",
-        "matched_album": "",
+        "matched_album": "הלהקה – פסקול הסרט (1978)",
         "score": 950
       },
       "alternative_videos": [
@@ -67846,7 +67846,8 @@
       "recording_year": "1978",
       "year_source": "manual_verified",
       "original_title": "Si tous les oiseaux",
-      "original_language": "צרפתית"
+      "original_language": "צרפתית",
+      "musical": "הסרט \"הלהקה\" (1978)"
     },
     {
       "index": 554,

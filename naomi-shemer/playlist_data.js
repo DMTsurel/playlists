@@ -40704,7 +40704,7 @@ window.PLAYLIST_DATA = {
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "משתתפי הסרט \"הלהקה\"",
-      "alb": "",
+      "alb": "הלהקה – פסקול הסרט (1978)",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "translation",
@@ -40737,6 +40737,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
+      "musical": "הסרט \"הלהקה\" (1978)",
       "orig_title": "Si tous les oiseaux",
       "orig_lang": "צרפתית"
     },

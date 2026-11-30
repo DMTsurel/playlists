@@ -558,7 +558,11 @@ def audit_composer(slug: str) -> dict[str, Any]:
                     )
                 )
 
-        if item.get("musical") and (item.get("tier") == "5_cover" or vid in posthumous_vids):
+        if (
+            item.get("musical")
+            and (item.get("tier") == "5_cover" or vid in posthumous_vids)
+            and not _is_allowed_exception("MUSICAL_TAG_ON_COVER", vid)
+        ):
             errors.append(
                 _issue(
                     "MUSICAL_TAG_ON_COVER",
