@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:שירי נעמי שמר – האוסף המקיף (715 ביצועים ביוטיוב)
+#PLAYLIST:שירי נעמי שמר – האוסף המקיף (718 ביצועים ביוטיוב)
 #EXTINF:293,שולי נתן - ירושלים של זהב (1967)
 https://www.youtube.com/watch?v=IUxt7faTExY
 #EXTINF:222,נעמי שמר - ירושלים של זהב (1967)
@@ -860,11 +860,11 @@ https://www.youtube.com/watch?v=AoGcmpu5D4Y
 https://www.youtube.com/watch?v=VhBycovusXA
 #EXTINF:106,נעמי שמר - מי ידליק
 https://www.youtube.com/watch?v=nvaUD-WzYDQ
-#EXTINF:220,נעמי שמר - אקטואליה (2000)
+#EXTINF:220,נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל - אקטואליה (2000)
 https://www.youtube.com/watch?v=iz3Et-1Ywe8
 #EXTINF:262,דודו אלהרר (דקלום · מוזיקה: רמי הראל) - איש מוזר (2001)
 https://www.youtube.com/watch?v=XWOGYjtgJG0
-#EXTINF:269,דודו אלהרר - המנגן (2001)
+#EXTINF:269,דודו אלהרר (ליווי קולי: להקת "אלף שירים ושיר") - המנגן (2001)
 https://www.youtube.com/watch?v=IWaGaO6VD4c
 #EXTINF:181,נעמי שמר וחבורת "אלף שירים ושיר" (פסטיבל עין גב) - המעיל (2002)
 https://www.youtube.com/watch?v=H9f2NJOxcz0
@@ -1082,10 +1082,10 @@ https://www.youtube.com/watch?v=5yDnz_UrH-s
 https://www.youtube.com/watch?v=WA8fVawaHuw
 #EXTINF:199,הגבעטרון - נועה (1988)
 https://www.youtube.com/watch?v=n6qfNKmjutM
-#EXTINF:284,נעמי שמר ומשתתפי "אלף שירים ושיר" - נועה (1991)
-https://www.youtube.com/watch?v=5xj4ycn0TY8
 #EXTINF:215,נועה שמר (נכדתה של נעמי שמר) - נועה (2015)
 https://www.youtube.com/watch?v=jvZPz3tpWPw
+#EXTINF:284,נעמי שמר ומשתתפי "אלף שירים ושיר" - נועה
+https://www.youtube.com/watch?v=5xj4ycn0TY8
 #EXTINF:193,שמעון ישראלי ולהקת צליל קליל - זמר נודד (1958)
 https://www.youtube.com/watch?v=8hKBFliAjqQ
 #EXTINF:167,תיאטרון הסמבטיון - זמר נודד (1959)
@@ -1430,3 +1430,9 @@ https://www.youtube.com/watch?v=fs14OduKHd4
 https://www.youtube.com/watch?v=YYVengVA5V8
 #EXTINF:1515,נעמי שמר (תוכנית לפסח) - מחרוזת שירי אביב (1992)
 https://www.youtube.com/watch?v=oMZHElIjza4
+#EXTINF:543,נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל (פסטיבל עין גב · קטע מהמופע) - המעיל (2002)
+https://www.youtube.com/watch?v=gNm10K_0jXk
+#EXTINF:1583,נעמי שמר ודודו אלהרר (קטע ארכיוני) - נועה
+https://www.youtube.com/watch?v=XTAB4420mHg
+#EXTINF:3968,נעמי שמר, חבורת "אלף שירים ושיר" ואמני ישראל (פסטיבל עין גב · משדר מלא) - לשיר זה כמו להיות ירדן (2002)
+https://www.youtube.com/watch?v=ZPxXDfuBLKQ
