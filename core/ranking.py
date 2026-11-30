@@ -4,11 +4,86 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from pathlib import Path
 from typing import Any
 
 from core.build_site import build_composer
 from core.config import ComposerConfig, load_composer
+
+_FOREIGN_LANGUAGE_MARKERS: tuple[str, ...] = (
+    "יידיש", "ביידיש",
+    "צרפתית", "בצרפתית",
+    "אנגלית", "באנגלית",
+    "ספרדית", "בספרדית",
+    "איטלקית", "באיטלקית",
+    "גרמנית", "בגרמנית",
+    "רוסית", "ברוסית",
+    "ערבית", "בערבית",
+    "יוונית", "ביוונית",
+    "פינית", "בפינית",
+    "יפנית", "ביפנית",
+    "לאדינו", "בלאדינו",
+    "פורטוגזית", "בפורטוגזית",
+)
+
+_EXTRA_TIER_RANK: dict[str, int] = {
+    "1_album_naomi": 0,
+    "3_naomi_performance": 1,
+    "2_album_original": 2,
+    "4_original_performance": 3,
+    "5_cover": 4,
+}
+
+
+def _is_foreign_language_performance(item: dict[str, Any]) -> bool:
+    """Return True if performer_detail marks a foreign-language rendition."""
+    sel = item.get("selected_video") or {}
+    det = str(sel.get("performer_detail") or "").strip()
+    if not det or "בעברית" in det:
+        return False
+    return any(tok in det for tok in _FOREIGN_LANGUAGE_MARKERS)
+
+
+def _parse_extra_rec_year(item: dict[str, Any]) -> int:
+    """Parse 4-digit recording_year (or fallback year) for chronological extras sorting."""
+    raw = item.get("recording_year")
+    if raw is None or str(raw).strip() == "":
+        raw = item.get("year")
+    m = re.search(r"\b(19\d{2}|20\d{2})\b", str(raw or ""))
+    return int(m.group(1)) if m else 9999
+
+
+def sort_extras_group(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Sort extra performances for one song: Hebrew chronologically, then foreign chronologically."""
+    return [
+        it
+        for _, it in sorted(
+            enumerate(items),
+            key=lambda pair: (
+                1 if _is_foreign_language_performance(pair[1]) else 0,
+                _parse_extra_rec_year(pair[1]),
+                _EXTRA_TIER_RANK.get(str(pair[1].get("tier") or ""), 5),
+                pair[0],
+            ),
+        )
+    ]
+
+
+def sort_block_extras_by_song(block_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Sort extras chronologically within each song while preserving existing song order."""
+    song_order: list[str] = []
+    by_title: dict[str, list[dict[str, Any]]] = {}
+    for it in block_items:
+        t = str(it.get("title") or "")
+        if t not in by_title:
+            song_order.append(t)
+            by_title[t] = []
+        by_title[t].append(it)
+    out: list[dict[str, Any]] = []
+    for t in song_order:
+        out.extend(sort_extras_group(by_title[t]))
+    return out
 
 
 def partition_matched_blocks(
@@ -198,8 +273,8 @@ def rank_composer_playlist(
     for t in new_p1_titles:
         new_p1.extend(p1_by_song[t])
         if t in e1_by_song:
-            new_e1.extend(e1_by_song[t])
-    new_e1.extend(extra_non_p1_e1)
+            new_e1.extend(sort_extras_group(e1_by_song[t]))
+    new_e1.extend(sort_block_extras_by_song(extra_non_p1_e1))
 
     p2_order: list[str] = list(dict.fromkeys(it["title"] for it in blocks["p2"]))
     p2_set = set(p2_order)
@@ -214,8 +289,8 @@ def rank_composer_playlist(
     new_e2: list[dict[str, Any]] = []
     for t in p2_order:
         if t in e2_by_song:
-            new_e2.extend(e2_by_song[t])
-    new_e2.extend(extra_non_p2_e2)
+            new_e2.extend(sort_extras_group(e2_by_song[t]))
+    new_e2.extend(sort_block_extras_by_song(extra_non_p2_e2))
 
     new_matched = (
         new_p1
@@ -223,7 +298,7 @@ def rank_composer_playlist(
         + blocks["p3"]
         + new_e1
         + new_e2
-        + blocks["e3"]
+        + sort_block_extras_by_song(blocks["e3"])
         + blocks["posthumous"]
         + blocks["tail"]
         + blocks["tv"]
