@@ -6860,7 +6860,7 @@ window.PLAYLIST_DATA = {
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "perf": "נעמי שמר ואריק לביא",
-      "alb": "",
+      "alb": "שירים בצוותא עם נעמי שמר",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -32097,7 +32097,7 @@ window.PLAYLIST_DATA = {
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
       "perf": "יהורם גאון",
-      "alb": "עוד לא אהבתי די (1977)",
+      "alb": "שירים בצוותא עם נעמי שמר",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -32165,7 +32165,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "perf_detail": "הופעה בצוותא"
+      "perf_detail": "הופעה חיה"
     },
     {
       "n": 449,
@@ -36897,7 +36897,7 @@ window.PLAYLIST_DATA = {
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "perf": "נעמי שמר והקהל",
-      "alb": "",
+      "alb": "שירים בצוותא עם נעמי שמר",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -36958,7 +36958,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "perf_detail": "שירה בציבור בצוותא"
+      "perf_detail": "שירה בציבור"
     },
     {
       "n": 508,
