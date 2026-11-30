@@ -2073,7 +2073,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 243,
+      "chrono_index": 244,
       "canonical_score": 1455.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -3635,7 +3635,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 255,
+      "chrono_index": 256,
       "canonical_score": 1042.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -3806,7 +3806,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 254,
+      "chrono_index": 255,
       "canonical_score": 1042.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -5817,7 +5817,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 214,
+      "chrono_index": 215,
       "canonical_score": 710.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -5987,7 +5987,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 213,
+      "chrono_index": 214,
       "canonical_score": 710.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -6536,7 +6536,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 237,
+      "chrono_index": 238,
       "canonical_score": 668.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7503,7 +7503,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 233,
+      "chrono_index": 234,
       "canonical_score": 623.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7689,7 +7689,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 228,
+      "chrono_index": 229,
       "canonical_score": 623.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8509,7 +8509,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 289,
+      "chrono_index": 290,
       "canonical_score": 611.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8801,7 +8801,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 223,
+      "chrono_index": 224,
       "canonical_score": 610.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8932,7 +8932,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 251,
+      "chrono_index": 252,
       "canonical_score": 610.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -9797,7 +9797,8 @@
         "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
         "matched_performer": "להקת הנח\"ל",
         "matched_album": "שמש במדבר",
-        "score": 4000
+        "score": 4000,
+        "performer_detail": "סולנים: אתי עמית ושאול צור"
       },
       "alternative_videos": [
         {
@@ -11009,7 +11010,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 274,
+      "chrono_index": 275,
       "canonical_score": 497.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -12441,7 +12442,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 262,
+      "chrono_index": 263,
       "canonical_score": 446.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -16960,7 +16961,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 287,
+      "chrono_index": 288,
       "canonical_score": 276.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18116,7 +18117,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 225,
+      "chrono_index": 226,
       "canonical_score": 254.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -20989,7 +20990,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 291,
+      "chrono_index": 292,
       "canonical_score": 198.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21126,7 +21127,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 282,
+      "chrono_index": 283,
       "canonical_score": 197.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21545,7 +21546,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 219,
+      "chrono_index": 220,
       "canonical_score": 167.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -22074,7 +22075,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 286,
+      "chrono_index": 287,
       "canonical_score": 117.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -23294,7 +23295,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 293,
+      "chrono_index": 294,
       "canonical_score": 48.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -23807,7 +23808,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 294,
+      "chrono_index": 295,
       "canonical_score": 70.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28662,7 +28663,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 264,
+      "chrono_index": 265,
       "canonical_score": 75.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -34552,7 +34553,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 224,
+      "chrono_index": 225,
       "canonical_score": 31.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -34692,7 +34693,7 @@
         "score": 3940
       },
       "alternative_videos": [],
-      "chrono_index": 226,
+      "chrono_index": 227,
       "canonical_score": 14.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -34800,7 +34801,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 227,
+      "chrono_index": 228,
       "canonical_score": 32.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -34901,7 +34902,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 220,
+      "chrono_index": 221,
       "canonical_score": 24.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35027,7 +35028,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 221,
+      "chrono_index": 222,
       "canonical_score": 86.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35153,7 +35154,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 222,
+      "chrono_index": 223,
       "canonical_score": 86.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35226,7 +35227,7 @@
         "score": 3940
       },
       "alternative_videos": [],
-      "chrono_index": 235,
+      "chrono_index": 236,
       "canonical_score": 19.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35324,7 +35325,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 236,
+      "chrono_index": 237,
       "canonical_score": 29.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35623,7 +35624,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 245,
+      "chrono_index": 246,
       "canonical_score": 116.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35725,7 +35726,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 246,
+      "chrono_index": 247,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35818,7 +35819,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 252,
+      "chrono_index": 253,
       "canonical_score": 40.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35913,7 +35914,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 263,
+      "chrono_index": 264,
       "canonical_score": 27.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -35995,7 +35996,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 253,
+      "chrono_index": 254,
       "canonical_score": 29.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36081,7 +36082,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 256,
+      "chrono_index": 257,
       "canonical_score": 89.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36173,7 +36174,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 257,
+      "chrono_index": 258,
       "canonical_score": 31.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36241,7 +36242,7 @@
         "score": 1960
       },
       "alternative_videos": [],
-      "chrono_index": 258,
+      "chrono_index": 259,
       "canonical_score": 14.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36324,7 +36325,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 259,
+      "chrono_index": 260,
       "canonical_score": 25.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36481,7 +36482,7 @@
         "score": 1920
       },
       "alternative_videos": [],
-      "chrono_index": 260,
+      "chrono_index": 261,
       "canonical_score": 12.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36568,7 +36569,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 261,
+      "chrono_index": 262,
       "canonical_score": 24.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36771,7 +36772,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 288,
+      "chrono_index": 289,
       "canonical_score": 27.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36934,7 +36935,7 @@
         "score": 2500
       },
       "alternative_videos": [],
-      "chrono_index": 290,
+      "chrono_index": 291,
       "song_year": "1972",
       "recording_year": "1972",
       "year_source": "manual_verified",
@@ -37044,7 +37045,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 275,
+      "chrono_index": 276,
       "canonical_score": 93.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37143,7 +37144,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 276,
+      "chrono_index": 277,
       "canonical_score": 39.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37267,7 +37268,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 277,
+      "chrono_index": 278,
       "canonical_score": 196.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37374,7 +37375,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 278,
+      "chrono_index": 279,
       "canonical_score": 37.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37513,7 +37514,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 279,
+      "chrono_index": 280,
       "canonical_score": 243.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37610,7 +37611,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 280,
+      "chrono_index": 281,
       "canonical_score": 50.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37707,7 +37708,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 281,
+      "chrono_index": 282,
       "canonical_score": 42.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37819,7 +37820,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 284,
+      "chrono_index": 285,
       "canonical_score": 101.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37915,7 +37916,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 285,
+      "chrono_index": 286,
       "canonical_score": 36.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -50084,7 +50085,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 217,
+      "chrono_index": 218,
       "canonical_score": 2941.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -50571,7 +50572,7 @@
         "performer_detail": "צרפתית"
       },
       "alternative_videos": [],
-      "chrono_index": 216,
+      "chrono_index": 217,
       "canonical_score": 2941.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -54294,7 +54295,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 248,
+      "chrono_index": 249,
       "canonical_score": 1130.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -55789,7 +55790,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 231,
+      "chrono_index": 232,
       "canonical_score": 847.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -57159,7 +57160,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 244,
+      "chrono_index": 245,
       "canonical_score": 751.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -57806,7 +57807,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 270,
+      "chrono_index": 271,
       "canonical_score": 710.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -57967,7 +57968,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 241,
+      "chrono_index": 242,
       "canonical_score": 710.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -59549,7 +59550,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 234,
+      "chrono_index": 235,
       "canonical_score": 623.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -59919,7 +59920,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 229,
+      "chrono_index": 230,
       "canonical_score": 623.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -60104,7 +60105,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 272,
+      "chrono_index": 273,
       "canonical_score": 623.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -60243,7 +60244,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 205,
+      "chrono_index": 206,
       "canonical_score": 622.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -61873,7 +61874,7 @@
         "מטריה בשנים"
       ],
       "opening_line": "איזה מזל החלטתי לגשת אל הצגת הקולנוע השניה",
-      "year": "1973",
+      "year": "1968",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
@@ -61952,17 +61953,18 @@
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "selected_video": {
-        "video_id": "FBMgpQRmfmo",
-        "url": "https://www.youtube.com/watch?v=FBMgpQRmfmo",
-        "video_title": "מטריה בשניים  שולה חן ושלום חנוך שרים נעמי שמר",
-        "channel": "רחל פרומן קומלוש",
-        "duration": "2:37",
-        "description": "",
+        "video_id": "kx96l5hmqUA",
+        "url": "https://www.youtube.com/watch?v=kx96l5hmqUA",
+        "video_title": "מטריה בשניים",
+        "channel": "Shula Chen - Topic",
+        "duration": "2:42",
+        "description": "Provided to YouTube by NMC United Entertainment Ltd · מטריה בשניים · Shula Chen · Shalom Hanoch · Lehakat HaNachal (מתוך \"כל הכבוד לנח\\\"ל\", 1968)",
         "tier": "5_cover",
         "tier_label": "5. ביצוע מחודש / קאבר",
         "matched_performer": "שולה חן ושלום חנוך",
-        "matched_album": "",
-        "score": 950
+        "matched_album": "כל הכבוד לנח\"ל",
+        "score": 950,
+        "performer_detail": "להקת הנח\"ל"
       },
       "alternative_videos": [
         {
@@ -61975,7 +61977,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 295,
+      "chrono_index": 205,
       "canonical_score": 563.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -61984,8 +61986,8 @@
       "ver_total": 4,
       "dual_role": "additional_performance",
       "song_year": "1963",
-      "recording_year": "1973",
-      "year_source": "stereo_ve_mono"
+      "recording_year": "1968",
+      "year_source": "discogs"
     },
     {
       "index": 518,
@@ -68972,7 +68974,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 239,
+      "chrono_index": 240,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -69423,7 +69425,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 265,
+      "chrono_index": 266,
       "canonical_score": 337.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -71316,7 +71318,7 @@
         "performer_detail": "קול ישראל"
       },
       "alternative_videos": [],
-      "chrono_index": 215,
+      "chrono_index": 216,
       "canonical_score": 312.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -72590,7 +72592,7 @@
         "score": 950
       },
       "alternative_videos": [],
-      "chrono_index": 208,
+      "chrono_index": 209,
       "canonical_score": 272.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -72720,7 +72722,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 210,
+      "chrono_index": 211,
       "canonical_score": 268.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73390,7 +73392,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 211,
+      "chrono_index": 212,
       "canonical_score": 254.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73541,7 +73543,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 268,
+      "chrono_index": 269,
       "canonical_score": 254.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73692,7 +73694,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 269,
+      "chrono_index": 270,
       "canonical_score": 254.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73843,7 +73845,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 212,
+      "chrono_index": 213,
       "canonical_score": 254.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -74361,7 +74363,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 209,
+      "chrono_index": 210,
       "canonical_score": 228.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -75653,7 +75655,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 283,
+      "chrono_index": 284,
       "canonical_score": 197.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -75789,7 +75791,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 232,
+      "chrono_index": 233,
       "canonical_score": 167.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -76628,7 +76630,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 247,
+      "chrono_index": 248,
       "canonical_score": 27.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -79296,7 +79298,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 292,
+      "chrono_index": 293,
       "canonical_score": 21.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -79724,7 +79726,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 230,
+      "chrono_index": 231,
       "canonical_score": 71.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80309,7 +80311,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 238,
+      "chrono_index": 239,
       "canonical_score": 46.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80679,7 +80681,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 207,
+      "chrono_index": 208,
       "canonical_score": 60.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80937,7 +80939,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 206,
+      "chrono_index": 207,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81296,7 +81298,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 266,
+      "chrono_index": 267,
       "canonical_score": 42.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81414,7 +81416,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 267,
+      "chrono_index": 268,
       "canonical_score": 42.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81500,7 +81502,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 249,
+      "chrono_index": 250,
       "canonical_score": 33.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81618,7 +81620,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 250,
+      "chrono_index": 251,
       "canonical_score": 60.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81736,7 +81738,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 218,
+      "chrono_index": 219,
       "canonical_score": 60.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81862,7 +81864,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 271,
+      "chrono_index": 272,
       "canonical_score": 144.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -82123,7 +82125,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 242,
+      "chrono_index": 243,
       "canonical_score": 32.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -82345,7 +82347,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 273,
+      "chrono_index": 274,
       "canonical_score": 29.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -86837,7 +86839,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 240,
+      "chrono_index": 241,
       "canonical_score": 847.5,
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
