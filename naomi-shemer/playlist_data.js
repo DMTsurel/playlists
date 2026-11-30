@@ -93,7 +93,7 @@ window.PLAYLIST_DATA = {
   "songs": [
     {
       "n": 1,
-      "chrono_n": 192,
+      "chrono_n": 193,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -187,7 +187,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 2,
-      "chrono_n": 191,
+      "chrono_n": 192,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -1734,7 +1734,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 19,
-      "chrono_n": 71,
+      "chrono_n": 72,
       "canon_score": 1130.8,
       "acum_v": 108,
       "layer": 1,
@@ -2244,7 +2244,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 25,
-      "chrono_n": 98,
+      "chrono_n": 99,
       "canon_score": 861.8,
       "acum_v": 162,
       "layer": 1,
@@ -2319,7 +2319,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 26,
-      "chrono_n": 176,
+      "chrono_n": 177,
       "canon_score": 861.8,
       "acum_v": 162,
       "layer": 1,
@@ -2400,7 +2400,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 27,
-      "chrono_n": 186,
+      "chrono_n": 187,
       "canon_score": 847.5,
       "acum_v": 119,
       "layer": 1,
@@ -3051,7 +3051,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 34,
-      "chrono_n": 132,
+      "chrono_n": 133,
       "canon_score": 734.8,
       "acum_v": 136,
       "layer": 1,
@@ -3470,7 +3470,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 39,
-      "chrono_n": 112,
+      "chrono_n": 113,
       "canon_score": 701.6,
       "acum_v": 132,
       "layer": 1,
@@ -3709,24 +3709,24 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 42,
-      "chrono_n": 200,
+      "chrono_n": 71,
       "canon_score": 635.5,
       "acum_v": 58,
       "layer": 1,
       "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "blk": "p1",
       "ch_lbl": "",
-      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1968)",
+      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1960)",
       "raw_title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
       ],
       "ver_idx": 1,
       "ver_total": 4,
-      "year": "1968",
-      "rec_year": "1968",
+      "year": "1960",
+      "rec_year": "1960",
       "song_year": "1959",
-      "year_src": "topic_album",
+      "year_src": "manual_verified",
       "decade": "1960s",
       "vid": "vrJcb0mauz8",
       "vtitle": "עיר לבנה (Remastered)",
@@ -3735,7 +3735,7 @@ window.PLAYLIST_DATA = {
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "perf": "אריק איינשטיין",
-      "alb": "",
+      "alb": "תקליטון הבכורה (1960)",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -3799,7 +3799,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 43,
-      "chrono_n": 136,
+      "chrono_n": 137,
       "canon_score": 629.2,
       "acum_v": 65,
       "layer": 1,
@@ -4348,7 +4348,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 49,
-      "chrono_n": 169,
+      "chrono_n": 170,
       "canon_score": 622.5,
       "acum_v": 2,
       "layer": 1,
@@ -4520,7 +4520,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 51,
-      "chrono_n": 120,
+      "chrono_n": 121,
       "canon_score": 622.0,
       "acum_v": 87,
       "layer": 1,
@@ -4599,7 +4599,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 52,
-      "chrono_n": 139,
+      "chrono_n": 140,
       "canon_score": 617.8,
       "acum_v": 93,
       "layer": 1,
@@ -5474,7 +5474,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 62,
-      "chrono_n": 105,
+      "chrono_n": 106,
       "canon_score": 563.3,
       "acum_v": 86,
       "layer": 1,
@@ -5731,7 +5731,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 65,
-      "chrono_n": 170,
+      "chrono_n": 171,
       "canon_score": 521.8,
       "acum_v": 94,
       "layer": 1,
@@ -5807,7 +5807,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 66,
-      "chrono_n": 187,
+      "chrono_n": 188,
       "canon_score": 513.7,
       "acum_v": 39,
       "layer": 1,
@@ -5881,7 +5881,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 67,
-      "chrono_n": 84,
+      "chrono_n": 85,
       "canon_score": 512.6,
       "acum_v": 97,
       "layer": 1,
@@ -7106,7 +7106,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 81,
-      "chrono_n": 173,
+      "chrono_n": 174,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -7290,7 +7290,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 83,
-      "chrono_n": 194,
+      "chrono_n": 195,
       "canon_score": 409.4,
       "acum_v": 1,
       "layer": 1,
@@ -8014,7 +8014,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 92,
-      "chrono_n": 106,
+      "chrono_n": 107,
       "canon_score": 337.8,
       "acum_v": 48,
       "layer": 1,
@@ -8106,7 +8106,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 93,
-      "chrono_n": 177,
+      "chrono_n": 178,
       "canon_score": 337.8,
       "acum_v": 48,
       "layer": 1,
@@ -8204,7 +8204,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 94,
-      "chrono_n": 74,
+      "chrono_n": 75,
       "canon_score": 333.3,
       "acum_v": 66,
       "layer": 1,
@@ -8720,7 +8720,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 100,
-      "chrono_n": 189,
+      "chrono_n": 190,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -8808,7 +8808,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 101,
-      "chrono_n": 159,
+      "chrono_n": 160,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -8893,7 +8893,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 102,
-      "chrono_n": 185,
+      "chrono_n": 186,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -9563,7 +9563,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 110,
-      "chrono_n": 114,
+      "chrono_n": 115,
       "canon_score": 272.2,
       "acum_v": 1,
       "layer": 1,
@@ -9641,7 +9641,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 111,
-      "chrono_n": 164,
+      "chrono_n": 165,
       "canon_score": 268.7,
       "acum_v": 41,
       "layer": 1,
@@ -10031,7 +10031,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 116,
-      "chrono_n": 165,
+      "chrono_n": 166,
       "canon_score": 254.6,
       "acum_v": 42,
       "layer": 1,
@@ -10288,7 +10288,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 119,
-      "chrono_n": 124,
+      "chrono_n": 125,
       "canon_score": 243.8,
       "acum_v": 32,
       "layer": 1,
@@ -10444,7 +10444,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 121,
-      "chrono_n": 158,
+      "chrono_n": 159,
       "canon_score": 228.3,
       "acum_v": 23,
       "layer": 1,
@@ -10529,7 +10529,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 122,
-      "chrono_n": 184,
+      "chrono_n": 185,
       "canon_score": 228.3,
       "acum_v": 23,
       "layer": 1,
@@ -11190,7 +11190,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 130,
-      "chrono_n": 157,
+      "chrono_n": 158,
       "canon_score": 211.9,
       "acum_v": 41,
       "layer": 1,
@@ -11275,7 +11275,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 131,
-      "chrono_n": 183,
+      "chrono_n": 184,
       "canon_score": 211.9,
       "acum_v": 41,
       "layer": 1,
@@ -11536,7 +11536,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 134,
-      "chrono_n": 172,
+      "chrono_n": 173,
       "canon_score": 201.4,
       "acum_v": 27,
       "layer": 1,
@@ -12048,7 +12048,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 140,
-      "chrono_n": 97,
+      "chrono_n": 98,
       "canon_score": 192.0,
       "acum_v": 30,
       "layer": 1,
@@ -12122,7 +12122,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 141,
-      "chrono_n": 178,
+      "chrono_n": 179,
       "canon_score": 192.0,
       "acum_v": 30,
       "layer": 1,
@@ -12715,7 +12715,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 149,
-      "chrono_n": 131,
+      "chrono_n": 132,
       "canon_score": 70.0,
       "acum_v": 9,
       "layer": 1,
@@ -15534,7 +15534,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 194,
-      "chrono_n": 198,
+      "chrono_n": 199,
       "canon_score": 111.8,
       "acum_v": 12,
       "layer": 2,
@@ -16059,7 +16059,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 202,
-      "chrono_n": 76,
+      "chrono_n": 77,
       "canon_score": 19.6,
       "acum_v": 2,
       "layer": 2,
@@ -16119,7 +16119,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 203,
-      "chrono_n": 77,
+      "chrono_n": 78,
       "canon_score": 16.4,
       "acum_v": 2,
       "layer": 2,
@@ -16171,7 +16171,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 204,
-      "chrono_n": 78,
+      "chrono_n": 79,
       "canon_score": 26.3,
       "acum_v": 1,
       "layer": 2,
@@ -16220,7 +16220,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 205,
-      "chrono_n": 79,
+      "chrono_n": 80,
       "canon_score": 20.9,
       "acum_v": 5,
       "layer": 2,
@@ -16281,7 +16281,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 206,
-      "chrono_n": 72,
+      "chrono_n": 73,
       "canon_score": 35.4,
       "acum_v": 2,
       "layer": 2,
@@ -16346,7 +16346,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 207,
-      "chrono_n": 73,
+      "chrono_n": 74,
       "canon_score": 20.3,
       "acum_v": 1,
       "layer": 2,
@@ -16396,7 +16396,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 208,
-      "chrono_n": 88,
+      "chrono_n": 89,
       "canon_score": 8.1,
       "acum_v": 1,
       "layer": 2,
@@ -16502,7 +16502,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 210,
-      "chrono_n": 87,
+      "chrono_n": 88,
       "canon_score": 8.1,
       "acum_v": 1,
       "layer": 2,
@@ -16546,7 +16546,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 211,
-      "chrono_n": 86,
+      "chrono_n": 87,
       "canon_score": 55.6,
       "acum_v": 6,
       "layer": 2,
@@ -16768,7 +16768,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 214,
-      "chrono_n": 95,
+      "chrono_n": 96,
       "canon_score": 76.5,
       "acum_v": 18,
       "layer": 2,
@@ -16852,7 +16852,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 215,
-      "chrono_n": 174,
+      "chrono_n": 175,
       "canon_score": 76.5,
       "acum_v": 18,
       "layer": 2,
@@ -17094,7 +17094,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 218,
-      "chrono_n": 108,
+      "chrono_n": 109,
       "canon_score": 12.9,
       "acum_v": 1,
       "layer": 2,
@@ -17146,7 +17146,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 219,
-      "chrono_n": 99,
+      "chrono_n": 100,
       "canon_score": 15.0,
       "acum_v": 1,
       "layer": 2,
@@ -17218,7 +17218,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 220,
-      "chrono_n": 100,
+      "chrono_n": 101,
       "canon_score": 14.6,
       "acum_v": 1,
       "layer": 2,
@@ -17268,7 +17268,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 221,
-      "chrono_n": 101,
+      "chrono_n": 102,
       "canon_score": 14.3,
       "acum_v": 1,
       "layer": 2,
@@ -17318,7 +17318,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 222,
-      "chrono_n": 102,
+      "chrono_n": 103,
       "canon_score": 46.3,
       "acum_v": 7,
       "layer": 2,
@@ -17475,7 +17475,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 224,
-      "chrono_n": 103,
+      "chrono_n": 104,
       "canon_score": 81.9,
       "acum_v": 13,
       "layer": 2,
@@ -17552,7 +17552,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 225,
-      "chrono_n": 104,
+      "chrono_n": 105,
       "canon_score": 91.2,
       "acum_v": 21,
       "layer": 2,
@@ -17627,7 +17627,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 226,
-      "chrono_n": 107,
+      "chrono_n": 108,
       "canon_score": 14.2,
       "acum_v": 1,
       "layer": 2,
@@ -17718,7 +17718,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 228,
-      "chrono_n": 109,
+      "chrono_n": 110,
       "canon_score": 106.5,
       "acum_v": 12,
       "layer": 2,
@@ -17874,7 +17874,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 230,
-      "chrono_n": 116,
+      "chrono_n": 117,
       "canon_score": 8.3,
       "acum_v": 1,
       "layer": 2,
@@ -17916,7 +17916,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 231,
-      "chrono_n": 117,
+      "chrono_n": 118,
       "canon_score": 14.2,
       "acum_v": 1,
       "layer": 2,
@@ -18017,7 +18017,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 233,
-      "chrono_n": 80,
+      "chrono_n": 81,
       "canon_score": 16.4,
       "acum_v": 2,
       "layer": 2,
@@ -18075,7 +18075,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 234,
-      "chrono_n": 129,
+      "chrono_n": 130,
       "canon_score": 22.8,
       "acum_v": 1,
       "layer": 2,
@@ -18188,7 +18188,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 236,
-      "chrono_n": 130,
+      "chrono_n": 131,
       "canon_score": 22.7,
       "acum_v": 2,
       "layer": 2,
@@ -18248,7 +18248,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 237,
-      "chrono_n": 128,
+      "chrono_n": 129,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
@@ -18292,7 +18292,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 238,
-      "chrono_n": 127,
+      "chrono_n": 128,
       "canon_score": 16.7,
       "acum_v": 2,
       "layer": 2,
@@ -18466,7 +18466,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 240,
-      "chrono_n": 125,
+      "chrono_n": 126,
       "canon_score": 60.6,
       "acum_v": 7,
       "layer": 2,
@@ -18558,7 +18558,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 241,
-      "chrono_n": 119,
+      "chrono_n": 120,
       "canon_score": 48.9,
       "acum_v": 7,
       "layer": 2,
@@ -18727,7 +18727,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 243,
-      "chrono_n": 113,
+      "chrono_n": 114,
       "canon_score": 44.6,
       "acum_v": 7,
       "layer": 2,
@@ -18823,7 +18823,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 244,
-      "chrono_n": 111,
+      "chrono_n": 112,
       "canon_score": 42.4,
       "acum_v": 2,
       "layer": 2,
@@ -18908,7 +18908,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 245,
-      "chrono_n": 141,
+      "chrono_n": 142,
       "canon_score": 42.4,
       "acum_v": 2,
       "layer": 2,
@@ -18991,7 +18991,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 246,
-      "chrono_n": 115,
+      "chrono_n": 116,
       "canon_score": 20.5,
       "acum_v": 1,
       "layer": 2,
@@ -19051,7 +19051,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 247,
-      "chrono_n": 143,
+      "chrono_n": 144,
       "canon_score": 20.5,
       "acum_v": 1,
       "layer": 2,
@@ -19109,7 +19109,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 248,
-      "chrono_n": 118,
+      "chrono_n": 119,
       "canon_score": 33.6,
       "acum_v": 4,
       "layer": 2,
@@ -19172,7 +19172,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 249,
-      "chrono_n": 145,
+      "chrono_n": 146,
       "canon_score": 43.9,
       "acum_v": 16,
       "layer": 2,
@@ -19245,7 +19245,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 250,
-      "chrono_n": 146,
+      "chrono_n": 147,
       "canon_score": 36.8,
       "acum_v": 1,
       "layer": 2,
@@ -19300,7 +19300,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 251,
-      "chrono_n": 147,
+      "chrono_n": 148,
       "canon_score": 37.4,
       "acum_v": 1,
       "layer": 2,
@@ -19358,7 +19358,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 252,
-      "chrono_n": 148,
+      "chrono_n": 149,
       "canon_score": 36.7,
       "acum_v": 1,
       "layer": 2,
@@ -19415,7 +19415,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 253,
-      "chrono_n": 149,
+      "chrono_n": 150,
       "canon_score": 37.4,
       "acum_v": 1,
       "layer": 2,
@@ -19474,7 +19474,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 254,
-      "chrono_n": 150,
+      "chrono_n": 151,
       "canon_score": 36.6,
       "acum_v": 1,
       "layer": 2,
@@ -19529,7 +19529,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 255,
-      "chrono_n": 151,
+      "chrono_n": 152,
       "canon_score": 37.2,
       "acum_v": 1,
       "layer": 2,
@@ -19584,7 +19584,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 256,
-      "chrono_n": 152,
+      "chrono_n": 153,
       "canon_score": 36.7,
       "acum_v": 1,
       "layer": 2,
@@ -19641,7 +19641,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 257,
-      "chrono_n": 153,
+      "chrono_n": 154,
       "canon_score": 30.6,
       "acum_v": 1,
       "layer": 2,
@@ -19693,7 +19693,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 258,
-      "chrono_n": 154,
+      "chrono_n": 155,
       "canon_score": 36.7,
       "acum_v": 1,
       "layer": 2,
@@ -19748,7 +19748,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 259,
-      "chrono_n": 155,
+      "chrono_n": 156,
       "canon_score": 37.0,
       "acum_v": 1,
       "layer": 2,
@@ -19806,7 +19806,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 260,
-      "chrono_n": 156,
+      "chrono_n": 157,
       "canon_score": 38.1,
       "acum_v": 1,
       "layer": 2,
@@ -19864,7 +19864,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 261,
-      "chrono_n": 166,
+      "chrono_n": 167,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
@@ -19909,7 +19909,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 262,
-      "chrono_n": 168,
+      "chrono_n": 169,
       "canon_score": 19.3,
       "acum_v": 1,
       "layer": 2,
@@ -19963,7 +19963,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 263,
-      "chrono_n": 160,
+      "chrono_n": 161,
       "canon_score": 20.6,
       "acum_v": 1,
       "layer": 2,
@@ -20024,7 +20024,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 264,
-      "chrono_n": 161,
+      "chrono_n": 162,
       "canon_score": 13.3,
       "acum_v": 1,
       "layer": 2,
@@ -20076,7 +20076,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 265,
-      "chrono_n": 162,
+      "chrono_n": 163,
       "canon_score": 32.8,
       "acum_v": 18,
       "layer": 2,
@@ -20131,7 +20131,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 266,
-      "chrono_n": 163,
+      "chrono_n": 164,
       "canon_score": 6.3,
       "acum_v": 0,
       "layer": 2,
@@ -20176,7 +20176,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 267,
-      "chrono_n": 171,
+      "chrono_n": 172,
       "canon_score": 47.3,
       "acum_v": 1,
       "layer": 2,
@@ -20321,7 +20321,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 269,
-      "chrono_n": 140,
+      "chrono_n": 141,
       "canon_score": 59.1,
       "acum_v": 7,
       "layer": 2,
@@ -20395,7 +20395,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 270,
-      "chrono_n": 180,
+      "chrono_n": 181,
       "canon_score": 59.1,
       "acum_v": 7,
       "layer": 2,
@@ -20469,7 +20469,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 271,
-      "chrono_n": 188,
+      "chrono_n": 189,
       "canon_score": 60.2,
       "acum_v": 6,
       "layer": 2,
@@ -20543,7 +20543,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 272,
-      "chrono_n": 190,
+      "chrono_n": 191,
       "canon_score": 144.9,
       "acum_v": 17,
       "layer": 2,
@@ -20626,7 +20626,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 273,
-      "chrono_n": 195,
+      "chrono_n": 196,
       "canon_score": 210.3,
       "acum_v": 24,
       "layer": 2,
@@ -20810,7 +20810,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 275,
-      "chrono_n": 196,
+      "chrono_n": 197,
       "canon_score": 98.9,
       "acum_v": 1,
       "layer": 2,
@@ -24409,7 +24409,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 329,
-      "chrono_n": 110,
+      "chrono_n": 111,
       "canon_score": 67.8,
       "acum_v": 11,
       "layer": 2,
@@ -31442,7 +31442,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 439,
-      "chrono_n": 193,
+      "chrono_n": 194,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -32960,7 +32960,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 459,
-      "chrono_n": 94,
+      "chrono_n": 95,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -33053,7 +33053,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 460,
-      "chrono_n": 135,
+      "chrono_n": 136,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -34157,7 +34157,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 474,
-      "chrono_n": 167,
+      "chrono_n": 168,
       "canon_score": 847.5,
       "acum_v": 119,
       "layer": 1,
@@ -36039,16 +36039,16 @@ window.PLAYLIST_DATA = {
       "year": "1984",
       "rec_year": "1984",
       "song_year": "1959",
-      "year_src": "video_title",
+      "year_src": "manual_verified",
       "decade": "1980s",
-      "vid": "-vWfGW7Hf2E",
+      "vid": "Hn3qURvHgUE",
       "vtitle": "אריק איינשטיין - העיר הלבנה",
-      "ch": "משירי ארץ ישראל הישנה והטובה",
-      "dur": "3:31",
+      "ch": "אריק איינשטיין | NMC",
+      "dur": "3:30",
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "אריק איינשטיין",
-      "alb": "",
+      "alb": "ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -37026,7 +37026,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 509,
-      "chrono_n": 182,
+      "chrono_n": 183,
       "canon_score": 617.8,
       "acum_v": 93,
       "layer": 1,
@@ -38323,7 +38323,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 525,
-      "chrono_n": 75,
+      "chrono_n": 76,
       "canon_score": 512.6,
       "acum_v": 97,
       "layer": 1,
@@ -38403,7 +38403,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 526,
-      "chrono_n": 83,
+      "chrono_n": 84,
       "canon_score": 512.6,
       "acum_v": 97,
       "layer": 1,
@@ -39238,7 +39238,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 536,
-      "chrono_n": 133,
+      "chrono_n": 134,
       "canon_score": 484.8,
       "acum_v": 80,
       "layer": 1,
@@ -39634,7 +39634,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 541,
-      "chrono_n": 197,
+      "chrono_n": 198,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -40337,7 +40337,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 548,
-      "chrono_n": 96,
+      "chrono_n": 97,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -41251,7 +41251,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 561,
-      "chrono_n": 181,
+      "chrono_n": 182,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -41434,7 +41434,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 563,
-      "chrono_n": 89,
+      "chrono_n": 90,
       "canon_score": 345.3,
       "acum_v": 75,
       "layer": 1,
@@ -41887,7 +41887,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 568,
-      "chrono_n": 85,
+      "chrono_n": 86,
       "canon_score": 326.8,
       "acum_v": 35,
       "layer": 1,
@@ -42356,7 +42356,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 573,
-      "chrono_n": 81,
+      "chrono_n": 82,
       "canon_score": 315.3,
       "acum_v": 24,
       "layer": 1,
@@ -44594,7 +44594,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 601,
-      "chrono_n": 82,
+      "chrono_n": 83,
       "canon_score": 221.0,
       "acum_v": 41,
       "layer": 1,
@@ -44687,7 +44687,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 602,
-      "chrono_n": 134,
+      "chrono_n": 135,
       "canon_score": 221.0,
       "acum_v": 41,
       "layer": 1,
@@ -46119,7 +46119,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 620,
-      "chrono_n": 90,
+      "chrono_n": 91,
       "canon_score": 70.9,
       "acum_v": 11,
       "layer": 2,
@@ -46263,7 +46263,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 622,
-      "chrono_n": 123,
+      "chrono_n": 124,
       "canon_score": 112.3,
       "acum_v": 14,
       "layer": 2,
@@ -46359,7 +46359,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 623,
-      "chrono_n": 122,
+      "chrono_n": 123,
       "canon_score": 17.7,
       "acum_v": 2,
       "layer": 2,
@@ -47284,7 +47284,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 635,
-      "chrono_n": 199,
+      "chrono_n": 200,
       "canon_score": 62.4,
       "acum_v": 15,
       "layer": 2,
@@ -47400,7 +47400,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 637,
-      "chrono_n": 121,
+      "chrono_n": 122,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -47656,7 +47656,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 641,
-      "chrono_n": 91,
+      "chrono_n": 92,
       "canon_score": 26.1,
       "acum_v": 1,
       "layer": 2,
@@ -47931,7 +47931,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 645,
-      "chrono_n": 93,
+      "chrono_n": 94,
       "canon_score": 20.9,
       "acum_v": 5,
       "layer": 2,
@@ -47992,7 +47992,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 646,
-      "chrono_n": 92,
+      "chrono_n": 93,
       "canon_score": 35.4,
       "acum_v": 2,
       "layer": 2,
@@ -48057,7 +48057,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 647,
-      "chrono_n": 175,
+      "chrono_n": 176,
       "canon_score": 75.5,
       "acum_v": 17,
       "layer": 2,
@@ -48135,7 +48135,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 648,
-      "chrono_n": 138,
+      "chrono_n": 139,
       "canon_score": 12.9,
       "acum_v": 1,
       "layer": 2,
@@ -48187,7 +48187,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 649,
-      "chrono_n": 137,
+      "chrono_n": 138,
       "canon_score": 15.0,
       "acum_v": 1,
       "layer": 2,
@@ -48329,7 +48329,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 651,
-      "chrono_n": 179,
+      "chrono_n": 180,
       "canon_score": 106.5,
       "acum_v": 12,
       "layer": 2,
@@ -48569,7 +48569,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 654,
-      "chrono_n": 144,
+      "chrono_n": 145,
       "canon_score": 60.6,
       "acum_v": 7,
       "layer": 2,
@@ -48744,7 +48744,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 656,
-      "chrono_n": 126,
+      "chrono_n": 127,
       "canon_score": 44.6,
       "acum_v": 7,
       "layer": 2,
@@ -48831,7 +48831,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 657,
-      "chrono_n": 142,
+      "chrono_n": 143,
       "canon_score": 44.6,
       "acum_v": 7,
       "layer": 2,
