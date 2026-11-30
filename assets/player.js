@@ -152,6 +152,8 @@ let onePerSongOnly = false;
 let favOnly = false;
 let archAudioOnly = false;
 let exactSongTitle = "";
+let lastRenderedSearchQ = "";
+let lastRenderedExactTitle = "";
 const collapsedSections = new Set();
 let currentTab = "yt";
 let isMainPlayerVisible = true;
@@ -796,7 +798,10 @@ function clearSearch(which) {
     renderArchiveTable();
   } else {
     const inp = document.getElementById("searchInput");
-    if (inp) { inp.value = ""; inp.focus(); }
+    if (inp) {
+      inp.value = "";
+      try { inp.focus({ preventScroll: true }); } catch (e) { inp.focus(); }
+    }
     updateSearchClearUI("yt");
     renderTable();
   }
@@ -1265,20 +1270,34 @@ function jumpToBlock(blkId) {
   }
 }
 
+function centerActiveRowInView(smooth = true) {
+  const activeRow = document.querySelector("tr.song-row.active");
+  if (!activeRow) return false;
+  if (activeRow.classList.contains("section-collapsed-row")) {
+    const secKey = activeRow.getAttribute("data-section-key");
+    if (secKey) setSectionCollapsed(secKey, false, true);
+  }
+  const wrap = document.querySelector("#tabYtContent .table-wrap");
+  if (wrap && wrap.scrollHeight > wrap.clientHeight + 20 && window.getComputedStyle && window.getComputedStyle(wrap).overflowY !== "visible") {
+    const targetTop = Math.max(0, activeRow.offsetTop - Math.floor((wrap.clientHeight - activeRow.offsetHeight) / 2));
+    if (typeof wrap.scrollTo === "function") {
+      wrap.scrollTo({ top: targetTop, behavior: smooth ? "smooth" : "auto" });
+    } else {
+      wrap.scrollTop = targetTop;
+    }
+  } else {
+    activeRow.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: smooth ? "center" : "nearest" });
+  }
+  return true;
+}
+
 function scrollToActiveRow(smooth = true) {
   if (currentTab !== "yt") switchTab("yt", true);
   let activeRow = document.querySelector("tr.song-row.active");
   if (!activeRow && playingSong && currentIndex < 0) {
     resetAllFilters();
-    activeRow = document.querySelector("tr.song-row.active");
   }
-  if (activeRow) {
-    if (activeRow.classList.contains("section-collapsed-row")) {
-      const secKey = activeRow.getAttribute("data-section-key");
-      if (secKey) setSectionCollapsed(secKey, false, true);
-    }
-    activeRow.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: smooth ? "center" : "nearest" });
-  }
+  centerActiveRowInView(smooth);
 }
 
 function playSongByVid(vid, shouldScroll = false) {
@@ -1429,6 +1448,11 @@ function renderTable(skipSync = false) {
   const activeVid = playingSong ? playingSong.vid : null;
   const rawInput = document.getElementById("searchInput").value;
   const qRaw = rawInput.trim().toLowerCase();
+  const prevSearchQ = lastRenderedSearchQ;
+  const prevExactTitle = lastRenderedExactTitle;
+  lastRenderedSearchQ = qRaw;
+  lastRenderedExactTitle = exactSongTitle;
+  const clearedFilterToFull = Boolean((prevSearchQ && !qRaw) || (prevExactTitle && !exactSongTitle));
   const qNorm = normHeb(rawInput);
   const sortBy = document.getElementById("sortSelect").value;
   const tf = document.getElementById("tierFilter").value;
@@ -1687,7 +1711,8 @@ function renderTable(skipSync = false) {
 
   if (!skipSync) {
     const wrap = document.querySelector("#tabYtContent .table-wrap");
-    if (wrap) wrap.scrollTop = 0;
+    const jumpedToActive = clearedFilterToFull && playingSong && currentIndex >= 0 && centerActiveRowInView(true);
+    if (!jumpedToActive && wrap) wrap.scrollTop = 0;
     syncUrlAndStorageState();
   }
 }
