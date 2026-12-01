@@ -540,7 +540,6 @@ function handleVideoPlaybackError(errCode) {
   const alts = s.alts || [];
   const nextAltIdx = currentAltIdx + 1;
   const banner = document.getElementById("failoverBanner");
-  const npDet = document.getElementById("npDetails");
   if (nextAltIdx < alts.length) {
     currentAltIdx = nextAltIdx;
     const alt = alts[currentAltIdx];
@@ -548,9 +547,6 @@ function handleVideoPlaybackError(errCode) {
       banner.style.display = "block";
       banner.innerHTML = `⚠️ הסרטון הראשי אינו זמין כעת (קוד ${esc(errCode)}). הנגן עבר אוטומטית למקור גיבוי #${currentAltIdx + 1}: <strong>${esc(alt.vtitle || alt.vid)}</strong>`;
     }
-    if (npDet) npDet.open = true;
-    const sel = document.getElementById("backupSelect");
-    if (sel) sel.value = alt.vid;
     loadVideoByIdOrSrc(alt.vid, true);
     updateMiniPlayerCard(s, alt.vid);
     updateMediaSession(s, alt.vid);
@@ -602,30 +598,6 @@ function loadVideoByIdOrSrc(vid, autoplay) {
   } else {
     frame.src = srcUrl;
   }
-}
-
-function switchVideoSource(vid) {
-  const s = getActiveSong();
-  if (!s) return;
-  hasUserStartedPlayback = true;
-  const banner = document.getElementById("failoverBanner");
-  if (vid === s.vid) {
-    currentAltIdx = -1;
-    if (banner) banner.style.display = "none";
-  } else {
-    const alts = s.alts || [];
-    currentAltIdx = alts.findIndex(a => a.vid === vid);
-    const alt = alts[currentAltIdx];
-    if (banner && alt) {
-      banner.style.display = "block";
-      banner.innerHTML = `🛡️ מנגן מקור גיבוי #${currentAltIdx + 1}: <strong>${esc(alt.vtitle || alt.vid)}</strong> (${esc(alt.ch || "")})`;
-    }
-  }
-  loadVideoByIdOrSrc(vid, true);
-  updateMiniPlayerCard(s, vid);
-  updateMediaSession(s, vid);
-  const b = getVideoTrimBounds(vid);
-  document.getElementById("openOnYt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(vid)}${b.start > 0 ? `&t=${b.start}s` : ""}`;
 }
 
 function switchTab(tab, skipSync = false) {
@@ -1145,45 +1117,6 @@ function updateNowPlayingCard(s) {
   document.getElementById("openOnYt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(s.vid)}${startQ}`;
   const banner = document.getElementById("failoverBanner");
   if (banner) banner.style.display = "none";
-  const bBox = document.getElementById("backupSourcesBox");
-  const bSel = document.getElementById("backupSelect");
-  const npSum = document.getElementById("npDetailsSummary");
-  const alts = s.alts || [];
-  if (npSum) {
-    npSum.textContent = alts.length > 0
-      ? `⚙️ מקורות גיבוי (${alts.length}) וקיצורי מקלדת`
-      : `⚙️ קיצורי מקלדת`;
-  }
-  if (bBox && bSel) {
-    if (alts.length > 0) {
-      bBox.style.display = "block";
-      const mirrors = [];
-      const otherVers = [];
-      alts.forEach((a, i) => {
-        if (a.src === "same_song_performance") otherVers.push({ a, i });
-        else mirrors.push({ a, i });
-      });
-      const opts = [`<option value="${esc(s.vid)}">⭐ מקור ראשי: ${esc(s.vtitle)} (${esc(s.ch)})</option>`];
-      if (mirrors.length > 0) {
-        opts.push(`<optgroup label="עותקי גיבוי לאותו ביצוע">`);
-        mirrors.forEach(({ a, i }) => {
-          opts.push(`<option value="${esc(a.vid)}">🛡️ גיבוי #${i + 1}: ${esc(a.vtitle || a.vid)} (${esc(a.ch || "")})</option>`);
-        });
-        opts.push(`</optgroup>`);
-      }
-      if (otherVers.length > 0) {
-        opts.push(`<optgroup label="ביצועים חלופיים לשיר">`);
-        otherVers.forEach(({ a, i }) => {
-          opts.push(`<option value="${esc(a.vid)}">🔄 ביצוע #${i + 1}: ${esc(a.vtitle || a.vid)} (${esc(a.ch || "")})</option>`);
-        });
-        opts.push(`</optgroup>`);
-      }
-      bSel.innerHTML = opts.join("");
-      bSel.value = s.vid;
-    } else {
-      bBox.style.display = "none";
-    }
-  }
   updateMiniPlayerCard(s, s.vid);
   updateMediaSession(s, s.vid);
 }

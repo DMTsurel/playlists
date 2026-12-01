@@ -1510,20 +1510,6 @@ def _render_player_html(
             <div id="nowPlayingQuote" class="quote-box" style="display:none;"></div>
             <div id="nowPlayingLinks" class="archive-pills" style="margin-bottom:6px;"></div>
           </div>
-
-          <!-- פרטים משניים מוסתרים במגירה נקייה -->
-          <details id="npDetails" class="np-details">
-            <summary id="npDetailsSummary">⚙️ מקורות גיבוי וקיצורי מקלדת</summary>
-            <div style="margin-top:8px; display:flex; flex-direction:column; gap:8px;">
-              <div id="backupSourcesBox" style="display:none;">
-                <label for="backupSelect" style="display:block; margin-bottom:4px; color:var(--text-secondary);">🛡️ החלף למקור גיבוי / ביצוע חלופי:</label>
-                <select id="backupSelect" onchange="switchVideoSource(this.value)" style="width:100%; padding:6px 8px; font-size:12px;"></select>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
-                <span>קיצורים: <kbd>Space</kbd> השהיה · <kbd>N</kbd>/<kbd>P</kbd> מעבר · <kbd>S</kbd> אקראי · <kbd>R</kbd> חוזר · <kbd>F</kbd> מועדף · <kbd>/</kbd> חיפוש</span>
-              </div>
-            </div>
-          </details>
         </div>
 
         <!-- כרטיס רשימת השירים -->
