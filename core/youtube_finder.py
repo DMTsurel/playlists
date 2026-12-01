@@ -1429,7 +1429,7 @@ def _build_archive_links(song: dict[str, Any], ctx: FinderContext) -> list[dict[
         wid = numeric_acum[0]
         links.append({
             "source": "acum",
-            "label": f'אקו"ם #{wid}',
+            "label": 'אקו"ם',
             "url": f"https://nocs.acum.org.il/acumsitesearchdb/work?workid={wid}",
         })
     return links

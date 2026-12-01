@@ -1029,6 +1029,8 @@ function renderArchivePills(links, stopProp = false) {
     } else if (src.startsWith("nli")) {
       cls += " nli";
       label = "📖 סיפור השיר בספרייה הלאומית";
+    } else if (src === "acum") {
+      label = 'אקו"ם';
     } else if (src === "shironet") {
       cls += " shironet";
     } else if (src === "zemereshet") {
