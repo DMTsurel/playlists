@@ -994,7 +994,7 @@ function renderArchivePills(links, stopProp = false) {
       label = label || "🎧 האזנה להקלטה בזמרשת";
     } else if (src.startsWith("nli")) {
       cls += " nli";
-      label = "📖 סיפור השיר בספרייה הלאומית";
+      label = "הספרייה הלאומית";
     } else if (src === "acum") {
       label = 'אקו"ם';
     } else if (src === "shironet") {
