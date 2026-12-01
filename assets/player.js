@@ -621,12 +621,6 @@ function switchTab(tab, skipSync = false) {
   }
   const ytChip = document.getElementById("ytCountChip");
   if (ytChip) ytChip.style.display = isYt ? "" : "none";
-  const footerBtn = document.getElementById("footerArchToggleBtn");
-  if (footerBtn) {
-    footerBtn.textContent = isYt
-      ? `🏛️ מעבר לארכיון ${ARCHIVE_SONGS.length} שירים נדירים שאינם ביוטיוב`
-      : `🎵 חזרה לפלייליסט המרכזי (${SONGS.length} ביצועים)`;
-  }
   updateMiniPlayerVisibility();
   if (!skipSync) {
     syncUrlAndStorageState();
