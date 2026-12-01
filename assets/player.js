@@ -1083,8 +1083,7 @@ function updateNowPlayingCard(s) {
     : "";
   const musicalBadgeHtml = renderMusicalBadge(s.musical, "filterBySongTitle", "");
   const origBadgeHtml = renderOriginalSourceBadge(s.orig_title, s.orig_lang, "");
-  const tierShort = s.tier_label.replace(/^[0-9]\.\s*/, "");
-  document.getElementById("nowPlayingRole").innerHTML = `<span class="badge t-${esc(s.tier)}">${esc(tierShort)}</span><span class="badge r-${esc(s.role_cat)}">${esc(s.role_label)}</span>${musicalBadgeHtml}${origBadgeHtml}${verBadgeHtml}`;
+  document.getElementById("nowPlayingRole").innerHTML = `<span class="badge r-${esc(s.role_cat)}">${esc(s.role_label)}</span>${musicalBadgeHtml}${origBadgeHtml}${verBadgeHtml}`;
 
   const verBox = document.getElementById("nowPlayingVersions");
   if (verBox) {
