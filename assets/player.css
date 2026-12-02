@@ -1028,6 +1028,10 @@ tr.song-row.active .playing-ind { display: inline; }
   font-weight: 500;
   background: rgba(148, 163, 184, 0.1);
   color: var(--muted);
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
 }
 .row-sub-link {
   display: inline-block;

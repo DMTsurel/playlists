@@ -1843,6 +1843,9 @@ function renderTable(skipSync = false) {
     const perfSubHtml = perfSub ? (hasSearchQ ? highlightText(perfSub, rawInput) : esc(perfSub)) : "";
     const albHtml = cleanAlbDisp ? (hasSearchQ ? highlightText(cleanAlbDisp, rawInput) : esc(cleanAlbDisp)) : "";
     const musicalSub = renderMusicalBadge(s.musical, "filterBySongTitle", hasSearchQ ? rawInput : "");
+    const origSub = (s.orig_title || s.orig_lang)
+      ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
+      : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
     <tr class="song-row ${i === currentIndex ? "active" : ""}${isCurrentSectionCollapsed ? " section-collapsed-row" : ""}"${secKeyAttr} tabindex="0" onclick="playSongAt(${i}, false)" onkeydown="onSongRowKeydown(event, ${i})">
@@ -1857,6 +1860,7 @@ function renderTable(skipSync = false) {
           ${s.ver_total > 1 ? `<span class="ver-badge ${isVerFiltered ? "active-ver-filter" : ""}" role="button" tabindex="0" onclick="filterByExactSong(event, ${titleAttrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ להצגת כל ${s.ver_total} הביצועים של שיר זה בלבד">${s.ver_idx}/${s.ver_total}</span>` : ""}
           ${roleSub}
           ${musicalSub}
+          ${origSub}
         </div>
       </td>
       <td class="col-perf">
