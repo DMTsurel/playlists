@@ -620,7 +620,7 @@ function syncStickyOffsets() {
   const measureH = (sel) => {
     const el = document.querySelector(sel);
     if (!el || typeof el.getBoundingClientRect !== "function") return 0;
-    return Math.round(el.getBoundingClientRect().height || 0);
+    return Math.floor(el.getBoundingClientRect().height || 0);
   };
   const hdrH = measureH("header.top-header");
   const searchH = measureH(".player-search-area");
@@ -635,7 +635,7 @@ function syncStickyOffsets() {
   rootStyle.setProperty("--th-h", thH + "px");
   if (archCtrlH > 0) rootStyle.setProperty("--arch-ctrl-h", archCtrlH + "px");
   if (archThH > 0) rootStyle.setProperty("--arch-th-h", archThH + "px");
-  rootStyle.setProperty("--sticky-list-top", (hdrH + searchH + ctrlH + thH) + "px");
+  rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + searchH + ctrlH + thH - 6) + "px");
 }
 
 function switchTab(tab, skipSync = false) {
@@ -1969,6 +1969,10 @@ document.addEventListener("keydown", function(ev) {
 
   if (typeof window.addEventListener === "function") {
     window.addEventListener("resize", syncStickyOffsets);
+    window.addEventListener("load", syncStickyOffsets);
+  }
+  if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === "function") {
+    document.fonts.ready.then(syncStickyOffsets);
   }
   if (typeof ResizeObserver !== "undefined") {
     const ro = new ResizeObserver(syncStickyOffsets);

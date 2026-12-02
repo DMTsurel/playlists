@@ -1343,6 +1343,7 @@ tr.song-row.active .playing-ind { display: inline; }
     top: 0;
     z-index: 40;
     background: var(--bg);
+    box-shadow: 0 -12px 0 var(--bg);
     padding: 14px 0 12px;
     margin-bottom: 0;
   }
@@ -1362,9 +1363,10 @@ tr.song-row.active .playing-ind { display: inline; }
 
   .player-search-area {
     position: sticky;
-    top: var(--hdr-h, 64px);
+    top: calc(var(--hdr-h, 64px) - 2px);
     z-index: 30;
     background: var(--bg);
+    box-shadow: 0 -8px 0 var(--bg);
     padding: 14px 0 12px;
     margin-bottom: 0;
   }
@@ -1378,27 +1380,30 @@ tr.song-row.active .playing-ind { display: inline; }
   }
   .list-sticky-controls {
     position: sticky;
-    top: calc(var(--hdr-h, 64px) + var(--search-h, 70px));
+    top: calc(var(--hdr-h, 64px) + var(--search-h, 70px) - 4px);
     z-index: 20;
     background: var(--card-solid);
+    box-shadow: 0 -18px 0 var(--bg);
     margin: 0 -16px;
     padding: 14px 16px 4px;
     border-radius: 14px 14px 0 0;
   }
   .arch-sticky-controls {
-    top: var(--hdr-h, 64px);
+    top: calc(var(--hdr-h, 64px) - 2px);
   }
   #tabYtContent .songs-table thead th {
     position: sticky;
-    top: calc(var(--hdr-h, 64px) + var(--search-h, 70px) + var(--ctrl-h, 88px));
+    top: calc(var(--hdr-h, 64px) + var(--search-h, 70px) + var(--ctrl-h, 88px) - 6px);
     z-index: 15;
     background: var(--card-solid);
+    box-shadow: 0 1px 0 var(--border-strong), 0 -8px 0 var(--card-solid);
   }
   #tabArchContent .archive-table thead th {
     position: sticky;
-    top: calc(var(--hdr-h, 64px) + var(--arch-ctrl-h, 140px));
+    top: calc(var(--hdr-h, 64px) + var(--arch-ctrl-h, 140px) - 4px);
     z-index: 15;
     background: var(--card-solid);
+    box-shadow: 0 1px 0 var(--border-strong), 0 -8px 0 var(--card-solid);
   }
   tr.album-group-header {
     scroll-margin-top: calc(var(--sticky-list-top, 250px) + 4px);
