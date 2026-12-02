@@ -609,6 +609,35 @@ function loadVideoByIdOrSrc(vid, autoplay) {
   }
 }
 
+function syncStickyOffsets() {
+  if (typeof document === "undefined" || !document.documentElement || !document.documentElement.style) return;
+  const rootStyle = document.documentElement.style;
+  const keys = ["--hdr-h", "--search-h", "--ctrl-h", "--th-h", "--arch-ctrl-h", "--arch-th-h", "--sticky-list-top"];
+  if (typeof window.innerWidth === "number" && window.innerWidth <= 980) {
+    keys.forEach(k => rootStyle.removeProperty(k));
+    return;
+  }
+  const measureH = (sel) => {
+    const el = document.querySelector(sel);
+    if (!el || typeof el.getBoundingClientRect !== "function") return 0;
+    return Math.round(el.getBoundingClientRect().height || 0);
+  };
+  const hdrH = measureH("header.top-header");
+  const searchH = measureH(".player-search-area");
+  const ctrlH = measureH("#ytStickyControls");
+  const thH = measureH("#tabYtContent .songs-table thead");
+  const archCtrlH = measureH("#archStickyControls");
+  const archThH = measureH("#tabArchContent .archive-table thead");
+
+  rootStyle.setProperty("--hdr-h", hdrH + "px");
+  rootStyle.setProperty("--search-h", searchH + "px");
+  rootStyle.setProperty("--ctrl-h", ctrlH + "px");
+  rootStyle.setProperty("--th-h", thH + "px");
+  if (archCtrlH > 0) rootStyle.setProperty("--arch-ctrl-h", archCtrlH + "px");
+  if (archThH > 0) rootStyle.setProperty("--arch-th-h", archThH + "px");
+  rootStyle.setProperty("--sticky-list-top", (hdrH + searchH + ctrlH + thH) + "px");
+}
+
 function switchTab(tab, skipSync = false) {
   currentTab = tab === "arch" ? "arch" : "yt";
   const isYt = currentTab === "yt";
@@ -629,6 +658,7 @@ function switchTab(tab, skipSync = false) {
     tabBtnArch.setAttribute("aria-selected", isYt ? "false" : "true");
   }
   updateMiniPlayerVisibility();
+  syncStickyOffsets();
   if (!skipSync) {
     syncUrlAndStorageState();
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -743,6 +773,7 @@ function toggleAdvancedFilters() {
     btn.classList.toggle("btn-active", isOpen);
     btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
   }
+  syncStickyOffsets();
 }
 
 function updateSearchClearUI(which) {
@@ -1640,6 +1671,7 @@ function renderTable(skipSync = false) {
   syncFavUI();
   syncPlayButtonUI();
   updateOutOfFilterBanner();
+  syncStickyOffsets();
 
   if (!skipSync) {
     const wrap = document.querySelector("#tabYtContent .table-wrap");
@@ -1779,6 +1811,7 @@ function renderArchiveTable(skipSync = false) {
     }).join("");
   }
 
+  syncStickyOffsets();
   if (!skipSync) {
     const archWrap = document.querySelector("#tabArchContent .table-wrap");
     if (archWrap && archWrap.scrollHeight > archWrap.clientHeight + 20 && window.getComputedStyle(archWrap).overflowY !== "visible") {
@@ -1932,6 +1965,18 @@ document.addEventListener("keydown", function(ev) {
 
   renderTable(true);
   renderArchiveTable(true);
+  syncStickyOffsets();
+
+  if (typeof window.addEventListener === "function") {
+    window.addEventListener("resize", syncStickyOffsets);
+  }
+  if (typeof ResizeObserver !== "undefined") {
+    const ro = new ResizeObserver(syncStickyOffsets);
+    ["header.top-header", ".player-search-area", "#ytStickyControls", "#archStickyControls"].forEach(sel => {
+      const el = document.querySelector(sel);
+      if (el) ro.observe(el);
+    });
+  }
 
   initMediaSessionHandlers();
   setInterval(updatePlaybackProgress, 500);

@@ -1513,55 +1513,57 @@ def _render_player_html(
 
         <!-- כרטיס רשימת השירים -->
         <div class="card playlist-card">
-          <!-- שורת מיון וסינון נקייה -->
-          <div class="toolbar">
-            <select id="sortSelect" aria-label="מיון שירים" onchange="renderTable()">
-              <option value="canonical">מיון: קלאסיקות</option>
-              <option value="chrono_asc">כרונולוגי (ישן לחדש)</option>
-              <option value="chrono_desc">כרונולוגי (חדש לישן)</option>
-              <option value="albums">לפי אלבומים</option>
-              <option value="popularity">לפי תפוצה באקו"ם</option>
-              <option value="title_asc">שם השיר (א'–ת')</option>
-              <option value="perf_asc">שם המבצע (א'–ת')</option>
-            </select>
-            <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
-              ביצוע אחד לשיר
-            </button>
-            <button id="favOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleFavOnly()" aria-pressed="false" title="הצג רק ביצועים שסימנת כמועדפים">
-              <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-              <span>מועדפים</span><span id="favCountSpan" class="pill-count" style="display:none;"></span>
-            </button>
-            <button id="advFilterBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="false" aria-controls="advancedDrawer" onclick="toggleAdvancedFilters()">
-              <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-              <span>סינון</span> <span id="activeFiltersBadge" class="filter-count-dot" style="display:none;"></span>
-            </button>
-            <span id="ytCountChip" class="count-chip" style="display:none;"></span>
+          <div id="ytStickyControls" class="list-sticky-controls">
+            <!-- שורת מיון וסינון נקייה -->
+            <div class="toolbar">
+              <select id="sortSelect" aria-label="מיון שירים" onchange="renderTable()">
+                <option value="canonical">מיון: קלאסיקות</option>
+                <option value="chrono_asc">כרונולוגי (ישן לחדש)</option>
+                <option value="chrono_desc">כרונולוגי (חדש לישן)</option>
+                <option value="albums">לפי אלבומים</option>
+                <option value="popularity">לפי תפוצה באקו"ם</option>
+                <option value="title_asc">שם השיר (א'–ת')</option>
+                <option value="perf_asc">שם המבצע (א'–ת')</option>
+              </select>
+              <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
+                ביצוע אחד לשיר
+              </button>
+              <button id="favOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleFavOnly()" aria-pressed="false" title="הצג רק ביצועים שסימנת כמועדפים">
+                <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span>מועדפים</span><span id="favCountSpan" class="pill-count" style="display:none;"></span>
+              </button>
+              <button id="advFilterBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="false" aria-controls="advancedDrawer" onclick="toggleAdvancedFilters()">
+                <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                <span>סינון</span> <span id="activeFiltersBadge" class="filter-count-dot" style="display:none;"></span>
+              </button>
+              <span id="ytCountChip" class="count-chip" style="display:none;"></span>
+            </div>
+
+            <!-- מגירת סינון (מוסתרת כברירת מחדל) -->
+            <div id="advancedDrawer" class="advanced-drawer">
+              <select id="decadeFilter" aria-label="סינון לפי עשור" onchange="renderTable()">
+                <option value="ALL">כל העשורים ({total_videos})</option>
+                {decade_options_html}
+              </select>
+              <select id="tierFilter" aria-label="סינון לפי סוג ביצוע" onchange="renderTable()">
+                <option value="ALL">כל סוגי הביצועים ({total_videos})</option>
+                {tier_options_html}
+              </select>
+              <select id="roleFilter" aria-label="סינון לפי תפקיד יצירה" onchange="renderTable()">
+                <option value="ALL">כל תפקידי היצירה ({total_videos})</option>
+                {role_options_html}
+              </select>
+              <button class="btn btn-ghost btn-sm" type="button" onclick="resetAllFilters()" title="אפס את כל המסננים">איפוס</button>
+            </div>
+
+            <!-- שורת תגיות מסננים פעילים -->
+            <div id="activeFilterChips" class="active-chips-bar" style="display:none;"></div>
+
+            <!-- ניווט מהיר בין חלקים במיון קלאסיקות -->
+            <div id="blockJumpBar" class="block-jump-bar" style="display:none;"></div>
+
+            <div id="outOfFilterBanner" class="out-of-filter-banner" style="display:none;" role="status" aria-live="polite"></div>
           </div>
-
-          <!-- מגירת סינון (מוסתרת כברירת מחדל) -->
-          <div id="advancedDrawer" class="advanced-drawer">
-            <select id="decadeFilter" aria-label="סינון לפי עשור" onchange="renderTable()">
-              <option value="ALL">כל העשורים ({total_videos})</option>
-              {decade_options_html}
-            </select>
-            <select id="tierFilter" aria-label="סינון לפי סוג ביצוע" onchange="renderTable()">
-              <option value="ALL">כל סוגי הביצועים ({total_videos})</option>
-              {tier_options_html}
-            </select>
-            <select id="roleFilter" aria-label="סינון לפי תפקיד יצירה" onchange="renderTable()">
-              <option value="ALL">כל תפקידי היצירה ({total_videos})</option>
-              {role_options_html}
-            </select>
-            <button class="btn btn-ghost btn-sm" type="button" onclick="resetAllFilters()" title="אפס את כל המסננים">איפוס</button>
-          </div>
-
-          <!-- שורת תגיות מסננים פעילים -->
-          <div id="activeFilterChips" class="active-chips-bar" style="display:none;"></div>
-
-          <!-- ניווט מהיר בין חלקים במיון קלאסיקות -->
-          <div id="blockJumpBar" class="block-jump-bar" style="display:none;"></div>
-
-          <div id="outOfFilterBanner" class="out-of-filter-banner" style="display:none;" role="status" aria-live="polite"></div>
 
           <div class="table-wrap">
             <table class="songs-table">
@@ -1583,45 +1585,47 @@ def _render_player_html(
     <!-- לשונית 2: ארכיון שירים נדירים שלא ביוטיוב -->
     <div id="tabArchContent" role="tabpanel" aria-labelledby="tabBtnArch" style="display:none;">
       <div class="card">
-        <div class="arch-header-row">
-          <div>
-            <h3 class="arch-heading">ארכיון נדירים ({unmatched_songs_count})</h3>
-            <p class="arch-subtitle">
-              שירים שאינם ביוטיוב, עם קישורים ישירים למאגרים ולהקלטות פתוחות.
-            </p>
+        <div id="archStickyControls" class="list-sticky-controls arch-sticky-controls">
+          <div class="arch-header-row">
+            <div>
+              <h3 class="arch-heading">ארכיון נדירים ({unmatched_songs_count})</h3>
+              <p class="arch-subtitle">
+                שירים שאינם ביוטיוב, עם קישורים ישירים למאגרים ולהקלטות פתוחות.
+              </p>
+            </div>
+            <span id="archCountChip" class="count-chip" style="display:none;"></span>
           </div>
-          <span id="archCountChip" class="count-chip" style="display:none;"></span>
-        </div>
-        <div class="search-hero" role="search">
-          <div class="search-wrap search-wrap-hero">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="7.5"></circle>
-              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
-            </svg>
-            <input type="text" id="archSearchInput" role="searchbox" aria-label="חיפוש בארכיון לפי שיר או מבצע" placeholder="חיפוש בארכיון לפי שיר או מבצע..." oninput="onSearchInput('arch')" />
-            <span id="archSearchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
-            <button id="archSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('arch')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+          <div class="search-hero" role="search">
+            <div class="search-wrap search-wrap-hero">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+              </svg>
+              <input type="text" id="archSearchInput" role="searchbox" aria-label="חיפוש בארכיון לפי שיר או מבצע" placeholder="חיפוש בארכיון לפי שיר או מבצע..." oninput="onSearchInput('arch')" />
+              <span id="archSearchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
+              <button id="archSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('arch')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            </div>
           </div>
+          <div class="toolbar">
+            <button id="archAudioOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleArchAudioOnly()" aria-pressed="false" title="סנן לשירים שקיימת עבורם הקלטת שמע פתוחה להאזנה חופשית באתר הספרייה הלאומית או בזמרשת">
+              <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+              <span>קיימת הקלטה להאזנה ({as_audio})</span>
+            </button>
+            <select id="archRoleFilter" aria-label="סינון ארכיון לפי תפקיד" onchange="renderArchiveTable()">
+              <option value="ALL">כל התפקידים ({unmatched_songs_count})</option>
+              {arch_role_options_html}
+            </select>
+            <select id="archSourceFilter" aria-label="סינון ארכיון לפי מאגר" onchange="renderArchiveTable()">
+              <option value="ALL">כל המאגרים ({unmatched_songs_count})</option>
+              <option value="nli">הספרייה הלאומית ({arch_src_counts.get('nli', 0)})</option>
+              <option value="acum">אקו"ם ({arch_src_counts.get('acum', 0)})</option>
+              <option value="shironet">שירונט ({arch_src_counts.get('shironet', 0)})</option>
+              <option value="zemereshet">זמרשת ({arch_src_counts.get('zemereshet', 0)})</option>
+            </select>
+            <button id="archResetBtn" class="btn btn-ghost btn-sm" type="button" onclick="resetArchiveFilters()" style="display:none;" title="אפס את מסנני הארכיון">איפוס</button>
+          </div>
+          <div id="archActiveFilterChips" class="active-chips-bar" style="display:none;"></div>
         </div>
-        <div class="toolbar">
-          <button id="archAudioOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleArchAudioOnly()" aria-pressed="false" title="סנן לשירים שקיימת עבורם הקלטת שמע פתוחה להאזנה חופשית באתר הספרייה הלאומית או בזמרשת">
-            <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
-            <span>קיימת הקלטה להאזנה ({as_audio})</span>
-          </button>
-          <select id="archRoleFilter" aria-label="סינון ארכיון לפי תפקיד" onchange="renderArchiveTable()">
-            <option value="ALL">כל התפקידים ({unmatched_songs_count})</option>
-            {arch_role_options_html}
-          </select>
-          <select id="archSourceFilter" aria-label="סינון ארכיון לפי מאגר" onchange="renderArchiveTable()">
-            <option value="ALL">כל המאגרים ({unmatched_songs_count})</option>
-            <option value="nli">הספרייה הלאומית ({arch_src_counts.get('nli', 0)})</option>
-            <option value="acum">אקו"ם ({arch_src_counts.get('acum', 0)})</option>
-            <option value="shironet">שירונט ({arch_src_counts.get('shironet', 0)})</option>
-            <option value="zemereshet">זמרשת ({arch_src_counts.get('zemereshet', 0)})</option>
-          </select>
-          <button id="archResetBtn" class="btn btn-ghost btn-sm" type="button" onclick="resetArchiveFilters()" style="display:none;" title="אפס את מסנני הארכיון">איפוס</button>
-        </div>
-        <div id="archActiveFilterChips" class="active-chips-bar" style="display:none;"></div>
         <div class="table-wrap">
           <table class="archive-table">
             <thead>
