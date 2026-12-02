@@ -1,27 +1,27 @@
 {
   "stats": {
-    "total_songs": 449,
-    "matched_songs": 371,
+    "total_songs": 451,
+    "matched_songs": 373,
     "dual_performance_songs": 167,
-    "total_playlist_videos": 716,
+    "total_playlist_videos": 718,
     "unmatched_songs": 78,
     "by_tier": {
       "4. ביצוע מקורי": 201,
       "1. אלבום של נעמי שמר": 63,
       "2. אלבום של המבצע המקורי / אוסף רשמי": 233,
-      "3. ביצוע של נעמי שמר": 77,
+      "3. ביצוע של נעמי שמר": 79,
       "5. ביצוע מחודש / קאבר": 142,
       "6. לא נמצא סרטון תואם": 78
     },
-    "total_videos": 716,
-    "total_playlist_entries": 794,
-    "matched_videos": 716,
-    "total_catalog_songs": 449,
+    "total_videos": 718,
+    "total_playlist_entries": 796,
+    "matched_videos": 718,
+    "total_catalog_songs": 451,
     "tier_breakdown": {
       "4_original_performance": 201,
       "1_album_naomi": 63,
       "2_album_original": 233,
-      "3_naomi_performance": 77,
+      "3_naomi_performance": 79,
       "5_cover": 142,
       "6_not_found": 78
     }
@@ -88370,6 +88370,104 @@
     },
     {
       "index": 717,
+      "title": "עוד חוזר הניגון – נעמי שמר: הקלטות נדירות",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "recording_year": "",
+      "song_year": "",
+      "year_source": "",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "k_zZebapVsw",
+        "url": "https://www.youtube.com/watch?v=k_zZebapVsw",
+        "video_title": "אוצרות ארכיון ישראלי - רון בכר - עוד חוזר הניגון - אברהם זיגמן  - נעמי שמר הקלטות נדירות",
+        "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+        "duration": "1:33:18",
+        "description": "תוכנית הרדיו \"עוד חוזר הניגון\" בהגשת אברהם זיגמן ברשת ג' – הקלטות ארכיון נדירות של נעמי שמר.",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "אברהם זיגמן ונעמי שמר",
+        "performer_detail": "תוכנית רדיו מלאה · הקלטות נדירות",
+        "matched_album": "עוד חוזר הניגון (רשת ג')",
+        "score": 3200
+      },
+      "alternative_videos": [],
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "chrono_index": 717
+    },
+    {
+      "index": 718,
+      "title": "עוד חוזר הניגון עם ללי שמר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "recording_year": "",
+      "song_year": "",
+      "year_source": "",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "A0Gr0L_E3UQ",
+        "url": "https://www.youtube.com/watch?v=A0Gr0L_E3UQ",
+        "video_title": "עוד חוזר הניגון עם ללי שמר - נעמי שמר אברהם זיגמן - אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+        "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+        "duration": "1:33:07",
+        "description": "תוכנית הרדיו \"עוד חוזר הניגון\" בהגשת אברהם זיגמן ברשת ג' בהשתתפות ללי שמר – על יצירתה והקלטותיה של נעמי שמר.",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "אברהם זיגמן וללי שמר",
+        "performer_detail": "תוכנית רדיו מלאה · על נעמי שמר",
+        "matched_album": "עוד חוזר הניגון (רשת ג')",
+        "score": 3200
+      },
+      "alternative_videos": [],
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "chrono_index": 718
+    },
+    {
+      "index": 719,
       "title": "סביבון סב סב",
       "alt_titles": [
         "באנו חושך לגרש",
@@ -88450,7 +88548,7 @@
       "recording_year": ""
     },
     {
-      "index": 718,
+      "index": 720,
       "title": "כחול ים המים, ימך אילת כפליים",
       "alt_titles": [],
       "opening_line": "כחול ים המים ימך אילת כפליים",
@@ -88486,7 +88584,7 @@
       "recording_year": ""
     },
     {
-      "index": 719,
+      "index": 721,
       "title": "אנחנו נוער האיחוד",
       "alt_titles": [],
       "opening_line": "אנחנו נוער האיחוד כולם ביחד וגם לחוד",
@@ -88534,7 +88632,7 @@
       "recording_year": ""
     },
     {
-      "index": 720,
+      "index": 722,
       "title": "מקי הסכינאי",
       "alt_titles": [
         "מקי סכינאי",
@@ -88586,7 +88684,7 @@
       "original_language": "גרמנית"
     },
     {
-      "index": 721,
+      "index": 723,
       "title": "בואה נא",
       "alt_titles": [],
       "opening_line": "שוב נצעד יד ביד לא תלך דודי",
@@ -88633,7 +88731,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 722,
+      "index": 724,
       "title": "עת דודים",
       "alt_titles": [
         "כף עת דודים וחן באה סוף סוף"
@@ -88680,7 +88778,7 @@
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "index": 723,
+      "index": 725,
       "title": "שיר על כפר בדרום",
       "alt_titles": [
         "שממה וחוחים ושמים שממה ומישור"
@@ -88718,7 +88816,7 @@
       "recording_year": ""
     },
     {
-      "index": 724,
+      "index": 726,
       "title": "מדינת נדמה לי",
       "alt_titles": [
         "וכששרו איזה פלא על המון במות בידור"
@@ -88759,7 +88857,7 @@
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 725,
+      "index": 727,
       "title": "כל דבר פריו נותן",
       "alt_titles": [
         "כל דבר נותן פריו",
@@ -88809,7 +88907,7 @@
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 726,
+      "index": 728,
       "title": "שיר הפעמון",
       "alt_titles": [
         "כבר שש כבר בוקר כבר אור אפור"
@@ -88850,7 +88948,7 @@
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 727,
+      "index": 729,
       "title": "רביעייה",
       "alt_titles": [
         "קוארטט",
@@ -88892,7 +88990,7 @@
       "recording_year": ""
     },
     {
-      "index": 728,
+      "index": 730,
       "title": "מקהלת ילדי החייל",
       "alt_titles": [
         "מקהלת ילדי החיל"
@@ -88937,7 +89035,7 @@
       "recording_year": ""
     },
     {
-      "index": 729,
+      "index": 731,
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "opening_line": "",
@@ -88981,7 +89079,7 @@
       "original_language": "בוכרית"
     },
     {
-      "index": 730,
+      "index": 732,
       "title": "מרק של שום",
       "alt_titles": [],
       "opening_line": "",
@@ -89020,7 +89118,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 731,
+      "index": 733,
       "title": "הילדה איילת",
       "alt_titles": [
         "הילדה אילת",
@@ -89063,7 +89161,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 732,
+      "index": 734,
       "title": "שם חם ויפת",
       "alt_titles": [],
       "opening_line": "נעים מאוד שמי שם ושמי הוא חם",
@@ -89125,7 +89223,7 @@
       "recording_year": ""
     },
     {
-      "index": 733,
+      "index": 735,
       "title": "ניר מה לבן",
       "alt_titles": [
         "ניר מה לבן הוא ודיו מה שחורה",
@@ -89177,7 +89275,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 734,
+      "index": 736,
       "title": "שיר חוק חינוך חובה",
       "alt_titles": [
         "וביום הראשון בבוקר כשהשמש תצחק טובה"
@@ -89216,7 +89314,7 @@
       "recording_year": ""
     },
     {
-      "index": 735,
+      "index": 737,
       "title": "לא פעם בקיץ",
       "alt_titles": [],
       "opening_line": "",
@@ -89254,7 +89352,7 @@
       "recording_year": ""
     },
     {
-      "index": 736,
+      "index": 738,
       "title": "שמות המקומות",
       "alt_titles": [
         "שמותיהם של מקומות"
@@ -89293,7 +89391,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 737,
+      "index": 739,
       "title": "שיר חדש",
       "alt_titles": [],
       "opening_line": "שירו להשם שיר חדש",
@@ -89328,7 +89426,7 @@
       "recording_year": ""
     },
     {
-      "index": 738,
+      "index": 740,
       "title": "בלוז ללויה",
       "alt_titles": [],
       "opening_line": "עצר את על השעונים ואת הטלפון נתק",
@@ -89365,7 +89463,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 739,
+      "index": 741,
       "title": "פלוגת יסמין",
       "alt_titles": [],
       "opening_line": "פלוגת יסמין עוטפת חקי",
@@ -89423,7 +89521,7 @@
       "recording_year": ""
     },
     {
-      "index": 740,
+      "index": 742,
       "title": "א\"ב של הבריאות",
       "alt_titles": [],
       "opening_line": "",
@@ -89460,7 +89558,7 @@
       "recording_year": ""
     },
     {
-      "index": 741,
+      "index": 743,
       "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
       "alt_titles": [
         "אוי דארטן... איבער דעם וואסערל"
@@ -89499,7 +89597,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 742,
+      "index": 744,
       "title": "אופרטה",
       "alt_titles": [
         "אותלו ודסדמונה"
@@ -89536,7 +89634,7 @@
       "recording_year": ""
     },
     {
-      "index": 743,
+      "index": 745,
       "title": "אחד אפס",
       "alt_titles": [],
       "opening_line": "",
@@ -89571,7 +89669,7 @@
       "recording_year": ""
     },
     {
-      "index": 744,
+      "index": 746,
       "title": "אחרי השיעורים",
       "alt_titles": [],
       "opening_line": "אחרי השיעורים רכבת ארכה",
@@ -89608,7 +89706,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 745,
+      "index": 747,
       "title": "אל הכפר",
       "alt_titles": [],
       "opening_line": "",
@@ -89644,7 +89742,7 @@
       "recording_year": ""
     },
     {
-      "index": 746,
+      "index": 748,
       "title": "אשכבה",
       "alt_titles": [],
       "opening_line": "",
@@ -89681,7 +89779,7 @@
       "recording_year": ""
     },
     {
-      "index": 747,
+      "index": 749,
       "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
       "alt_titles": [],
       "opening_line": "",
@@ -89716,7 +89814,7 @@
       "recording_year": ""
     },
     {
-      "index": 748,
+      "index": 750,
       "title": "בוקר בגן",
       "alt_titles": [],
       "opening_line": "",
@@ -89751,7 +89849,7 @@
       "recording_year": ""
     },
     {
-      "index": 749,
+      "index": 751,
       "title": "בים בם בום",
       "alt_titles": [],
       "opening_line": "",
@@ -89807,7 +89905,7 @@
       "recording_year": ""
     },
     {
-      "index": 750,
+      "index": 752,
       "title": "בירח שבט",
       "alt_titles": [],
       "opening_line": "בירח שבט שמזלו הוא דלי",
@@ -89845,7 +89943,7 @@
       "recording_year": ""
     },
     {
-      "index": 751,
+      "index": 753,
       "title": "בכל דור ודור",
       "alt_titles": [],
       "opening_line": "",
@@ -89882,7 +89980,7 @@
       "recording_year": ""
     },
     {
-      "index": 752,
+      "index": 754,
       "title": "בקול הזה",
       "alt_titles": [],
       "opening_line": "",
@@ -89920,7 +90018,7 @@
       "recording_year": ""
     },
     {
-      "index": 753,
+      "index": 755,
       "title": "ברחוב בתל-אביב",
       "alt_titles": [],
       "opening_line": "",
@@ -89955,7 +90053,7 @@
       "recording_year": ""
     },
     {
-      "index": 754,
+      "index": 756,
       "title": "ברכת הפרדה לנחל עז",
       "alt_titles": [],
       "opening_line": "שירה של חג עודה פועמת",
@@ -89992,7 +90090,7 @@
       "recording_year": ""
     },
     {
-      "index": 755,
+      "index": 757,
       "title": "דבורת הדבש",
       "alt_titles": [],
       "opening_line": "דבורת הדבש היא גם מלכה וגם פועלת",
@@ -90029,7 +90127,7 @@
       "recording_year": ""
     },
     {
-      "index": 756,
+      "index": 758,
       "title": "האדון אופה",
       "alt_titles": [
         "אדון אופה"
@@ -90069,7 +90167,7 @@
       "recording_year": ""
     },
     {
-      "index": 757,
+      "index": 759,
       "title": "הבובה הצטננה",
       "alt_titles": [],
       "opening_line": "",
@@ -90109,7 +90207,7 @@
       "recording_year": ""
     },
     {
-      "index": 758,
+      "index": 760,
       "title": "הד",
       "alt_titles": [
         "זכר אזכר מעברים נצבו הרים כנד"
@@ -90148,7 +90246,7 @@
       "recording_year": ""
     },
     {
-      "index": 759,
+      "index": 761,
       "title": "הולדת השיר",
       "alt_titles": [],
       "opening_line": "",
@@ -90183,7 +90281,7 @@
       "recording_year": ""
     },
     {
-      "index": 760,
+      "index": 762,
       "title": "הלילה השנים עשר",
       "alt_titles": [],
       "opening_line": "",
@@ -90221,7 +90319,7 @@
       "recording_year": ""
     },
     {
-      "index": 761,
+      "index": 763,
       "title": "הנחל זורם",
       "alt_titles": [],
       "opening_line": "",
@@ -90256,7 +90354,7 @@
       "recording_year": ""
     },
     {
-      "index": 762,
+      "index": 764,
       "title": "העולם העגול",
       "alt_titles": [
         "העולם עגול",
@@ -90294,7 +90392,7 @@
       "recording_year": ""
     },
     {
-      "index": 763,
+      "index": 765,
       "title": "העסקן",
       "alt_titles": [],
       "opening_line": "הוא אמר לי בואי נערוך חוג בית יחד",
@@ -90331,7 +90429,7 @@
       "recording_year": ""
     },
     {
-      "index": 764,
+      "index": 766,
       "title": "וריאציות על קורל",
       "alt_titles": [],
       "opening_line": "",
@@ -90369,7 +90467,7 @@
       "recording_year": ""
     },
     {
-      "index": 765,
+      "index": 767,
       "title": "זמר עם",
       "alt_titles": [],
       "opening_line": "",
@@ -90404,7 +90502,7 @@
       "recording_year": ""
     },
     {
-      "index": 766,
+      "index": 768,
       "title": "זמרת האש",
       "alt_titles": [],
       "opening_line": "",
@@ -90441,7 +90539,7 @@
       "recording_year": ""
     },
     {
-      "index": 767,
+      "index": 769,
       "title": "חופש",
       "alt_titles": [],
       "opening_line": "",
@@ -90479,7 +90577,7 @@
       "recording_year": ""
     },
     {
-      "index": 768,
+      "index": 770,
       "title": "לשנה הבאה בירושלים",
       "alt_titles": [],
       "opening_line": "",
@@ -90526,7 +90624,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 769,
+      "index": 771,
       "title": "מטריות שרבורג",
       "alt_titles": [],
       "opening_line": "",
@@ -90564,7 +90662,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 770,
+      "index": 772,
       "title": "מכתב אל איש צבא המצולם מגבו",
       "alt_titles": [],
       "opening_line": "שלום גב אמרתי אל לבי",
@@ -90599,7 +90697,7 @@
       "recording_year": ""
     },
     {
-      "index": 771,
+      "index": 773,
       "title": "מרבה רגלים",
       "alt_titles": [],
       "opening_line": "",
@@ -90636,7 +90734,7 @@
       "recording_year": ""
     },
     {
-      "index": 772,
+      "index": 774,
       "title": "משחק",
       "alt_titles": [],
       "opening_line": "",
@@ -90671,7 +90769,7 @@
       "recording_year": ""
     },
     {
-      "index": 773,
+      "index": 775,
       "title": "סוסון קטן",
       "alt_titles": [],
       "opening_line": "ידע ידעתי סוסון קטן",
@@ -90706,7 +90804,7 @@
       "recording_year": ""
     },
     {
-      "index": 774,
+      "index": 776,
       "title": "סופת ליל חורף",
       "alt_titles": [],
       "opening_line": "",
@@ -90743,7 +90841,7 @@
       "recording_year": ""
     },
     {
-      "index": 775,
+      "index": 777,
       "title": "סטניסלא",
       "alt_titles": [],
       "opening_line": "אין מקום לשחוק ואין מקום גם לבני",
@@ -90780,7 +90878,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 776,
+      "index": 778,
       "title": "על החכה",
       "alt_titles": [],
       "opening_line": "ענן שחור שט בשמים",
@@ -90817,7 +90915,7 @@
       "recording_year": ""
     },
     {
-      "index": 777,
+      "index": 779,
       "title": "פורה ומעכה",
       "alt_titles": [],
       "opening_line": "תאנה חנטה פגיה והפתי משתגע",
@@ -90853,7 +90951,7 @@
       "recording_year": ""
     },
     {
-      "index": 778,
+      "index": 780,
       "title": "פלאי פלאים",
       "alt_titles": [
         "פלאי פלאים נבקע ענן טיפות טיפות"
@@ -90892,7 +90990,7 @@
       "recording_year": ""
     },
     {
-      "index": 779,
+      "index": 781,
       "title": "פרשת וינשל",
       "alt_titles": [],
       "opening_line": "",
@@ -90928,7 +91026,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 780,
+      "index": 782,
       "title": "ציפורים נודדות",
       "alt_titles": [],
       "opening_line": "",
@@ -90966,7 +91064,7 @@
       "recording_year": ""
     },
     {
-      "index": 781,
+      "index": 783,
       "title": "צפון",
       "alt_titles": [],
       "opening_line": "",
@@ -91002,7 +91100,7 @@
       "recording_year": ""
     },
     {
-      "index": 782,
+      "index": 784,
       "title": "צרות נהדרות",
       "alt_titles": [
         "אוי איך שאני בצרות"
@@ -91048,7 +91146,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 783,
+      "index": 785,
       "title": "קומה אחא סבה סב",
       "alt_titles": [],
       "opening_line": "",
@@ -91083,7 +91181,7 @@
       "recording_year": ""
     },
     {
-      "index": 784,
+      "index": 786,
       "title": "שבעים שנה לדבר",
       "alt_titles": [],
       "opening_line": "",
@@ -91118,7 +91216,7 @@
       "recording_year": ""
     },
     {
-      "index": 785,
+      "index": 787,
       "title": "שיח נקבות",
       "alt_titles": [],
       "opening_line": "שלי איננו מציאה גדולה אולי להיפך",
@@ -91153,7 +91251,7 @@
       "recording_year": ""
     },
     {
-      "index": 786,
+      "index": 788,
       "title": "שיר אקטואלי",
       "alt_titles": [],
       "opening_line": "",
@@ -91190,7 +91288,7 @@
       "recording_year": ""
     },
     {
-      "index": 787,
+      "index": 789,
       "title": "שיר הכלולות",
       "alt_titles": [],
       "opening_line": "קול דודים וקול כלות קול כנור ומקהלות",
@@ -91225,7 +91323,7 @@
       "recording_year": ""
     },
     {
-      "index": 788,
+      "index": 790,
       "title": "שיר הרועה",
       "alt_titles": [],
       "opening_line": "היה היה רועה ואפילו עז לא היתה לו",
@@ -91262,7 +91360,7 @@
       "recording_year": ""
     },
     {
-      "index": 789,
+      "index": 791,
       "title": "שיר לא רציני יצאתי לדרכי",
       "alt_titles": [
         "שיר לא רציני",
@@ -91301,7 +91399,7 @@
       "recording_year": ""
     },
     {
-      "index": 790,
+      "index": 792,
       "title": "שיר לגפן",
       "alt_titles": [],
       "opening_line": "",
@@ -91337,7 +91435,7 @@
       "recording_year": ""
     },
     {
-      "index": 791,
+      "index": 793,
       "title": "שיר לנטשה",
       "alt_titles": [],
       "opening_line": "דו דה זאת נטשה חמודה רה רה ילדתי התעוררה",
@@ -91372,7 +91470,7 @@
       "recording_year": ""
     },
     {
-      "index": 792,
+      "index": 794,
       "title": "שירו לי שירו לי הוי כלי זמר ולי נגון",
       "alt_titles": [
         "דער נייער שער",
@@ -91414,7 +91512,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 793,
+      "index": 795,
       "title": "שלום אידה נודל",
       "alt_titles": [],
       "opening_line": "נולדנו באותה שנה ולאותו העם",
@@ -91459,7 +91557,7 @@
       "recording_year": ""
     },
     {
-      "index": 794,
+      "index": 796,
       "title": "שלוש פעמים איל",
       "alt_titles": [],
       "opening_line": "",
