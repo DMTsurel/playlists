@@ -1588,7 +1588,7 @@ def _render_player_html(
         <div id="archStickyControls" class="list-sticky-controls arch-sticky-controls">
           <div class="arch-header-row">
             <div>
-              <h3 class="arch-heading">ארכיון נדירים ({unmatched_songs_count})</h3>
+              <h3 class="arch-heading">ארכיון נדירים</h3>
               <p class="arch-subtitle">
                 שירים שאינם ביוטיוב, עם קישורים ישירים למאגרים ולהקלטות פתוחות.
               </p>
@@ -1642,6 +1642,8 @@ def _render_player_html(
       </div>
     </div>
   </div>
+
+  <button id="backToTopBtn" class="back-to-top-btn" type="button" onclick="window.scrollTo({{top: 0, behavior: 'smooth'}})" title="חזרה לראש הרשימה" aria-label="חזרה לראש הרשימה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>
 
   <div id="miniPlayerBar" class="mini-player-bar" role="region" aria-label="נגן מוקטן">
     <div id="miniProgressWrap" class="mini-progress-wrap" role="slider" tabindex="0" aria-label="סרגל התקדמות ניגון" onclick="seekFromMiniBar(event)" title="לחץ לדילוג לנקודה בשיר">

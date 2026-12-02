@@ -158,6 +158,7 @@ let shuffleEnabled = false;
 let repeatOneEnabled = false;
 let onePerSongOnly = false;
 let favOnly = false;
+let sharedFavVids = null;
 let archAudioOnly = false;
 let exactSongTitle = "";
 let lastRenderedSearchQ = "";
@@ -219,6 +220,15 @@ function seekFromMiniBar(ev) {
   if (timeEl) timeEl.textContent = `${formatSec(targetSec)} / ${formatSec(dur)}`;
 }
 
+function updateBackToTopVisibility() {
+  const btn = document.getElementById("backToTopBtn");
+  if (!btn) return;
+  const y = window.scrollY || window.pageYOffset || 0;
+  btn.classList.toggle("visible", y > 700);
+  const mini = document.getElementById("miniPlayerBar");
+  btn.classList.toggle("with-mini", Boolean(mini && mini.classList.contains("visible")));
+}
+
 function updateMiniPlayerVisibility() {
   const bar = document.getElementById("miniPlayerBar");
   if (!bar) return;
@@ -226,6 +236,24 @@ function updateMiniPlayerVisibility() {
   const isActivePlayback = (st === 1 || st === 2 || st === 3 || hasUserStartedPlayback);
   const shouldShow = (currentTab === "yt" && !isMainPlayerVisible) || (currentTab === "arch" && isActivePlayback);
   bar.classList.toggle("visible", Boolean(shouldShow));
+  updateBackToTopVisibility();
+}
+
+function formatDisplayAlbum(alb, perf = "", recYear = "") {
+  let out = String(alb || "").trim();
+  if (!out) return "";
+  out = out.replace(/\s*\(#\d+\)\s*$/, "").trim();
+  const p = String(perf || "").trim();
+  if (p) {
+    const pEsc = p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    out = out.replace(new RegExp(`\\s*\\(${pEsc}\\)\\s*$`), "").trim();
+    if (recYear) {
+      const yEsc = String(recYear).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      out = out.replace(new RegExp(`\\s*\\(${pEsc},\\s*${yEsc}\\)\\s*$`), "").trim();
+    }
+    out = out.replace(new RegExp(`\\(${pEsc},\\s*`), "(").trim();
+  }
+  return out;
 }
 
 function scrollToTopPlayer() {
@@ -271,8 +299,9 @@ function updateMiniPlayerCard(s, vidOverride) {
   const perfEl = document.getElementById("miniPerf");
   if (thumb) thumb.src = `https://i.ytimg.com/vi/${encodeURIComponent(activeVid)}/mqdefault.jpg`;
   const yrShort = formatYearShort(s);
+  const cleanAlb = formatDisplayAlbum(s.alb, s.perf || s.ch || "", getRecYear(s));
   if (titleEl) titleEl.textContent = `${s.raw_title}${yrShort ? " " + yrShort : ""}`;
-  if (perfEl) perfEl.textContent = `${s.perf || s.ch}${s.alb ? " · " + s.alb : ""}`;
+  if (perfEl) perfEl.textContent = `${s.perf || s.ch}${cleanAlb ? " · " + cleanAlb : ""}`;
   if (activeVid !== lastMiniVid) {
     lastMiniVid = activeVid;
     const fill = document.getElementById("miniProgressFill");
@@ -734,6 +763,7 @@ function toggleCurrentFavorite() {
 
 function toggleFavOnly() {
   favOnly = !favOnly;
+  if (favOnly) sharedFavVids = null;
   syncFavUI();
   renderTable();
 }
@@ -875,6 +905,7 @@ function clearSingleFilter(kind) {
     syncOnePerSongUI();
   } else if (kind === "fav") {
     favOnly = false;
+    sharedFavVids = null;
     syncFavUI();
   }
   renderTable();
@@ -895,6 +926,7 @@ function resetAllFilters() {
   document.getElementById("roleFilter").value = "ALL";
   onePerSongOnly = false;
   favOnly = false;
+  sharedFavVids = null;
   syncOnePerSongUI();
   syncFavUI();
   renderTable();
@@ -933,6 +965,7 @@ function syncUrlAndStorageState() {
     setOrDel("repeat", repeatOneEnabled ? "1" : "", "");
     setOrDel("oneper", onePerSongOnly ? "1" : "", "");
     setOrDel("fav", favOnly ? "1" : "", "");
+    setOrDel("favs", (sharedFavVids && sharedFavVids.size > 0) ? Array.from(sharedFavVids).join(",") : "", "");
     setOrDel("archaudio", archAudioOnly ? "1" : "", "");
 
     window.history.replaceState({}, "", url.toString());
@@ -979,11 +1012,36 @@ function copyShareUrl() {
   copyTextWithToast(shareStr, s);
 }
 
-function copyTextWithToast(shareStr, s) {
+function copyFavoritesShareUrl() {
+  const validSet = new Set(SONGS.map(x => x.vid));
+  const vids = (sharedFavVids && sharedFavVids.size > 0)
+    ? Array.from(sharedFavVids).filter(v => validSet.has(v))
+    : Array.from(favoriteVids).filter(v => validSet.has(v));
+  if (!vids.length) return;
+  const shareUrlObj = new URL(window.location.href);
+  ["q", "exact", "decade", "tier", "role", "oneper", "fav", "tab", "v", "song"].forEach(k => shareUrlObj.searchParams.delete(k));
+  shareUrlObj.searchParams.set("favs", vids.join(","));
+  const shareStr = shareUrlObj.toString();
+  const customMsg = `הועתק קישור לרשימת המועדפים (${vids.length} שירים)`;
+  const isCoarseTouch = Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+  if (isCoarseTouch && typeof navigator !== "undefined" && typeof navigator.share === "function") {
+    navigator.share({
+      title: `מועדפים – ${COLLECTION_PREFIX_HE}`,
+      url: shareStr
+    }).catch(err => {
+      if (err && err.name === "AbortError") return;
+      copyTextWithToast(shareStr, null, customMsg);
+    });
+    return;
+  }
+  copyTextWithToast(shareStr, null, customMsg);
+}
+
+function copyTextWithToast(shareStr, s, customMsg = "") {
   const showOk = () => {
     const toast = document.getElementById("shareToast");
     if (toast) {
-      toast.textContent = s ? `הועתק קישור ישיר ל"${s.raw_title}"` : "הקישור הישיר לשיר הועתק";
+      toast.textContent = customMsg || (s ? `הועתק קישור ישיר ל"${s.raw_title}"` : "הקישור הישיר לשיר הועתק");
       toast.classList.add("show");
       if (shareToastTimer) clearTimeout(shareToastTimer);
       shareToastTimer = setTimeout(() => toast.classList.remove("show"), 2800);
@@ -1053,16 +1111,16 @@ function updateNowPlayingCard(s) {
   const perfTitleNp = (s.perf_detail && s.perf_members)
     ? `לחץ לסינון כל השירים של מבצע זה · חברי ההרכב: ${s.perf_members}`
     : "לחץ לסינון כל השירים של מבצע זה";
-  const cleanAlb = (s.alb || "").replace(/\s*\(#\d+\)\s*$/, "").trim();
+  const ryNp = getRecYear(s);
+  const syNp = getSongYear(s);
+  const cleanAlb = formatDisplayAlbum(s.alb, perfText, ryNp);
   const albEscAttr = JSON.stringify(cleanAlb).replace(/"/g, "&quot;");
   const perfSpan = perfText
     ? `<span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${perfEscAttr})" onkeydown="handleActivatableKey(event)" title="${esc(perfTitleNp)}">${esc(perfText)}</span>${perfSub ? ` <span class="perf-detail">(${esc(perfSub)})</span>` : ""}`
     : "";
-  const albSpan = s.alb
-    ? ` · <span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${albEscAttr})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי האלבום">${esc(s.alb)}</span>`
+  const albSpan = cleanAlb
+    ? ` · <span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${albEscAttr})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי האלבום">${esc(cleanAlb)}</span>`
     : "";
-  const ryNp = getRecYear(s);
-  const syNp = getSongYear(s);
   const songYrSpan = (syNp && (!ryNp || ryNp !== syNp))
     ? ` · <span class="song-year">שיר מ־${esc(syNp)}</span>`
     : "";
@@ -1105,7 +1163,13 @@ function updateNowPlayingCard(s) {
         return raw.replace(/\s*\([^)]*\)\s*$/, "").trim() || raw;
       });
       const baseCounts = {};
-      baseLabels.forEach(lbl => { baseCounts[lbl] = (baseCounts[lbl] || 0) + 1; });
+      const baseYearCounts = {};
+      sameVers.forEach((v, idx) => {
+        const lbl = baseLabels[idx];
+        const yk = `${lbl}|${getRecYear(v)}`;
+        baseCounts[lbl] = (baseCounts[lbl] || 0) + 1;
+        baseYearCounts[yk] = (baseYearCounts[yk] || 0) + 1;
+      });
       const fullPerfCounts = {};
       sameVers.forEach(v => {
         const fp = v.perf || v.ch || `ביצוע ${v.ver_idx}`;
@@ -1114,20 +1178,21 @@ function updateNowPlayingCard(s) {
       const pills = sameVers.map((v, idx) => {
         const isCur = v.vid === s.vid;
         let dispLbl = baseLabels[idx];
-        if (baseCounts[dispLbl] > 1) {
+        const yrV = getRecYear(v);
+        if (baseCounts[dispLbl] > 1 && baseYearCounts[`${dispLbl}|${yrV}`] > 1) {
           const fp = v.perf || v.ch || "";
-          const cleanAlb = (v.alb || "").replace(/\s*\(#\d+\)\s*$/, "").trim();
+          const cleanAlb = formatDisplayAlbum(v.alb, dispLbl, yrV);
           if (fp && fp !== dispLbl && fullPerfCounts[fp] === 1) {
             dispLbl = fp;
           } else if (cleanAlb && !cleanAlb.startsWith("סינגל")) {
-            dispLbl = `${dispLbl} (${cleanAlb})`;
+            const shortAlb = cleanAlb.length > 22 ? cleanAlb.slice(0, 21).trim() + "…" : cleanAlb;
+            dispLbl = `${dispLbl} (${shortAlb})`;
           } else if (v.ch) {
             dispLbl = `${dispLbl} (${v.ch})`;
           } else {
             dispLbl = `${dispLbl} (#${v.ver_idx})`;
           }
         }
-        const yrV = getRecYear(v);
         const lbl = yrV ? `${dispLbl} · ${yrV}` : dispLbl;
         const tip = `${v.perf || v.ch}${v.alb ? " · " + v.alb : ""} (#${v.n})`;
         return `<button type="button" class="np-ver-pill ${isCur ? "active" : ""}" onclick="playSongByVid('${esc(v.vid)}')" title="${esc(tip)}">${esc(lbl)}</button>`;
@@ -1428,8 +1493,9 @@ function renderTable(skipSync = false) {
 
   filteredSongs = SONGS.filter(s => {
     if (exactSongTitle && s.raw_title !== exactSongTitle) return false;
+    if (sharedFavVids && sharedFavVids.size > 0 && !sharedFavVids.has(s.vid)) return false;
     if (favOnly && !favoriteVids.has(s.vid)) return false;
-    if (!exactSongTitle && onePerSongOnly && s.ver_idx !== 1) return false;
+    if (!exactSongTitle && !sharedFavVids && onePerSongOnly && s.ver_idx !== 1) return false;
     if (tf !== "ALL" && s.tier !== tf) return false;
     if (rf !== "ALL" && s.role_cat !== rf) return false;
     if (df !== "ALL" && s.decade !== df) return false;
@@ -1480,7 +1546,7 @@ function renderTable(skipSync = false) {
       ytChip.style.display = "";
       ytChip.textContent = exactSongTitle
         ? `${filteredSongs.length} ביצועים של "${exactSongTitle}"`
-        : (favOnly
+        : ((favOnly || sharedFavVids)
             ? `${filteredSongs.length} מועדפים`
             : `${filteredSongs.length} מתוך ${SONGS.length}`);
     }
@@ -1505,14 +1571,18 @@ function renderTable(skipSync = false) {
     if (df !== "ALL") chips.push({ kind: "decade", text: getSelectedOptionLabel("decadeFilter") });
     if (tf !== "ALL") chips.push({ kind: "tier", text: getSelectedOptionLabel("tierFilter") });
     if (rf !== "ALL") chips.push({ kind: "role", text: getSelectedOptionLabel("roleFilter") });
-    if (onePerSongOnly && !exactSongTitle) chips.push({ kind: "oneper", text: "ביצוע אחד לשיר" });
-    if (favOnly) chips.push({ kind: "fav", text: "מועדפים בלבד" });
+    if (onePerSongOnly && !exactSongTitle && !sharedFavVids) chips.push({ kind: "oneper", text: "ביצוע אחד לשיר" });
+    if (sharedFavVids && sharedFavVids.size > 0) chips.push({ kind: "fav", text: `מועדפים משותפים (${sharedFavVids.size})` });
+    else if (favOnly) chips.push({ kind: "fav", text: "מועדפים בלבד" });
 
     if (chips.length > 0) {
       const pillsHtml = chips.map(c =>
         `<button type="button" class="filter-chip" onclick="clearSingleFilter('${c.kind}')">${esc(c.text)} <span aria-hidden="true">×</span></button>`
       ).join("");
-      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>`;
+      const shareFavHtml = ((favOnly || (sharedFavVids && sharedFavVids.size > 0)) && filteredSongs.length > 0)
+        ? `<button type="button" class="filter-chip filter-chip-share" onclick="copyFavoritesShareUrl()">שתף מועדפים</button>`
+        : "";
+      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>`;
       chipsBox.style.display = "flex";
     } else {
       chipsBox.style.display = "none";
@@ -1626,8 +1696,8 @@ function renderTable(skipSync = false) {
     const perfTitleAttr = (s.perf_detail && s.perf_members)
       ? `לחץ לסינון כל השירים של מבצע זה · חברי ההרכב: ${s.perf_members}`
       : "לחץ לסינון כל השירים של מבצע זה";
-    const cleanAlbFilter = (s.alb || "").replace(/\s*\(#\d+\)\s*$/, "").trim();
-    const albAttrEsc = JSON.stringify(cleanAlbFilter).replace(/"/g, "&quot;");
+    const cleanAlbDisp = formatDisplayAlbum(s.alb, perfDisp, getRecYear(s));
+    const albAttrEsc = JSON.stringify(cleanAlbDisp).replace(/"/g, "&quot;");
     const subNumHtml = (sortBy === "albums" && s.alb_trk && s.alb_trk < 999)
       ? `<div style="font-size:10.5px; color:var(--gold-soft); opacity:0.85;">#${s.alb_trk}</div>`
       : (sortBy !== "canonical" || filteredSongs.length !== SONGS.length ? `<div style="font-size:10.5px; opacity:0.65;">#${s.n}</div>` : "");
@@ -1637,7 +1707,7 @@ function renderTable(skipSync = false) {
     const titleHtml = hasSearchQ ? highlightText(s.raw_title, rawInput) : esc(s.raw_title);
     const perfHtml = hasSearchQ ? highlightText(perfDisp, rawInput) : esc(perfDisp);
     const perfSubHtml = perfSub ? (hasSearchQ ? highlightText(perfSub, rawInput) : esc(perfSub)) : "";
-    const albHtml = s.alb ? (hasSearchQ ? highlightText(s.alb, rawInput) : esc(s.alb)) : "";
+    const albHtml = cleanAlbDisp ? (hasSearchQ ? highlightText(cleanAlbDisp, rawInput) : esc(cleanAlbDisp)) : "";
     const musicalSub = renderMusicalBadge(s.musical, "filterBySongTitle", hasSearchQ ? rawInput : "");
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
@@ -1657,7 +1727,7 @@ function renderTable(skipSync = false) {
       </td>
       <td class="col-perf">
         <div class="perf-primary"><span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${perfAttrEsc})" onkeydown="handleActivatableKey(event)" title="${esc(perfTitleAttr)}">${perfHtml}</span>${perfSub ? ` <span class="perf-detail">(${perfSubHtml})</span>` : ""}</div>
-        ${s.alb ? `<div class="perf-album"><span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${albAttrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי האלבום">${albHtml}</span></div>` : ""}
+        ${cleanAlbDisp ? `<div class="perf-album"><span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${albAttrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי האלבום">${albHtml}</span></div>` : ""}
       </td>
       <td class="col-meta">
         <div class="dur-fav-wrap">
@@ -1785,8 +1855,8 @@ function renderArchiveTable(skipSync = false) {
         ? `<span class="row-orig-muted">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
         : "";
       const perfsHtml = s.perfs
-        ? (hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs))
-        : "<span style='color:var(--muted);'>לא מתועד מבצע</span>";
+        ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
+        : "";
       return `
       <tr>
         <td class="row-num">${idx + 1}</td>
@@ -1802,8 +1872,8 @@ function renderArchiveTable(skipSync = false) {
           ${s.alt_titles && s.alt_titles.length ? `<div class="perf-album">שמות נוספים: ${esc(s.alt_titles.join(", "))}</div>` : ""}
         </td>
         <td class="col-arch-perf">
-          <div class="perf-primary">${perfsHtml}</div>
-          <div style="margin-top:3px;"><span class="row-tag">${esc(compactRole)}</span></div>
+          ${perfsHtml}
+          <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
           ${s.co_creators ? `<div class="perf-album" style="margin-top:3px;">שותפים ליצירה: ${esc(s.co_creators)}</div>` : ""}
         </td>
         <td class="col-arch-links">${renderArchivePills(s.links, false)}</td>
@@ -1901,6 +1971,7 @@ document.addEventListener("keydown", function(ev) {
   const repParam = params.get("repeat");
   const onePerParam = params.get("oneper");
   const favParam = params.get("fav");
+  const favsParam = params.get("favs");
   const archAudioParam = params.get("archaudio");
 
   if (SONGS.length > 0) {
@@ -1953,7 +2024,14 @@ document.addEventListener("keydown", function(ev) {
     onePerSongOnly = true;
     syncOnePerSongUI();
   }
-  if (favParam === "1" || (favParam === null && saved.fav && favoriteVids.size > 0)) {
+  if (favsParam) {
+    const validSet = new Set(SONGS.map(x => x.vid));
+    const parsedFavs = favsParam.split(",").map(v => v.trim()).filter(v => validSet.has(v));
+    if (parsedFavs.length > 0) {
+      sharedFavVids = new Set(parsedFavs);
+      favOnly = false;
+    }
+  } else if (favParam === "1" || (favParam === null && saved.fav && favoriteVids.size > 0)) {
     favOnly = true;
   }
   syncFavUI();
@@ -1966,10 +2044,12 @@ document.addEventListener("keydown", function(ev) {
   renderTable(true);
   renderArchiveTable(true);
   syncStickyOffsets();
+  updateBackToTopVisibility();
 
   if (typeof window.addEventListener === "function") {
     window.addEventListener("resize", syncStickyOffsets);
     window.addEventListener("load", syncStickyOffsets);
+    window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
   }
   if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === "function") {
     document.fonts.ready.then(syncStickyOffsets);
