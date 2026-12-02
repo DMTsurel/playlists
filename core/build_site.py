@@ -1569,10 +1569,10 @@ def _render_player_html(
             <table class="songs-table">
               <thead>
                 <tr>
-                  <th style="width:44px; text-align:center;">#</th>
+                  <th style="text-align:center;">#</th>
                   <th>שיר</th>
                   <th>מבצע ואלבום</th>
-                  <th style="width:84px; text-align:left;">אורך</th>
+                  <th style="text-align:left;">אורך</th>
                 </tr>
               </thead>
               <tbody id="songsBody"></tbody>
@@ -1630,7 +1630,7 @@ def _render_player_html(
           <table class="archive-table">
             <thead>
               <tr>
-                <th style="width:44px;">#</th>
+                <th style="text-align:center;">#</th>
                 <th>שיר ושנה</th>
                 <th>מבצעים ותפקיד</th>
                 <th>קישורים</th>

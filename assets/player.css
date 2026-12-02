@@ -28,12 +28,12 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.5;
-  padding: 18px 24px 88px;
+  padding: 18px 16px 88px;
   min-height: 100vh;
   max-width: 100%;
   overflow-x: clip;
 }
-.container { width: 100%; max-width: 1380px; margin: 0 auto; min-width: 0; }
+.container { width: 100%; max-width: none; margin: 0 auto; min-width: 0; }
 
 .ui-svg {
   width: 17px;
@@ -270,7 +270,7 @@ body {
 /* Main Grid Layout */
 .player-layout {
   display: grid;
-  grid-template-columns: clamp(300px, 30vw, 390px) minmax(0, 1fr);
+  grid-template-columns: clamp(320px, 30vw, 480px) minmax(0, 1fr);
   grid-template-areas:
     "player search"
     "player list";
@@ -1177,7 +1177,8 @@ tr.song-row.active .playing-ind { display: inline; }
 }
 .mini-player-bar.visible { transform: translateY(0); }
 .mini-player-inner {
-  max-width: 1380px;
+  width: 100%;
+  max-width: none;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -1366,8 +1367,48 @@ tr.song-row.active .playing-ind { display: inline; }
 }
 
 @media (min-width: 769px) {
+  .songs-table,
+  .archive-table {
+    table-layout: fixed;
+  }
+  .songs-table th:nth-child(1),
+  .songs-table td.row-num {
+    width: 48px;
+    text-align: center;
+  }
+  .songs-table th:nth-child(2),
+  .songs-table td.col-song {
+    width: 44%;
+  }
+  .songs-table th:nth-child(4),
+  .songs-table td.col-meta {
+    width: 96px;
+    text-align: left;
+  }
+  .archive-table th:nth-child(1),
+  .archive-table td.row-num {
+    width: 48px;
+    text-align: center;
+  }
+  .archive-table th:nth-child(2) {
+    width: 30%;
+  }
   .archive-table th:nth-child(4),
-  .archive-table td.col-arch-links { width: 240px; }
+  .archive-table td.col-arch-links {
+    width: 280px;
+  }
+}
+@media (min-width: 1440px) {
+  .songs-table th,
+  .songs-table td,
+  .archive-table th,
+  .archive-table td {
+    padding-inline: 12px;
+  }
+  .archive-table th:nth-child(4),
+  .archive-table td.col-arch-links {
+    width: 330px;
+  }
 }
 
 @media (max-width: 560px) {
