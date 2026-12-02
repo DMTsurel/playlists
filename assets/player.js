@@ -117,6 +117,128 @@ SONGS.forEach(s => {
   s._sNorm = normHeb(joined);
 });
 
+function normAltText(str) {
+  return normHeb(String(str || "").replace(/\|/g, " "));
+}
+
+function stripHeArticle(tok) {
+  return tok.length >= 4 && tok.startsWith("ה") ? tok.slice(1) : tok;
+}
+
+const PERF_STOP_WORDS = new Set(["עם", "את", "של", "משתתפי", "המחזמר", "שחקני", "ילדי"]);
+const PERF_ENSEMBLE_WORDS = new Set(["להקת", "שלישיית", "שלישית", "מקהלת", "צמד", "תזמורת", "חבורת"]);
+
+function getPerformerTokens(perf) {
+  const n = normAltText(perf);
+  if (!n) return [];
+  const toks = n.split(/\s+/).filter(t => t.length >= 2).map(stripHeArticle);
+  const core = toks.filter(t => !PERF_STOP_WORDS.has(t));
+  const noEns = core.filter(t => !PERF_ENSEMBLE_WORDS.has(t));
+  if (noEns.length >= 2) return noEns;
+  return core.length ? core : toks;
+}
+
+function performersMatch(p1, p2) {
+  if (!p1 || !p2) return false;
+  if (p1 === p2) return true;
+  const t1 = new Set(getPerformerTokens(p1));
+  const t2 = new Set(getPerformerTokens(p2));
+  if (!t1.size || !t2.size) return false;
+  if (t1.size === t2.size && [...t1].every(t => t2.has(t))) return true;
+  if (t1.size >= 2 && [...t1].every(t => t2.has(t))) return true;
+  if (t2.size >= 2 && [...t2].every(t => t1.has(t))) return true;
+  return false;
+}
+
+const VID_TO_PERFS = new Map();
+const TITLE_TO_PERFS = new Map();
+const ALL_NORM_PERFS = new Set();
+const CREATOR_NORM_NAME = normAltText(CREATOR_NAME_HE);
+const ALT_COVER_RE = /(?:^|\s)(?:קאבר|cover|קריוקי|karaoke|פלייבק|playback|אינסטרומנטלי|instrumental|רמיקס|remix)(?:\s|$)/i;
+
+SONGS.forEach(s => {
+  const np = normAltText(s.perf || "");
+  const rt = normAltText(s.raw_title || s.title || "");
+  if (np) {
+    ALL_NORM_PERFS.add(np);
+    if (!VID_TO_PERFS.has(s.vid)) VID_TO_PERFS.set(s.vid, new Set());
+    VID_TO_PERFS.get(s.vid).add(np);
+  }
+  if (rt && np) {
+    if (!TITLE_TO_PERFS.has(rt)) TITLE_TO_PERFS.set(rt, new Set());
+    TITLE_TO_PERFS.get(rt).add(np);
+  }
+});
+
+/** Return true only if backup `alt` clearly belongs to the same performer as `song`. */
+function isSamePerformerAlt(song, alt) {
+  if (!song || !alt || !alt.vid) return false;
+  if (alt.src === "same_song_performance") return false;
+  const sp = normAltText(song.perf || "");
+  if (!sp) return false;
+
+  const owners = VID_TO_PERFS.get(alt.vid);
+  if (owners && ![...owners].some(owner => performersMatch(sp, owner))) {
+    return false;
+  }
+
+  const vtNorm = normAltText(alt.vtitle || "");
+  if (ALT_COVER_RE.test(vtNorm) && !ALT_COVER_RE.test(normAltText(song.vtitle || ""))) {
+    return false;
+  }
+
+  const chNorm = normAltText(String(alt.ch || "").replace(/\s*-\s*topic$/i, ""));
+  const rt = normAltText(song.raw_title || song.title || "");
+  const vtNoTitle = rt.length >= 4 ? vtNorm.split(rt).join(" ") : vtNorm;
+  let vtForMatch = vtNoTitle;
+  if (CREATOR_NORM_NAME && sp === CREATOR_NORM_NAME) {
+    const escapedCreator = CREATOR_NORM_NAME.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const creditRe = new RegExp(`(?:מילים\\s+ולחן|מלים\\s+ולחן|מילים|מלים|ולחן|לחן|מאת|משירי|שיר\\s+של)\\s+${escapedCreator}`, "g");
+    vtForMatch = vtForMatch.replace(creditRe, " ");
+  }
+
+  const tokenizeHay = (str) => new Set(
+    str.trim().split(/\s+/).filter(t => t.length >= 2).map(stripHeArticle)
+  );
+  const fullHayToks = tokenizeHay(`${vtNoTitle} ${chNorm}`);
+  const hayToks = tokenizeHay(`${vtForMatch} ${chNorm}`);
+  const spToks = getPerformerTokens(sp);
+  if (!spToks.length) return false;
+
+  const titlePerfs = TITLE_TO_PERFS.get(rt);
+  if (titlePerfs) {
+    for (const op of titlePerfs) {
+      if (performersMatch(sp, op)) continue;
+      if (CREATOR_NORM_NAME && op === CREATOR_NORM_NAME) {
+        if (chNorm === op) return false;
+        continue;
+      }
+      const opToks = getPerformerTokens(op);
+      if (opToks.length && opToks.every(t => fullHayToks.has(t))) {
+        return false;
+      }
+    }
+  }
+
+  if (CREATOR_NORM_NAME && sp === CREATOR_NORM_NAME) {
+    for (const op of ALL_NORM_PERFS) {
+      if (performersMatch(sp, op)) continue;
+      const opToks = getPerformerTokens(op);
+      if (opToks.length >= 2 && opToks.every(t => fullHayToks.has(t))) {
+        return false;
+      }
+    }
+  }
+
+  return spToks.every(t => hayToks.has(t));
+}
+
+function getSamePerformerAlts(song) {
+  return song && Array.isArray(song.alts)
+    ? song.alts.filter(a => isSamePerformerAlt(song, a))
+    : [];
+}
+
 ARCHIVE_SONGS.forEach(s => {
   const joined = [
     s.title,
@@ -148,7 +270,8 @@ try {
 let filteredSongs = [...SONGS];
 let playingSong = SONGS[0] || null;
 let currentIndex = 0; // Index of playingSong inside filteredSongs (-1 when hidden by active filters)
-let currentAltIdx = -1; // -1 = primary video, 0..N = index in s.alts
+let currentAltIdx = -1; // -1 = primary video, 0..N = index in getSamePerformerAlts(s)
+let failoverSkipTimer = null;
 let playHistory = [];
 let ytPlayer = null;
 let ytApiReady = false;
@@ -452,8 +575,9 @@ function formatSecClock(sec) {
 function getActiveVid() {
   const s = getActiveSong();
   if (!s) return "";
-  if (currentAltIdx >= 0 && Array.isArray(s.alts) && s.alts[currentAltIdx]) {
-    return s.alts[currentAltIdx].vid || s.vid;
+  const alts = getSamePerformerAlts(s);
+  if (currentAltIdx >= 0 && alts[currentAltIdx]) {
+    return alts[currentAltIdx].vid || s.vid;
   }
   return s.vid;
 }
@@ -574,7 +698,7 @@ window.onYouTubeIframeAPIReady = function() {
 function handleVideoPlaybackError(errCode) {
   const s = getActiveSong();
   if (!s) return;
-  const alts = s.alts || [];
+  const alts = getSamePerformerAlts(s);
   const nextAltIdx = currentAltIdx + 1;
   const banner = document.getElementById("failoverBanner");
   const openYtEl = document.getElementById("openOnYt");
@@ -583,22 +707,33 @@ function handleVideoPlaybackError(errCode) {
     const alt = alts[currentAltIdx];
     if (banner) {
       banner.style.display = "block";
-      banner.innerHTML = `הסרטון הראשי אינו זמין כעת (קוד ${esc(errCode)}). הנגן עבר אוטומטית למקור גיבוי #${currentAltIdx + 1}: <strong>${esc(alt.vtitle || alt.vid)}</strong>`;
+      banner.innerHTML = `הסרטון הראשי אינו זמין כעת (קוד ${esc(errCode)}). הנגן עבר אוטומטית לגיבוי של אותו מבצע (#${currentAltIdx + 1}): <strong>${esc(alt.vtitle || alt.vid)}</strong>`;
     }
     loadVideoByIdOrSrc(alt.vid, true);
     updateMiniPlayerCard(s, alt.vid);
     updateMediaSession(s, alt.vid);
     if (openYtEl) openYtEl.href = `https://www.youtube.com/watch?v=${encodeURIComponent(alt.vid)}`;
   } else {
+    const startQ = Number(s.start) > 0 ? `&t=${Number(s.start)}s` : "";
+    const ytHref = `https://www.youtube.com/watch?v=${encodeURIComponent(s.vid)}${startQ}`;
     if (banner) {
       banner.style.display = "block";
-      banner.innerHTML = `הסרטון אינו זמין (קוד ${esc(errCode)}) ולא נמצאו מקורות גיבוי נוספים. עובר לשיר הבא...`;
+      banner.innerHTML = `הסרטון אינו זמין כעת להטמעה (קוד ${esc(errCode)}) ולא נמצא גיבוי של אותו מבצע. עובר לשיר הבא... <a class="failover-yt-link" href="${esc(ytHref)}" target="_blank" rel="noopener noreferrer">פתח ביוטיוב ↗</a>`;
     }
-    setTimeout(() => playNext(), 1800);
+    const errToken = activePlaybackToken;
+    if (failoverSkipTimer) clearTimeout(failoverSkipTimer);
+    failoverSkipTimer = setTimeout(() => {
+      failoverSkipTimer = null;
+      if (activePlaybackToken === errToken) playNext();
+    }, 2200);
   }
 }
 
 function loadVideoByIdOrSrc(vid, autoplay) {
+  if (failoverSkipTimer) {
+    clearTimeout(failoverSkipTimer);
+    failoverSkipTimer = null;
+  }
   activePlaybackToken++;
   trimHandledToken = -1;
   stopTrimEndWatcher();

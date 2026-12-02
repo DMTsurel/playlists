@@ -314,6 +314,16 @@ body {
   font-size: 12px;
   margin-bottom: 10px;
 }
+.failover-banner .failover-yt-link {
+  color: #fef08a;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-inline-start: 6px;
+  white-space: nowrap;
+}
+.failover-banner .failover-yt-link:hover {
+  color: #fff;
+}
 
 /* Transport & Now Playing Card */
 .transport-bar {
