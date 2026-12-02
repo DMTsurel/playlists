@@ -47010,7 +47010,7 @@ window.PLAYLIST_DATA = {
       "vid": "XOJchlUhps0",
       "vtitle": "רחל אטאס עם אריק איינשטיין ויוסי פרוסט - משירי נעמי שמר (1959, כולל \"קרנבל\" ב-08:43)",
       "ch": "Sid Visher",
-      "dur": "11:06",
+      "dur": "2:23",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "perf": "תיאטרון הסמבטיון",
@@ -47042,6 +47042,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
+      "start": 523,
       "perf_members": "אריק איינשטיין, רחל אטאס ויוסי פרוסט"
     },
     {
