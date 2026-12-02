@@ -21,98 +21,107 @@
 </head>
 <body>
   <div class="container">
-    <!-- כותרת עליונה אלגנטית ומאוחדת -->
+    <!-- כותרת עליונה נקייה ומאוחדת עם לשוניות וניגון -->
     <header class="top-header">
-      <div>
-        <a class="back-hub-link" href="../">→ כל אוספי המלחינים</a>
+      <div class="header-brand">
         <h1 class="brand-title">
           אלף שירים ושיר – שירי נעמי שמר
-          <span class="brand-count">716 ביצועים · 449 שירים בקטלוג</span>
+          <span class="brand-meta">449 שירים</span>
         </h1>
-        <p class="subtitle">
-          אוסף מקיף של שירי נעמי שמר
-        </p>
       </div>
-      <div class="header-actions">
-        <button id="playPlaylistBtn" class="btn btn-gold btn-hero-play" type="button" onclick="startPlaylistPlayback()">▶ נגן פלייליסט</button>
-        <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLFHErlX6i22g" target="_blank" rel="noopener">פתח ב-YouTube ↗</a>
+
+      <div class="header-nav-group">
+        <div class="tabs-bar" role="tablist" aria-label="תצוגת אוסף">
+          <button id="tabBtnYt" class="tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="tabYtContent" onclick="switchTab('yt')">
+            פלייליסט <span class="tab-count">(716)</span>
+          </button>
+          <button id="tabBtnArch" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tabArchContent" onclick="switchTab('arch')">
+            <span class="tab-lbl-full">ארכיון נדירים</span><span class="tab-lbl-short">ארכיון</span> <span class="tab-count">(78)</span>
+          </button>
+        </div>
+
+        <div class="header-actions">
+          <button id="playPlaylistBtn" class="btn btn-gold btn-hero-play" type="button" onclick="startPlaylistPlayback()"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg> <span>נגן פלייליסט</span></button>
+        <a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLFHErlX6i22g" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
       </div>
     </header>
-
-    <!-- סרגל לשוניות ברור למעבר בין הפלייליסט המרכזי לארכיון המשלים -->
-    <div id="topStatusRow" class="nav-bar" style="margin-bottom: 12px;">
-      <div class="tabs-bar" role="tablist" aria-label="תצוגת אוסף">
-        <button id="tabBtnYt" class="tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="tabYtContent" onclick="switchTab('yt')">
-          🎵 <span class="tab-lbl-full">הפלייליסט המרכזי</span><span class="tab-lbl-short">פלייליסט</span> <span class="tab-count">(716)</span>
-        </button>
-        <button id="tabBtnArch" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tabArchContent" onclick="switchTab('arch')">
-          🏛️ <span class="tab-lbl-full">ארכיון נדירים — ללא יוטיוב</span><span class="tab-lbl-short">ארכיון נדירים</span> <span class="tab-count">(78)</span>
-        </button>
-      </div>
-      <span id="ytCountChip" class="count-chip"></span>
-    </div>
 
     <!-- לשונית 1: פלייליסט יוטיוב -->
     <div id="tabYtContent" role="tabpanel" aria-labelledby="tabBtnYt">
       <div class="player-layout">
         <div class="search-hero player-search-area" role="search">
           <div class="search-wrap search-wrap-hero">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7.5"></circle>
               <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
             </svg>
-            <input type="text" id="searchInput" role="searchbox" aria-label="חיפוש שיר, מבצע, אלבום או שורת פתיחה" placeholder="חיפוש שיר, מבצע, אלבום או שורת פתיחה..." oninput="onSearchInput('yt')" />
+            <input type="text" id="searchInput" role="searchbox" aria-label="חיפוש שיר, מבצע או אלבום" placeholder="חיפוש שיר, מבצע או אלבום..." oninput="onSearchInput('yt')" />
             <span id="searchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
-            <button id="searchClearBtn" class="search-clear" type="button" onclick="clearSearch('yt')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש">✕</button>
+            <button id="searchClearBtn" class="search-clear" type="button" onclick="clearSearch('yt')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
           </div>
         </div>
 
         <!-- כרטיס הנגן הדביק -->
         <div class="card sticky-player">
-          <div id="failoverBanner" style="display:none; background:rgba(245,158,11,0.18); border:1px solid var(--gold); color:#fcd34d; padding:7px 10px; border-radius:8px; font-size:12.5px; margin-bottom:8px;"></div>
+          <div id="failoverBanner" class="failover-banner" style="display:none;"></div>
           <div id="ytFrameWrap" class="yt-frame-wrap">
             <div id="ytFrame"></div>
           </div>
 
           <div class="transport-bar" aria-label="פקדי ניגון">
-            <button class="btn btn-outline btn-icon" type="button" onclick="playPrev()" title="השיר הקודם (P)" aria-label="השיר הקודם">⏮</button>
-            <button id="mainPlayPauseBtn" class="btn btn-outline btn-icon" type="button" onclick="togglePlayPause()" title="ניגון / השהיה (Space / K)" aria-label="ניגון או השהיה">⏯</button>
-            <button class="btn btn-outline btn-icon" type="button" onclick="playNext()" title="השיר הבא (N)" aria-label="השיר הבא">⏭</button>
-            <button id="shuffleBtn" class="btn btn-outline btn-icon" type="button" onclick="toggleShuffle()" aria-pressed="false" title="ניגון אקראי (S)" aria-label="ניגון אקראי">🔀</button>
-            <button id="repeatBtn" class="btn btn-outline btn-icon" type="button" onclick="toggleRepeatOne()" aria-pressed="false" title="ניגון חוזר לשיר הנוכחי (R)" aria-label="ניגון חוזר לשיר הנוכחי">🔂</button>
-            <button id="npShareBtn" class="btn btn-outline btn-icon" type="button" onclick="copyShareUrl()" title="שתף או העתק קישור ישיר לשיר זה" aria-label="שתף או העתק קישור ישיר לשיר זה">🔗</button>
-            <a id="openOnYt" class="btn btn-outline btn-icon" href="#" target="_blank" rel="noopener" title="פתח ביוטיוב" aria-label="פתח ביוטיוב">↗ YT</a>
+            <button id="shuffleBtn" class="icon-btn" type="button" onclick="toggleShuffle()" aria-pressed="false" title="ניגון אקראי (S)" aria-label="ניגון אקראי"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg></button>
+            <button class="icon-btn" type="button" onclick="playPrev()" title="השיר הקודם (P)" aria-label="השיר הקודם"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg></button>
+            <button id="mainPlayPauseBtn" class="icon-btn transport-play-btn" type="button" onclick="togglePlayPause()" title="ניגון / השהיה (Space / K)" aria-label="ניגון או השהיה"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></button>
+            <button class="icon-btn" type="button" onclick="playNext()" title="השיר הבא (N)" aria-label="השיר הבא"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg></button>
+            <button id="repeatBtn" class="icon-btn" type="button" onclick="toggleRepeatOne()" aria-pressed="false" title="ניגון חוזר לשיר הנוכחי (R)" aria-label="ניגון חוזר לשיר הנוכחי"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 2 21 6 17 10"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><polyline points="7 22 3 18 7 14"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/><text x="12" y="15.5" font-size="8.5" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">1</text></svg></button>
           </div>
 
           <div class="np-header">
             <div class="np-title-row">
-              <div id="nowPlayingTitle">בחר שיר מהרשימה</div>
+              <div id="nowPlayingTitle" class="clickable-title" role="button" tabindex="0" onclick="scrollToActiveRow()" onkeydown="handleActivatableKey(event)" title="גלול לשיר המתנגן ברשימה">בחר שיר מהרשימה</div>
               <div class="np-title-actions">
-                <button class="btn btn-outline btn-sm" type="button" onclick="scrollToActiveRow()" title="גלול לשיר המתנגן בטבלה" aria-label="גלול לשיר המתנגן בטבלה">🎯</button>
-                <button id="npFavBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleCurrentFavorite()" aria-pressed="false" title="הוסף / הסר מהמועדפים (F)" aria-label="הוסף או הסר מהמועדפים">♡</button>
+                <button class="icon-btn icon-btn-sm" type="button" onclick="scrollToActiveRow()" title="גלול לשיר המתנגן בטבלה" aria-label="גלול לשיר המתנגן בטבלה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
+                <button id="npShareBtn" class="icon-btn icon-btn-sm" type="button" onclick="copyShareUrl()" title="שתף או העתק קישור ישיר לשיר זה" aria-label="שתף או העתק קישור ישיר לשיר זה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button>
+                <button id="npFavBtn" class="icon-btn icon-btn-sm" type="button" onclick="toggleCurrentFavorite()" aria-pressed="false" title="הוסף / הסר מהמועדפים (F)" aria-label="הוסף או הסר מהמועדפים"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
               </div>
             </div>
-            <div id="nowPlayingMeta"></div>
-            <div id="nowPlayingRole" class="np-badges"></div>
+            <div id="nowPlayingMeta" class="np-meta"></div>
+            <div id="nowPlayingCredits" class="np-credits"></div>
             <div id="nowPlayingVersions" class="np-versions" style="display:none;"></div>
-            <div id="nowPlayingQuote" class="quote-box" style="display:none;"></div>
-            <div id="nowPlayingLinks" class="archive-pills" style="margin-bottom:6px;"></div>
+            <div id="nowPlayingLinks" class="archive-pills np-links"><a id="openOnYt" class="arch-pill" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
           </div>
         </div>
 
         <!-- כרטיס רשימת השירים -->
         <div class="card playlist-card">
-          <!-- שורת מיון וסינון מהיר -->
+          <!-- שורת מיון וסינון נקייה -->
           <div class="toolbar">
             <select id="sortSelect" aria-label="מיון שירים" onchange="renderTable()">
-              <option value="canonical">🌟 מיון: קלאסיקות תחילה</option>
-              <option value="chrono_asc">📅 כרונולוגי (לפי שנת הקלטה)</option>
-              <option value="chrono_desc">⏪ כרונולוגי הפוך</option>
-              <option value="albums">💿 לפי אלבומים מקוריים</option>
-              <option value="popularity">🔥 לפי תפוצה באקו"ם</option>
-              <option value="title_asc">🔤 שם השיר (א'–ת')</option>
-              <option value="perf_asc">🎤 שם המבצע (א'–ת')</option>
+              <option value="canonical">מיון: קלאסיקות</option>
+              <option value="chrono_asc">כרונולוגי (ישן לחדש)</option>
+              <option value="chrono_desc">כרונולוגי (חדש לישן)</option>
+              <option value="albums">לפי אלבומים</option>
+              <option value="popularity">לפי תפוצה באקו"ם</option>
+              <option value="title_asc">שם השיר (א'–ת')</option>
+              <option value="perf_asc">שם המבצע (א'–ת')</option>
             </select>
+            <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
+              ביצוע אחד לשיר
+            </button>
+            <button id="favOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleFavOnly()" aria-pressed="false" title="הצג רק ביצועים שסימנת כמועדפים">
+              <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>מועדפים</span><span id="favCountSpan" class="pill-count" style="display:none;"></span>
+            </button>
+            <button id="advFilterBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="false" aria-controls="advancedDrawer" onclick="toggleAdvancedFilters()">
+              <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              <span>סינון</span> <span id="activeFiltersBadge" class="filter-count-dot" style="display:none;"></span>
+            </button>
+            <span id="ytCountChip" class="count-chip" style="display:none;"></span>
+          </div>
+
+          <!-- מגירת סינון (מוסתרת כברירת מחדל) -->
+          <div id="advancedDrawer" class="advanced-drawer">
             <select id="decadeFilter" aria-label="סינון לפי עשור" onchange="renderTable()">
               <option value="ALL">כל העשורים (716)</option>
               <option value="1950s">שנות ה-50 (71)</option>
@@ -122,19 +131,6 @@
               <option value="1990s+">שנות ה-90+ (121)</option>
               <option value="unknown">ללא שנת הקלטה (36)</option>
             </select>
-            <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
-              1️⃣ ביצוע אחד לכל שיר (371)
-            </button>
-            <button id="favOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleFavOnly()" aria-pressed="false" title="הצג רק ביצועים שסימנת כמועדפים">
-              ❤️ מועדפים (<span id="favCountSpan">0</span>)
-            </button>
-            <button id="advFilterBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="false" aria-controls="advancedDrawer" onclick="toggleAdvancedFilters()">
-              ⚙️ סינון מתקדם <span id="activeFiltersBadge" style="display:none; background:var(--gold); color:#000; padding:0 6px; border-radius:999px; font-size:11px;"></span>
-            </button>
-          </div>
-
-          <!-- מגירת סינון מתקדם (מוסתרת כברירת מחדל) -->
-          <div id="advancedDrawer" class="advanced-drawer">
             <select id="tierFilter" aria-label="סינון לפי סוג ביצוע" onchange="renderTable()">
               <option value="ALL">כל סוגי הביצועים (716)</option>
               <option value="1_album_naomi">אלבום של נעמי שמר (63)</option>
@@ -151,13 +147,13 @@
               <option value="translation">תרגום (81)</option>
               <option value="performance_only">ביצוע בלבד (2)</option>
             </select>
-            <button class="btn btn-outline btn-sm" type="button" onclick="resetAllFilters()" title="אפס את כל המסננים">↺ איפוס</button>
+            <button class="btn btn-ghost btn-sm" type="button" onclick="resetAllFilters()" title="אפס את כל המסננים">איפוס</button>
           </div>
 
           <!-- שורת תגיות מסננים פעילים -->
           <div id="activeFilterChips" class="active-chips-bar" style="display:none;"></div>
 
-          <!-- ניווט מהיר בין בלוקים במיון קלאסיקות -->
+          <!-- ניווט מהיר בין חלקים במיון קלאסיקות -->
           <div id="blockJumpBar" class="block-jump-bar" style="display:none;"></div>
 
           <div id="outOfFilterBanner" class="out-of-filter-banner" style="display:none;" role="status" aria-live="polite"></div>
@@ -182,29 +178,30 @@
     <!-- לשונית 2: ארכיון שירים נדירים שלא ביוטיוב -->
     <div id="tabArchContent" role="tabpanel" aria-labelledby="tabBtnArch" style="display:none;">
       <div class="card">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
+        <div class="arch-header-row">
           <div>
-            <h3 style="margin:0 0 4px; font-size:18px; color:#fff;">🏛️ ארכיון משלים: 78 שירים נדירים שאינם ביוטיוב</h3>
-            <p style="margin:0; color:var(--muted); font-size:13.5px;">
-              שירים שאותרו בספרייה הלאומית, אקו"ם, שירונט וזמרשת (הקלטות רדיו, שירי הצגות מוקדמים או כתבי יד) עם קישורים ישירים למילים ולהאזנה בארכיון.
+            <h3 class="arch-heading">ארכיון נדירים (78)</h3>
+            <p class="arch-subtitle">
+              שירים שאינם ביוטיוב, עם קישורים ישירים למאגרים ולהקלטות פתוחות.
             </p>
           </div>
-          <span id="archCountChip" class="count-chip"></span>
+          <span id="archCountChip" class="count-chip" style="display:none;"></span>
         </div>
         <div class="search-hero" role="search">
           <div class="search-wrap search-wrap-hero">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7.5"></circle>
               <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
             </svg>
-            <input type="text" id="archSearchInput" role="searchbox" aria-label="חיפוש בארכיון לפי שם שיר, שורת פתיחה או מבצע" placeholder="חיפוש בארכיון לפי שם שיר, שורת פתיחה או מבצע..." oninput="onSearchInput('arch')" />
+            <input type="text" id="archSearchInput" role="searchbox" aria-label="חיפוש בארכיון לפי שיר או מבצע" placeholder="חיפוש בארכיון לפי שיר או מבצע..." oninput="onSearchInput('arch')" />
             <span id="archSearchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
-            <button id="archSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('arch')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש">✕</button>
+            <button id="archSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('arch')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
           </div>
         </div>
         <div class="toolbar">
           <button id="archAudioOnlyBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleArchAudioOnly()" aria-pressed="false" title="סנן לשירים שקיימת עבורם הקלטת שמע פתוחה להאזנה חופשית באתר הספרייה הלאומית או בזמרשת">
-            🎧 קיימת הקלטה להאזנה (6)
+            <svg class="ui-svg ui-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <span>קיימת הקלטה להאזנה (6)</span>
           </button>
           <select id="archRoleFilter" aria-label="סינון ארכיון לפי תפקיד" onchange="renderArchiveTable()">
             <option value="ALL">כל התפקידים (78)</option>
@@ -221,7 +218,7 @@
             <option value="shironet">שירונט (3)</option>
             <option value="zemereshet">זמרשת (2)</option>
           </select>
-          <button id="archResetBtn" class="btn btn-outline btn-sm" type="button" onclick="resetArchiveFilters()" style="display:none;" title="אפס את מסנני הארכיון">↺ איפוס</button>
+          <button id="archResetBtn" class="btn btn-ghost btn-sm" type="button" onclick="resetArchiveFilters()" style="display:none;" title="אפס את מסנני הארכיון">איפוס</button>
         </div>
         <div id="archActiveFilterChips" class="active-chips-bar" style="display:none;"></div>
         <div class="table-wrap">
@@ -231,8 +228,7 @@
                 <th style="width:44px;">#</th>
                 <th>שיר ושנה</th>
                 <th>מבצעים ותפקיד</th>
-                <th>שורת פתיחה</th>
-                <th>קישורים לארכיון</th>
+                <th>קישורים</th>
               </tr>
             </thead>
             <tbody id="archiveBody"></tbody>
@@ -256,18 +252,16 @@
       </div>
       <div class="mini-controls">
         <div class="mini-transport">
-          <button class="btn btn-outline btn-icon mini-hide-mobile" type="button" onclick="playPrev()" title="השיר הקודם (P)" aria-label="השיר הקודם">⏮</button>
-          <button id="miniPlayBtn" class="btn btn-gold btn-icon" type="button" onclick="togglePlayPause()" title="ניגון / השהיה (Space / K)" aria-label="ניגון או השהיה">▶</button>
-          <button class="btn btn-outline btn-icon" type="button" onclick="playNext()" title="השיר הבא (N)" aria-label="השיר הבא">⏭</button>
+          <button class="icon-btn icon-btn-sm mini-hide-mobile" type="button" onclick="playPrev()" title="השיר הקודם (P)" aria-label="השיר הקודם"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg></button>
+          <button id="miniPlayBtn" class="btn btn-gold btn-icon" type="button" onclick="togglePlayPause()" title="ניגון / השהיה (Space / K)" aria-label="ניגון או השהיה"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></button>
+          <button class="icon-btn icon-btn-sm" type="button" onclick="playNext()" title="השיר הבא (N)" aria-label="השיר הבא"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg></button>
         </div>
-        <button class="btn btn-outline btn-icon mini-hide-mobile" type="button" onclick="scrollToActiveRow(true)" title="גלול לשיר המתנגן בטבלה" aria-label="גלול לשיר המתנגן בטבלה">🎯</button>
-        <button id="miniFavBtn" class="btn btn-outline btn-icon mini-hide-mobile" type="button" onclick="toggleCurrentFavorite()" aria-pressed="false" title="הוסף / הסר מהמועדפים (F)" aria-label="הוסף או הסר מהמועדפים">♡</button>
-        <button class="btn btn-outline btn-icon mini-hide-xs mini-hide-mobile" type="button" onclick="copyShareUrl()" title="שתף או העתק קישור ישיר לשיר זה" aria-label="העתק קישור לשיר">🔗</button>
-        <button class="btn btn-outline btn-sm" type="button" onclick="scrollToTopPlayer()" title="חזרה לנגן הווידאו" aria-label="חזרה לנגן הווידאו">⬆ <span class="mini-back-lbl">לנגן</span></button>
+        <button id="miniFavBtn" class="icon-btn icon-btn-sm mini-hide-mobile" type="button" onclick="toggleCurrentFavorite()" aria-pressed="false" title="הוסף / הסר מהמועדפים (F)" aria-label="הוסף או הסר מהמועדפים"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+        <button class="icon-btn icon-btn-sm" type="button" onclick="scrollToTopPlayer()" title="חזרה לנגן הווידאו" aria-label="חזרה לנגן הווידאו"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>
       </div>
     </div>
   </div>
-  <div id="shareToast" class="share-toast" role="status" aria-live="polite">✔ הקישור הישיר לשיר הועתק!</div>
+  <div id="shareToast" class="share-toast" role="status" aria-live="polite">הקישור הישיר לשיר הועתק</div>
 
   <script src="./playlist_data.js"></script>
   <script src="../assets/player.js"></script>
