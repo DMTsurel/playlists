@@ -1320,8 +1320,7 @@ function updateNowPlayingCard(s) {
           if (fp && fp !== dispLbl && fullPerfCounts[fp] === 1) {
             dispLbl = fp;
           } else if (cleanAlb && !cleanAlb.startsWith("סינגל")) {
-            const shortAlb = cleanAlb.length > 22 ? cleanAlb.slice(0, 21).trim() + "…" : cleanAlb;
-            dispLbl = `${dispLbl} (${shortAlb})`;
+            dispLbl = `${dispLbl} (${cleanAlb})`;
           } else if (v.ch) {
             dispLbl = `${dispLbl} (${v.ch})`;
           } else {
