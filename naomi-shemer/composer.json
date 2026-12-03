@@ -908,10 +908,7 @@
       "YJKhOidPJhc",
       "qgyoXwMKJXg"
     ],
-    "posthumous_video_ids": [
-      "K1DBCpPxqeM",
-      "OdYRuoXrHHw"
-    ],
+    "posthumous_video_ids": [],
     "tail_performer_keywords": [
       "סקיצה נדירה"
     ],
@@ -981,14 +978,6 @@
       ],
       "short": "ביצועים נוספים",
       "title": "גרסאות וביצועים נוספים"
-    },
-    {
-      "id": "posthumous",
-      "blocks": [
-        "posthumous"
-      ],
-      "short": "לחנים מאוחרים",
-      "title": "מילים של נעמי שמר שהולחנו לאחר מותה"
     },
     {
       "id": "tail",
