@@ -1629,7 +1629,7 @@ function renderTable(skipSync = false) {
     if (exactSongTitle && s.raw_title !== exactSongTitle) return false;
     if (sharedFavVids && sharedFavVids.size > 0 && !sharedFavVids.has(s.vid)) return false;
     if (favOnly && !favoriteVids.has(s.vid)) return false;
-    if (!exactSongTitle && !sharedFavVids && onePerSongOnly && s.ver_idx !== 1) return false;
+    if (!exactSongTitle && !sharedFavVids && onePerSongOnly && (s.ver_idx !== 1 || s.blk === "tv")) return false;
     if (tf !== "ALL" && s.tier !== tf) return false;
     if (rf !== "ALL" && s.role_cat !== rf) return false;
     if (df !== "ALL" && s.decade !== df) return false;

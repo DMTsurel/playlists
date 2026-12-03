@@ -216,8 +216,9 @@ def validate_and_normalize_playlist(data: dict[str, Any], cfg: ComposerConfig) -
 
     data["playlist"] = ordered
     stats = data.setdefault("stats", {})
-    matched_songs_cnt = len(by_title)
-    total_songs_cnt = len({it["title"] for it in ordered})
+    non_tv_matched = [it for it in matched_entries if it.get("album_group") != cfg.tv_album_group]
+    matched_songs_cnt = len({it["title"] for it in non_tv_matched})
+    total_songs_cnt = len({it["title"] for it in (non_tv_matched + unmatched_entries)})
     by_tier_map: dict[str, int] = {}
     tier_breakdown_map: dict[str, int] = {}
     for it in ordered:
@@ -1331,7 +1332,7 @@ def _build_songs_and_archive_payloads(
         "arch_src": arch_src_counts,
         "misc": {
             "as_audio": as_audio,
-            "unique_songs": sum(1 for item in songs_js if item.get("ver_idx") == 1),
+            "unique_songs": sum(1 for item in songs_js if item.get("ver_idx") == 1 and item.get("blk") != "tv"),
         },
     }
     return songs_js, archive_songs_js, counts

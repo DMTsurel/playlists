@@ -1,7 +1,7 @@
 {
   "stats": {
-    "total_songs": 452,
-    "matched_songs": 374,
+    "total_songs": 450,
+    "matched_songs": 372,
     "dual_performance_songs": 167,
     "total_playlist_videos": 703,
     "unmatched_songs": 78,
@@ -16,7 +16,7 @@
     "total_videos": 703,
     "total_playlist_entries": 781,
     "matched_videos": 703,
-    "total_catalog_songs": 452,
+    "total_catalog_songs": 450,
     "tier_breakdown": {
       "4_original_performance": 199,
       "1_album_naomi": 63,
@@ -202,15 +202,6 @@
           "duration": "4:08",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "mnXZeefSK8w",
-          "url": "https://www.youtube.com/watch?v=mnXZeefSK8w",
-          "video_title": "לכל שירייך עם נעמי שמר – תוכנית מלאה ליום ירושלים (1992)",
-          "channel": "dayingale",
-          "duration": "30:21",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 205,
@@ -219,7 +210,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 1,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1967",
       "year_source": "video_title"
@@ -408,15 +399,6 @@
           "duration": "4:08",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "mnXZeefSK8w",
-          "url": "https://www.youtube.com/watch?v=mnXZeefSK8w",
-          "video_title": "לכל שירייך עם נעמי שמר – תוכנית מלאה ליום ירושלים (1992)",
-          "channel": "dayingale",
-          "duration": "30:21",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 204,
@@ -425,7 +407,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 2,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1967",
       "year_source": "canonical_album"
@@ -583,24 +565,15 @@
           "duration": "4:34",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "nMxKk66pAzc",
-          "url": "https://www.youtube.com/watch?v=nMxKk66pAzc",
-          "video_title": "על כל אלה – הדרן לנעמי שמר – המופע המלא (1991)",
-          "channel": "dayingale",
-          "duration": "1:32:07",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
-      "chrono_index": 462,
+      "chrono_index": 461,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 1,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "1981",
       "year_source": "streaming_api"
@@ -758,24 +731,15 @@
           "duration": "4:34",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "nMxKk66pAzc",
-          "url": "https://www.youtube.com/watch?v=nMxKk66pAzc",
-          "video_title": "על כל אלה – הדרן לנעמי שמר – המופע המלא (1991)",
-          "channel": "dayingale",
-          "duration": "1:32:07",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
-      "chrono_index": 463,
+      "chrono_index": 462,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 2,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "1981",
       "year_source": "canonical_album"
@@ -1291,7 +1255,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 684,
+      "chrono_index": 683,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -1447,15 +1411,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "6Z2BOKloo7k",
-          "url": "https://www.youtube.com/watch?v=6Z2BOKloo7k",
-          "video_title": "שירים ב\"צוותא\" עם נעמי שמר – תוכנית מלאה (1977)",
-          "channel": "dayingale",
-          "duration": "45:04",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "_eq2jnCdcyA",
           "url": "https://www.youtube.com/watch?v=_eq2jnCdcyA",
           "video_title": "סקסטה - עוד לא אהבתי די Sexta",
@@ -1472,7 +1427,7 @@
       "acum_versions_count": 157,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 6,
+      "ver_total": 5,
       "matched_performer": "יהורם גאון",
       "song_year": "1977",
       "recording_year": "1977",
@@ -1910,7 +1865,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 456,
+      "chrono_index": 455,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -2860,7 +2815,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 694,
+      "chrono_index": 692,
       "canonical_score": 1272.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -3010,7 +2965,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 466,
+      "chrono_index": 465,
       "canonical_score": 1165.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -3615,15 +3570,6 @@
           "duration": "3:20",
           "views": "",
           "source": "direct_alternative"
-        },
-        {
-          "video_id": "SdrmUgN92O4",
-          "url": "https://www.youtube.com/watch?v=SdrmUgN92O4",
-          "video_title": "ימי כסלו עם נעמי שמר – תוכנית מלאה לחנוכה (1979)",
-          "channel": "dayingale",
-          "duration": "37:28",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 273,
@@ -3632,7 +3578,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 284,
       "ver_idx": 1,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1971",
       "recording_year": "1971",
       "year_source": "streaming_api"
@@ -3786,15 +3732,6 @@
           "duration": "3:20",
           "views": "",
           "source": "direct_alternative"
-        },
-        {
-          "video_id": "SdrmUgN92O4",
-          "url": "https://www.youtube.com/watch?v=SdrmUgN92O4",
-          "video_title": "ימי כסלו עם נעמי שמר – תוכנית מלאה לחנוכה (1979)",
-          "channel": "dayingale",
-          "duration": "37:28",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 272,
@@ -3803,7 +3740,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 284,
       "ver_idx": 2,
-      "ver_total": 4,
+      "ver_total": 3,
       "matched_performer": "נעמי שמר",
       "song_year": "1971",
       "recording_year": "1971",
@@ -5159,15 +5096,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "9d8hI1wc_Bs",
-          "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
-          "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
-          "channel": "dayingale",
-          "duration": "27:39",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "PkF2Y0bbbCo",
           "url": "https://www.youtube.com/watch?v=PkF2Y0bbbCo",
           "video_title": "שלומית בונה סוכה",
@@ -5183,7 +5111,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 111,
       "ver_idx": 1,
-      "ver_total": 5,
+      "ver_total": 4,
       "song_year": "1970",
       "recording_year": "1971",
       "year_source": "manual_verified"
@@ -5323,15 +5251,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "9d8hI1wc_Bs",
-          "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
-          "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
-          "channel": "dayingale",
-          "duration": "27:39",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "PkF2Y0bbbCo",
           "url": "https://www.youtube.com/watch?v=PkF2Y0bbbCo",
           "video_title": "שלומית בונה סוכה",
@@ -5347,7 +5266,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 111,
       "ver_idx": 2,
-      "ver_total": 5,
+      "ver_total": 4,
       "matched_performer": "נעמי שמר",
       "song_year": "1970",
       "recording_year": "1975",
@@ -6109,7 +6028,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 429,
+      "chrono_index": 428,
       "canonical_score": 709.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7139,7 +7058,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 445,
+      "chrono_index": 444,
       "canonical_score": 627.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7289,7 +7208,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 457,
+      "chrono_index": 456,
       "canonical_score": 627.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8019,7 +7938,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 679,
+      "chrono_index": 678,
       "canonical_score": 622.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8168,7 +8087,7 @@
       "acum_versions_count": 87,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1964",
       "recording_year": "1964",
       "year_source": "streaming_api"
@@ -8471,15 +8390,6 @@
           "duration": "2:20",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "fs14OduKHd4",
-          "url": "https://www.youtube.com/watch?v=fs14OduKHd4",
-          "video_title": "כמו חצב עם נעמי שמר – תוכנית מלאה לראש השנה (1992)",
-          "channel": "dayingale",
-          "duration": "25:16",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 309,
@@ -8489,7 +8399,7 @@
       "acum_versions_count": 79,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1972",
       "recording_year": "1972",
       "year_source": "video_title"
@@ -8630,15 +8540,6 @@
           "duration": "2:20",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "fs14OduKHd4",
-          "url": "https://www.youtube.com/watch?v=fs14OduKHd4",
-          "video_title": "כמו חצב עם נעמי שמר – תוכנית מלאה לראש השנה (1992)",
-          "channel": "dayingale",
-          "duration": "25:16",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 355,
@@ -8648,7 +8549,7 @@
       "acum_versions_count": 79,
       "dual_role": "naomi_performance",
       "ver_idx": 2,
-      "ver_total": 4,
+      "ver_total": 3,
       "matched_performer": "נעמי שמר",
       "song_year": "1972",
       "recording_year": "1975",
@@ -10088,15 +9989,6 @@
           "duration": "2:50",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "lmTSkGSnxzw",
-          "url": "https://www.youtube.com/watch?v=lmTSkGSnxzw",
-          "video_title": "מועדון החתול שמיל – תוכנית מלאה עם נעמי שמר (1981)",
-          "channel": "dayingale",
-          "duration": "24:39",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 364,
@@ -10106,7 +9998,7 @@
       "acum_versions_count": 95,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1975",
       "recording_year": "1975",
       "year_source": "canonical_album"
@@ -10971,7 +10863,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 73,
       "ver_idx": 1,
-      "ver_total": 4,
+      "ver_total": 3,
       "dual_role": "original_performance",
       "song_year": "1972",
       "recording_year": "1972",
@@ -11272,7 +11164,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 460,
+      "chrono_index": 459,
       "canonical_score": 489.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -11440,7 +11332,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 669,
+      "chrono_index": 668,
       "canonical_score": 484.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -12051,7 +11943,7 @@
       "acum_versions_count": 57,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1958",
       "year_source": "discogs",
@@ -12238,7 +12130,7 @@
       "acum_versions_count": 57,
       "dual_role": "naomi_performance",
       "ver_idx": 2,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1977",
       "year_source": "existing_curated"
@@ -13444,7 +13336,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 577,
+      "chrono_index": 574,
       "canonical_score": 376.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -14034,7 +13926,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 673,
+      "chrono_index": 672,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -15180,7 +15072,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 442,
+      "chrono_index": 441,
       "canonical_score": 320.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -15318,7 +15210,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 458,
+      "chrono_index": 457,
       "canonical_score": 320.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -16610,7 +16502,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 427,
+      "chrono_index": 426,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18417,7 +18309,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 616,
+      "chrono_index": 615,
       "canonical_score": 238.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -19225,7 +19117,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 437,
+      "chrono_index": 436,
       "canonical_score": 216.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -20614,7 +20506,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 687,
+      "chrono_index": 686,
       "canonical_score": 200.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21863,7 +21755,7 @@
         "score": 5000
       },
       "alternative_videos": [],
-      "chrono_index": 467,
+      "chrono_index": 466,
       "canonical_score": 147.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -22184,7 +22076,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 441,
+      "chrono_index": 440,
       "canonical_score": 71.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -22386,7 +22278,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 426,
+      "chrono_index": 425,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -25987,7 +25879,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 676,
+      "chrono_index": 675,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28666,7 +28558,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 671,
+      "chrono_index": 670,
       "canonical_score": 75.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29203,7 +29095,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 672,
+      "chrono_index": 671,
       "canonical_score": 46.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30645,7 +30537,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 674,
+      "chrono_index": 673,
       "canonical_score": 60.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -31030,7 +30922,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 675,
+      "chrono_index": 674,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -39151,7 +39043,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 685,
+      "chrono_index": 684,
       "canonical_score": 58.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -39302,7 +39194,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 686,
+      "chrono_index": 685,
       "canonical_score": 23.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42217,7 +42109,7 @@
         "score": 2500
       },
       "alternative_videos": [],
-      "chrono_index": 428,
+      "chrono_index": 427,
       "song_year": "1977",
       "recording_year": "1977",
       "canonical_layer": 2,
@@ -42275,25 +42167,14 @@
         "matched_album": "",
         "score": 2140
       },
-      "alternative_videos": [
-        {
-          "video_id": "oMZHElIjza4",
-          "url": "https://www.youtube.com/watch?v=oMZHElIjza4",
-          "video_title": "לספר ביציאת מצרים עם נעמי שמר – תוכנית מלאה לפסח (1992)",
-          "channel": "dayingale",
-          "duration": "25:15",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
+      "alternative_videos": [],
       "chrono_index": 700,
       "canonical_score": 8.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
       "acum_versions_count": 0,
-      "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 2,
+      "ver_total": 1,
       "song_year": "",
       "recording_year": "",
       "year_source": "",
@@ -42366,7 +42247,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 461,
+      "chrono_index": 460,
       "canonical_score": 15.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42553,7 +42434,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 444,
+      "chrono_index": 443,
       "canonical_score": 97.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42628,7 +42509,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 690,
+      "chrono_index": 689,
       "canonical_score": 14.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42706,7 +42587,7 @@
         "score": 1754
       },
       "alternative_videos": [],
-      "chrono_index": 468,
+      "chrono_index": 467,
       "canonical_score": 33.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42815,7 +42696,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 465,
+      "chrono_index": 464,
       "canonical_score": 104.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42942,7 +42823,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 470,
+      "chrono_index": 469,
       "canonical_score": 53.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -43070,7 +42951,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 691,
+      "chrono_index": 690,
       "canonical_score": 53.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -43186,7 +43067,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 469,
+      "chrono_index": 468,
       "canonical_score": 56.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -43259,7 +43140,7 @@
         "performer_detail": "עם זמרי ליווי"
       },
       "alternative_videos": [],
-      "chrono_index": 464,
+      "chrono_index": 463,
       "canonical_score": 18.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -44004,7 +43885,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 693,
+      "chrono_index": 691,
       "canonical_score": 14.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -44133,15 +44014,6 @@
           "duration": "7:33",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "YYVengVA5V8",
-          "url": "https://www.youtube.com/watch?v=YYVengVA5V8",
-          "video_title": "החתול שמיל עם נתן דטנר – תוכנית מלאה לחג החנוכה עם נעמי שמר",
-          "channel": "נתן דטנר",
-          "duration": "26:41",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 498,
@@ -44151,7 +44023,7 @@
       "acum_versions_count": 12,
       "dual_role": "original_performance",
       "ver_idx": 1,
-      "ver_total": 3,
+      "ver_total": 2,
       "song_year": "1984",
       "recording_year": "1984",
       "year_source": "manual_verified",
@@ -47712,7 +47584,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 570,
+      "chrono_index": 569,
       "canonical_score": 71.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -47841,7 +47713,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 571,
+      "chrono_index": 570,
       "canonical_score": 151.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -47920,7 +47792,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 578,
+      "chrono_index": 575,
       "canonical_score": 26.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -48039,7 +47911,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 579,
+      "chrono_index": 576,
       "canonical_score": 124.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -48127,7 +47999,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 580,
+      "chrono_index": 577,
       "canonical_score": 76.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -49094,7 +48966,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 696,
+      "chrono_index": 694,
       "canonical_score": 104.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -49487,18 +49359,17 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 617,
+      "chrono_index": 616,
       "canonical_score": 178.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
       "acum_versions_count": 8,
       "ver_idx": 1,
-      "ver_total": 2,
+      "ver_total": 1,
       "song_year": "2002",
       "recording_year": "2002",
       "year_source": "archive_desc",
-      "layer2_chapter": "פרק 14: עשור אחרון וחותם (1993–2004)",
-      "dual_role": "original_performance"
+      "layer2_chapter": "פרק 14: עשור אחרון וחותם (1993–2004)"
     },
     {
       "index": 435,
@@ -49559,7 +49430,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 623,
+      "chrono_index": 622,
       "canonical_score": 15.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -49728,7 +49599,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 3,
-      "ver_total": 9,
+      "ver_total": 8,
       "matched_performer": "אריק איינשטיין",
       "song_year": "1967",
       "recording_year": "1968",
@@ -49909,15 +49780,6 @@
           "duration": "3:42",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "mnXZeefSK8w",
-          "url": "https://www.youtube.com/watch?v=mnXZeefSK8w",
-          "video_title": "לכל שירייך עם נעמי שמר – תוכנית מלאה ליום ירושלים (1992)",
-          "channel": "dayingale",
-          "duration": "30:21",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 535,
@@ -49926,7 +49788,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 4,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1988",
       "year_source": "canonical_album"
@@ -50088,7 +49950,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 5,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1998",
       "year_source": "manual_verified"
@@ -50260,7 +50122,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 6,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1967",
       "year_source": "video_title"
@@ -50412,7 +50274,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 7,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1968",
       "year_source": "manual_verified"
@@ -50564,7 +50426,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 552,
       "ver_idx": 8,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1967",
       "recording_year": "1995",
       "year_source": "manual_verified"
@@ -50722,15 +50584,6 @@
           "duration": "3:59",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "nMxKk66pAzc",
-          "url": "https://www.youtube.com/watch?v=nMxKk66pAzc",
-          "video_title": "על כל אלה – הדרן לנעמי שמר – המופע המלא (1991)",
-          "channel": "dayingale",
-          "duration": "1:32:07",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 483,
@@ -50739,7 +50592,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 3,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "1982",
       "year_source": "archive_desc"
@@ -50878,7 +50731,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 4,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "2003",
       "year_source": "topic_album"
@@ -51018,7 +50871,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 5,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "2018",
       "year_source": "publish_date_contemporary"
@@ -51158,7 +51011,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 262,
       "ver_idx": 6,
-      "ver_total": 7,
+      "ver_total": 6,
       "song_year": "1980",
       "recording_year": "2021",
       "year_source": "publish_date_contemporary"
@@ -51455,7 +51308,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 621,
+      "chrono_index": 620,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -51612,15 +51465,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "6Z2BOKloo7k",
-          "url": "https://www.youtube.com/watch?v=6Z2BOKloo7k",
-          "video_title": "שירים ב\"צוותא\" עם נעמי שמר – תוכנית מלאה (1977)",
-          "channel": "dayingale",
-          "duration": "45:04",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "_eq2jnCdcyA",
           "url": "https://www.youtube.com/watch?v=_eq2jnCdcyA",
           "video_title": "סקסטה - עוד לא אהבתי די Sexta",
@@ -51637,7 +51481,7 @@
       "acum_versions_count": 157,
       "dual_role": "additional_performance",
       "ver_idx": 2,
-      "ver_total": 6,
+      "ver_total": 5,
       "matched_performer": "יהורם גאון",
       "song_year": "1977",
       "recording_year": "1977",
@@ -51788,15 +51632,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "6Z2BOKloo7k",
-          "url": "https://www.youtube.com/watch?v=6Z2BOKloo7k",
-          "video_title": "שירים ב\"צוותא\" עם נעמי שמר – תוכנית מלאה (1977)",
-          "channel": "dayingale",
-          "duration": "45:04",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "_eq2jnCdcyA",
           "url": "https://www.youtube.com/watch?v=_eq2jnCdcyA",
           "video_title": "סקסטה - עוד לא אהבתי די Sexta",
@@ -51813,7 +51648,7 @@
       "acum_versions_count": 157,
       "dual_role": "additional_performance",
       "ver_idx": 3,
-      "ver_total": 6,
+      "ver_total": 5,
       "song_year": "1977",
       "recording_year": "1978",
       "year_source": "video_title"
@@ -51952,25 +51787,16 @@
           "duration": "2:53",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "6Z2BOKloo7k",
-          "url": "https://www.youtube.com/watch?v=6Z2BOKloo7k",
-          "video_title": "שירים ב\"צוותא\" עם נעמי שמר – תוכנית מלאה (1977)",
-          "channel": "dayingale",
-          "duration": "45:04",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
-      "chrono_index": 440,
+      "chrono_index": 439,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 157,
       "dual_role": "additional_performance",
       "ver_idx": 4,
-      "ver_total": 6,
+      "ver_total": 5,
       "song_year": "1977",
       "recording_year": "1979",
       "year_source": "existing_curated"
@@ -52091,7 +51917,7 @@
       "acum_versions_count": 157,
       "dual_role": "additional_performance",
       "ver_idx": 5,
-      "ver_total": 6,
+      "ver_total": 5,
       "matched_performer": "יהורם גאון",
       "song_year": "1977",
       "recording_year": "2026",
@@ -52194,7 +52020,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 622,
+      "chrono_index": 621,
       "canonical_score": 1682.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -52325,7 +52151,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 615,
+      "chrono_index": 614,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -55012,7 +54838,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 284,
       "ver_idx": 3,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1971",
       "recording_year": "2023",
       "year_source": "video_title"
@@ -55148,7 +54974,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 695,
+      "chrono_index": 693,
       "canonical_score": 1038.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -56815,15 +56641,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "9d8hI1wc_Bs",
-          "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
-          "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
-          "channel": "dayingale",
-          "duration": "27:39",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "PkF2Y0bbbCo",
           "url": "https://www.youtube.com/watch?v=PkF2Y0bbbCo",
           "video_title": "שלומית בונה סוכה",
@@ -56839,7 +56656,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 111,
       "ver_idx": 3,
-      "ver_total": 5,
+      "ver_total": 4,
       "song_year": "1970",
       "recording_year": "1970",
       "year_source": "video_title"
@@ -56976,24 +56793,15 @@
           "duration": "0:57",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "9d8hI1wc_Bs",
-          "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
-          "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
-          "channel": "dayingale",
-          "duration": "27:39",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
-      "chrono_index": 574,
+      "chrono_index": 572,
       "canonical_score": 751.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 111,
       "ver_idx": 4,
-      "ver_total": 5,
+      "ver_total": 4,
       "matched_performer": "משינה",
       "song_year": "1970",
       "recording_year": "1992",
@@ -59765,7 +59573,7 @@
       "acum_versions_count": 87,
       "dual_role": "additional_performance",
       "ver_idx": 2,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1964",
       "recording_year": "1968",
       "year_source": "existing_curated"
@@ -59905,7 +59713,7 @@
       "acum_versions_count": 87,
       "dual_role": "additional_performance",
       "ver_idx": 3,
-      "ver_total": 4,
+      "ver_total": 3,
       "matched_performer": "בועז שרעבי",
       "song_year": "1964",
       "recording_year": "1984",
@@ -60328,15 +60136,6 @@
           "duration": "2:39",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "fs14OduKHd4",
-          "url": "https://www.youtube.com/watch?v=fs14OduKHd4",
-          "video_title": "כמו חצב עם נעמי שמר – תוכנית מלאה לראש השנה (1992)",
-          "channel": "dayingale",
-          "duration": "25:16",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 356,
@@ -60346,7 +60145,7 @@
       "acum_versions_count": 79,
       "dual_role": "additional_performance",
       "ver_idx": 3,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1972",
       "recording_year": "1975",
       "year_source": "existing_curated"
@@ -61612,15 +61411,6 @@
           "duration": "2:50",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "lmTSkGSnxzw",
-          "url": "https://www.youtube.com/watch?v=lmTSkGSnxzw",
-          "video_title": "מועדון החתול שמיל – תוכנית מלאה עם נעמי שמר (1981)",
-          "channel": "dayingale",
-          "duration": "24:39",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 365,
@@ -61630,7 +61420,7 @@
       "acum_versions_count": 95,
       "dual_role": "naomi_performance",
       "ver_idx": 2,
-      "ver_total": 4,
+      "ver_total": 3,
       "matched_performer": "נעמי שמר ועודד תאומי",
       "song_year": "1975",
       "recording_year": "1975",
@@ -61789,15 +61579,6 @@
           "duration": "2:16",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "lmTSkGSnxzw",
-          "url": "https://www.youtube.com/watch?v=lmTSkGSnxzw",
-          "video_title": "מועדון החתול שמיל – תוכנית מלאה עם נעמי שמר (1981)",
-          "channel": "dayingale",
-          "duration": "24:39",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 377,
@@ -61807,7 +61588,7 @@
       "acum_versions_count": 95,
       "dual_role": "additional_performance",
       "ver_idx": 3,
-      "ver_total": 4,
+      "ver_total": 3,
       "song_year": "1975",
       "recording_year": "1976",
       "year_source": "manual_verified"
@@ -63039,7 +62820,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 73,
       "ver_idx": 2,
-      "ver_total": 4,
+      "ver_total": 3,
       "dual_role": "additional_performance",
       "song_year": "1972",
       "recording_year": "1975",
@@ -63202,7 +62983,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 73,
       "ver_idx": 3,
-      "ver_total": 4,
+      "ver_total": 3,
       "dual_role": "additional_performance",
       "matched_performer": "ירדנה ארזי",
       "song_year": "1972",
@@ -63351,7 +63132,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 443,
+      "chrono_index": 442,
       "canonical_score": 489.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -64245,7 +64026,7 @@
       "acum_versions_count": 57,
       "dual_role": "additional_performance",
       "ver_idx": 3,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1958",
       "year_source": "video_title"
@@ -64431,7 +64212,7 @@
       "acum_versions_count": 57,
       "dual_role": "additional_performance",
       "ver_idx": 4,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1968",
       "year_source": "topic_album"
@@ -64617,7 +64398,7 @@
       "acum_versions_count": 57,
       "dual_role": "additional_performance",
       "ver_idx": 5,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1978",
       "year_source": "topic_album"
@@ -64803,7 +64584,7 @@
       "acum_versions_count": 57,
       "dual_role": "additional_performance",
       "ver_idx": 6,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1988",
       "year_source": "canonical_album"
@@ -64990,7 +64771,7 @@
       "dual_role": "additional_performance",
       "matched_performer": "נועה שמר (אין קשר משפחתי לנעמי שמר)",
       "ver_idx": 7,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "2015",
       "year_source": "existing_curated"
@@ -65176,7 +64957,7 @@
       "acum_versions_count": 57,
       "dual_role": "naomi_performance",
       "ver_idx": 8,
-      "ver_total": 9,
+      "ver_total": 8,
       "song_year": "1957",
       "recording_year": "",
       "year_source": ""
@@ -69403,7 +69184,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 459,
+      "chrono_index": 458,
       "canonical_score": 320.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -70031,7 +69812,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 680,
+      "chrono_index": 679,
       "canonical_score": 312.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -70451,7 +70232,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 438,
+      "chrono_index": 437,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -70753,7 +70534,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 689,
+      "chrono_index": 688,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -71954,7 +71735,7 @@
         "score": 950
       },
       "alternative_videos": [],
-      "chrono_index": 670,
+      "chrono_index": 669,
       "canonical_score": 254.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73501,7 +73282,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 576,
+      "chrono_index": 573,
       "canonical_score": 216.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -74484,7 +74265,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 439,
+      "chrono_index": 438,
       "canonical_score": 158.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -74731,7 +74512,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 678,
+      "chrono_index": 677,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -77425,7 +77206,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 677,
+      "chrono_index": 676,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80637,7 +80418,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 681,
+      "chrono_index": 680,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80719,7 +80500,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 682,
+      "chrono_index": 681,
       "canonical_score": 25.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80954,7 +80735,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 683,
+      "chrono_index": 682,
       "canonical_score": 42.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81517,7 +81298,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 688,
+      "chrono_index": 687,
       "canonical_score": 76.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81796,7 +81577,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 436,
+      "chrono_index": 435,
       "canonical_score": 212.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -82284,15 +82065,6 @@
           "duration": "2:33",
           "views": "",
           "source": "same_song_performance"
-        },
-        {
-          "video_id": "YYVengVA5V8",
-          "url": "https://www.youtube.com/watch?v=YYVengVA5V8",
-          "video_title": "החתול שמיל עם נתן דטנר – תוכנית מלאה לחג החנוכה עם נעמי שמר",
-          "channel": "נתן דטנר",
-          "duration": "26:41",
-          "views": "",
-          "source": "same_song_performance"
         }
       ],
       "chrono_index": 499,
@@ -82302,7 +82074,7 @@
       "acum_versions_count": 12,
       "dual_role": "naomi_performance",
       "ver_idx": 2,
-      "ver_total": 3,
+      "ver_total": 2,
       "song_year": "1984",
       "recording_year": "1984",
       "year_source": "archive_desc"
@@ -83368,7 +83140,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 697,
+      "chrono_index": 695,
       "canonical_score": 181.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -83625,410 +83397,6 @@
     },
     {
       "index": 684,
-      "title": "הטיול הקטן",
-      "alt_titles": [
-        "לטיול יצאנו"
-      ],
-      "opening_line": "לטיול יצאנו כלנית מצאנו",
-      "year": "2001",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041580205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1048"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1010695"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "דודו זכאי",
-        "מיקי קם",
-        "אריאל מתן קפלן מיכל רהב תום ושגב אוהד",
-        "חנה לסלאו",
-        "היחידה האזורית לאיכות הסביבה",
-        "גבי ברלין",
-        "השביעייה (דומינו)",
-        "מקהלה",
-        "מקהלת כפר הדסים",
-        "ורדה זמיר"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "1 נעמי שמר - אסיף",
-        "OF                  נעמי שמר לילדים",
-        "אוסף שירי נעמי שמר לילדים ופעוטות",
-        "שירי נעמי שמר",
-        "1 אצלנו בחצר",
-        "1 שירי טיול",
-        "1282 פלייבקים",
-        "2 2014 קייטנת מוזיקה מפעלי בית",
-        "2 אחותי הקטנה",
-        "2 אצלנו בחצר",
-        "2 בייבי אוריינטל",
-        "2 לטיול יצאנו",
-        "מבצעים שונים - אצלנו בפסנתר, שירי הילדים של נעמי שמר",
-        "שירי נעמי שמר לילדים - אצלנו בפסנתר",
-        "הטיול הקטן: כל שירי נעמי שמר לילדים",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - כל השירים"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "YJKhOidPJhc",
-        "url": "https://www.youtube.com/watch?v=YJKhOidPJhc",
-        "video_title": "נעמי שמר אצל יצפאן, האם את אוהבת לטייל?",
-        "channel": "ללי שמר",
-        "duration": "1:26",
-        "description": "נעמי שמר (ראיון אצל יצפאן) (ארכיון ללי שמר)",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "ארכיון ללי שמר",
-        "score": 3000,
-        "performer_detail": "ראיון אצל יצפאן"
-      },
-      "alternative_videos": [
-        {
-          "video_id": "Zs1s0_fs9EI",
-          "url": "https://www.youtube.com/watch?v=Zs1s0_fs9EI",
-          "video_title": "עליזה עזיקרי  - הטיול הקטן (לטיול יצאנו)-  1966",
-          "channel": "דודי פטימר",
-          "duration": "1:51",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "6kbY0xt2NqU",
-          "url": "https://www.youtube.com/watch?v=6kbY0xt2NqU",
-          "video_title": "דודו זכאי הטיול הקטן",
-          "channel": "נוסטלגיה ישראלית",
-          "duration": "1:30",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "AcZZ7fqUNTc",
-          "url": "https://www.youtube.com/watch?v=AcZZ7fqUNTc",
-          "video_title": "הטיול הקטן - מיקי קם",
-          "channel": "מיקי קם הערוץ הרשמי - Miki Kam Official Channel",
-          "duration": "2:01",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "sCRw6hfgQTM",
-          "url": "https://www.youtube.com/watch?v=sCRw6hfgQTM",
-          "video_title": "הטיול הקטן",
-          "channel": "דודו זכאי - Topic",
-          "duration": "1:30",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "dDXngW-5jV0",
-          "url": "https://www.youtube.com/watch?v=dDXngW-5jV0",
-          "video_title": "נעמי שמר - הטיול הקטן",
-          "channel": "כאן | מוזיקה",
-          "duration": "1:21",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 610,
-      "canonical_score": 629.2,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 65,
-      "dual_role": "naomi_performance",
-      "ver_idx": 5,
-      "ver_total": 5,
-      "song_year": "1962",
-      "recording_year": "2001",
-      "year_source": "existing_curated"
-    },
-    {
-      "index": 685,
-      "title": "אני גיטרה",
-      "alt_titles": [],
-      "opening_line": "אני גיטרה הרוח מנגן עלי",
-      "year": "1993",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "dual_role": "naomi_performance",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041910205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=396"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050207"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "בני אמדורסקי",
-        "טסה דודו",
-        "מקהלה",
-        "גבי ברלין",
-        "שלומית אהרון",
-        "החברים ששרים",
-        "קובי אשרת",
-        "חבורת הזמר תו התפר"
-      ],
-      "catalog_albums": [
-        "2 נעמי שמר - אסיף",
-        "נעמי שמר על כל אלה",
-        "שרים נעמי שמר",
-        "1 גיבורי תרבות",
-        "1 ימים לבנים נעימות ממבחר שירת הארץ",
-        "1 שירת נעמי דיסק",
-        "10011 שיר של יום",
-        "10045 שיר של יום",
-        "12 נעימות לשירי הארץ היפים",
-        "1262 פלייבקים",
-        "2 מקהלת קולות הכפר חלק",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "נעמי שמר - אסיף",
-        "אתר הספרייה"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "Yk82zpkqZjw",
-        "url": "https://www.youtube.com/watch?v=Yk82zpkqZjw",
-        "video_title": "אני גיטרה - נעמי שמר וקובי אשרת - סקיצה נדירה 1 (1993)",
-        "channel": "קובי אשרת - הערוץ הרשמי",
-        "duration": "3:03",
-        "description": "נעמי שמר וקובי אשרת (סקיצה נדירה 1, 1993) (סקיצה מקורית (1993))",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר וקובי אשרת",
-        "matched_album": "סקיצה מקורית (1993)",
-        "score": 3200,
-        "performer_detail": "סקיצה נדירה 1"
-      },
-      "alternative_videos": [
-        {
-          "video_id": "mw9uiMMvFGk",
-          "url": "https://www.youtube.com/watch?v=mw9uiMMvFGk",
-          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "2:59",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "Wtrqlfqihm0",
-          "url": "https://www.youtube.com/watch?v=Wtrqlfqihm0",
-          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד: קובי אשרת",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "3:05",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "oo8IRR00H30",
-          "url": "https://www.youtube.com/watch?v=oo8IRR00H30",
-          "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה 2 (1993)",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "2:51",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 586,
-      "canonical_score": 1682.2,
-      "canonical_layer": 3,
-      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "acum_versions_count": 194,
-      "ver_idx": 3,
-      "ver_total": 4,
-      "song_year": "1993",
-      "recording_year": "1993",
-      "year_source": "video_title"
-    },
-    {
-      "index": 686,
-      "title": "אני גיטרה",
-      "alt_titles": [],
-      "opening_line": "אני גיטרה הרוח מנגן עלי",
-      "year": "1993",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "dual_role": "naomi_performance",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041910205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=396"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050207"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "בני אמדורסקי",
-        "טסה דודו",
-        "מקהלה",
-        "גבי ברלין",
-        "שלומית אהרון",
-        "החברים ששרים",
-        "קובי אשרת",
-        "חבורת הזמר תו התפר"
-      ],
-      "catalog_albums": [
-        "2 נעמי שמר - אסיף",
-        "נעמי שמר על כל אלה",
-        "שרים נעמי שמר",
-        "1 גיבורי תרבות",
-        "1 ימים לבנים נעימות ממבחר שירת הארץ",
-        "1 שירת נעמי דיסק",
-        "10011 שיר של יום",
-        "10045 שיר של יום",
-        "12 נעימות לשירי הארץ היפים",
-        "1262 פלייבקים",
-        "2 מקהלת קולות הכפר חלק",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "נעמי שמר - אסיף",
-        "אתר הספרייה"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "oo8IRR00H30",
-        "url": "https://www.youtube.com/watch?v=oo8IRR00H30",
-        "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה 2 (1993)",
-        "channel": "קובי אשרת - הערוץ הרשמי ",
-        "duration": "2:51",
-        "description": "ההקלטה פה היא סקיצה שניה שהוקלטה על טייפ קסטות של קובי אשרת, שעות ספורות לפני שהוקלט הביצוע המקורי הידוע של השיר לתכנית \"מסיבת גג ...",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר וקובי אשרת",
-        "matched_album": "סקיצה מקורית (1993)",
-        "score": 2840,
-        "performer_detail": "סקיצה נדירה 2"
-      },
-      "alternative_videos": [
-        {
-          "video_id": "mw9uiMMvFGk",
-          "url": "https://www.youtube.com/watch?v=mw9uiMMvFGk",
-          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "2:59",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "Yk82zpkqZjw",
-          "url": "https://www.youtube.com/watch?v=Yk82zpkqZjw",
-          "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה (1993)",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "3:03",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "Wtrqlfqihm0",
-          "url": "https://www.youtube.com/watch?v=Wtrqlfqihm0",
-          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד: קובי אשרת",
-          "channel": "קובי אשרת - הערוץ הרשמי ",
-          "duration": "3:05",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 587,
-      "canonical_score": 1682.2,
-      "canonical_layer": 3,
-      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "acum_versions_count": 194,
-      "ver_idx": 4,
-      "ver_total": 4,
-      "song_year": "1993",
-      "recording_year": "1993",
-      "year_source": "video_title"
-    },
-    {
-      "index": 687,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -84195,7 +83563,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 688,
+      "index": 685,
       "title": "שובי השולמית",
       "alt_titles": [],
       "opening_line": "תני לי את ידך ואני אתן",
@@ -84302,25 +83670,17 @@
       "year_source": "video_title"
     },
     {
-      "index": 689,
-      "title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "year": "1992",
-      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "index": 686,
+      "title": "אני גיטרה",
+      "alt_titles": [],
+      "opening_line": "אני גיטרה הרוח מנגן עלי",
+      "year": "1993",
+      "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "dual_role": "naomi_performance",
       "roles": [
         "author",
-        "composer",
-        "performer",
-        "arranger"
+        "composer"
       ],
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
@@ -84329,17 +83689,17 @@
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041910205171/NLI"
         },
         {
           "source": "shironet",
           "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=396"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050207"
         }
       ],
       "notes": "",
@@ -84353,335 +83713,371 @@
         "nli"
       ],
       "catalog_performers": [
-        "נעמי שמר",
-        "אנסמבל נעמי שמר",
-        "שולי נתן",
-        "קפלן מיכל",
-        "הגבעטרון",
-        "עדנה גורן",
-        "קרביץ טל",
-        "חוה אלברשטיין והפרברים",
-        "לאה שלאנגר",
-        "עמרנים",
-        "רן אלירן, חדוה ודוד",
-        "נתניה דברת ותזמורת הבידור",
-        "נחמה ליפשיץ",
-        "אריק איינשטיין",
-        "דוד אורנשטיין",
-        "חוה אלברשטיין",
-        "הפרברים",
-        "עודד תאומי",
-        "צוות הווי נח\"ל",
-        "נעמי שמר, עודד תאומי",
-        "מארג'ה ג'אפינן",
-        "ורדה זמיר ויונתן בר גיורא"
+        "בני אמדורסקי",
+        "טסה דודו",
+        "מקהלה",
+        "גבי ברלין",
+        "שלומית אהרון",
+        "החברים ששרים",
+        "קובי אשרת",
+        "חבורת הזמר תו התפר"
+      ],
+      "catalog_albums": [
+        "2 נעמי שמר - אסיף",
+        "נעמי שמר על כל אלה",
+        "שרים נעמי שמר",
+        "1 גיבורי תרבות",
+        "1 ימים לבנים נעימות ממבחר שירת הארץ",
+        "1 שירת נעמי דיסק",
+        "10011 שיר של יום",
+        "10045 שיר של יום",
+        "12 נעימות לשירי הארץ היפים",
+        "1262 פלייבקים",
+        "2 מקהלת קולות הכפר חלק",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "סימני דרך = Road Signs",
+        "נעמי שמר - אסיף",
+        "אתר הספרייה"
+      ],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "Yk82zpkqZjw",
+        "url": "https://www.youtube.com/watch?v=Yk82zpkqZjw",
+        "video_title": "אני גיטרה - נעמי שמר וקובי אשרת - סקיצה נדירה 1 (1993)",
+        "channel": "קובי אשרת - הערוץ הרשמי",
+        "duration": "3:03",
+        "description": "נעמי שמר וקובי אשרת (סקיצה נדירה 1, 1993) (סקיצה מקורית (1993))",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר וקובי אשרת",
+        "matched_album": "סקיצה מקורית (1993)",
+        "score": 3200,
+        "performer_detail": "סקיצה נדירה 1"
+      },
+      "alternative_videos": [
+        {
+          "video_id": "mw9uiMMvFGk",
+          "url": "https://www.youtube.com/watch?v=mw9uiMMvFGk",
+          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "2:59",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Wtrqlfqihm0",
+          "url": "https://www.youtube.com/watch?v=Wtrqlfqihm0",
+          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד: קובי אשרת",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "3:05",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "oo8IRR00H30",
+          "url": "https://www.youtube.com/watch?v=oo8IRR00H30",
+          "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה 2 (1993)",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "2:51",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 586,
+      "canonical_score": 1682.2,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "acum_versions_count": 194,
+      "ver_idx": 3,
+      "ver_total": 4,
+      "song_year": "1993",
+      "recording_year": "1993",
+      "year_source": "video_title"
+    },
+    {
+      "index": 687,
+      "title": "אני גיטרה",
+      "alt_titles": [],
+      "opening_line": "אני גיטרה הרוח מנגן עלי",
+      "year": "1993",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "dual_role": "naomi_performance",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041910205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=396"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050207"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "בני אמדורסקי",
+        "טסה דודו",
+        "מקהלה",
+        "גבי ברלין",
+        "שלומית אהרון",
+        "החברים ששרים",
+        "קובי אשרת",
+        "חבורת הזמר תו התפר"
+      ],
+      "catalog_albums": [
+        "2 נעמי שמר - אסיף",
+        "נעמי שמר על כל אלה",
+        "שרים נעמי שמר",
+        "1 גיבורי תרבות",
+        "1 ימים לבנים נעימות ממבחר שירת הארץ",
+        "1 שירת נעמי דיסק",
+        "10011 שיר של יום",
+        "10045 שיר של יום",
+        "12 נעימות לשירי הארץ היפים",
+        "1262 פלייבקים",
+        "2 מקהלת קולות הכפר חלק",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "סימני דרך = Road Signs",
+        "נעמי שמר - אסיף",
+        "אתר הספרייה"
+      ],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "oo8IRR00H30",
+        "url": "https://www.youtube.com/watch?v=oo8IRR00H30",
+        "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה 2 (1993)",
+        "channel": "קובי אשרת - הערוץ הרשמי ",
+        "duration": "2:51",
+        "description": "ההקלטה פה היא סקיצה שניה שהוקלטה על טייפ קסטות של קובי אשרת, שעות ספורות לפני שהוקלט הביצוע המקורי הידוע של השיר לתכנית \"מסיבת גג ...",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר וקובי אשרת",
+        "matched_album": "סקיצה מקורית (1993)",
+        "score": 2840,
+        "performer_detail": "סקיצה נדירה 2"
+      },
+      "alternative_videos": [
+        {
+          "video_id": "mw9uiMMvFGk",
+          "url": "https://www.youtube.com/watch?v=mw9uiMMvFGk",
+          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "2:59",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Yk82zpkqZjw",
+          "url": "https://www.youtube.com/watch?v=Yk82zpkqZjw",
+          "video_title": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה (1993)",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "3:03",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Wtrqlfqihm0",
+          "url": "https://www.youtube.com/watch?v=Wtrqlfqihm0",
+          "video_title": "אני גיטרה - בני אמדורסקי (1993) | עיבוד: קובי אשרת",
+          "channel": "קובי אשרת - הערוץ הרשמי ",
+          "duration": "3:05",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 587,
+      "canonical_score": 1682.2,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "acum_versions_count": 194,
+      "ver_idx": 4,
+      "ver_total": 4,
+      "song_year": "1993",
+      "recording_year": "1993",
+      "year_source": "video_title"
+    },
+    {
+      "index": 688,
+      "title": "הטיול הקטן",
+      "alt_titles": [
+        "לטיול יצאנו"
+      ],
+      "opening_line": "לטיול יצאנו כלנית מצאנו",
+      "year": "2001",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041580205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1048"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1010695"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "דודו זכאי",
+        "מיקי קם",
+        "אריאל מתן קפלן מיכל רהב תום ושגב אוהד",
+        "חנה לסלאו",
+        "היחידה האזורית לאיכות הסביבה",
+        "גבי ברלין",
+        "השביעייה (דומינו)",
+        "מקהלה",
+        "מקהלת כפר הדסים",
+        "ורדה זמיר"
       ],
       "catalog_albums": [
         "כל השירים (ספר), 1967",
-        "13 ביולי 1930 נעמי שמר",
-        "2 נעמי שמר אסיף",
+        "1 נעמי שמר - אסיף",
+        "OF                  נעמי שמר לילדים",
         "אוסף שירי נעמי שמר לילדים ופעוטות",
-        "אחר קציר שירי נעמי שמר",
-        "ארצי מולדתי שיריה היפים של נעמי שמר",
-        "חורשת האקליפטוס משירי נעמי שמר",
-        "כולם שרים נעמי שמר",
-        "מבחר שירי נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר - סימני דרך מתורגם לפינית",
-        "נעמי שמר ירושלים של זהב",
-        "נעמי שמר שרה לילדים ועודד תאומי",
-        "נעמי שמר שרה נעמי שמר",
-        "על כנף המנגינה - נעמי שמר",
-        "קרביץ טל משירי נעמי שמר",
         "שירי נעמי שמר",
-        "שירי נעמי שמר על הדבש ועל העוקץ",
-        "...שירים בטעם של פעם ועוד כמה שלא",
-        "\"אנסמבל קולות נשים \"נעמה",
-        "005   ישראל-היצירות היפות של ישראל",
-        "1 60 שנה ושיר",
-        "1 אברהם פררה חלק",
-        "1 ארץ ישראל היפה",
-        "1 הפרוייקט של רביבו-בבריכת הסולטן",
-        "1 פולקלור מס",
-        "1 צעירים לנצח",
-        "ותחזינה עינינו",
-        "ירושלים",
-        "נעמי שמר - שרה נעמי שמר (ירושלים של זהב) (1967)",
-        "נעמי שמר - ירושלים של זהב (1967)",
-        "נעמי שמר - שירי זמר נודד (1973)",
-        "כולם שרים את נעמי שמר (1975)",
-        "נעמי שמר, עודד תאומי - נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות (1975)",
-        "לקום מחר בבוקר עם שיר חדש בלב, משירי נעמי שמר (1977)",
-        "הגבעטרון - אחר קציר, משירי נעמי שמר (1988)",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "נעמי שמר, צוות הווי נחל - 10 יוני 1967 הופעה חיה בפני חיילים ונכבדי בית לחם",
-        "נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "כולם שרים את נעמי שמר",
-        "נָעֳמִי שֶמֶר שָרָה לִילָדִים וְעוֹדֵד תְּאוֹמִי עוֹשֶׂה לָהֶם הַצָּגוֹת",
-        "לחם האוהבים: משיריה היפים של נעמי שמר",
+        "1 אצלנו בחצר",
+        "1 שירי טיול",
+        "1282 פלייבקים",
+        "2 2014 קייטנת מוזיקה מפעלי בית",
+        "2 אחותי הקטנה",
+        "2 אצלנו בחצר",
+        "2 בייבי אוריינטל",
+        "2 לטיול יצאנו",
+        "מבצעים שונים - אצלנו בפסנתר, שירי הילדים של נעמי שמר",
+        "שירי נעמי שמר לילדים - אצלנו בפסנתר",
+        "הטיול הקטן: כל שירי נעמי שמר לילדים",
         "נעמי שמר - אסיף",
-        "הזמנה לפיוט"
+        "נעמי שמר - כל השירים"
       ],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "selected_video": {
-        "video_id": "mnXZeefSK8w",
-        "url": "https://www.youtube.com/watch?v=mnXZeefSK8w",
-        "video_title": "לכל שירייך עם נעמי שמר – תוכנית מלאה ליום ירושלים (1992)",
-        "channel": "dayingale",
-        "duration": "30:21",
-        "description": "נעמי שמר (תוכנית ליום ירושלים, 1992) (לכל שירייך עם נעמי שמר (1992))",
+        "video_id": "YJKhOidPJhc",
+        "url": "https://www.youtube.com/watch?v=YJKhOidPJhc",
+        "video_title": "נעמי שמר אצל יצפאן, האם את אוהבת לטייל?",
+        "channel": "ללי שמר",
+        "duration": "1:26",
+        "description": "נעמי שמר (ראיון אצל יצפאן) (ארכיון ללי שמר)",
         "tier": "3_naomi_performance",
         "tier_label": "3. ביצוע של נעמי שמר",
         "matched_performer": "נעמי שמר",
-        "matched_album": "לכל שירייך עם נעמי שמר (1992)",
-        "score": 3200,
-        "performer_detail": "תוכנית ליום ירושלים"
+        "matched_album": "ארכיון ללי שמר",
+        "score": 3000,
+        "performer_detail": "ראיון אצל יצפאן"
       },
       "alternative_videos": [
         {
-          "video_id": "IUxt7faTExY",
-          "url": "https://www.youtube.com/watch?v=IUxt7faTExY",
-          "video_title": "ירושלים של זהב - שולי נתן (1967)",
-          "channel": "שולי נתן - הערוץ הרשמי",
-          "duration": "4:53",
+          "video_id": "Zs1s0_fs9EI",
+          "url": "https://www.youtube.com/watch?v=Zs1s0_fs9EI",
+          "video_title": "עליזה עזיקרי  - הטיול הקטן (לטיול יצאנו)-  1966",
+          "channel": "דודי פטימר",
+          "duration": "1:51",
           "views": "",
           "source": "direct_alternative"
         },
         {
-          "video_id": "novK6BWMPgA",
-          "url": "https://www.youtube.com/watch?v=novK6BWMPgA",
-          "video_title": "נעמי שמר - על ירושלים של זהב וארץ ישראל",
-          "channel": "Itamar Rabi",
-          "duration": "4:19",
+          "video_id": "6kbY0xt2NqU",
+          "url": "https://www.youtube.com/watch?v=6kbY0xt2NqU",
+          "video_title": "דודו זכאי הטיול הקטן",
+          "channel": "נוסטלגיה ישראלית",
+          "duration": "1:30",
           "views": "",
           "source": "direct_alternative"
         },
         {
-          "video_id": "730I9ZVPA2U",
-          "url": "https://www.youtube.com/watch?v=730I9ZVPA2U",
-          "video_title": "ירושלים של זהב",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:53",
+          "video_id": "AcZZ7fqUNTc",
+          "url": "https://www.youtube.com/watch?v=AcZZ7fqUNTc",
+          "video_title": "הטיול הקטן - מיקי קם",
+          "channel": "מיקי קם הערוץ הרשמי - Miki Kam Official Channel",
+          "duration": "2:01",
           "views": "",
           "source": "direct_alternative"
         },
         {
-          "video_id": "H8V8yhc2eYI",
-          "url": "https://www.youtube.com/watch?v=H8V8yhc2eYI",
-          "video_title": "נעמי שמר - ירושלים של זהב",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:42",
+          "video_id": "sCRw6hfgQTM",
+          "url": "https://www.youtube.com/watch?v=sCRw6hfgQTM",
+          "video_title": "הטיול הקטן",
+          "channel": "דודו זכאי - Topic",
+          "duration": "1:30",
           "views": "",
           "source": "same_song_performance"
         },
         {
-          "video_id": "qvBk0IVkKRE",
-          "url": "https://www.youtube.com/watch?v=qvBk0IVkKRE",
-          "video_title": "הגבעטרון - ירושלים של זהב",
-          "channel": "הגבעטרון | האלבומים הגדולים",
-          "duration": "4:08",
+          "video_id": "dDXngW-5jV0",
+          "url": "https://www.youtube.com/watch?v=dDXngW-5jV0",
+          "video_title": "נעמי שמר - הטיול הקטן",
+          "channel": "כאן | מוזיקה",
+          "duration": "1:21",
           "views": "",
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 572,
-      "canonical_score": 2941.9,
+      "chrono_index": 610,
+      "canonical_score": 629.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 552,
-      "ver_idx": 9,
-      "ver_total": 9,
-      "song_year": "1967",
-      "recording_year": "1992",
-      "year_source": "video_title"
-    },
-    {
-      "index": 690,
-      "title": "על כל אלה",
-      "alt_titles": [
-        "על כל אלה (על הדבש ועל העוקץ)",
-        "על הדבש ועל העקץ על המר והמתוק"
-      ],
-      "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
-      "year": "1991",
-      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
-      "album_track_number": "",
+      "acum_versions_count": 65,
       "dual_role": "naomi_performance",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=61698"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027898"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "pizmonet",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "משתתפי מופע הצדעה לנעמי שמר",
-        "יוסי בנאי",
-        "הגבעטרון",
-        "דנדן ויאן",
-        "יהורם גאון",
-        "תזמורת שפיה",
-        "הכל עובר חביבי",
-        "קרביץ טל",
-        "מיכל טל",
-        "בטלר אדי",
-        "אילנית ויהורם גאון",
-        "יהורם גאון ותזמורת קול ישראל",
-        "אנסמבל קולי חדש",
-        "ורדה זמיר ויונתן בר גיורא"
-      ],
-      "catalog_albums": [
-        "על הדבש ועל העוקץ, 1981",
-        "13 ביולי 1930 נעמי שמר",
-        "2 נעמי שמר - אסיף",
-        "אחר קציר שירי נעמי שמר",
-        "דנדן ויאן-נעמי שמר והביטלס",
-        "לשיר נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר אקפלה",
-        "נעמי שמר על כל אלה",
-        "על כל אלה-שירי נעמי שמר",
-        "קרביץ טל משירי נעמי שמר",
-        "שירי נעמי שמר",
-        "שירי נעמי שמר על הדבש ועל העוקץ",
-        "שנה טובה שם שירי נעמי שמר",
-        "שרים נעמי שמר",
-        "1 חגיגה ישראלית",
-        "1 יבגני שפובלוב וחברים דיסק",
-        "1 יוסי בנאי המיטב",
-        "1 קונצרט פארג 2008 דיסק",
-        "1 שירת נעמי דיסק",
-        "1282 פלייבקים",
-        "15 מאסטר",
-        "18 נעימות לשירי הארץ היפים",
-        "נעמי שמר - על כל אלה (1981)",
-        "על הדבש ועל העוקץ (1981)",
-        "מבצעים שונים - על כל אלה, שירי נעמי שמר (1981)",
-        "הגבעטרון - אחר קציר, משירי נעמי שמר (1988)",
-        "על הדבש ועל העוקץ (Naomi Shemer Sings Her Own Works)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "שנה טובה עם שירי נעמי שמר",
-        "סימני דרך = Road Signs",
-        "על הדבש ועל העוקץ",
-        "לחם האוהבים: משיריה היפים של נעמי שמר",
-        "נעמי שמר - אסיף",
-        "אתר \"על הגובה\""
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "nMxKk66pAzc",
-        "url": "https://www.youtube.com/watch?v=nMxKk66pAzc",
-        "video_title": "על כל אלה – הדרן לנעמי שמר – המופע המלא (1991)",
-        "channel": "dayingale",
-        "duration": "1:32:07",
-        "description": "נעמי שמר ואמני ישראל (מופע הצדעה מלא, 1991) (הדרן לנעמי שמר (1991))",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר ואמני ישראל",
-        "matched_album": "הדרן לנעמי שמר (1991)",
-        "score": 3200,
-        "performer_detail": "מופע הצדעה מלא"
-      },
-      "alternative_videos": [
-        {
-          "video_id": "9xETAic8buQ",
-          "url": "https://www.youtube.com/watch?v=9xETAic8buQ",
-          "video_title": "יוסי בנאי - על כל אלה",
-          "channel": "משירי ארץ ישראל הישנה והטובה",
-          "duration": "3:56",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "nCrNafNugFQ",
-          "url": "https://www.youtube.com/watch?v=nCrNafNugFQ",
-          "video_title": "נעמי שמר - על כל אלה Naomi Shemer - Al kol eleh",
-          "channel": "Shahaf Haver",
-          "duration": "4:15",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "U354ihAExLw",
-          "url": "https://www.youtube.com/watch?v=U354ihAExLw",
-          "video_title": "יהורם גאון - על כל אלה",
-          "channel": "מוזיקה ישראלית",
-          "duration": "4:02",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "hBlEx2bIRNI",
-          "url": "https://www.youtube.com/watch?v=hBlEx2bIRNI",
-          "video_title": "נעמי שמר - על כל אלה",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:59",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "QUF8MiDp4O4",
-          "url": "https://www.youtube.com/watch?v=QUF8MiDp4O4",
-          "video_title": "הגבעטרון - על כל אלה",
-          "channel": "הגבעטרון | האלבומים הגדולים",
-          "duration": "4:34",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 569,
-      "canonical_score": 2280.2,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 262,
-      "ver_idx": 7,
-      "ver_total": 7,
-      "song_year": "1980",
-      "recording_year": "1991",
-      "year_source": "video_title"
+      "ver_idx": 5,
+      "ver_total": 5,
+      "song_year": "1962",
+      "recording_year": "2001",
+      "year_source": "existing_curated"
     },
     {
-      "index": 691,
-      "title": "עוד לא אהבתי די",
-      "alt_titles": [
-        "לא אהבתי די"
-      ],
-      "opening_line": "באלה הידים עוד לא בניתי כפר",
+      "index": 689,
+      "title": "שירים ב\"צוותא\" עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
       "year": "1977",
       "album_group": "תוכניות טלוויזיה ומופעים מלאים",
       "album_track_number": "",
@@ -84693,23 +84089,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041530205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=65403"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027208"
-        }
-      ],
+      "archive_links": [],
       "notes": "",
       "sources": [
         "wikipedia",
@@ -84721,43 +84101,8 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "יהורם גאון",
-        "סקסטה",
-        "נירה גל",
-        "עודד בן חור",
-        "גבי ברלין",
-        "שרה'לה שרון",
-        "יהורם גאון וסאבלימינל"
-      ],
-      "catalog_albums": [
-        "2 נעמי שמר - אסיף",
-        "השירים היפים נעמי שמר",
-        "חורשת האקליפטוס משירי נעמי שמר",
-        "לשיר נעמי שמר",
-        "מבחר שירי נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר השירים היפים",
-        "נעמי שמר יש לי חג",
-        "על כנף המנגינה - נעמי שמר",
-        "שירי נעמי שמר",
-        "1 אוסף מס",
-        "1 אני אוהבת את ישראל/ נכס צאן ברזל",
-        "1 ארבעים להיטי זהב",
-        "1 ביה\"ס הרוקד אשקלון תשע\"ז",
-        "1 חגיגה ישראלית",
-        "1 רוקדים בגיל",
-        "1 רוקדים מס",
-        "1 שירי טיול",
-        "השירים היפים ביותר של נעמי שמר (1979)",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "לחם האוהבים: משיריה היפים של נעמי שמר",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - ספר גימל"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "selected_video": {
@@ -84773,96 +84118,26 @@
         "matched_album": "שירים בצוותא עם נעמי שמר (1977)",
         "score": 3200
       },
-      "alternative_videos": [
-        {
-          "video_id": "V4QSoLFj-NM",
-          "url": "https://www.youtube.com/watch?v=V4QSoLFj-NM",
-          "video_title": "יהורם גאון - עוד לא אהבתי די",
-          "channel": "מוזיקה ישראלית",
-          "duration": "2:36",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "XIVCsWL25Lk",
-          "url": "https://www.youtube.com/watch?v=XIVCsWL25Lk",
-          "video_title": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive - יהורם גאון - עוד לא אהבתי די - נעמי שמר",
-          "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
-          "duration": "4:09",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "-Db1ucwfr1o",
-          "url": "https://www.youtube.com/watch?v=-Db1ucwfr1o",
-          "video_title": "יהורם גאון וסאבלימינל - לא אהבתי די",
-          "channel": "SubliminalOfficial",
-          "duration": "4:37",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "oov-cC6a8yw",
-          "url": "https://www.youtube.com/watch?v=oov-cC6a8yw",
-          "video_title": "סאבלימינל ויהורם גאון - לא אהבתי די (קליפ רשמי)",
-          "channel": "SubliminalOfficial",
-          "duration": "4:41",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "_GD1f91Erg8",
-          "url": "https://www.youtube.com/watch?v=_GD1f91Erg8",
-          "video_title": "עוד לא אהבתי די - יהורם גאון Did Not Love Enough - Yehoram Gaon",
-          "channel": "YehoramGaonOfficial",
-          "duration": "2:40",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "E452vwyyVjQ",
-          "url": "https://www.youtube.com/watch?v=E452vwyyVjQ",
-          "video_title": "עודד בן חור והגבעטרון - עוד לא אהבתי די- 1978",
-          "channel": "דודי פטימר",
-          "duration": "2:53",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "_eq2jnCdcyA",
-          "url": "https://www.youtube.com/watch?v=_eq2jnCdcyA",
-          "video_title": "סקסטה - עוד לא אהבתי די Sexta",
-          "channel": "סקסטה הערוץ הרשמי",
-          "duration": "2:45",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 425,
+      "alternative_videos": [],
+      "chrono_index": 429,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 157,
-      "dual_role": "naomi_performance",
-      "ver_idx": 6,
-      "ver_total": 6,
-      "song_year": "1977",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
       "recording_year": "1977",
       "year_source": "video_title"
     },
     {
-      "index": 692,
-      "title": "שבחי מעוז",
-      "alt_titles": [
-        "מעוז צור",
-        "מה עוז צור ישועתי",
-        "מעוז צור ישועתי"
-      ],
-      "opening_line": "מעוז צור ישועתי",
+      "index": 690,
+      "title": "ימי כסלו עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
       "year": "1979",
       "album_group": "תוכניות טלוויזיה ומופעים מלאים",
       "album_track_number": "",
-      "dual_role": "naomi_performance",
       "roles": [
         "author",
         "composer",
@@ -84871,23 +84146,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041310205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4382"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032075"
-        }
-      ],
+      "archive_links": [],
       "notes": "",
       "sources": [
         "wikipedia",
@@ -84899,64 +84158,8 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "להקת פיקוד הדרום",
-        "נעמי שמר",
-        "אריאל מתן ורהב תום",
-        "צילה דגן",
-        "להקת פיקוד המרכז",
-        "דניאל אורן",
-        "חבורת בית רוטשילד בהדרכת אפי נצר",
-        "שמעיה אשכנזי ושולמית לבנת",
-        "להקה קולית",
-        "תזמורת הד ארצי",
-        "צילה דגן וחבורת רננים",
-        "מקהלת ק\"י",
-        "דליה עמיהוד",
-        "מקהלת הרבנות הצבאית",
-        "דודו זכאי",
-        "מקהלה",
-        "אברהם בורשטיין",
-        "דוד חי",
-        "עודד תאומי",
-        "נעמי שמר, עודד תאומי",
-        "ורדה זמיר ויונתן בר גיורא"
-      ],
-      "catalog_albums": [
-        "13 ביולי 1930 נעמי שמר",
-        "2 נעמי שמר אסיף",
-        "אוסף שירי נעמי שמר לילדים ופעוטות",
-        "כולם שרים נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר ירושלים של זהב",
-        "נעמי שמר שרה לילדים ועודד תאומי",
-        "שירי נעמי שמר",
-        "...שירים בטעם של פעם ועוד כמה שלא",
-        "1 צילה דגן האוסף",
-        "1 שירת נעמי דיסק",
-        "1959-1975 להקת פיקוד הדרום",
-        "1962-1972 הלהיטים הגדולים",
-        "2 ד\"ש עם שיר עברי",
-        "2 שירי חגים",
-        "(בתוך ערכה CD)ערכת פעילות לחנוכה",
-        "05     1 חגיגה של חגים",
-        "05    חגיגה של חגים א",
-        "1 גוונים",
-        "1 חג לי",
-        "1 שיר לחג ולטכס",
-        "1 שירי חגים",
-        "1 שירי חגים מספר",
-        "נעמי שמר - שירי זמר נודד (1973)",
-        "כולם שרים את נעמי שמר (1975)",
-        "נעמי שמר, עודד תאומי - נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות (1975)",
-        "נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "כולם שרים את נעמי שמר",
-        "נָעֳמִי שֶמֶר שָרָה לִילָדִים וְעוֹדֵד תְּאוֹמִי עוֹשֶׂה לָהֶם הַצָּגוֹת",
-        "נעמי שמר - אסיף"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "selected_video": {
@@ -84972,67 +84175,23 @@
         "matched_album": "ימי כסלו עם נעמי שמר (1979)",
         "score": 3200
       },
-      "alternative_videos": [
-        {
-          "video_id": "sFB_B3wTXLE",
-          "url": "https://www.youtube.com/watch?v=sFB_B3wTXLE",
-          "video_title": "להקת פיקוד דרום - שבחי מעוז",
-          "channel": "משירי ארץ ישראל הישנה והטובה",
-          "duration": "3:00",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "EP04KdeS33M",
-          "url": "https://www.youtube.com/watch?v=EP04KdeS33M",
-          "video_title": "שבחי מעוז",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:23",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "dk1RLj51kMo",
-          "url": "https://www.youtube.com/watch?v=dk1RLj51kMo",
-          "video_title": "נעמי שמר -  שבחי מעוז",
-          "channel": "Israeli Classics קלאסיקה ישראלית",
-          "duration": "3:20",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "-T6mxux7wKM",
-          "url": "https://www.youtube.com/watch?v=-T6mxux7wKM",
-          "video_title": "שבחי מעוז",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:20",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 435,
+      "alternative_videos": [],
+      "chrono_index": 445,
       "canonical_score": 1042.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 284,
-      "ver_idx": 4,
-      "ver_total": 4,
-      "song_year": "1971",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
       "recording_year": "1979",
       "year_source": "existing_curated"
     },
     {
-      "index": 693,
-      "title": "אלף בית",
-      "alt_titles": [
-        "אלף - אוהל",
-        "די יודלך פון אלף בית",
-        "אלף-בית",
-        "א-ב",
-        "א'-ב'",
-        "אותיות הא\"ב"
-      ],
-      "opening_line": "אלף אהל בית זה בית גימל זה גמל",
+      "index": 691,
+      "title": "מועדון החתול שמיל עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
       "year": "1981",
       "album_group": "תוכניות טלוויזיה ומופעים מלאים",
       "album_track_number": "",
@@ -85044,23 +84203,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר (לחן נוסף: נחלת הכלל)",
       "co_creators_heb": "לחן נוסף: נחלת הכלל",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041380205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=41126"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1003158"
-        }
-      ],
+      "archive_links": [],
       "notes": "",
       "sources": [
         "wikipedia",
@@ -85071,49 +84214,8 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "נעמי שמר ועודד תאומי",
-        "האחים והאחיות",
-        "נתנאלה ודודו זכאי",
-        "מוטי דיכנה, אתי אנקרי והראלה בר",
-        "מיקי קם",
-        "עוזי חיטמן",
-        "טלפלא",
-        "נח נכבוש",
-        "עודד תאומי",
-        "נעמי שמר, עודד תאומי",
-        "מיקי קם, חיים צינוביץ, נעמי שמר, משה בקר, רינת גבאי"
-      ],
-      "catalog_albums": [
-        "אצלנו בפסנתר, 1993",
-        "1 נעמי שמר - אסיף",
-        "OF                  נעמי שמר לילדים",
-        "הטיול הקטן כל שירי נעמי שמר לילדים",
-        "נעמי שמר שרה לילדים ועודד תאומי",
-        "שירי נעמי שמר על הדבש ועל העוקץ",
-        "שיריה היפים של נעמי שמר",
-        "(2) 50 -גדלנו ב",
-        "1 אות אות אות",
-        "1 אצלנו בחצר",
-        "1 כמעט גדולים",
-        "1 רוקדים בגיל",
-        "100 שירים ראשונים",
-        "1208 פלייבקים",
-        "1403 פלייבקים",
-        "נעמי שמר, עודד תאומי - נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות (1975)",
-        "נעמי שמר - כיצד שוברים חמסין (1975)",
-        "מבצעים שונים - אצלנו בפסנתר, שירי הילדים של נעמי שמר",
-        "נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות",
-        "כיצד שוברים חמסין",
-        "אצלנו בפסנתר (משירי הילדים של נעמי שמר)",
-        "סימני דרך = Road Signs",
-        "נָעֳמִי שֶמֶר שָרָה לִילָדִים וְעוֹדֵד תְּאוֹמִי עוֹשֶׂה לָהֶם הַצָּגוֹת",
-        "הטיול הקטן: כל שירי נעמי שמר לילדים",
-        "נעמי שמר - אסיף",
-        "שירי נעמי שמר לילדים - אצלנו בפסנתר",
-        "נעמי שמר - הספר השני"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "selected_video": {
@@ -85130,406 +84232,23 @@
         "score": 3200,
         "performer_detail": "נתן דטנר"
       },
-      "alternative_videos": [
-        {
-          "video_id": "6PJSfI4lsvQ",
-          "url": "https://www.youtube.com/watch?v=6PJSfI4lsvQ",
-          "video_title": "נעמי שמר - אל\"ף בי\"ת",
-          "channel": "נעמי שמר - Topic",
-          "duration": "",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "UwKW2J7yV6I",
-          "url": "https://www.youtube.com/watch?v=UwKW2J7yV6I",
-          "video_title": "אל\"ף בי\"ת",
-          "channel": "נעמי שמר - Topic",
-          "duration": "2:15",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "zUlxkuwoJQ8",
-          "url": "https://www.youtube.com/watch?v=zUlxkuwoJQ8",
-          "video_title": "נעמי שמר - אלף בית",
-          "channel": "כאן | מוזיקה",
-          "duration": "1:48",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "AxnQ3qrsp64",
-          "url": "https://www.youtube.com/watch?v=AxnQ3qrsp64",
-          "video_title": "אלף בית",
-          "channel": "נעמי שמר - Topic",
-          "duration": "1:56",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "OEVLRDRUxyc",
-          "url": "https://www.youtube.com/watch?v=OEVLRDRUxyc",
-          "video_title": "אלף בית - נעמי שמר ועודד תאומי (1975)",
-          "channel": "רחל פרומן קומלוש",
-          "duration": "2:16",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "3iaTDb1K41o",
-          "url": "https://www.youtube.com/watch?v=3iaTDb1K41o",
-          "video_title": "האחים והאחיות - שיר האותיות (אלף בית) - ידידי מכיתה א'",
-          "channel": "התקליט חיפה",
-          "duration": "2:50",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 455,
+      "alternative_videos": [],
+      "chrono_index": 470,
       "canonical_score": 522.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 95,
-      "dual_role": "naomi_performance",
-      "ver_idx": 4,
-      "ver_total": 4,
-      "song_year": "1975",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
       "recording_year": "1981",
       "year_source": "existing_curated"
     },
     {
-      "index": 694,
-      "title": "שלומית בונה סוכה",
-      "alt_titles": [
-        "שלומית בונה סוכת שלום",
-        "שלומית בונה סכה",
-        "סוכת שלום",
-        "שלומית בונה סכת שלום",
-        "שלומית בונה סוכה מוארת וירוקה"
-      ],
-      "opening_line": "שלומית בונה סכה מוארת וירקה",
-      "year": "1992",
-      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
-      "album_track_number": "",
-      "dual_role": "naomi_performance",
-      "roles": [
-        "author",
-        "composer",
-        "performer",
-        "arranger"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042420205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4451"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034754"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "אילנה רובינא והדודאים",
-        "אילנה רובינא",
-        "נעמי שמר",
-        "מתן אריאל ומיכל קפלן",
-        "אילנית",
-        "רוחמה רז",
-        "אופירה גלוסקא",
-        "דליה עמיהוד",
-        "לאה לופטין",
-        "משינה"
-      ],
-      "catalog_albums": [
-        "1 נעמי שמר - אסיף",
-        "אוסף שירי נעמי שמר לילדים ופעוטות",
-        "הטיול הקטן כל שירי נעמי שמר לילדים",
-        "שירי נעמי שמר",
-        "05     1 חגיגה של חגים",
-        "05    חגיגה של חגים א",
-        "1 זמר לך לגיל הרך",
-        "1 חג לי",
-        "1 חגיגה בצלילים מס",
-        "1 שירי חגים",
-        "1 שירי חגים מספר",
-        "נעמי שמר - כיצד שוברים חמסין (1975)",
-        "כיצד שוברים חמסין",
-        "הקלטות נדירות",
-        "הטיול הקטן: כל שירי נעמי שמר לילדים",
-        "נעמי שמר - אסיף",
-        "אתר שיטים"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "9d8hI1wc_Bs",
-        "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
-        "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
-        "channel": "dayingale",
-        "duration": "27:39",
-        "description": "נעמי שמר, מיקי קם וילדי בי\"ס לאמנויות (1992) (אסיף עם נעמי שמר (1992))",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר, מיקי קם וילדי בי\"ס לאמנויות",
-        "matched_album": "אסיף עם נעמי שמר (1992)",
-        "score": 3200
-      },
-      "alternative_videos": [
-        {
-          "video_id": "zpFGk2nz_-A",
-          "url": "https://www.youtube.com/watch?v=zpFGk2nz_-A",
-          "video_title": "אילנה רובינא והדודאים - שלומית בונה סוכת שלום",
-          "channel": "מיטב שירי הילדים",
-          "duration": "3:23",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "O-OkTuYeFAQ",
-          "url": "https://www.youtube.com/watch?v=O-OkTuYeFAQ",
-          "video_title": "שלומית בונה סוכה",
-          "channel": "נעמי שמר - Topic",
-          "duration": "3:24",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "KrvkKZtYiJs",
-          "url": "https://www.youtube.com/watch?v=KrvkKZtYiJs",
-          "video_title": "נעמי שמר - שלומית בונה סוכה",
-          "channel": "כאן | מוזיקה",
-          "duration": "2:43",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "-4bnvgAYqmo",
-          "url": "https://www.youtube.com/watch?v=-4bnvgAYqmo",
-          "video_title": "שלומית בונה סוכת שלום",
-          "channel": "נעמי שמר - Topic",
-          "duration": "2:56",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "He8KKInGwAE",
-          "url": "https://www.youtube.com/watch?v=He8KKInGwAE",
-          "video_title": "נעמי שמר מבצעת לראשונה את השיר \"שלומית בונה סוכה\" (מתוך \"במזל כוכב\", 1970)",
-          "channel": "כאן ארכיון",
-          "duration": "0:57",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "PkF2Y0bbbCo",
-          "url": "https://www.youtube.com/watch?v=PkF2Y0bbbCo",
-          "video_title": "שלומית בונה סוכה",
-          "channel": "Mashina - Topic",
-          "duration": "1:21",
-          "views": "21,956 צפיות",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 573,
-      "canonical_score": 751.9,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 111,
-      "ver_idx": 5,
-      "ver_total": 5,
-      "song_year": "1970",
-      "recording_year": "1992",
-      "year_source": "video_title"
-    },
-    {
-      "index": 695,
-      "title": "בראש השנה",
-      "alt_titles": [
-        "בראש  השנה",
-        "ראש השנה"
-      ],
-      "opening_line": "בראש השנה בראש השנה פרחה שושנה",
-      "year": "1992",
-      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041600205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5890"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007397"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "מתן אריאל ומיכל קפלן",
-        "שוקולד מנטה מסטיק",
-        "טלפלא",
-        "דפנה ארמוני",
-        "יפה ירקוני",
-        "שלמה ארצי",
-        "מקהלת כפר הדסים",
-        "דודו זכאי ודורית ראובני",
-        "יהורם גאון והגבעתרון",
-        "ורדה זמיר ויונתן בר גיורא"
-      ],
-      "catalog_albums": [
-        "אוסף שירי נעמי שמר לילדים ופעוטות",
-        "הטיול הקטן כל שירי נעמי שמר לילדים",
-        "שירי נעמי שמר",
-        "05     1 חגיגה של חגים",
-        "05    חגיגה של חגים א",
-        "1 זמר לך לגיל הרך",
-        "1 חג לי",
-        "1 חגיגה בצלילים מס",
-        "1 שירי חגים",
-        "1 שירי חגים מספר",
-        "1 שירת נעמי דיסק",
-        "נעמי שמר - כיצד שוברים חמסין (1975)",
-        "כיצד שוברים חמסין",
-        "הטיול הקטן: כל שירי נעמי שמר לילדים",
-        "אתר שיטים"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "fs14OduKHd4",
-        "url": "https://www.youtube.com/watch?v=fs14OduKHd4",
-        "video_title": "כמו חצב עם נעמי שמר – תוכנית מלאה לראש השנה (1992)",
-        "channel": "dayingale",
-        "duration": "25:16",
-        "description": "נעמי שמר, יהורם גאון וילדי בי\"ס לאמנויות (1992) (כמו חצב עם נעמי שמר (1992))",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר, יהורם גאון וילדי בי\"ס לאמנויות",
-        "matched_album": "כמו חצב עם נעמי שמר (1992)",
-        "score": 3200
-      },
-      "alternative_videos": [
-        {
-          "video_id": "PQImPmekD_M",
-          "url": "https://www.youtube.com/watch?v=PQImPmekD_M",
-          "video_title": "נעמי שמר - בראש השנה",
-          "channel": "כאן | מוזיקה",
-          "duration": "2:01",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "o9PxSc8uofg",
-          "url": "https://www.youtube.com/watch?v=o9PxSc8uofg",
-          "video_title": "נעמי שמר - בראש השנה (אנימציה)",
-          "channel": "מיטב שירי הילדים",
-          "duration": "2:10",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "ys-Bbq27Lb4",
-          "url": "https://www.youtube.com/watch?v=ys-Bbq27Lb4",
-          "video_title": "נעמי שמר - בראש השנה",
-          "channel": "מיטב שירי הילדים",
-          "duration": "2:12",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "kF5Lpl7IL6w",
-          "url": "https://www.youtube.com/watch?v=kF5Lpl7IL6w",
-          "video_title": "בראש השנה",
-          "channel": "נעמי שמר - Topic",
-          "duration": "2:16",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "BnKrb-46CNI",
-          "url": "https://www.youtube.com/watch?v=BnKrb-46CNI",
-          "video_title": "שיר עד - בראש השנה - מילים ולחן: נעמי שמר | שירה: מקהלת ילדי הדסים, 1972",
-          "channel": "שיר עד - Shir Ad",
-          "duration": "2:39",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "Picy0oa0wl0",
-          "url": "https://www.youtube.com/watch?v=Picy0oa0wl0",
-          "video_title": "שוקולד מנטה מסטיק - בראש השנה",
-          "channel": "Release - Topic",
-          "duration": "2:20",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 575,
-      "canonical_score": 611.5,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 79,
-      "dual_role": "naomi_performance",
-      "ver_idx": 4,
-      "ver_total": 4,
-      "song_year": "1972",
-      "recording_year": "1992",
-      "year_source": "video_title"
-    },
-    {
-      "index": 696,
-      "title": "נר ראשון של חנוכה",
-      "alt_titles": [
-        "נר ראשון של חנכה",
-        "נר ראשון של חנוכה לי יאיר בחשכה",
-        "אורים שבחלון לי מוסרים דרישת שלום"
-      ],
-      "opening_line": "נר ראשון של חנכה לי יאיר בחשכה",
+      "index": 692,
+      "title": "מועדון החתול שמיל – חנוכה עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
       "year": "",
       "album_group": "תוכניות טלוויזיה ומופעים מלאים",
       "album_track_number": "",
@@ -85541,23 +84260,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042510205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4332"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025630"
-        }
-      ],
+      "archive_links": [],
       "notes": "",
       "sources": [
         "wikipedia",
@@ -85566,27 +84269,8 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "דודו זכאי",
-        "פלייבק",
-        "דנה דמארי",
-        "יהאל כרמלוס",
-        "רינת גבאי"
-      ],
-      "catalog_albums": [
-        "הטיול הקטן כל שירי נעמי שמר לילדים",
-        "15 פסטיבל ישראלי לשירי ילדים",
-        "2 שירי חגים",
-        "אורות מספרים",
-        "חנוכה חגיגת שירים",
-        "ימי החנוכה",
-        "נר ראשון של חנוכה",
-        "שירו שירים לכבוד החנוכה",
-        "שירי חנוכה עם רינת",
-        "הטיול הקטן: כל שירי נעמי שמר לילדים",
-        "נעמי שמר - ספר ארבע"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "selected_video": {
@@ -85603,73 +84287,81 @@
         "score": 3200,
         "performer_detail": "החתול שמיל"
       },
-      "alternative_videos": [
-        {
-          "video_id": "VtH6NkAXl20",
-          "url": "https://www.youtube.com/watch?v=VtH6NkAXl20",
-          "video_title": "נעמי שמר נר ראשון של חנוכה",
-          "channel": "נוסטלגיה ישראלית",
-          "duration": "2:35",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "EN9teQUDlPI",
-          "url": "https://www.youtube.com/watch?v=EN9teQUDlPI",
-          "video_title": "נר ראשון של חנוכה",
-          "channel": "Release - Topic",
-          "duration": "2:35",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "a49WH6PKzKY",
-          "url": "https://www.youtube.com/watch?v=a49WH6PKzKY",
-          "video_title": "נר ראשון של חנוכה",
-          "channel": "Release - Topic",
-          "duration": "2:35",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "E3V70DpK_EI",
-          "url": "https://www.youtube.com/watch?v=E3V70DpK_EI",
-          "video_title": "נר ראשון של חנוכה",
-          "channel": "נעמי שמר - Topic",
-          "duration": "2:33",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "mpPxqJrum-M",
-          "url": "https://www.youtube.com/watch?v=mpPxqJrum-M",
-          "video_title": "נעמי שמר בפסטיבל שירי ילדים מס' 15 עם השיר \"נר ראשון של חנוכה\" (1984)",
-          "channel": "ללי שמר",
-          "duration": "7:33",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 692,
+      "alternative_videos": [],
+      "chrono_index": 697,
       "canonical_score": 151.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים וביצועים מוכרים",
       "acum_versions_count": 12,
-      "dual_role": "naomi_performance",
-      "ver_idx": 3,
-      "ver_total": 3,
-      "song_year": "1984",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
       "recording_year": "",
       "year_source": ""
     },
     {
-      "index": 697,
-      "title": "מחרוזת שירי אביב",
-      "alt_titles": [
-        "אביב",
-        "מחרוזת אביב"
+      "index": 693,
+      "title": "על כל אלה – הדרן לנעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1991",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
       ],
-      "opening_line": "פנה הגשם, חלף, הלך לו",
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "nMxKk66pAzc",
+        "url": "https://www.youtube.com/watch?v=nMxKk66pAzc",
+        "video_title": "על כל אלה – הדרן לנעמי שמר – המופע המלא (1991)",
+        "channel": "dayingale",
+        "duration": "1:32:07",
+        "description": "נעמי שמר ואמני ישראל (מופע הצדעה מלא, 1991) (הדרן לנעמי שמר (1991))",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר ואמני ישראל",
+        "matched_album": "הדרן לנעמי שמר (1991)",
+        "score": 3200,
+        "performer_detail": "מופע הצדעה מלא"
+      },
+      "alternative_videos": [],
+      "chrono_index": 571,
+      "canonical_score": 2280.2,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 262,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "1991",
+      "year_source": "video_title"
+    },
+    {
+      "index": 694,
+      "title": "לספר ביציאת מצרים עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
       "year": "1992",
       "album_group": "תוכניות טלוויזיה ומופעים מלאים",
       "album_track_number": "",
@@ -85679,20 +84371,12 @@
       "role_category": "performance_only",
       "role_label_heb": "ביצוע: נעמי שמר (מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר)",
       "co_creators_heb": "מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (פנה הגשם – מחרוזת שירי אביב)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990036184600205171/NLI"
-        }
-      ],
+      "archive_links": [],
       "notes": "",
       "sources": [
         "stereo_ve_mono"
       ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
+      "catalog_performers": [],
       "catalog_albums": [],
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
@@ -85710,34 +84394,84 @@
         "score": 3200,
         "performer_detail": "תוכנית לפסח"
       },
-      "alternative_videos": [
-        {
-          "video_id": "ydCddPTqZmo",
-          "url": "https://www.youtube.com/watch?v=ydCddPTqZmo",
-          "video_title": "נעמי שמר - מחרוזת אביב, שירי פסח",
-          "channel": "Gila Hassid",
-          "duration": "2:34",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
+      "alternative_videos": [],
       "chrono_index": 581,
       "canonical_score": 8.8,
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "acum_versions_count": 0,
-      "dual_role": "naomi_performance",
-      "ver_idx": 2,
-      "ver_total": 2,
+      "ver_idx": 1,
+      "ver_total": 1,
       "song_year": "",
       "recording_year": "1992",
       "year_source": "video_title"
     },
     {
-      "alt_titles": [
-        "חברים שלי עשו לי מעיל"
+      "index": 695,
+      "title": "לכל שירייך עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1992",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer",
+        "arranger"
       ],
-      "opening_line": "החברים שלי עשו לי מעיל",
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "mnXZeefSK8w",
+        "url": "https://www.youtube.com/watch?v=mnXZeefSK8w",
+        "video_title": "לכל שירייך עם נעמי שמר – תוכנית מלאה ליום ירושלים (1992)",
+        "channel": "dayingale",
+        "duration": "30:21",
+        "description": "נעמי שמר (תוכנית ליום ירושלים, 1992) (לכל שירייך עם נעמי שמר (1992))",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "לכל שירייך עם נעמי שמר (1992)",
+        "score": 3200,
+        "performer_detail": "תוכנית ליום ירושלים"
+      },
+      "alternative_videos": [],
+      "chrono_index": 578,
+      "canonical_score": 2941.9,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 552,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "1992",
+      "year_source": "video_title"
+    },
+    {
+      "index": 696,
+      "title": "כמו חצב עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1992",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
       "roles": [
         "author",
         "composer",
@@ -85746,23 +84480,115 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042570205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6725"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1122353"
-        }
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
       ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "fs14OduKHd4",
+        "url": "https://www.youtube.com/watch?v=fs14OduKHd4",
+        "video_title": "כמו חצב עם נעמי שמר – תוכנית מלאה לראש השנה (1992)",
+        "channel": "dayingale",
+        "duration": "25:16",
+        "description": "נעמי שמר, יהורם גאון וילדי בי\"ס לאמנויות (1992) (כמו חצב עם נעמי שמר (1992))",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר, יהורם גאון וילדי בי\"ס לאמנויות",
+        "matched_album": "כמו חצב עם נעמי שמר (1992)",
+        "score": 3200
+      },
+      "alternative_videos": [],
+      "chrono_index": 580,
+      "canonical_score": 611.5,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 79,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "1992",
+      "year_source": "video_title"
+    },
+    {
+      "index": 697,
+      "title": "אסיף עם נעמי שמר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1992",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer",
+        "arranger"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "9d8hI1wc_Bs",
+        "url": "https://www.youtube.com/watch?v=9d8hI1wc_Bs",
+        "video_title": "אסיף עם נעמי שמר – תוכנית מלאה לסוכות (1992)",
+        "channel": "dayingale",
+        "duration": "27:39",
+        "description": "נעמי שמר, מיקי קם וילדי בי\"ס לאמנויות (1992) (אסיף עם נעמי שמר (1992))",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר, מיקי קם וילדי בי\"ס לאמנויות",
+        "matched_album": "אסיף עם נעמי שמר (1992)",
+        "score": 3200
+      },
+      "alternative_videos": [],
+      "chrono_index": 579,
+      "canonical_score": 751.9,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 111,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "1992",
+      "year_source": "video_title"
+    },
+    {
+      "alt_titles": [],
+      "opening_line": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
       "sources": [
         "shironet",
         "acum",
@@ -85770,28 +84596,13 @@
         "discogs",
         "nli"
       ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "נעמי שמר ולהקת אלף שיר ושיר",
-        "נעמי שמר ודודו אלהרר",
-        "שמרית דרור",
-        "ליאה קניג",
-        "להקת אלף שירים ושיר",
-        "מארג'ה ג'אפינן"
-      ],
-      "catalog_albums": [
-        "נעמי שמר על כל אלה",
-        "1 שירת נעמי דיסק",
-        "2 שירת נעמי דיסק",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "נעמי שמר - סימני דרך"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "canonical_score": 178.2,
       "acum_versions_count": 8,
-      "song_year": "2002",
+      "song_year": "",
       "index": 698,
-      "title": "המעיל",
+      "title": "אלף שירים ושיר – פסטיבל עין גב (קטע)",
       "year": "2002",
       "recording_year": "2002",
       "year_source": "archive_desc",
@@ -85817,17 +84628,13 @@
       "alternative_videos": [],
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "ver_idx": 2,
-      "ver_total": 2,
-      "dual_role": "naomi_performance",
+      "ver_idx": 1,
+      "ver_total": 1,
       "chrono_index": 618
     },
     {
-      "alt_titles": [
-        "נעה",
-        "נועה נולדה בשדה בין דשא לאבן"
-      ],
-      "opening_line": "נעה נולדה בשדה בין דשא לאבן",
+      "alt_titles": [],
+      "opening_line": "",
       "roles": [
         "author",
         "composer",
@@ -85837,23 +84644,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043140205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5033"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025038"
-        }
-      ],
+      "archive_links": [],
       "sources": [
         "wikipedia",
         "shironet",
@@ -85863,49 +84654,13 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "בצל ירוק ונחמה הנדל",
-        "אריק לביא",
-        "הגבעטרון",
-        "נחמה (הלנה) הנדל",
-        "שולי נתן",
-        "מיטל טרבלסי",
-        "להקת הנח\"ל",
-        "אנסמבל קולי חדש"
-      ],
-      "catalog_albums": [
-        "1 נעמי שמר אסיף",
-        "13 ביולי 1930 נעמי שמר",
-        "אחר קציר הגבעטרון בשירי נעמי שמר",
-        "אחר קציר שירי נעמי שמר",
-        "חורשת האקליפטוס משירי נעמי שמר",
-        "מבחר שירי נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר אקפלה",
-        "נעמי שמר משירי זמר נודד",
-        "שיריה היפים של נעמי שמר",
-        "שנה טובה שם שירי נעמי שמר",
-        "1 ארבע אחרי הצהרים דיסק",
-        "1 ממעוף העפרוני-דיסק",
-        "1 שירת נעמי דיסק",
-        "2 שירת נעמי דיסק",
-        "ארבע אחר הצהריים חלק ב בוא שיר עבר",
-        "הגבעטרון - אחר קציר, משירי נעמי שמר (1988)",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
-        "הקלטות נדירות",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "שנה טובה עם שירי נעמי שמר",
-        "סימני דרך = Road Signs",
-        "נעמי שמר - אסיף",
-        "הספרייה הלאומית"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "canonical_score": 450.5,
       "acum_versions_count": 57,
-      "song_year": "1957",
+      "song_year": "",
       "index": 699,
-      "title": "נועה",
+      "title": "אלף שירים ושיר – נעמי שמר ודודו אלהרר",
       "year": "",
       "recording_year": "",
       "year_source": "",
@@ -85931,17 +84686,13 @@
       "alternative_videos": [],
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "ver_idx": 9,
-      "ver_total": 9,
-      "dual_role": "naomi_performance",
-      "chrono_index": 668
+      "ver_idx": 1,
+      "ver_total": 1,
+      "chrono_index": 696
     },
     {
-      "alt_titles": [
-        "כמו להיות ירדן",
-        "לשיר"
-      ],
-      "opening_line": "לשיר זה כמו להיות ירדן",
+      "alt_titles": [],
+      "opening_line": "",
       "roles": [
         "author",
         "composer",
@@ -85950,23 +84701,7 @@
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
       "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042130205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4869"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1574592"
-        }
-      ],
+      "archive_links": [],
       "sources": [
         "wikipedia",
         "shironet",
@@ -85977,53 +84712,13 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "מירי אלוני וחבורת בימות",
-        "דודו זכאי",
-        "עוזי מאירי",
-        "מירי אלוני",
-        "פינה בעמק",
-        "הגבעטרון",
-        "הבחורים מאפיקים",
-        "ירדנה ארזי",
-        "חבורת בימות",
-        "אנסמבל קולי חדש"
-      ],
-      "catalog_albums": [
-        "13 ביולי 1930 נעמי שמר",
-        "2 נעמי שמר אסיף",
-        "חורשת האקליפטוס משירי נעמי שמר",
-        "כולם שרים נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר אקפלה",
-        "נעמי שמר חורשת האקליפטוס",
-        "על כנף המנגינה - נעמי שמר",
-        "שירי נעמי שמר",
-        "שנה טובה שם שירי נעמי שמר",
-        "1 שירת נעמי דיסק",
-        "2 שירת נעמי דיסק",
-        "30 שנה לאלדן",
-        "4 מי ידע שכך יהיה חלק ב דיסק",
-        "BEST OF LIGHT CLASSICAL MUSIC",
-        "VOCES DE ENCUENIRO",
-        "אילנה כץ",
-        "כולם שרים את נעמי שמר (1975)",
-        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "שנה טובה עם שירי נעמי שמר",
-        "סימני דרך = Road Signs",
-        "כולם שרים את נעמי שמר",
-        "חבורת בימות-שירי נעמי שמר",
-        "נעמי שמר - אסיף",
-        "הספרייה הלאומית"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "canonical_score": 497.8,
       "acum_versions_count": 73,
-      "song_year": "1972",
+      "song_year": "",
       "index": 700,
-      "title": "לשיר זה כמו להיות ירדן",
+      "title": "לשיר זה כמו להיות ירדן – פסטיבל עין גב",
       "year": "2002",
       "recording_year": "2002",
       "year_source": "archive_desc",
@@ -86049,19 +84744,13 @@
       "alternative_videos": [],
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "ver_idx": 4,
-      "ver_total": 4,
-      "dual_role": "naomi_performance",
-      "chrono_index": 614
+      "ver_idx": 1,
+      "ver_total": 1,
+      "chrono_index": 617
     },
     {
-      "alt_titles": [
-        "כנרת (שם הרי גולן)",
-        "כנרת - שם הרי גולן",
-        "שם הרי גולן",
-        "שם הרי גולן הושט היד וגע בם"
-      ],
-      "opening_line": "שם הרי גולן הושט היד וגע בם",
+      "alt_titles": [],
+      "opening_line": "",
       "roles": [
         "composer",
         "performer"
@@ -86069,23 +84758,7 @@
       "role_category": "music_only",
       "role_label_heb": "לחן: נעמי שמר · מילים: רחל המשוררת",
       "co_creators_heb": "מילים: רחל המשוררת",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037055990205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1685"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019172"
-        }
-      ],
+      "archive_links": [],
       "sources": [
         "wikipedia",
         "shironet",
@@ -86095,48 +84768,13 @@
         "musicbrainz",
         "nli"
       ],
-      "catalog_performers": [
-        "להקת פיקוד המרכז",
-        "נתנאלה",
-        "תזמורת שפיה",
-        "חוה אלברשטיין",
-        "אברהם פררה וחבורת אפי נצר",
-        "לירון נרגד",
-        "להקות צה\"ל",
-        "אפי בן ישראל",
-        "בועז שרעבי"
-      ],
-      "catalog_albums": [
-        "1 נעמי שמר אסיף",
-        "כולם שרים נעמי שמר",
-        "לשיר נעמי שמר",
-        "מבחר שירי נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר חורשת האקליפטוס",
-        "1 DVD הלהקות הצבאיות",
-        "1 בכל זאת זה צובט בלב",
-        "1 החיטה צומחת שוב",
-        "1 שירת נעמי דיסק",
-        "1957-1989 להקת פיקוד המרכז",
-        "2 DVD הלהקות הצבאיות",
-        "2 צעד קדימה",
-        "2 ריקודי מעגל בסיסי",
-        "נעמי שמר - שירי זמר נודד (1973)",
-        "כולם שרים את נעמי שמר (1975)",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "סימני דרך = Road Signs",
-        "כולם שרים את נעמי שמר",
-        "לחם האוהבים: משיריה היפים של נעמי שמר",
-        "1978-06-10: שירים מאת רחל",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - ספר גימל"
-      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
       "canonical_score": 622.0,
       "acum_versions_count": 87,
-      "song_year": "1964",
+      "song_year": "",
       "index": 701,
-      "title": "כנרת",
+      "title": "פרידה והלווייתה של נעמי שמר בכנרת",
       "year": "2004",
       "recording_year": "2004",
       "year_source": "video_title",
@@ -86162,10 +84800,9 @@
       "alternative_videos": [],
       "canonical_layer": 3,
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "ver_idx": 4,
-      "ver_total": 4,
-      "dual_role": "additional_performance",
-      "chrono_index": 620
+      "ver_idx": 1,
+      "ver_total": 1,
+      "chrono_index": 623
     },
     {
       "index": 702,
