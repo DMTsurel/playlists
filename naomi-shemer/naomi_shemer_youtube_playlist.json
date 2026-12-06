@@ -4521,7 +4521,7 @@
       ],
       "opening_line": "ולפעמים החגיגה נגמרת כבוי אורות",
       "year": "1977",
-      "album_group": "סינגל / ביצוע בודד",
+      "album_group": "שירים בצוותא עם נעמי שמר (1977)",
       "album_track_number": "",
       "roles": [
         "author",
@@ -4611,8 +4611,9 @@
         "tier": "3_naomi_performance",
         "tier_label": "3. ביצוע של נעמי שמר",
         "matched_performer": "נעמי שמר",
-        "matched_album": "",
-        "score": 3000
+        "matched_album": "שירים בצוותא עם נעמי שמר (1977)",
+        "score": 3000,
+        "performer_detail": "בליווי יהורם גאון, אריק לביא, שלומית אהרון, נורית גלרון, אסתר ואפרים שמיר וקהל"
       },
       "alternative_videos": [
         {

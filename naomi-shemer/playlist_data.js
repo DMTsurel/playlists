@@ -2563,8 +2563,8 @@ window.PLAYLIST_DATA = {
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע של נעמי שמר",
       "perf": "נעמי שמר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
+      "alb": "שירים בצוותא עם נעמי שמר (1977)",
+      "alb_group": "שירים בצוותא עם נעמי שמר (1977)",
       "alb_trk": 999,
       "role_cat": "words_and_music",
       "role_label": "מילים ולחן: נעמי שמר",
@@ -2623,7 +2623,8 @@ window.PLAYLIST_DATA = {
           "dur": "3:18",
           "src": "same_song_performance"
         }
-      ]
+      ],
+      "perf_detail": "בליווי יהורם גאון, אריק לביא, שלומית אהרון, נורית גלרון, אסתר ואפרים שמיר וקהל"
     },
     {
       "n": 30,
