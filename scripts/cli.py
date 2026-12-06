@@ -12,18 +12,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from core.backup import archive_composer_wayback, backup_composer_metadata  # noqa: E402
-from core.build_site import build_all, build_composer, build_hub  # noqa: E402
-from core.catalog_collector import collect_composer_catalog  # noqa: E402
 from core.config import list_enabled_slugs, load_composer  # noqa: E402
-from core.health import check_composer_health, heal_composer_playlist  # noqa: E402
-from core.qa import audit_composer, format_qa_report  # noqa: E402
-from core.ranking import rank_composer_playlist  # noqa: E402
-from core.scaffold import scaffold_composer  # noqa: E402
-from core.streaming_matcher import match_composer_streaming  # noqa: E402
-from core.year_verifier import format_year_verification_report, verify_composer_years  # noqa: E402
-from core.youtube_finder import find_composer_videos  # noqa: E402
-from core.youtube_uploader import upload_composer_via_cookies, upload_composer_via_oauth  # noqa: E402
 
 
 def _resolve_targets(parser: argparse.ArgumentParser, slug: str | None, all_flag: bool) -> list[str]:
@@ -145,11 +134,15 @@ def main() -> int:
         return 0
 
     if args.command == "hub":
+        from core.build_site import build_hub
+
         hub_path = build_hub()
         print(f"✔ עודכן שער המלחינים: {hub_path}")
         return 0
 
     if args.command == "build":
+        from core.build_site import build_all, build_composer
+
         if args.all:
             build_all(standalone=args.standalone)
             return 0
@@ -159,6 +152,8 @@ def main() -> int:
         return 0
 
     if args.command == "health":
+        from core.health import check_composer_health
+
         targets = _resolve_targets(p_health, args.slug, args.all)
         exit_code = 0
         for slug in targets:
@@ -178,6 +173,8 @@ def main() -> int:
         return exit_code
 
     if args.command == "heal":
+        from core.health import heal_composer_playlist
+
         for slug in _resolve_targets(p_heal, args.slug, args.all):
             heal_composer_playlist(
                 slug,
@@ -188,16 +185,22 @@ def main() -> int:
         return 0
 
     if args.command == "backup":
+        from core.backup import backup_composer_metadata
+
         for slug in _resolve_targets(p_backup, args.slug, args.all):
             backup_composer_metadata(slug)
         return 0
 
     if args.command == "wayback":
+        from core.backup import archive_composer_wayback
+
         for slug in _resolve_targets(p_wb, args.slug, args.all):
             archive_composer_wayback(slug, check_all=args.all_videos, save=args.save, limit=args.limit)
         return 0
 
     if args.command == "rank":
+        from core.ranking import rank_composer_playlist
+
         res = rank_composer_playlist(
             args.slug,
             views_file=Path(args.views_file) if args.views_file else None,
@@ -214,6 +217,8 @@ def main() -> int:
         return 0
 
     if args.command == "spotify":
+        from core.streaming_matcher import match_composer_streaming
+
         match_composer_streaming(
             args.slug,
             cache_file=Path(args.cache_file) if args.cache_file else None,
@@ -223,6 +228,8 @@ def main() -> int:
         return 0
 
     if args.command == "qa":
+        from core.qa import audit_composer, format_qa_report
+
         targets = _resolve_targets(p_qa, args.slug, args.all)
         reports = [audit_composer(slug) for slug in targets]
         for rep in reports:
@@ -237,6 +244,8 @@ def main() -> int:
         return 0
 
     if args.command == "init-composer":
+        from core.scaffold import scaffold_composer
+
         res = scaffold_composer(
             args.slug,
             name_he=args.name_he,
@@ -248,6 +257,8 @@ def main() -> int:
         return 0
 
     if args.command == "collect":
+        from core.catalog_collector import collect_composer_catalog
+
         src_filter = {s.strip() for s in args.sources.split(",") if s.strip()} if args.sources else None
         cat = collect_composer_catalog(
             args.slug,
@@ -261,6 +272,8 @@ def main() -> int:
         return 0
 
     if args.command == "find-videos":
+        from core.youtube_finder import find_composer_videos
+
         res = find_composer_videos(
             args.slug,
             cache_only=args.cache_only,
@@ -279,9 +292,13 @@ def main() -> int:
 
     if args.command == "upload":
         if args.cookies:
+            from core.youtube_uploader import upload_composer_via_cookies
+
             upload_composer_via_cookies(args.slug, args.cookies, privacy=args.privacy)
             return 0
         if args.oauth:
+            from core.youtube_uploader import upload_composer_via_oauth
+
             upload_composer_via_oauth(
                 args.slug,
                 client_secret=Path(args.client_secret) if args.client_secret else None,
@@ -296,6 +313,8 @@ def main() -> int:
         return 0
 
     if args.command == "verify-years":
+        from core.year_verifier import format_year_verification_report, verify_composer_years
+
         rep = verify_composer_years(
             args.slug,
             fetch_missing=args.fetch_missing,
@@ -308,6 +327,8 @@ def main() -> int:
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(json.dumps(rep, ensure_ascii=False, indent=2), encoding="utf-8")
         if args.apply and not args.no_rebuild:
+            from core.build_site import build_composer
+
             build_composer(args.slug, rebuild_hub=True)
         return 0
 
