@@ -167,6 +167,20 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "4:08",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -261,6 +275,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "4:08",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -345,6 +366,20 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "4:34",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_lIQdZryBCs",
+          "vtitle": "Al Kol Eyle",
+          "ch": "Theodore Bikel - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oxzR9Z-kG6Q",
+          "vtitle": "קולולם עם שלומי שבת | יום העצמאות ה-70 | על כל אלה - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "5:51",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -428,6 +463,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "הגבעטרון - על כל אלה",
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "4:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_lIQdZryBCs",
+          "vtitle": "Al Kol Eyle",
+          "ch": "Theodore Bikel - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oxzR9Z-kG6Q",
+          "vtitle": "קולולם עם שלומי שבת | יום העצמאות ה-70 | על כל אלה - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "5:51",
           "src": "same_song_performance"
         }
       ]
@@ -885,6 +934,13 @@ window.PLAYLIST_DATA = {
           "ch": "קובי אשרת - הערוץ הרשמי ",
           "dur": "3:05",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "erGG9tlYbBk",
+          "vtitle": "דודו טסה | אני גיטרה",
+          "ch": "דודו טסה",
+          "dur": "3:31",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -969,6 +1025,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "שולי רנד - שירת העשבים",
           "ch": "Football4EverIL",
           "dur": "2:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sFfgH0oJdwE",
+          "vtitle": "שירת העשבים-אתי אנקרי",
+          "ch": "alon eingev",
+          "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "mypB2220Rfk",
+          "vtitle": "שירת העשבים - אברהם פריד // Shirat Ha'asavim",
+          "ch": "Avraham Fried אברהם פריד",
+          "dur": "3:58",
           "src": "same_song_performance"
         }
       ],
@@ -1055,6 +1125,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "שולי רנד - שירת העשבים",
           "ch": "Football4EverIL",
           "dur": "2:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sFfgH0oJdwE",
+          "vtitle": "שירת העשבים-אתי אנקרי",
+          "ch": "alon eingev",
+          "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "mypB2220Rfk",
+          "vtitle": "שירת העשבים - אברהם פריד // Shirat Ha'asavim",
+          "ch": "Avraham Fried אברהם פריד",
+          "dur": "3:58",
           "src": "same_song_performance"
         }
       ]
@@ -1346,6 +1430,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "חורשת האקליפטוס | האחיות שמר (1966)",
           "ch": "2121Archive",
           "dur": "2:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "AuYOGchQ6XI",
+          "vtitle": "אישתר - חורשת האקליפטוס",
+          "ch": "יקיר דסא",
+          "dur": "6:10",
           "src": "same_song_performance"
         }
       ]
@@ -1783,6 +1874,20 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "2:18",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "7kj9X6BnPKE",
+          "vtitle": "שנים עשר ירחים - עפרה חזה",
+          "ch": "HeapJoe",
+          "dur": "1:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "FZp12hlp4gk",
+          "vtitle": "עוזי חיטמן - שניים עשר ירחים",
+          "ch": "מיטב שירי הילדים",
+          "dur": "1:32",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -2020,6 +2125,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israeli Classics קלאסיקה ישראלית",
           "dur": "3:20",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "cRAhfb9Ypw8",
+          "vtitle": "אגם בוחבוט עם אוגדה 36 - \"שבחי מעוז\" - חנוכה 2023",
+          "ch": "חיל החינוך והנוער",
+          "dur": "2:58",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -2098,6 +2210,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israeli Classics קלאסיקה ישראלית",
           "dur": "3:20",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "cRAhfb9Ypw8",
+          "vtitle": "אגם בוחבוט עם אוגדה 36 - \"שבחי מעוז\" - חנוכה 2023",
+          "ch": "חיל החינוך והנוער",
+          "dur": "2:58",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -2529,6 +2648,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:18",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "-P0Gnvk5Kmk",
+          "vtitle": "קולולם | להתחיל מבראשית | החגיגה נגמרת - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "4:45",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -2622,6 +2748,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:18",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "-P0Gnvk5Kmk",
+          "vtitle": "קולולם | להתחיל מבראשית | החגיגה נגמרת - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "4:45",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "בליווי יהורם גאון, אריק לביא, שלומית אהרון, נורית גלרון, אסתר ואפרים שמיר וקהל"
@@ -2697,6 +2830,13 @@ window.PLAYLIST_DATA = {
           "ch": "Rona Kenan",
           "dur": "3:48",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "q4zRVBV0010",
+          "vtitle": "אל בורות המים",
+          "ch": "Amir Benayoun - Topic",
+          "dur": "3:02",
+          "src": "same_song_performance"
         }
       ],
       "musical": "הסרט \"אל בורות המים\" (1982)"
@@ -3227,6 +3367,13 @@ window.PLAYLIST_DATA = {
           "ch": "אוצר הזמר העברי",
           "dur": "3:32",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "jd4eLSSa1Xs",
+          "vtitle": "בנימין (ביני) לנדאו - ייבנה המקדש (שירו של אבא)",
+          "ch": "ניגון ישראלי",
+          "dur": "3:43",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -3476,6 +3623,13 @@ window.PLAYLIST_DATA = {
           "ch": "IBA Classics",
           "dur": "2:37",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "Ar_Ua0MBt_w",
+          "vtitle": "אריק איינשטיין - אהבת פועלי הבניין",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "2:53",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -3723,6 +3877,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שמעון בר - עיר לבנה",
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "3:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Hn3qURvHgUE",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:30",
           "src": "same_song_performance"
         }
       ]
@@ -4603,6 +4764,13 @@ window.PLAYLIST_DATA = {
           "ch": "אוצר הזמר העברי",
           "dur": "2:53",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "L7SIZBSQ6DM",
+          "vtitle": "העיר באפור הדודאים מילים לחן ועיבוד נעמי שמר 1967",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:28",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -5441,6 +5609,27 @@ window.PLAYLIST_DATA = {
           "ch": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
           "dur": "2:57",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "kx96l5hmqUA",
+          "vtitle": "מטריה בשניים",
+          "ch": "Shula Chen - Topic",
+          "dur": "2:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ziATm-51Zc0",
+          "vtitle": "מטריה בשניים(שנינו יחד תחת מטריה אחת)-דני רובס ואילנית",
+          "ch": "alon eingev",
+          "dur": "3:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "J8vmTovE2x0",
+          "vtitle": "מטריה בשניים אסתר עופרים וחיים טופול 1968-באנגלית",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:47",
+          "src": "same_song_performance"
         }
       ],
       "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
@@ -5765,6 +5954,13 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "3:25",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "ms-YfEQM9E8",
+          "vtitle": "יהושע לימוני // חבלי משיח (נעמי שמר)",
+          "ch": "יהושע לימוני - Yehoshua Limoni",
+          "dur": "3:26",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -5843,6 +6039,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "על הסכין (שיר השוק)",
           "ch": "Release - Topic",
           "dur": "2:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "3CdoBLw1V9w",
+          "vtitle": "שיר השוק נחמה הנדל",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:20",
           "src": "same_song_performance"
         }
       ]
@@ -6016,6 +6219,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "ללי שמר על מופע משירי נעמי שמר במלאת 95 להולדתה (2025)",
           "ch": "ללי שמר",
           "dur": "1:03",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "9NbtBvkX2TI",
+          "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
+          "ch": "Idan Raichel - Topic",
+          "dur": "2:06",
           "src": "same_song_performance"
         }
       ]
@@ -6375,6 +6585,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:22",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_Yz2RSzE7c8",
+          "vtitle": "חיים טופול, שר נעמי שמר   כיבוי אורות",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:31",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -6465,6 +6682,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "Hagevatron | כיבוי אורות - הגבעטרון - אחר קציר",
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:22",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_Yz2RSzE7c8",
+          "vtitle": "חיים טופול, שר נעמי שמר   כיבוי אורות",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:31",
           "src": "same_song_performance"
         }
       ]
@@ -6617,6 +6841,13 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "5:20",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "O9CoiUnwJ5A",
+          "vtitle": "עדי ביטי - הו רב חובל - בית ספר למוסיקה",
+          "ch": "עדי ביטי - הערוץ הרשמי",
+          "dur": "3:08",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "O Captain! My Captain!",
@@ -7173,6 +7404,20 @@ window.PLAYLIST_DATA = {
           "ch": "Chava Alberstein - חוה אלברשטיין",
           "dur": "3:57",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "99iIWvXtsqc",
+          "vtitle": "ישי לוי אהבה בת עשרים Ishay Levi",
+          "ch": "Ishay Levi Official ישי לוי",
+          "dur": "4:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ymL0Whh7V_I",
+          "vtitle": "יובל דיין שרה אהבה בת עשרים",
+          "ch": "בית אבי חי",
+          "dur": "3:24",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "La Chanson des vieux amants",
@@ -7247,6 +7492,20 @@ window.PLAYLIST_DATA = {
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:21",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "8UcwA-Zk3JQ",
+          "vtitle": "הלהקה - אילו ציפורים (קליפ)",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:23",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "GoWmzpyfv0Y",
+          "vtitle": "שלומי שבת - אילו ציפורים",
+          "ch": "shlomishabatofficiaI",
+          "dur": "3:12",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "Si tous les oiseaux",
@@ -7311,6 +7570,27 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "3:00",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "WFOhRFYM1wM",
+          "vtitle": "אסיף- נעמי שמר וילדי בית הספר לאמנויות.",
+          "ch": "kapulskyon",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "uqOoO342wNg",
+          "vtitle": "אסיף (אסוף את המעשים) - מיכל טל",
+          "ch": "מיכל טל - הערוץ הרשמי 𝆕",
+          "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "xkGxvP-tw1w",
+          "vtitle": "יהודית רביץ - אסיף | קליפ",
+          "ch": "מוזיקה ישראלית",
+          "dur": "3:27",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "סולניות: גני תמיר ויובל נדב"
@@ -7387,6 +7667,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "יהודית רביץ - אסיף | קליפ",
           "ch": "מוזיקה ישראלית",
           "dur": "3:27",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "XUR6jL3D6N8",
+          "vtitle": "בנות בצל ירוק 80 - אסיף",
+          "ch": "morke mor",
+          "dur": "2:59",
           "src": "same_song_performance"
         }
       ]
@@ -8672,6 +8959,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "1:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "05G_fobbhb0",
+          "vtitle": "על כנפי הכסף",
+          "ch": "Release - Topic",
+          "dur": "1:48",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -8755,6 +9049,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "נעמי שמר - בבית חלומותי",
           "ch": "נעמי שמר - Topic",
           "dur": "2:10",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "TGRVtcThDf4",
+          "vtitle": "בית חלומותי",
+          "ch": "אפרת בן צור - Topic",
+          "dur": "4:25",
           "src": "same_song_performance"
         }
       ],
@@ -8847,6 +9148,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "האחיות שמר - בית חלומותיי (1966)",
           "ch": "דודי פטימר",
           "dur": "2:15",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "TGRVtcThDf4",
+          "vtitle": "בית חלומותי",
+          "ch": "אפרת בן צור - Topic",
+          "dur": "4:25",
           "src": "same_song_performance"
         }
       ]
@@ -9503,6 +9811,20 @@ window.PLAYLIST_DATA = {
           "ch": "Guy Alon",
           "dur": "3:07",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "SiN-Wkyvj4w",
+          "vtitle": "איילת  אהבים  עליזה עזיקרי",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:40",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_Fxy_CFR78Q",
+          "vtitle": "אריק איינשטיין ויהודית רביץ - איילת אהבים",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:04",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "Ο Ταχυδρόμος πέθανε",
@@ -9811,6 +10133,13 @@ window.PLAYLIST_DATA = {
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "2:58",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "R-bu_zssUEk",
+          "vtitle": "הלילה הולך בשדרות נחמה הנדל- מילים ולחן נעמי שמר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:34",
+          "src": "same_song_performance"
         }
       ],
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
@@ -9894,6 +10223,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שמעון ישראלי, הלילה הולך בשדרות, נעמי שמר ליד הפסנתר, Shimon Israeli 1958",
           "ch": "ami yarimi",
           "dur": "2:58",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "R-bu_zssUEk",
+          "vtitle": "הלילה הולך בשדרות נחמה הנדל- מילים ולחן נעמי שמר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:34",
           "src": "same_song_performance"
         }
       ]
@@ -10301,6 +10637,13 @@ window.PLAYLIST_DATA = {
           "ch": "אוריה גדות",
           "dur": "4:34",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "0krT8xzNbyM",
+          "vtitle": "בדמייך חיי - רוחמה רז (2014)",
+          "ch": "רוחמה רז - הערוץ הרשמי",
+          "dur": "4:31",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -12298,6 +12641,13 @@ window.PLAYLIST_DATA = {
           "ch": "אלי פרץ",
           "dur": "3:40",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "AIvWs1y1jLc",
+          "vtitle": "שלמה ניצן ורננים   על הדרך עץ עומד",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "4:14",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "אויפן וועג שטייט א בוים",
@@ -12624,6 +12974,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "4:00",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "T9Q-EXevnts",
+          "vtitle": "אילי גורליצקי -  מסעות בנימין מטודלה",
+          "ch": "Guy Alon",
+          "dur": "3:18",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -13477,6 +13834,13 @@ window.PLAYLIST_DATA = {
           "ch": "כאן | מוזיקה",
           "dur": "1:57",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "WhoJgSteCmI",
+          "vtitle": "שיר ערש לצבעים - נחמה הנדל",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:01",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -13560,6 +13924,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר עד - שיר ערש לצבעים - מילים ולחן: נעמי שמר | ביצוע: הדודאים, 1959 - The Dudaim",
           "ch": "שיר עד - Shir Ad",
           "dur": "2:15",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "WhoJgSteCmI",
+          "vtitle": "שיר ערש לצבעים - נחמה הנדל",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:01",
           "src": "same_song_performance"
         }
       ]
@@ -14445,6 +14816,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "בקיץ",
           "ch": "Release - Topic",
           "dur": "2:56",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "U-30oT8Nsww",
+          "vtitle": "שמעון בר - בקיץ",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "2:14",
           "src": "same_song_performance"
         }
       ],
@@ -15818,6 +16196,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "2:31",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "ZMAdkTaAhqw",
+          "vtitle": "חנן יובל, פוריה פינגרר ורות בן אברהם - מצעד האביב",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:39",
+          "src": "same_song_performance"
         }
       ],
       "musical": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
@@ -17616,6 +18001,13 @@ window.PLAYLIST_DATA = {
           "ch": "קובי אשרת - הערוץ הרשמי ",
           "dur": "3:01",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "RoUjcDIWqwc",
+          "vtitle": "זהירות בונים כאן חוה אלברשטיין 1967",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:11",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -17694,6 +18086,13 @@ window.PLAYLIST_DATA = {
           "ch": "קובי אשרת - הערוץ הרשמי ",
           "dur": "3:01",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "RoUjcDIWqwc",
+          "vtitle": "זהירות בונים כאן חוה אלברשטיין 1967",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:11",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -20139,6 +20538,13 @@ window.PLAYLIST_DATA = {
           "ch": "ultimateultra1",
           "dur": "2:59",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "KeyC9tw1VGc",
+          "vtitle": "חיים טופול - ברברה (1966) {מעלה דודי פטימר}",
+          "ch": "דודי פטימר",
+          "dur": "3:16",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "Barbara (Rappelle-toi Barbara)",
@@ -27405,13 +27811,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         },
         {
-          "vid": "Y26iPtVpdD0",
-          "vtitle": "התחדשות אחרת - להקת הנח''ל",
-          "ch": "Adi Ashkenazi",
-          "dur": "3:52",
-          "src": "direct_alternative"
-        },
-        {
           "vid": "nmT6zyU6WAI",
           "vtitle": "להקת הנח''ל - התחדשות אחרת (סטריאו)",
           "ch": "OH",
@@ -31181,6 +31580,41 @@ window.PLAYLIST_DATA = {
           "ch": "אבי דבש",
           "dur": "3:50",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -31268,6 +31702,20 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "3:42",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -31333,6 +31781,41 @@ window.PLAYLIST_DATA = {
           "vtitle": "ירושלים של זהב - שולי נתן (1967)",
           "ch": "שולי נתן - הערוץ הרשמי",
           "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ciO3saZTmVs",
+          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:58",
           "src": "same_song_performance"
         }
       ],
@@ -31408,6 +31891,34 @@ window.PLAYLIST_DATA = {
           "ch": "שולי נתן - הערוץ הרשמי",
           "dur": "4:53",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ciO3saZTmVs",
+          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:58",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "יידיש"
@@ -31468,7 +31979,50 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "צרפתית"
     },
     {
@@ -31527,7 +32081,50 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "באנגלית"
     },
     {
@@ -31611,6 +32208,20 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "3:59",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_lIQdZryBCs",
+          "vtitle": "Al Kol Eyle",
+          "ch": "Theodore Bikel - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oxzR9Z-kG6Q",
+          "vtitle": "קולולם עם שלומי שבת | יום העצמאות ה-70 | על כל אלה - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "5:51",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -31674,6 +32285,41 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "1:28",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "9xETAic8buQ",
+          "vtitle": "יוסי בנאי - על כל אלה",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:56",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "hBlEx2bIRNI",
+          "vtitle": "נעמי שמר - על כל אלה",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:59",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "QUF8MiDp4O4",
+          "vtitle": "הגבעטרון - על כל אלה",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oxzR9Z-kG6Q",
+          "vtitle": "קולולם עם שלומי שבת | יום העצמאות ה-70 | על כל אלה - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "5:51",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "dWp4KgvyPYw",
+          "vtitle": "יונינה- על כל אלה | Yonina- Al Kol Eleh",
+          "ch": "יונינה Yonina",
+          "dur": "4:24",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -31736,6 +32382,34 @@ window.PLAYLIST_DATA = {
           "vtitle": "יוסי בנאי - על כל אלה",
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:56",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "hBlEx2bIRNI",
+          "vtitle": "נעמי שמר - על כל אלה",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:59",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "QUF8MiDp4O4",
+          "vtitle": "הגבעטרון - על כל אלה",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_lIQdZryBCs",
+          "vtitle": "Al Kol Eyle",
+          "ch": "Theodore Bikel - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "dWp4KgvyPYw",
+          "vtitle": "יונינה- על כל אלה | Yonina- Al Kol Eleh",
+          "ch": "יונינה Yonina",
+          "dur": "4:24",
           "src": "same_song_performance"
         }
       ],
@@ -31800,6 +32474,34 @@ window.PLAYLIST_DATA = {
           "vtitle": "יוסי בנאי - על כל אלה",
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:56",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "hBlEx2bIRNI",
+          "vtitle": "נעמי שמר - על כל אלה",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:59",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "QUF8MiDp4O4",
+          "vtitle": "הגבעטרון - על כל אלה",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_lIQdZryBCs",
+          "vtitle": "Al Kol Eyle",
+          "ch": "Theodore Bikel - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oxzR9Z-kG6Q",
+          "vtitle": "קולולם עם שלומי שבת | יום העצמאות ה-70 | על כל אלה - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "5:51",
           "src": "same_song_performance"
         }
       ],
@@ -31956,6 +32658,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "הגשש החיוור - לו יהי (הקלטת האלבום)",
           "ch": "שייקה לוי",
           "dur": "4:47",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "PL0HmLqbxpw",
+          "vtitle": "חוה אלברשטיין - לו יהי (1973)",
+          "ch": "Chava Alberstein - חוה אלברשטיין",
+          "dur": "3:38",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "cpp8XENcuBk",
+          "vtitle": "נעמי שמר - לו יהי",
+          "ch": "Guy Alon",
+          "dur": "3:24",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "VbIHsjgvE2g",
+          "vtitle": "לו יהי",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:08",
           "src": "same_song_performance"
         }
       ]
@@ -32235,6 +32958,13 @@ window.PLAYLIST_DATA = {
           "ch": "דודי פטימר",
           "dur": "2:53",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "-Db1ucwfr1o",
+          "vtitle": "יהורם גאון וסאבלימינל - לא אהבתי די",
+          "ch": "SubliminalOfficial",
+          "dur": "4:37",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -32297,6 +33027,27 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "2:36",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_GD1f91Erg8",
+          "vtitle": "עוד לא אהבתי די - יהורם גאון Did Not Love Enough - Yehoram Gaon",
+          "ch": "YehoramGaonOfficial",
+          "dur": "2:40",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "E452vwyyVjQ",
+          "vtitle": "עודד בן חור והגבעטרון - עוד לא אהבתי די- 1978",
+          "ch": "דודי פטימר",
+          "dur": "2:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_eq2jnCdcyA",
+          "vtitle": "סקסטה - עוד לא אהבתי די Sexta",
+          "ch": "סקסטה הערוץ הרשמי",
+          "dur": "2:45",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -32356,6 +33107,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "אני גיטרה - בני אמדורסקי (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
           "ch": "קובי אשרת - הערוץ הרשמי",
           "dur": "3:01",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Yk82zpkqZjw",
+          "vtitle": "אני גיטרה - נעמי שמר וקובי אשרת - סקיצה נדירה 1 (1993)",
+          "ch": "קובי אשרת - הערוץ הרשמי",
+          "dur": "3:03",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "oo8IRR00H30",
+          "vtitle": "אני גיטרה - ביצוע: נעמי שמר וקובי אשרת - סקיצה נדירה 2 (1993)",
+          "ch": "קובי אשרת - הערוץ הרשמי ",
+          "dur": "2:51",
           "src": "same_song_performance"
         }
       ]
@@ -32420,6 +33185,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "מסעות בנימין השלישי -8- שירת העשבים",
           "ch": "Release - Topic",
           "dur": "2:48",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Xe4H1sCCAJo",
+          "vtitle": "נעמי שמר - שירת העשבים",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:35",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "A-6m6CKOdC4",
+          "vtitle": "שולי רנד - שירת העשבים",
+          "ch": "Football4EverIL",
+          "dur": "2:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "mypB2220Rfk",
+          "vtitle": "שירת העשבים - אברהם פריד // Shirat Ha'asavim",
+          "ch": "Avraham Fried אברהם פריד",
+          "dur": "3:58",
           "src": "same_song_performance"
         }
       ]
@@ -32506,6 +33292,20 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "2:35",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "sFfgH0oJdwE",
+          "vtitle": "שירת העשבים-אתי אנקרי",
+          "ch": "alon eingev",
+          "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "mypB2220Rfk",
+          "vtitle": "שירת העשבים - אברהם פריד // Shirat Ha'asavim",
+          "ch": "Avraham Fried אברהם פריד",
+          "dur": "3:58",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -32569,6 +33369,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "מסעות בנימין השלישי -8- שירת העשבים",
           "ch": "Release - Topic",
           "dur": "2:48",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Xe4H1sCCAJo",
+          "vtitle": "נעמי שמר - שירת העשבים",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:35",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sFfgH0oJdwE",
+          "vtitle": "שירת העשבים-אתי אנקרי",
+          "ch": "alon eingev",
+          "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "A-6m6CKOdC4",
+          "vtitle": "שולי רנד - שירת העשבים",
+          "ch": "Football4EverIL",
+          "dur": "2:53",
           "src": "same_song_performance"
         }
       ]
@@ -32839,6 +33660,27 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "4:08",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "DEKLsquUP34",
+          "vtitle": "פגישה לאן קץ",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:26",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "7T8wbdYlAbQ",
+          "vtitle": "חוה אלברשטיין - פגישה לאין קץ (1975)",
+          "ch": "Chava Alberstein - חוה אלברשטיין",
+          "dur": "3:44",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "XHdb6YDvHII",
+          "vtitle": "אריק איינשטיין פגישה לאין קץ Arik Einstein",
+          "ch": "אריק איינשטיין I פונוקול",
+          "dur": "4:18",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -32930,6 +33772,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "חורשת האקליפטוס | האחיות שמר (1966)",
           "ch": "2121Archive",
           "dur": "2:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "AuYOGchQ6XI",
+          "vtitle": "אישתר - חורשת האקליפטוס",
+          "ch": "יקיר דסא",
+          "dur": "6:10",
           "src": "same_song_performance"
         }
       ],
@@ -33024,6 +33873,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "4:05",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "AuYOGchQ6XI",
+          "vtitle": "אישתר - חורשת האקליפטוס",
+          "ch": "יקיר דסא",
+          "dur": "6:10",
+          "src": "same_song_performance"
         }
       ],
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
@@ -33089,6 +33945,34 @@ window.PLAYLIST_DATA = {
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:41",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "My9HiZIPsak",
+          "vtitle": "Naomi Shemer נעמי שמר - Hurshat Ha'Eucalyptus חורשת האקליפטוס (live, 1988)",
+          "ch": "israelchanel",
+          "dur": "0:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_nDa2esEWJk",
+          "vtitle": "חורשת האקליפטוס - אילנה רובינא וילדי כנרת- הביצוע הראשון של השיר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "4:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "HgMGNLc5ir8",
+          "vtitle": "חורשת האקליפטוס | האחיות שמר (1966)",
+          "ch": "2121Archive",
+          "dur": "2:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "J41YP1kDIKw",
+          "vtitle": "סולניות האופרה הישראלית • חורשת האקליפטוס",
+          "ch": "Israel Opera",
+          "dur": "4:17",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -33152,6 +34036,34 @@ window.PLAYLIST_DATA = {
           "vtitle": "להקת הנחל   חורשת האקליפטוס",
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:41",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "My9HiZIPsak",
+          "vtitle": "Naomi Shemer נעמי שמר - Hurshat Ha'Eucalyptus חורשת האקליפטוס (live, 1988)",
+          "ch": "israelchanel",
+          "dur": "0:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_nDa2esEWJk",
+          "vtitle": "חורשת האקליפטוס - אילנה רובינא וילדי כנרת- הביצוע הראשון של השיר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "4:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "HgMGNLc5ir8",
+          "vtitle": "חורשת האקליפטוס | האחיות שמר (1966)",
+          "ch": "2121Archive",
+          "dur": "2:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "AuYOGchQ6XI",
+          "vtitle": "אישתר - חורשת האקליפטוס",
+          "ch": "יקיר דסא",
+          "dur": "6:10",
           "src": "same_song_performance"
         }
       ]
@@ -33400,6 +34312,20 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "1:45",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "7kj9X6BnPKE",
+          "vtitle": "שנים עשר ירחים - עפרה חזה",
+          "ch": "HeapJoe",
+          "dur": "1:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "FZp12hlp4gk",
+          "vtitle": "עוזי חיטמן - שניים עשר ירחים",
+          "ch": "מיטב שירי הילדים",
+          "dur": "1:32",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -33490,6 +34416,20 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "2:18",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "7kj9X6BnPKE",
+          "vtitle": "שנים עשר ירחים - עפרה חזה",
+          "ch": "HeapJoe",
+          "dur": "1:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "FZp12hlp4gk",
+          "vtitle": "עוזי חיטמן - שניים עשר ירחים",
+          "ch": "מיטב שירי הילדים",
+          "dur": "1:32",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -33559,6 +34499,27 @@ window.PLAYLIST_DATA = {
           "ch": "שיר עד - Shir Ad",
           "dur": "2:10",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "aO1sboxdmno",
+          "vtitle": "שולה חן - שנים עשר ירחים",
+          "ch": "Release - Topic",
+          "dur": "2:18",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "dC2fS3vZAPY",
+          "vtitle": "שנים עשר ירחים",
+          "ch": "נעמי שמר - Topic",
+          "dur": "1:45",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "FZp12hlp4gk",
+          "vtitle": "עוזי חיטמן - שניים עשר ירחים",
+          "ch": "מיטב שירי הילדים",
+          "dur": "1:32",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -33627,6 +34588,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר עד - שנים עשר ירחים - מילים ולחן: נעמי שמר | שירה: נעמי שמר, 1960 (ההקלטה הראשונה)",
           "ch": "שיר עד - Shir Ad",
           "dur": "2:10",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aO1sboxdmno",
+          "vtitle": "שולה חן - שנים עשר ירחים",
+          "ch": "Release - Topic",
+          "dur": "2:18",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "dC2fS3vZAPY",
+          "vtitle": "שנים עשר ירחים",
+          "ch": "נעמי שמר - Topic",
+          "dur": "1:45",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "7kj9X6BnPKE",
+          "vtitle": "שנים עשר ירחים - עפרה חזה",
+          "ch": "HeapJoe",
+          "dur": "1:42",
           "src": "same_song_performance"
         }
       ]
@@ -33858,6 +34840,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "להקת פיקוד דרום - שבחי מעוז",
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "3:00",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "-T6mxux7wKM",
+          "vtitle": "שבחי מעוז",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:20",
           "src": "same_song_performance"
         }
       ],
@@ -34127,6 +35116,20 @@ window.PLAYLIST_DATA = {
           "ch": "ללי שמר",
           "dur": "0:54",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "w2E3hxhbAc4",
+          "vtitle": "גידי גוב ומזי כהן - ולס להגנת הצומח",
+          "ch": "balojons",
+          "dur": "4:16",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "EoHoiD_n7t4",
+          "vtitle": "ולס להגנת הצומח-רוני דלומי (2014)",
+          "ch": "reut1987100",
+          "dur": "3:54",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "חזרה"
@@ -34191,6 +35194,34 @@ window.PLAYLIST_DATA = {
           "ch": "Lehakat Hanachal - Topic",
           "dur": "3:02",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "e4cc_kptHk8",
+          "vtitle": "האחיות שמר -  ואלס להגנת הצומח- 1966 -מעלה דודי פטימר",
+          "ch": "דודי פטימר",
+          "dur": "3:31",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "vQPSLn2e4FY",
+          "vtitle": "ולס להגנת הצומח להקת הנח\"ל 1969 נעמי שמר, יאיר רוזנבלום, דני ליטאי",
+          "ch": "שמעון וייצמן",
+          "dur": "6:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "EoHoiD_n7t4",
+          "vtitle": "ולס להגנת הצומח-רוני דלומי (2014)",
+          "ch": "reut1987100",
+          "dur": "3:54",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "k0RE3k8k1pQ",
+          "vtitle": "נעמי שמר על השיר \"ואלס להגנת הצומח\" בהקלטה נדירה, 1970",
+          "ch": "ללי שמר",
+          "dur": "0:54",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34253,6 +35284,34 @@ window.PLAYLIST_DATA = {
           "vtitle": "ואלס להגנת הצומח",
           "ch": "Lehakat Hanachal - Topic",
           "dur": "3:02",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "e4cc_kptHk8",
+          "vtitle": "האחיות שמר -  ואלס להגנת הצומח- 1966 -מעלה דודי פטימר",
+          "ch": "דודי פטימר",
+          "dur": "3:31",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "vQPSLn2e4FY",
+          "vtitle": "ולס להגנת הצומח להקת הנח\"ל 1969 נעמי שמר, יאיר רוזנבלום, דני ליטאי",
+          "ch": "שמעון וייצמן",
+          "dur": "6:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "w2E3hxhbAc4",
+          "vtitle": "גידי גוב ומזי כהן - ולס להגנת הצומח",
+          "ch": "balojons",
+          "dur": "4:16",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "k0RE3k8k1pQ",
+          "vtitle": "נעמי שמר על השיר \"ואלס להגנת הצומח\" בהקלטה נדירה, 1970",
+          "ch": "ללי שמר",
+          "dur": "0:54",
           "src": "same_song_performance"
         }
       ]
@@ -34347,6 +35406,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:18",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "-P0Gnvk5Kmk",
+          "vtitle": "קולולם | להתחיל מבראשית | החגיגה נגמרת - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "4:45",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34440,6 +35506,13 @@ window.PLAYLIST_DATA = {
           "ch": "שיר עד - Shir Ad",
           "dur": "3:09",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "-P0Gnvk5Kmk",
+          "vtitle": "קולולם | להתחיל מבראשית | החגיגה נגמרת - נעמי שמר",
+          "ch": "Koolulam",
+          "dur": "4:45",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34504,6 +35577,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "החגיגה נגמרת",
           "ch": "Hakol Over Habibi - Topic",
           "dur": "3:39",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "1_dsV0afFgA",
+          "vtitle": "נעמי שמר - החגיגה נגמרת",
+          "ch": "Guy Alon",
+          "dur": "3:27",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "iPj5rmj8GZQ",
+          "vtitle": "שיר עד - החגיגה נגמרת - מילים: נעמי שמר | לחן: נעמי שמר | ביצוע: אריק לביא - Aric Lavie",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "3:09",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "EdfxwaHVnAk",
+          "vtitle": "הגבעטרון - החגיגה נגמרת",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "3:18",
           "src": "same_song_performance"
         }
       ]
@@ -34579,6 +35673,13 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "3:22",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "q4zRVBV0010",
+          "vtitle": "אל בורות המים",
+          "ch": "Amir Benayoun - Topic",
+          "dur": "3:02",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34638,6 +35739,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "אל בורות המים",
           "ch": "נעמי שמר - Topic",
           "dur": "3:22",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "HlUl3uS6T6Q",
+          "vtitle": "Hagevatron | אל בורות המים - הגבעטרון - אחר קציר",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "2:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "q4zRVBV0010",
+          "vtitle": "אל בורות המים",
+          "ch": "Amir Benayoun - Topic",
+          "dur": "3:02",
           "src": "same_song_performance"
         }
       ]
@@ -34705,6 +35820,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "אל בורות המים",
           "ch": "נעמי שמר - Topic",
           "dur": "3:22",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "HlUl3uS6T6Q",
+          "vtitle": "Hagevatron | אל בורות המים - הגבעטרון - אחר קציר",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "2:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "WK3WmcATcd0",
+          "vtitle": "רונה קינן - אל בורות המים | Rona Kenan - El Borot Hamayim",
+          "ch": "Rona Kenan",
+          "dur": "3:48",
           "src": "same_song_performance"
         }
       ]
@@ -34782,6 +35911,13 @@ window.PLAYLIST_DATA = {
           "ch": "נוסטלגיה ישראלית",
           "dur": "2:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "NxoJzDVw4cc",
+          "vtitle": "הגשש החיוור - יש לי חג (1977)",
+          "ch": "הגשש החיוור",
+          "dur": "3:05",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35233,6 +36369,13 @@ window.PLAYLIST_DATA = {
           "ch": "שולי נתן - הערוץ הרשמי",
           "dur": "2:24",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "jd4eLSSa1Xs",
+          "vtitle": "בנימין (ביני) לנדאו - ייבנה המקדש (שירו של אבא)",
+          "ch": "ניגון ישראלי",
+          "dur": "3:43",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35396,6 +36539,34 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "2:30",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "M38vdprLLok",
+          "vtitle": "שולי נתן - שירו של אבא (1968)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "2:24",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "07aL8h1LyJk",
+          "vtitle": "שיר עד - שירו של אבא (ייבנה המקדש) - מילים ולחן: נעמי שמר | ביצוע: נעמי שמר, עם חבורת רננים, 1968",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "2:21",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "WZMQaNRyllY",
+          "vtitle": "נעמי שמר וקהל - שירו של אבא / ייבנה המקדש (1970) | Naomi Shemer & Audience",
+          "ch": "אוצר הזמר העברי",
+          "dur": "3:32",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "HTMwVk8pQiY",
+          "vtitle": "חבורת בימות - שירו של אבא",
+          "ch": "Release - Topic",
+          "dur": "2:45",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35546,6 +36717,13 @@ window.PLAYLIST_DATA = {
           "ch": "Dror Itzhaky (idror)",
           "dur": "2:50",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "Ar_Ua0MBt_w",
+          "vtitle": "אריק איינשטיין - אהבת פועלי הבניין",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "2:53",
+          "src": "same_song_performance"
         }
       ],
       "perf_members": "בני אמדורסקי, ישראל גוריון וחנן יובל"
@@ -35614,6 +36792,20 @@ window.PLAYLIST_DATA = {
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "2:53",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "ei2FcAMuRAw",
+          "vtitle": "שלישית גשר הירקון - אהבת פועלי הבניין",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "2:47",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "06SSkPFTjfM",
+          "vtitle": "שלושרים על גשר הירקון - אהבת פועלי הבניין",
+          "ch": "IBA Classics",
+          "dur": "2:36",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35703,6 +36895,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שמעון בר - עיר לבנה",
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "3:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Hn3qURvHgUE",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:30",
           "src": "same_song_performance"
         }
       ],
@@ -35795,6 +36994,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "2:37",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "Hn3qURvHgUE",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:30",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35850,7 +37056,29 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "vrJcb0mauz8",
+          "vtitle": "עיר לבנה (Remastered)",
+          "ch": "אריק איינשטיין I פונוקול",
+          "dur": "2:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "eUam8viOqxs",
+          "vtitle": "העיר הלבנה לוליק",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "jAnSY8gxLRg",
+          "vtitle": "שמעון בר - עיר לבנה",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:05",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 499,
@@ -36000,6 +37228,27 @@ window.PLAYLIST_DATA = {
           "vtitle": "עליזה עזיקרי  - הטיול הקטן (לטיול יצאנו)-  1966",
           "ch": "דודי פטימר",
           "dur": "1:51",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "dDXngW-5jV0",
+          "vtitle": "נעמי שמר - הטיול הקטן",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:21",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sCRw6hfgQTM",
+          "vtitle": "הטיול הקטן",
+          "ch": "דודו זכאי - Topic",
+          "dur": "1:30",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "YJKhOidPJhc",
+          "vtitle": "נעמי שמר אצל יצפאן, האם את אוהבת לטייל?",
+          "ch": "ללי שמר",
+          "dur": "1:26",
           "src": "same_song_performance"
         }
       ]
@@ -36614,7 +37863,22 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1012405"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "5kl6qHnbp9Y",
+          "vtitle": "שלישית גשר הירקון - העיר באפור",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:17",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "wly5oxW3C6Y",
+          "vtitle": "העיר באפור נעמי שמר במועדון צוותא",
+          "ch": "Ofer Gavish",
+          "dur": "3:07",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 508,
@@ -36705,6 +37969,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "בני אמדורסקי - העיר באפור (1970) | Benny Amdursky",
           "ch": "אוצר הזמר העברי",
           "dur": "2:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "L7SIZBSQ6DM",
+          "vtitle": "העיר באפור הדודאים מילים לחן ועיבוד נעמי שמר 1967",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:28",
           "src": "same_song_performance"
         }
       ],
@@ -37287,6 +38558,20 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "2:43",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "ziATm-51Zc0",
+          "vtitle": "מטריה בשניים(שנינו יחד תחת מטריה אחת)-דני רובס ואילנית",
+          "ch": "alon eingev",
+          "dur": "3:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "J8vmTovE2x0",
+          "vtitle": "מטריה בשניים אסתר עופרים וחיים טופול 1968-באנגלית",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:47",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "להקת הנח\"ל"
@@ -37351,6 +38636,20 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "2:43",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "kx96l5hmqUA",
+          "vtitle": "מטריה בשניים",
+          "ch": "Shula Chen - Topic",
+          "dur": "2:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "J8vmTovE2x0",
+          "vtitle": "מטריה בשניים אסתר עופרים וחיים טופול 1968-באנגלית",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:47",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "פסטיבל עין-גב"
@@ -37408,7 +38707,29 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1022751"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "0IPY0etp8eE",
+          "vtitle": "מטריה בשניים",
+          "ch": "Release - Topic",
+          "dur": "2:43",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "kx96l5hmqUA",
+          "vtitle": "מטריה בשניים",
+          "ch": "Shula Chen - Topic",
+          "dur": "2:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ziATm-51Zc0",
+          "vtitle": "מטריה בשניים(שנינו יחד תחת מטריה אחת)-דני רובס ואילנית",
+          "ch": "alon eingev",
+          "dur": "3:19",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "באנגלית"
     },
     {
@@ -37672,6 +38993,13 @@ window.PLAYLIST_DATA = {
           "ch": "נעמי שמר - Topic",
           "dur": "3:44",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "ms-YfEQM9E8",
+          "vtitle": "יהושע לימוני // חבלי משיח (נעמי שמר)",
+          "ch": "יהושע לימוני - Yehoshua Limoni",
+          "dur": "3:26",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -37731,6 +39059,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "חבלי משיח (מתוך \"נעמי שמר שרה נעמי שמר\", 1967)",
           "ch": "נעמי שמר - Topic",
           "dur": "3:41",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0u--FHf-LHU",
+          "vtitle": "חבלי משיח (מתוך \"על הדבש ועל העוקץ\", 1981)",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:25",
           "src": "same_song_performance"
         }
       ]
@@ -37811,6 +39146,13 @@ window.PLAYLIST_DATA = {
           "ch": " eclecticom: Travels around the world and more",
           "dur": "2:33",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "3CdoBLw1V9w",
+          "vtitle": "שיר השוק נחמה הנדל",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:20",
+          "src": "same_song_performance"
         }
       ],
       "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
@@ -37870,7 +39212,22 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027818"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "Ce_cSMB0Ri8",
+          "vtitle": "שיר השוק",
+          "ch": "The Roosters - Topic",
+          "dur": "2:35",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "SnARDknXrZQ",
+          "vtitle": "על הסכין (שיר השוק)",
+          "ch": "Release - Topic",
+          "dur": "2:19",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 524,
@@ -38113,6 +39470,13 @@ window.PLAYLIST_DATA = {
           "ch": "YehoramGaonOfficial",
           "dur": "3:26",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "vLhN2olc06o",
+          "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
+          "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
+          "dur": "2:18",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "אמפי שוני"
@@ -38194,6 +39558,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "ללי שמר על מופע משירי נעמי שמר במלאת 95 להולדתה (2025)",
           "ch": "ללי שמר",
           "dur": "1:03",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "9NbtBvkX2TI",
+          "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
+          "ch": "Idan Raichel - Topic",
+          "dur": "2:06",
           "src": "same_song_performance"
         }
       ]
@@ -38556,6 +39927,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "3:22",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_Yz2RSzE7c8",
+          "vtitle": "חיים טופול, שר נעמי שמר   כיבוי אורות",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:31",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -38612,7 +39990,36 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018212"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "zRQLXqjeRoE",
+          "vtitle": "כיבוי אורות אסתר עופרים",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:30",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "isxLekbAFHw",
+          "vtitle": "כיבוי אורות",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:56",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "TQwpuggfQWw",
+          "vtitle": "הדודאים - כיבוי אורות (ליל בא) [(נעמי שמר) נעמי שמר] - גרסתם הראשונה, 1958",
+          "ch": "Adi Kadmon",
+          "dur": "3:10",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "6qiFa7eU34M",
+          "vtitle": "Hagevatron | כיבוי אורות - הגבעטרון - אחר קציר",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "3:22",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 533,
@@ -38702,6 +40109,13 @@ window.PLAYLIST_DATA = {
           "ch": "Adi Kadmon",
           "dur": "3:10",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "_Yz2RSzE7c8",
+          "vtitle": "חיים טופול, שר נעמי שמר   כיבוי אורות",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:31",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -38764,6 +40178,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "הו רב חובל - מיטל טרבלסי (1996)",
           "ch": "ז'אן פול זימבריס - הערוץ הרשמי",
           "dur": "5:26",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "f18phGNSyBg",
+          "vtitle": "שירי מימון- הו רב חובל",
+          "ch": "טקס האזכרה הממלכתי ליצחק רבין זל",
+          "dur": "4:21",
           "src": "same_song_performance"
         }
       ],
@@ -38845,6 +40266,13 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "5:20",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "O9CoiUnwJ5A",
+          "vtitle": "עדי ביטי - הו רב חובל - בית ספר למוסיקה",
+          "ch": "עדי ביטי - הערוץ הרשמי",
+          "dur": "3:08",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "O Captain! My Captain!",
@@ -39497,7 +40925,50 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014640"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "9Er1RvAuM7M",
+          "vtitle": "זמר נודד",
+          "ch": "Green Onion - Topic",
+          "dur": "2:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "bzl8G_GQJKE",
+          "vtitle": "נעמי שמר - משירי זמר נודד",
+          "ch": "Guy Alon",
+          "dur": "2:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sVEvT4pZeyQ",
+          "vtitle": "אריק איינשטיין שיר מספר 28 - זמר נודד. תיאטרון סמבטיון 1960",
+          "ch": "אבי דבש",
+          "dur": "2:47",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "1gUgA5_iv5g",
+          "vtitle": "משירי זמר נודד",
+          "ch": "Hadudaim - Topic",
+          "dur": "2:44",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "yT6IAbFTErU",
+          "vtitle": "זמר נודד-   'The Galliards',  Robin Hall and Jimmy McGregor with Shirley Bland and Leon Rosselson",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "JDThzHJWt4o",
+          "vtitle": "מקהלת הילדים על שם צדיקוב - זמר נודד",
+          "ch": "Israphon Music (ישראפון)",
+          "dur": "2:11",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 543,
@@ -39764,7 +41235,50 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014640"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "9Er1RvAuM7M",
+          "vtitle": "זמר נודד",
+          "ch": "Green Onion - Topic",
+          "dur": "2:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "bzl8G_GQJKE",
+          "vtitle": "נעמי שמר - משירי זמר נודד",
+          "ch": "Guy Alon",
+          "dur": "2:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "8hKBFliAjqQ",
+          "vtitle": "זמר נודד שמעון ישראלי ולהקת צליל קליל - מילים ולחן נעמי שמר עיבוד וניצוח  אדי הלפרין 1958",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:13",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sVEvT4pZeyQ",
+          "vtitle": "אריק איינשטיין שיר מספר 28 - זמר נודד. תיאטרון סמבטיון 1960",
+          "ch": "אבי דבש",
+          "dur": "2:47",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "1gUgA5_iv5g",
+          "vtitle": "משירי זמר נודד",
+          "ch": "Hadudaim - Topic",
+          "dur": "2:44",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "JDThzHJWt4o",
+          "vtitle": "מקהלת הילדים על שם צדיקוב - זמר נודד",
+          "ch": "Israphon Music (ישראפון)",
+          "dur": "2:11",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "בעברית"
     },
     {
@@ -39928,7 +41442,50 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014640"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "9Er1RvAuM7M",
+          "vtitle": "זמר נודד",
+          "ch": "Green Onion - Topic",
+          "dur": "2:19",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "bzl8G_GQJKE",
+          "vtitle": "נעמי שמר - משירי זמר נודד",
+          "ch": "Guy Alon",
+          "dur": "2:34",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "8hKBFliAjqQ",
+          "vtitle": "זמר נודד שמעון ישראלי ולהקת צליל קליל - מילים ולחן נעמי שמר עיבוד וניצוח  אדי הלפרין 1958",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:13",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "sVEvT4pZeyQ",
+          "vtitle": "אריק איינשטיין שיר מספר 28 - זמר נודד. תיאטרון סמבטיון 1960",
+          "ch": "אבי דבש",
+          "dur": "2:47",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "1gUgA5_iv5g",
+          "vtitle": "משירי זמר נודד",
+          "ch": "Hadudaim - Topic",
+          "dur": "2:44",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "yT6IAbFTErU",
+          "vtitle": "זמר נודד-   'The Galliards',  Robin Hall and Jimmy McGregor with Shirley Bland and Leon Rosselson",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:19",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "בעברית"
     },
     {
@@ -40007,6 +41564,20 @@ window.PLAYLIST_DATA = {
           "ch": "Guy Alon",
           "dur": "3:44",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "99iIWvXtsqc",
+          "vtitle": "ישי לוי אהבה בת עשרים Ishay Levi",
+          "ch": "Ishay Levi Official ישי לוי",
+          "dur": "4:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ymL0Whh7V_I",
+          "vtitle": "יובל דיין שרה אהבה בת עשרים",
+          "ch": "בית אבי חי",
+          "dur": "3:24",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "La Chanson des vieux amants",
@@ -40074,6 +41645,20 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "3:40",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "0mcp9JqqJ1k",
+          "vtitle": "חוה אלברשטיין - אהבה בת עשרים",
+          "ch": "Chava Alberstein - חוה אלברשטיין",
+          "dur": "3:57",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ymL0Whh7V_I",
+          "vtitle": "יובל דיין שרה אהבה בת עשרים",
+          "ch": "בית אבי חי",
+          "dur": "3:24",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "La Chanson des vieux amants",
@@ -40140,6 +41725,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "יוסי בנאי - אהבה בת עשרים",
           "ch": "מוזיקה ישראלית",
           "dur": "3:40",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0mcp9JqqJ1k",
+          "vtitle": "חוה אלברשטיין - אהבה בת עשרים",
+          "ch": "Chava Alberstein - חוה אלברשטיין",
+          "dur": "3:57",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "99iIWvXtsqc",
+          "vtitle": "ישי לוי אהבה בת עשרים Ishay Levi",
+          "ch": "Ishay Levi Official ישי לוי",
+          "dur": "4:49",
           "src": "same_song_performance"
         }
       ],
@@ -40209,6 +41808,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israphon Music (ישראפון)",
           "dur": "3:30",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "GoWmzpyfv0Y",
+          "vtitle": "שלומי שבת - אילו ציפורים",
+          "ch": "shlomishabatofficiaI",
+          "dur": "3:12",
+          "src": "same_song_performance"
         }
       ],
       "musical": "הסרט \"הלהקה\" (1978)",
@@ -40276,6 +41882,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "להקת הנח\"ל - אילו ציפורים",
           "ch": "Israphon Music (ישראפון)",
           "dur": "3:30",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "8UcwA-Zk3JQ",
+          "vtitle": "הלהקה - אילו ציפורים (קליפ)",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:23",
           "src": "same_song_performance"
         }
       ],
@@ -40355,6 +41968,13 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "3:27",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "XUR6jL3D6N8",
+          "vtitle": "בנות בצל ירוק 80 - אסיף",
+          "ch": "morke mor",
+          "dur": "2:59",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -40430,6 +42050,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "אסיף (אסוף את המעשים) - מיכל טל",
           "ch": "מיכל טל - הערוץ הרשמי 𝆕",
           "dur": "3:33",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "XUR6jL3D6N8",
+          "vtitle": "בנות בצל ירוק 80 - אסיף",
+          "ch": "morke mor",
+          "dur": "2:59",
           "src": "same_song_performance"
         }
       ]
@@ -41664,6 +43291,13 @@ window.PLAYLIST_DATA = {
           "ch": "RaSagi D",
           "dur": "3:14",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "TmFdkd0YmjU",
+          "vtitle": "חמסינים במשלט",
+          "ch": "Af Ozen Garon - Topic",
+          "dur": "4:36",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -41755,6 +43389,13 @@ window.PLAYLIST_DATA = {
           "ch": "Shir ivri",
           "dur": "4:27",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "neNKCSaT1T8",
+          "vtitle": "חמסינים במשלט",
+          "ch": "Lehakat Pikud Merkaz - Topic",
+          "dur": "4:13",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -41832,6 +43473,13 @@ window.PLAYLIST_DATA = {
           "ch": "RaSagi D",
           "dur": "3:14",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "s1Ac_TvGdAU",
+          "vtitle": "אילי גורליצקי וגילה אלמגור - חמסינים במשלט 1958 - אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+          "ch": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+          "dur": "3:13",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -41885,7 +43533,22 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027901"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "6hhQ_4omcKs",
+          "vtitle": "נעמי שמר - על כנפי הכסף",
+          "ch": "נעמי שמר - Topic",
+          "dur": "1:58",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ZFFJR9iTSuo",
+          "vtitle": "על כנפי הכסף  מקהלת צדיקוב מילים ולחן-נעמי שמר ניצוח לסלו רוט שנות ה-60",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:31",
+          "src": "same_song_performance"
+        }
+      ],
       "perf_detail": "קול ישראל"
     },
     {
@@ -41952,6 +43615,13 @@ window.PLAYLIST_DATA = {
           "ch": "רחל פרומן קומלוש",
           "dur": "1:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "05G_fobbhb0",
+          "vtitle": "על כנפי הכסף",
+          "ch": "Release - Topic",
+          "dur": "1:48",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -42014,6 +43684,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "האחיות שמר - בית חלומותיי (1966)",
           "ch": "דודי פטימר",
           "dur": "2:15",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "FkSHlF212BA",
+          "vtitle": "נעמי שמר - בבית חלומותי",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:10",
           "src": "same_song_performance"
         }
       ]
@@ -42427,7 +44104,29 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042240"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "ufIj60iGZqM",
+          "vtitle": "שלישית גשר הירקון - איילת אהבים",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "2:51",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_Fxy_CFR78Q",
+          "vtitle": "אריק איינשטיין ויהודית רביץ - איילת אהבים",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:04",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "C1PjhOZQxMU",
+          "vtitle": "איילת אהבים - יהורם גאון והדודאים (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
+          "ch": "קובי אשרת - הערוץ הרשמי",
+          "dur": "3:18",
+          "src": "same_song_performance"
+        }
+      ],
       "orig_title": "Ο Ταχυδρόμος πέθανε",
       "orig_lang": "יוונית"
     },
@@ -42490,6 +44189,27 @@ window.PLAYLIST_DATA = {
           "ch": "מוזיקה ישראלית",
           "dur": "3:05",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "ufIj60iGZqM",
+          "vtitle": "שלישית גשר הירקון - איילת אהבים",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "2:51",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "SiN-Wkyvj4w",
+          "vtitle": "איילת  אהבים  עליזה עזיקרי",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:40",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "C1PjhOZQxMU",
+          "vtitle": "איילת אהבים - יהורם גאון והדודאים (1993) | עיבוד וניהול מוזיקלי: קובי אשרת",
+          "ch": "קובי אשרת - הערוץ הרשמי",
+          "dur": "3:18",
+          "src": "same_song_performance"
         }
       ],
       "orig_title": "Ο Ταχυδρόμος πέθανε",
@@ -42567,6 +44287,20 @@ window.PLAYLIST_DATA = {
           "vtitle": "שלישית גשר הירקון - איילת אהבים",
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "2:51",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "SiN-Wkyvj4w",
+          "vtitle": "איילת  אהבים  עליזה עזיקרי",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:40",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "_Fxy_CFR78Q",
+          "vtitle": "אריק איינשטיין ויהודית רביץ - איילת אהבים",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:04",
           "src": "same_song_performance"
         }
       ],
@@ -42883,6 +44617,13 @@ window.PLAYLIST_DATA = {
           "ch": "משירי ארץ ישראל הישנה והטובה",
           "dur": "2:58",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "R-bu_zssUEk",
+          "vtitle": "הלילה הולך בשדרות נחמה הנדל- מילים ולחן נעמי שמר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:34",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -42938,7 +44679,29 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011421"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "DATGdPiFqVA",
+          "vtitle": "שמעון ישראלי, הלילה הולך בשדרות, נעמי שמר ליד הפסנתר, Shimon Israeli 1958",
+          "ch": "ami yarimi",
+          "dur": "2:58",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ZcKAuoZSzWQ",
+          "vtitle": "נעמי שמר - הלילה הולך בשדרות",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "2:58",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "PrntU87z0n8",
+          "vtitle": "הלילה הולך בשדרות - אילנית",
+          "ch": "אילנית - הערוץ הרשמי - Ilanit Official",
+          "dur": "3:41",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 586,
@@ -44572,7 +46335,15 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001132"
         }
       ],
-      "alts": [],
+      "alts": [
+        {
+          "vid": "CYwiq1Uu5Ng",
+          "vtitle": "צילה דגן   על הדרך עץ עומד",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:45",
+          "src": "same_song_performance"
+        }
+      ],
       "orig_title": "אויפן וועג שטייט א בוים",
       "orig_lang": "יידיש"
     },
@@ -44633,6 +46404,13 @@ window.PLAYLIST_DATA = {
           "ch": "סימה",
           "dur": "3:08",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "vbG5B1wswQc",
+          "vtitle": "שמעון בר - מסעות בנימין מטודלה",
+          "ch": "דוד אסף",
+          "dur": "3:40",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -44989,7 +46767,29 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1097378"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "pCK483hwY-0",
+          "vtitle": "שיר עד - שיר ערש לצבעים - מילים ולחן: נעמי שמר | ביצוע: הדודאים, 1959 - The Dudaim",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "2:15",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "vczM9eWy1yw",
+          "vtitle": "נעמי שמר - שיר ערש לצבעים",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:57",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "-1__PIJhhPI",
+          "vtitle": "שיר ערש לצבעים",
+          "ch": "Release - Topic",
+          "dur": "2:10",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 611,
@@ -45071,6 +46871,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר עד - שיר ערש לצבעים - מילים ולחן: נעמי שמר | ביצוע: הדודאים, 1959 - The Dudaim",
           "ch": "שיר עד - Shir Ad",
           "dur": "2:15",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "WhoJgSteCmI",
+          "vtitle": "שיר ערש לצבעים - נחמה הנדל",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:01",
           "src": "same_song_performance"
         }
       ]
@@ -46242,6 +48049,13 @@ window.PLAYLIST_DATA = {
           "ch": "ami yarimi",
           "dur": "2:58",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "U-30oT8Nsww",
+          "vtitle": "שמעון בר - בקיץ",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "2:14",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -47131,7 +48945,22 @@ window.PLAYLIST_DATA = {
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014356"
         }
       ],
-      "alts": []
+      "alts": [
+        {
+          "vid": "0pdyuulvbzo",
+          "vtitle": "זהירות בונים",
+          "ch": "Lehakat Pikud Tsafon - Topic",
+          "dur": "2:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "OLQITmFP3Xo",
+          "vtitle": "נעמי שמר - זהירות בונים כאן",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:23",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 641,
@@ -50623,6 +52452,13 @@ window.PLAYLIST_DATA = {
           "ch": "קובי אשרת - הערוץ הרשמי ",
           "dur": "2:51",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "erGG9tlYbBk",
+          "vtitle": "דודו טסה | אני גיטרה",
+          "ch": "דודו טסה",
+          "dur": "3:31",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "סקיצה נדירה 1"
@@ -50698,6 +52534,13 @@ window.PLAYLIST_DATA = {
           "ch": "קובי אשרת - הערוץ הרשמי ",
           "dur": "3:05",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "erGG9tlYbBk",
+          "vtitle": "דודו טסה | אני גיטרה",
+          "ch": "דודו טסה",
+          "dur": "3:31",
+          "src": "same_song_performance"
         }
       ],
       "perf_detail": "סקיצה נדירה 2"
