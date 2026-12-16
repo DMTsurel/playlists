@@ -76,6 +76,24 @@ def main() -> int:
     p_sp.add_argument("--output-dir", help="Override streaming export directory")
     p_sp.add_argument("--cache-only", action="store_true", help="Do not make network requests; read cache only")
 
+    p_sa = sub.add_parser("spotify-auth", help="Authenticate with Spotify via PKCE OAuth 2.0 (127.0.0.1 callback)")
+    p_sa.add_argument("--client-id", help="Spotify Developer App Client ID (saved for future refreshes)")
+    p_sa.add_argument("--port", type=int, default=8888, help="Loopback HTTP callback port (default: 8888)")
+    p_sa.add_argument("--no-browser", action="store_true", help="Print the auth URL instead of opening browser")
+    p_sa.add_argument("--status", action="store_true", help="Check current Spotify OAuth status via /v1/me")
+
+    p_ss = sub.add_parser("spotify-sync", help="Merge, insert tracks into, or rename a Spotify playlist via API")
+    p_ss.add_argument("--playlist", required=True, help="Target Spotify playlist URL or ID")
+    p_ss.add_argument("--merge-from", help="Optional source Spotify playlist URL or ID to append into target")
+    p_ss.add_argument(
+        "--add",
+        action="append",
+        default=[],
+        help="Track URL/ID to add; optionally `TRACK_URL_OR_ID::AFTER_TITLE` to insert right after matching title",
+    )
+    p_ss.add_argument("--rename", help="Optional new Spotify playlist name")
+    p_ss.add_argument("--description", help="Optional new Spotify playlist description")
+
     p_qa = sub.add_parser("qa", help="Run automated playlist, attribution, quality, and export QA audit")
     p_qa.add_argument("slug", nargs="?", help="Composer slug")
     p_qa.add_argument("--all", action="store_true", help="Audit all enabled composers")
@@ -225,6 +243,41 @@ def main() -> int:
             output_dir=Path(args.output_dir) if args.output_dir else None,
             cache_only=args.cache_only,
         )
+        return 0
+
+    if args.command == "spotify-auth":
+        from core.spotify_sync import authenticate_spotify, spotify_api
+
+        if args.status:
+            me = spotify_api("GET", "/me")
+            print(f"Authenticated as: {me.get('display_name') or me.get('id')} ({me.get('id')})")
+            return 0
+        authenticate_spotify(
+            client_id=args.client_id,
+            port=args.port,
+            open_browser=not args.no_browser,
+        )
+        return 0
+
+    if args.command == "spotify-sync":
+        from core.spotify_sync import insert_tracks_relative, merge_playlists, update_playlist_details
+
+        if args.merge_from:
+            res = merge_playlists(args.playlist, args.merge_from, dedupe=True)
+            print("Merged playlist:", json.dumps(res, ensure_ascii=False))
+        if args.add:
+            insertions = []
+            for spec in args.add:
+                if "::" in spec:
+                    track_part, after_part = spec.split("::", 1)
+                    insertions.append((track_part.strip(), after_part.strip() or None))
+                else:
+                    insertions.append((spec.strip(), None))
+            ins_res = insert_tracks_relative(args.playlist, insertions)
+            print("Inserted tracks:", json.dumps(ins_res, ensure_ascii=False))
+        if args.rename is not None or args.description is not None:
+            update_playlist_details(args.playlist, name=args.rename, description=args.description)
+            print("Updated playlist metadata.")
         return 0
 
     if args.command == "qa":
