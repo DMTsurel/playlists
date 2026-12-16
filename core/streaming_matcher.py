@@ -861,7 +861,7 @@ def match_composer_streaming(
             dz_valid.append((1 if cand.get("isrc") else 0, score, -int(cand.get("duration") or 0), kind, cand, cid_key))
 
         if dz_valid:
-            dz_valid.sort(reverse=True)
+            dz_valid.sort(key=lambda t: (t[0], t[1], t[2], t[3], t[5]), reverse=True)
             _, best_score, _, best_kind, cand, cid_key = dz_valid[0]
             rec = {
                 "catalog_title": it["title"],
@@ -910,7 +910,7 @@ def match_composer_streaming(
             it_valid.append((score, -int(cand.get("duration") or 0), kind, cand, cid_key))
 
         if it_valid:
-            it_valid.sort(reverse=True)
+            it_valid.sort(key=lambda t: (t[0], t[1], t[2], t[4]), reverse=True)
             best_score, _, best_kind, c2, cid_key = it_valid[0]
             rec2 = {
                 "catalog_title": it["title"],

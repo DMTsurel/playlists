@@ -395,6 +395,20 @@
       "frank sinatra",
       "ella fitzgerald",
       "louis armstrong"
+    ],
+    "איש מוזר": [
+      "הדס דגול",
+      "שמרלינג",
+      "hadas dagul",
+      "shmerling",
+      "schmerling"
+    ],
+    "שירת העשבים": [
+      "יהודה לויכטר",
+      "לויכטר",
+      "ביני לנדאו",
+      "leuchter",
+      "bini landau"
     ]
   },
   "strict_archive_allowed_performers": {
