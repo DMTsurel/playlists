@@ -1391,12 +1391,12 @@ def _render_player_html(
         else ""
     )
     yt_playlist_btn_html = (
-        f'\n        <a class="btn btn-ghost" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">YouTube ↗</a>'
+        f'\n        <a class="btn btn-youtube" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">YouTube ↗</a>'
         if cfg.youtube_playlist_id
         else ""
     )
     spotify_playlist_btn_html = (
-        f'\n        <a class="btn btn-ghost" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">Spotify ↗</a>'
+        f'\n        <a class="btn btn-spotify" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">Spotify ↗</a>'
         if cfg.spotify_playlist_url
         else ""
     )
@@ -1813,12 +1813,12 @@ def build_hub() -> Path:
             total_songs=total_songs,
         )
         yt_btn = (
-            f'\n          <a class="btn btn-outline" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">פלייליסט ב-YouTube ↗</a>'
+            f'\n          <a class="btn btn-youtube" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">פלייליסט ב-YouTube ↗</a>'
             if cfg.youtube_playlist_id
             else ""
         )
         sp_btn = (
-            f'\n          <a class="btn btn-outline" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">פלייליסט ב-Spotify ↗</a>'
+            f'\n          <a class="btn btn-spotify" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">פלייליסט ב-Spotify ↗</a>'
             if cfg.spotify_playlist_url
             else ""
         )
@@ -2018,6 +2018,28 @@ def build_hub() -> Path:
     .btn-outline:hover {{
       border-color: var(--gold);
       color: var(--gold);
+    }}
+    .btn-youtube {{
+      background: rgba(239, 68, 68, 0.14);
+      color: #fca5a5;
+      border: 1.5px solid rgba(239, 68, 68, 0.58);
+    }}
+    .btn-youtube:hover {{
+      background: rgba(239, 68, 68, 0.26);
+      color: #ffffff;
+      border-color: #f87171;
+      box-shadow: 0 4px 14px rgba(239, 68, 68, 0.26);
+    }}
+    .btn-spotify {{
+      background: rgba(29, 185, 84, 0.14);
+      color: #86efac;
+      border: 1.5px solid rgba(29, 185, 84, 0.58);
+    }}
+    .btn-spotify:hover {{
+      background: rgba(29, 185, 84, 0.26);
+      color: #ffffff;
+      border-color: #4ade80;
+      box-shadow: 0 4px 14px rgba(29, 185, 84, 0.26);
     }}
     footer.hub-footer {{
       margin-top: 40px;

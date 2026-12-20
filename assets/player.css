@@ -169,6 +169,30 @@ body {
   color: #fff;
   background: rgba(148, 163, 184, 0.1);
 }
+.btn-youtube {
+  background: rgba(239, 68, 68, 0.14);
+  color: #fca5a5;
+  border: 1.5px solid rgba(239, 68, 68, 0.58);
+  padding: 8px 13px;
+}
+.btn-youtube:hover {
+  background: rgba(239, 68, 68, 0.26);
+  color: #fff;
+  border-color: #f87171;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.26);
+}
+.btn-spotify {
+  background: rgba(29, 185, 84, 0.14);
+  color: #86efac;
+  border: 1.5px solid rgba(29, 185, 84, 0.58);
+  padding: 8px 13px;
+}
+.btn-spotify:hover {
+  background: rgba(29, 185, 84, 0.26);
+  color: #fff;
+  border-color: #4ade80;
+  box-shadow: 0 4px 14px rgba(29, 185, 84, 0.26);
+}
 .btn-sm { padding: 6px 11px; font-size: 12.5px; border-radius: 8px; min-height: 34px; height: auto; }
 .btn-icon { padding: 8px 10px; }
 .btn-hero-play {
