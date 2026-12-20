@@ -51,6 +51,7 @@ def main() -> int:
     p_heal.add_argument("--dry-run", action="store_true", help="Check health without modifying playlist files")
     p_heal.add_argument("--standalone", action="store_true", help="Emit standalone HTML when rebuilding")
     p_heal.add_argument("--no-backup", action="store_true", help="Skip metadata backup step when changes occur")
+    p_heal.add_argument("--summary-json", help="Optional path to write JSON heal summary")
 
     p_backup = sub.add_parser("backup", help="Enrich alternatives and save full YouTube metadata backup JSON")
     p_backup.add_argument("slug", nargs="?", help="Composer slug")
@@ -199,6 +200,7 @@ def main() -> int:
                 dry_run=args.dry_run,
                 standalone=args.standalone,
                 run_backup=not args.no_backup,
+                summary_json=Path(args.summary_json) if args.summary_json else None,
             )
         return 0
 

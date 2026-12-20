@@ -49,32 +49,62 @@ jobs:
 
       - name: Run playlist health check & auto-heal
         run: |
-          python3 scripts/cli.py heal "${{ matrix.slug }}"
+          python3 scripts/cli.py heal "${{ matrix.slug }}" --summary-json /tmp/heal_summary.json
 
-      - name: Check for healed or modified files
-        id: git_diff
+      - name: Check heal outcome
+        id: heal_outcome
+        env:
+          SLUG: ${{ matrix.slug }}
         run: |
-          if [ -n "$(git status --porcelain -- "${{ matrix.slug }}" index.html)" ]; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 - << 'EOF'
+          import json, os, subprocess
+          slug = os.environ["SLUG"]
+          with open("/tmp/heal_summary.json", encoding="utf-8") as f:
+              s = json.load(f)
+          porcelain = subprocess.check_output(
+              ["git", "status", "--porcelain", "--", slug, "index.html"],
+              text=True,
+          ).strip()
+          healed = int(s.get("healed_count", 0))
+          unhealed = int(s.get("unhealed_count", 0))
+          should_commit = bool(s.get("changed")) and bool(porcelain)
+          should_open_issue = bool(s.get("needs_issue"))
+          if healed > 0:
+              commit_msg = f"chore(auto-heal): replace unavailable YouTube video(s) for {slug}"
+          else:
+              commit_msg = f"chore(auto-heal): prune dead backup links for {slug}"
+          if unhealed > 0 and healed > 0:
+              issue_title = f"⚠️ התראת תקינות ({slug}): הוחלפו {healed} סרטונים, {unhealed} דורשים בדיקה"
+          elif unhealed > 0:
+              issue_title = f"⚠️ התראת תקינות ({slug}): {unhealed} סרטונים לא זמינים דורשים בדיקה"
+          else:
+              issue_title = f"🛡️ התראת גיבוי אוטומטי ({slug}): הוחלפו {healed} סרטונים שנמחקו בפלייליסט"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"should_commit={'true' if should_commit else 'false'}\n")
+              out.write(f"should_open_issue={'true' if should_open_issue else 'false'}\n")
+              out.write(f"commit_msg={commit_msg}\n")
+              out.write(f"issue_title={issue_title}\n")
+          print(f"should_commit={should_commit} should_open_issue={should_open_issue} healed={healed} unhealed={unhealed}")
+          EOF
 
       - name: Commit and push healed playlist files
-        if: steps.git_diff.outputs.changed == 'true'
+        if: steps.heal_outcome.outputs.should_commit == 'true'
+        env:
+          COMMIT_MSG: ${{ steps.heal_outcome.outputs.commit_msg }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A index.html "${{ matrix.slug }}/"
-          git commit -m "chore(auto-heal): replace unavailable YouTube video(s) for ${{ matrix.slug }}"
+          git commit -m "$COMMIT_MSG"
           git pull --rebase
           git push
 
-      - name: Open GitHub Issue with Health Report on Changes
-        if: steps.git_diff.outputs.changed == 'true'
+      - name: Open GitHub Issue with Health Report on Broken Videos
+        if: steps.heal_outcome.outputs.should_open_issue == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_TITLE: ${{ steps.heal_outcome.outputs.issue_title }}
         run: |
           gh issue create \
-            --title "🛡️ התראת גיבוי אוטומטי (${{ matrix.slug }}): הוחלפו סרטונים שנמחקו בפלייליסט" \
+            --title "$ISSUE_TITLE" \
             --body-file "${{ matrix.slug }}/health_check_report.md"

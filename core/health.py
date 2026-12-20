@@ -418,6 +418,7 @@ def heal_composer_playlist(
     dry_run: bool = False,
     standalone: bool = False,
     run_backup: bool = True,
+    summary_json: Path | None = None,
 ) -> dict[str, Any]:
     """Check playlist + backup links via oEmbed, heal broken items, and rebuild composer artifacts."""
     cfg = load_composer(slug)
@@ -603,9 +604,11 @@ def heal_composer_playlist(
             f"✅ **כל {len(matched_items)} הסרטונים בפלייליסט תקינים, זמינים וניתנים להטמעה ולניגון!**\n"
         )
 
-    cfg.health_report_md.write_text("\n".join(report_lines), encoding="utf-8")
-
     changed = (len(healed_records) > 0 or pruned_alts_count > 0) and not dry_run
+    needs_issue = len(healed_records) > 0 or len(unhealed_records) > 0
+    if changed or needs_issue:
+        cfg.health_report_md.write_text("\n".join(report_lines), encoding="utf-8")
+
     if changed:
         cfg.playlist_json.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         if run_backup:
@@ -618,13 +621,20 @@ def heal_composer_playlist(
     else:
         print(f"[{cfg.slug}] All videos healthy — no file changes needed.")
 
-    return {
+    summary = {
         "slug": cfg.slug,
         "checked": len(matched_items),
         "broken": len(broken_items),
         "pruned_alts": pruned_alts_count,
+        "healed_count": len(healed_records),
+        "unhealed_count": len(unhealed_records),
         "healed": healed_records,
         "unhealed": unhealed_records,
         "changed": changed,
+        "needs_issue": needs_issue,
         "report_md": str(cfg.health_report_md),
     }
+    if summary_json is not None:
+        summary_json.parent.mkdir(parents=True, exist_ok=True)
+        summary_json.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    return summary
