@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -1420,8 +1421,16 @@ def _render_player_html(
         style_block = f"<style>\n{css_text}  </style>"
         script_block = f"<script>\n    window.PLAYLIST_DATA = {safe_data_json};\n{safe_js_text}  </script>"
     else:
-        style_block = '<link rel="stylesheet" href="../assets/player.css" />'
-        script_block = '<script src="./playlist_data.js"></script>\n  <script src="../assets/player.js"></script>'
+        css_v = hashlib.sha256((ASSETS_DIR / "player.css").read_bytes()).hexdigest()[:8]
+        js_v = hashlib.sha256((ASSETS_DIR / "player.js").read_bytes()).hexdigest()[:8]
+        data_v = hashlib.sha256(
+            json.dumps(playlist_data_obj, ensure_ascii=False, sort_keys=True).encode("utf-8")
+        ).hexdigest()[:8]
+        style_block = f'<link rel="stylesheet" href="../assets/player.css?v={css_v}" />'
+        script_block = (
+            f'<script src="./playlist_data.js?v={data_v}"></script>\n'
+            f'  <script src="../assets/player.js?v={js_v}"></script>'
+        )
 
     return f"""<!DOCTYPE html>
 <html lang="he" dir="rtl">
@@ -2019,27 +2028,29 @@ def build_hub() -> Path:
       border-color: var(--gold);
       color: var(--gold);
     }}
-    .btn-youtube {{
-      background: rgba(239, 68, 68, 0.14);
-      color: #fca5a5;
-      border: 1.5px solid rgba(239, 68, 68, 0.58);
+    .btn-youtube,
+    .btn-youtube:visited {{
+      background: rgba(239, 68, 68, 0.18);
+      color: #fecaca;
+      border: 1.5px solid rgba(239, 68, 68, 0.72);
     }}
     .btn-youtube:hover {{
-      background: rgba(239, 68, 68, 0.26);
+      background: rgba(239, 68, 68, 0.3);
       color: #ffffff;
       border-color: #f87171;
-      box-shadow: 0 4px 14px rgba(239, 68, 68, 0.26);
+      box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
     }}
-    .btn-spotify {{
-      background: rgba(29, 185, 84, 0.14);
-      color: #86efac;
-      border: 1.5px solid rgba(29, 185, 84, 0.58);
+    .btn-spotify,
+    .btn-spotify:visited {{
+      background: rgba(29, 185, 84, 0.18);
+      color: #bbf7d0;
+      border: 1.5px solid rgba(29, 185, 84, 0.72);
     }}
     .btn-spotify:hover {{
-      background: rgba(29, 185, 84, 0.26);
+      background: rgba(29, 185, 84, 0.3);
       color: #ffffff;
       border-color: #4ade80;
-      box-shadow: 0 4px 14px rgba(29, 185, 84, 0.26);
+      box-shadow: 0 4px 14px rgba(29, 185, 84, 0.3);
     }}
     footer.hub-footer {{
       margin-top: 40px;
