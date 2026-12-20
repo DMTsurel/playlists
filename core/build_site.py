@@ -1395,6 +1395,11 @@ def _render_player_html(
         if cfg.youtube_playlist_id
         else ""
     )
+    spotify_playlist_btn_html = (
+        f'\n        <a class="btn btn-ghost" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">Spotify ↗</a>'
+        if cfg.spotify_playlist_url
+        else ""
+    )
 
     meta_desc = cfg.meta_description_template.format(
         total_catalog_songs=total_catalog_songs,
@@ -1461,7 +1466,7 @@ def _render_player_html(
         </div>
 
         <div class="header-actions">
-          <button id="playPlaylistBtn" class="btn btn-gold btn-hero-play" type="button" onclick="startPlaylistPlayback()"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg> <span>נגן פלייליסט</span></button>{yt_playlist_btn_html}
+          <button id="playPlaylistBtn" class="btn btn-gold btn-hero-play" type="button" onclick="startPlaylistPlayback()"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg> <span>נגן פלייליסט</span></button>{yt_playlist_btn_html}{spotify_playlist_btn_html}
         </div>
       </div>
     </header>
@@ -1812,6 +1817,11 @@ def build_hub() -> Path:
             if cfg.youtube_playlist_id
             else ""
         )
+        sp_btn = (
+            f'\n          <a class="btn btn-outline" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">פלייליסט ב-Spotify ↗</a>'
+            if cfg.spotify_playlist_url
+            else ""
+        )
         cards_html.append(
             f"""      <article class="card">
         <span class="badge">{matched_videos} ביצועים · {total_songs} שירים בקטלוג</span>
@@ -1820,7 +1830,7 @@ def build_hub() -> Path:
           {html.escape(desc)}
         </p>
         <div class="actions">
-          <a class="btn btn-gold" href="./{html.escape(cfg.slug)}/">▶ פתח את נגן {html.escape(cfg.name_he)}</a>{yt_btn}
+          <a class="btn btn-gold" href="./{html.escape(cfg.slug)}/">▶ פתח את נגן {html.escape(cfg.name_he)}</a>{yt_btn}{sp_btn}
         </div>
       </article>"""
         )
