@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@600;700;800&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/player.css?v=7ffa314a" />
+  <link rel="stylesheet" href="../assets/player.css?v=a2fd1450" />
 </head>
 <body>
   <div class="container">
@@ -107,6 +107,19 @@
                 <option value="popularity">לפי תפוצה באקו"ם</option>
                 <option value="title_asc">שם השיר (א'–ת')</option>
                 <option value="perf_asc">שם המבצע (א'–ת')</option>
+              </select>
+              <select id="collectionSelect" aria-label="בחירת אוסף או פלייליסט משנה" onchange="onCollectionChange()">
+                <option value="">כל הפלייליסט (688)</option>
+                <option value="top40">מיטב נעמי שמר — 40 הגדולים (40)</option>
+                <option value="classics">הקלאסיקות הגדולות (147)</option>
+                <option value="naomi_sings">נעמי שמר שרה נעמי שמר (114)</option>
+                <option value="translated">השירים המתורגמים (64)</option>
+                <option value="poets">נעמי שמר מלחינה משוררים ומקורות (52)</option>
+                <option value="musicals">הצגות, מחזות זמר וקולנוע (70)</option>
+                <option value="kids">שירי ילדים (51)</option>
+                <option value="holidays">מעגל השנה — חגים, שבת ועונות (24)</option>
+                <option value="military">נעמי שמר והלהקות הצבאיות (52)</option>
+                <option value="tv_sketches">תוכניות טלוויזיה וסקיצות (20)</option>
               </select>
               <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
                 ביצוע אחד לשיר
@@ -270,7 +283,7 @@
   </div>
   <div id="shareToast" class="share-toast" role="status" aria-live="polite">הקישור הישיר לשיר הועתק</div>
 
-  <script src="./playlist_data.js?v=2aaad720"></script>
-  <script src="../assets/player.js?v=cc13c600"></script>
+  <script src="./playlist_data.js?v=e6537958"></script>
+  <script src="../assets/player.js?v=6d42ebbc"></script>
 </body>
 </html>

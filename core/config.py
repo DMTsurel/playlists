@@ -63,6 +63,7 @@ class ComposerConfig:
     ensembles: dict[str, str] = field(default_factory=dict)
     block_meta: dict[str, dict[str, str]] = field(default_factory=dict)
     jump_groups: list[dict[str, Any]] = field(default_factory=list)
+    collections: list[dict[str, Any]] = field(default_factory=list)
     base_url: str = "https://dmtsurel.github.io/playlists"
     creator_aliases: list[str] = field(default_factory=list)
     creator_surname_tokens: list[str] = field(default_factory=list)
@@ -327,6 +328,7 @@ def load_composer(slug: str, composer_dir: Path | None = None) -> ComposerConfig
         ensembles=dict(raw.get("ensembles") or {}),
         block_meta=dict(raw.get("block_meta", {})),
         jump_groups=list(raw.get("jump_groups", [])),
+        collections=list(raw.get("collections", [])),
         base_url=raw.get("base_url") or reg.get("base_url", "https://dmtsurel.github.io/playlists"),
         creator_aliases=aliases,
         creator_surname_tokens=surname_tokens,

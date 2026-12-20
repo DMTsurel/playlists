@@ -15,6 +15,7 @@ from core.artists import (
     clean_display_album,
     normalize_performers_list,
 )
+from core.collections import export_collections
 from core.config import (
     ASSETS_DIR,
     REPO_ROOT,
@@ -1386,6 +1387,19 @@ def _render_player_html(
         for key, label in decade_items
     )
 
+    collections_list = playlist_data_obj.get("collections") or []
+    collection_select_html = ""
+    if collections_list:
+        col_opts = "\n                ".join(
+            f'<option value="{html.escape(c["id"])}">{html.escape(c["title"])} ({len(c["vids"])})</option>'
+            for c in collections_list
+        )
+        collection_select_html = f"""
+              <select id="collectionSelect" aria-label="בחירת אוסף או פלייליסט משנה" onchange="onCollectionChange()">
+                <option value="">כל הפלייליסט ({total_videos})</option>
+                {col_opts}
+              </select>"""
+
     show_hub_link = len(list_enabled_slugs()) > 1
     hub_link_html = (
         '<a class="back-hub-link" href="../">→ כל אוספי המלחינים</a>\n        '
@@ -1540,7 +1554,7 @@ def _render_player_html(
                 <option value="popularity">לפי תפוצה באקו"ם</option>
                 <option value="title_asc">שם השיר (א'–ת')</option>
                 <option value="perf_asc">שם המבצע (א'–ת')</option>
-              </select>
+              </select>{collection_select_html}
               <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
                 ביצוע אחד לשיר
               </button>
@@ -1725,11 +1739,15 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
     if cfg.jump_groups:
         config_payload["jump_groups"] = cfg.jump_groups
 
-    playlist_data_obj = {
+    collections_js, collection_paths = export_collections(matched_entries, songs_js, cfg)
+
+    playlist_data_obj: dict[str, Any] = {
         "config": config_payload,
         "songs": songs_js,
         "archiveSongs": archive_songs_js,
     }
+    if collections_js:
+        playlist_data_obj["collections"] = collections_js
     safe_pd_json = json.dumps(playlist_data_obj, ensure_ascii=False, indent=2).replace("</script>", "<\\/script>")
     cfg.playlist_data_js.write_text(f"window.PLAYLIST_DATA = {safe_pd_json};\n", encoding="utf-8")
 
@@ -1744,7 +1762,7 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
     )
     cfg.index_html.write_text(thin_html, encoding="utf-8")
 
-    generated_paths: list[Path] = [*browser_paths, cfg.playlist_data_js, cfg.index_html]
+    generated_paths: list[Path] = [*browser_paths, cfg.playlist_data_js, cfg.index_html, *collection_paths]
     legacy_path = cfg.legacy_player_html
     if legacy_path:
         legacy_html = (

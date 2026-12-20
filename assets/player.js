@@ -52,6 +52,8 @@ const PLAYLIST_DATA = window.PLAYLIST_DATA || {};
 const COMPOSER_CFG = PLAYLIST_DATA.config || {};
 const SONGS = PLAYLIST_DATA.songs || [];
 const ARCHIVE_SONGS = PLAYLIST_DATA.archiveSongs || [];
+const COLLECTIONS = Array.isArray(PLAYLIST_DATA.collections) ? PLAYLIST_DATA.collections : [];
+const COLLECTIONS_BY_ID = new Map(COLLECTIONS.map(c => [c.id, c]));
 const STORAGE_PREFIX = COMPOSER_CFG.storage_prefix || "playlist_";
 const CREATOR_NAME_HE = COMPOSER_CFG.name_he || "";
 const COLLECTION_PREFIX_HE = COMPOSER_CFG.collection_prefix_he || (CREATOR_NAME_HE ? `משירי ${CREATOR_NAME_HE}` : "פלייליסט");
@@ -284,6 +286,7 @@ let favOnly = false;
 let sharedFavVids = null;
 let archAudioOnly = false;
 let exactSongTitle = "";
+let activeCollectionId = "";
 let lastRenderedSearchQ = "";
 let lastRenderedExactTitle = "";
 const collapsedSections = new Set();
@@ -1027,9 +1030,60 @@ function renderMusicalBadge(musical, handlerFn, queryRaw) {
   return `<span class="row-sub-link" role="button" tabindex="0" onclick="${handlerFn}(event, ${attrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי ${esc(musical)}">מתוך ${textHtml}</span>`;
 }
 
+function getActiveCollection() {
+  return activeCollectionId ? (COLLECTIONS_BY_ID.get(activeCollectionId) || null) : null;
+}
+
+function syncCollectionSelectUI() {
+  const sel = document.getElementById("collectionSelect");
+  if (!sel) return;
+  sel.value = activeCollectionId && COLLECTIONS_BY_ID.has(activeCollectionId) ? activeCollectionId : "";
+  sel.classList.toggle("is-active-collection", Boolean(sel.value));
+}
+
+function onCollectionChange() {
+  const sel = document.getElementById("collectionSelect");
+  activeCollectionId = sel ? (sel.value || "") : "";
+  collapsedSections.clear();
+  if (activeCollectionId) {
+    document.getElementById("sortSelect").value = "canonical";
+    exactSongTitle = "";
+    favOnly = false;
+    sharedFavVids = null;
+    syncFavUI();
+  }
+  syncCollectionSelectUI();
+  renderTable();
+}
+
+function copyCollectionShareUrl() {
+  const col = getActiveCollection();
+  if (!col) return;
+  const shareUrlObj = new URL(window.location.href);
+  ["q", "exact", "decade", "tier", "role", "oneper", "fav", "favs", "tab", "v", "song"].forEach(k => shareUrlObj.searchParams.delete(k));
+  shareUrlObj.searchParams.set("collection", col.id);
+  const shareStr = shareUrlObj.toString();
+  const customMsg = `הועתק קישור לאוסף "${col.title}" (${col.vids.length} שירים)`;
+  const isCoarseTouch = Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+  if (isCoarseTouch && typeof navigator !== "undefined" && typeof navigator.share === "function") {
+    navigator.share({
+      title: `${col.title} – ${COLLECTION_PREFIX_HE}`,
+      url: shareStr
+    }).catch(err => {
+      if (err && err.name === "AbortError") return;
+      copyTextWithToast(shareStr, null, customMsg);
+    });
+    return;
+  }
+  copyTextWithToast(shareStr, null, customMsg);
+}
+
 function clearSingleFilter(kind) {
   if (kind === "exact") exactSongTitle = "";
-  else if (kind === "q") {
+  else if (kind === "collection") {
+    activeCollectionId = "";
+    syncCollectionSelectUI();
+  } else if (kind === "q") {
     document.getElementById("searchInput").value = "";
     updateSearchClearUI("yt");
   } else if (kind === "decade") document.getElementById("decadeFilter").value = "ALL";
@@ -1052,6 +1106,8 @@ function clearSingleFilter(kind) {
 
 function resetAllFilters() {
   exactSongTitle = "";
+  activeCollectionId = "";
+  syncCollectionSelectUI();
   collapsedSections.clear();
   document.getElementById("searchInput").value = "";
   updateSearchClearUI("yt");
@@ -1091,6 +1147,7 @@ function syncUrlAndStorageState() {
     };
     setOrDel("q", q, "");
     setOrDel("exact", exactSongTitle, "");
+    setOrDel("collection", activeCollectionId, "");
     setOrDel("sort", sortBy, "canonical");
     setOrDel("tier", tf, "ALL");
     setOrDel("role", rf, "ALL");
@@ -1625,11 +1682,14 @@ function renderTable(skipSync = false) {
   const rf = document.getElementById("roleFilter").value;
   const df = document.getElementById("decadeFilter").value;
 
+  const activeCol = getActiveCollection();
+  const colVidOrder = activeCol ? new Map(activeCol.vids.map((v, idx) => [v, idx])) : null;
   filteredSongs = SONGS.filter(s => {
+    if (colVidOrder && !colVidOrder.has(s.vid)) return false;
     if (exactSongTitle && s.raw_title !== exactSongTitle) return false;
     if (sharedFavVids && sharedFavVids.size > 0 && !sharedFavVids.has(s.vid)) return false;
     if (favOnly && !favoriteVids.has(s.vid)) return false;
-    if (!exactSongTitle && !sharedFavVids && onePerSongOnly && (s.ver_idx !== 1 || s.blk === "tv")) return false;
+    if (!colVidOrder && !exactSongTitle && !sharedFavVids && onePerSongOnly && (s.ver_idx !== 1 || s.blk === "tv")) return false;
     if (tf !== "ALL" && s.tier !== tf) return false;
     if (rf !== "ALL" && s.role_cat !== rf) return false;
     if (df !== "ALL" && s.decade !== df) return false;
@@ -1645,7 +1705,10 @@ function renderTable(skipSync = false) {
   };
 
   filteredSongs.sort((a, b) => {
-    if (sortBy === "canonical") return a.n - b.n;
+    if (sortBy === "canonical") {
+      if (colVidOrder) return (colVidOrder.get(a.vid) ?? 9999) - (colVidOrder.get(b.vid) ?? 9999);
+      return a.n - b.n;
+    }
     if (sortBy === "chrono_asc") return (a.chrono_n || a.n) - (b.chrono_n || b.n);
     if (sortBy === "chrono_desc") return (b.chrono_n || b.n) - (a.chrono_n || a.n);
     if (sortBy === "popularity") return (b.canon_score - a.canon_score) || (a.n - b.n);
@@ -1680,9 +1743,11 @@ function renderTable(skipSync = false) {
       ytChip.style.display = "";
       ytChip.textContent = exactSongTitle
         ? `${filteredSongs.length} ביצועים של "${exactSongTitle}"`
-        : ((favOnly || sharedFavVids)
-            ? `${filteredSongs.length} מועדפים`
-            : `${filteredSongs.length} מתוך ${SONGS.length}`);
+        : (activeCol
+            ? `${filteredSongs.length} · ${activeCol.dur || ""}`
+            : ((favOnly || sharedFavVids)
+                ? `${filteredSongs.length} מועדפים`
+                : `${filteredSongs.length} מתוך ${SONGS.length}`));
     }
   }
 
@@ -1700,12 +1765,13 @@ function renderTable(skipSync = false) {
   const chipsBox = document.getElementById("activeFilterChips");
   if (chipsBox) {
     const chips = [];
+    if (activeCol) chips.push({ kind: "collection", text: `אוסף: ${activeCol.title}` });
     if (exactSongTitle) chips.push({ kind: "exact", text: `כל הביצועים: "${exactSongTitle}"` });
     if (rawInput.trim()) chips.push({ kind: "q", text: `חיפוש: "${rawInput.trim()}"` });
     if (df !== "ALL") chips.push({ kind: "decade", text: getSelectedOptionLabel("decadeFilter") });
     if (tf !== "ALL") chips.push({ kind: "tier", text: getSelectedOptionLabel("tierFilter") });
     if (rf !== "ALL") chips.push({ kind: "role", text: getSelectedOptionLabel("roleFilter") });
-    if (onePerSongOnly && !exactSongTitle && !sharedFavVids) chips.push({ kind: "oneper", text: "ביצוע אחד לשיר" });
+    if (onePerSongOnly && !activeCol && !exactSongTitle && !sharedFavVids) chips.push({ kind: "oneper", text: "ביצוע אחד לשיר" });
     if (sharedFavVids && sharedFavVids.size > 0) chips.push({ kind: "fav", text: `מועדפים משותפים (${sharedFavVids.size})` });
     else if (favOnly) chips.push({ kind: "fav", text: "מועדפים בלבד" });
 
@@ -1713,10 +1779,16 @@ function renderTable(skipSync = false) {
       const pillsHtml = chips.map(c =>
         `<button type="button" class="filter-chip" onclick="clearSingleFilter('${c.kind}')">${esc(c.text)} <span aria-hidden="true">×</span></button>`
       ).join("");
+      const shareColHtml = activeCol
+        ? `<button type="button" class="filter-chip filter-chip-share" onclick="copyCollectionShareUrl()">שתף אוסף</button>`
+        : "";
       const shareFavHtml = ((favOnly || (sharedFavVids && sharedFavVids.size > 0)) && filteredSongs.length > 0)
         ? `<button type="button" class="filter-chip filter-chip-share" onclick="copyFavoritesShareUrl()">שתף מועדפים</button>`
         : "";
-      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>`;
+      const colDescHtml = (activeCol && activeCol.desc)
+        ? `<div class="collection-desc-line">${esc(activeCol.desc)}</div>`
+        : "";
+      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${shareColHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>${colDescHtml}`;
       chipsBox.style.display = "flex";
     } else {
       chipsBox.style.display = "none";
@@ -1738,7 +1810,7 @@ function renderTable(skipSync = false) {
   }).filter(g => g.count > 0);
   const jumpBar = document.getElementById("blockJumpBar");
   if (jumpBar) {
-    if (sortBy === "canonical" && presentGroups.length >= 2) {
+    if (!activeCol && sortBy === "canonical" && presentGroups.length >= 2) {
       const rawBlk = playingSong ? playingSong.blk : "";
       const activeGroup = EXTRAS_BLOCKS.has(rawBlk) ? "extras" : rawBlk;
       jumpBar.innerHTML = presentGroups.map(g => {
@@ -1764,6 +1836,14 @@ function renderTable(skipSync = false) {
     });
   }
 
+  const colGroupCounts = {};
+  if (activeCol && activeCol.groups && sortBy === "canonical") {
+    filteredSongs.forEach(s => {
+      const g = activeCol.groups[s.vid] || "";
+      if (g) colGroupCounts[g] = (colGroupCounts[g] || 0) + 1;
+    });
+  }
+  let lastColGroup = null;
   let lastAlbGroup = null;
   let lastBlockId = null;
   let lastSubChapter = null;
@@ -1783,7 +1863,19 @@ function renderTable(skipSync = false) {
     htmlRows.push(`<tr class="empty-row"><td colspan="4" class="empty-state-cell"><div>${esc(emptyMsg)}</div>${resetAction}</td></tr>`);
   }
   filteredSongs.forEach((s, i) => {
-    if (sortBy === "canonical" && filteredSongs.length > 1) {
+    if (sortBy === "canonical" && activeCol && activeCol.groups) {
+      const grp = activeCol.groups[s.vid] || "נוסף";
+      currentSectionKey = "col:" + activeCol.id + ":" + grp;
+      isCurrentSectionCollapsed = !ignoreCollapsed && collapsedSections.has(currentSectionKey);
+      if (grp !== lastColGroup) {
+        lastColGroup = grp;
+        htmlRows.push(buildCollapsibleSectionHeaderRow(
+          currentSectionKey,
+          `${esc(grp)} <span class="album-group-count">${colGroupCounts[grp] || 0}</span>`,
+          isCurrentSectionCollapsed
+        ));
+      }
+    } else if (sortBy === "canonical" && !activeCol && filteredSongs.length > 1) {
       const bId = s.blk || "p1";
       currentSectionKey = "blk:" + bId;
       isCurrentSectionCollapsed = !ignoreCollapsed && collapsedSections.has(currentSectionKey);
@@ -2100,6 +2192,7 @@ document.addEventListener("keydown", function(ev) {
   const params = new URLSearchParams(window.location.search);
   const qParam = params.get("q");
   const exactParam = params.get("exact");
+  const collectionParam = params.get("collection");
   const sortParam = params.get("sort") || saved.sort;
   const tierParam = params.get("tier") || saved.tier;
   const roleParam = params.get("role") || saved.role;
@@ -2122,6 +2215,10 @@ document.addEventListener("keydown", function(ev) {
     }
   }
 
+  if (collectionParam && COLLECTIONS_BY_ID.has(collectionParam)) {
+    activeCollectionId = collectionParam;
+    syncCollectionSelectUI();
+  }
   if (exactParam) {
     exactSongTitle = exactParam;
   }

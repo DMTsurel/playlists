@@ -1,0 +1,88 @@
+// ============================================================================
+// יצירת פלייליסט משנה: "תוכניות טלוויזיה וסקיצות – נעמי שמר" (20 קטעים, ~12:05 שע')
+// הוראות הפעלה:
+// 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
+// 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
+// 3. הדבק את כל הקוד ולחץ Enter.
+// ============================================================================
+(async function createCollection_tv_sketches() {
+  const VIDEO_IDS = ["k0RE3k8k1pQ", "qgyoXwMKJXg", "Yk82zpkqZjw", "oo8IRR00H30", "YJKhOidPJhc", "6Z2BOKloo7k", "SdrmUgN92O4", "lmTSkGSnxzw", "YYVengVA5V8", "nMxKk66pAzc", "oMZHElIjza4", "mnXZeefSK8w", "fs14OduKHd4", "9d8hI1wc_Bs", "gNm10K_0jXk", "XTAB4420mHg", "ZPxXDfuBLKQ", "TrELISx_z3w", "k_zZebapVsw", "A0Gr0L_E3UQ"];
+  const PLAYLIST_TITLE = "תוכניות טלוויזיה וסקיצות – נעמי שמר";
+  const PLAYLIST_DESC = "הקלטות נדירות, סקיצות אולפן, ראיונות ותוכניות טלוויזיה ומופעים מלאים ביוטיוב בלבד.";
+
+  if (!window.ytcfg || typeof window.ytcfg.get !== "function") {
+    alert("שגיאה: יש להריץ את הסקריפט מתוך לשונית פתוחה של https://www.youtube.com");
+    return;
+  }
+
+  function getCookie(name) {
+    const m = document.cookie.match(new RegExp("(?:^|; )" + name.replace(/([.$?*|{}()\[\]\\/+^])/g, "\\$1") + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+
+  const sapisid = getCookie("SAPISID") || getCookie("__Secure-3PAPISID");
+  if (!sapisid) {
+    alert("שגיאה: לא נמצא חיבור לחשבון יוטיוב. אנא התחבר ב-https://www.youtube.com ונסה שוב.");
+    return;
+  }
+
+  async function makeSapisidHash(origin) {
+    const ts = Math.floor(Date.now() / 1000);
+    const input = ts + " " + sapisid + " " + origin;
+    const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(input));
+    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    return "SAPISIDHASH " + ts + "_" + hex;
+  }
+
+  async function ytPost(endpoint, bodyObj) {
+    const origin = window.location.origin;
+    const auth = await makeSapisidHash(origin);
+    const headers = {
+      "Content-Type": "application/json",
+      "Authorization": auth,
+      "X-Origin": origin,
+      "X-Goog-AuthUser": String(window.ytcfg.get("SESSION_INDEX") ?? "0"),
+    };
+    const visitor = window.ytcfg.get("VISITOR_DATA");
+    if (visitor) headers["X-Goog-Visitor-Id"] = visitor;
+
+    const resp = await fetch(origin + endpoint + "?prettyPrint=false", {
+      method: "POST",
+      credentials: "same-origin",
+      headers,
+      body: JSON.stringify({
+        context: window.ytcfg.get("INNERTUBE_CONTEXT"),
+        ...bodyObj
+      })
+    });
+    if (!resp.ok) {
+      const txt = await resp.text();
+      throw new Error("HTTP " + resp.status + ": " + txt.slice(0, 300));
+    }
+    return resp.json();
+  }
+
+  console.log("🚀 יוצר פלייליסט משנה ביוטיוב:", PLAYLIST_TITLE);
+  const createRes = await ytPost("/youtubei/v1/playlist/create", {
+    title: PLAYLIST_TITLE,
+    description: PLAYLIST_DESC,
+    privacyStatus: "UNLISTED"
+  });
+
+  const playlistId = createRes.playlistId;
+  if (!playlistId) throw new Error("לא התקבל playlistId מיוטיוב.");
+
+  const BATCH_SIZE = 50;
+  for (let i = 0; i < VIDEO_IDS.length; i += BATCH_SIZE) {
+    const chunk = VIDEO_IDS.slice(i, i + BATCH_SIZE);
+    await ytPost("/youtubei/v1/browse/edit_playlist", {
+      playlistId,
+      actions: chunk.map(videoId => ({ action: "ACTION_ADD_VIDEO", addedVideoId: videoId }))
+    });
+    console.log(`  ➕ נוספו ${Math.min(i + BATCH_SIZE, VIDEO_IDS.length)}/${VIDEO_IDS.length}`);
+  }
+
+  const url = "https://www.youtube.com/playlist?list=" + playlistId;
+  console.log("🎉 הושלם! פלייליסט חדש:", url);
+  window.open(url, "_blank");
+})();

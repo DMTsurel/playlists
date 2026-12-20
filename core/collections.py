@@ -1,0 +1,485 @@
+"""Declarative sub-playlist ("collections") resolver and exporter.
+
+Generates YouTube browser creation scripts, Spotify/Soundiiz CSV files,
+a Markdown overview table, and the compact client-side payload embedded
+in ``playlist_data.js`` — without ever altering the main playlist order.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import re
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any
+
+from core.config import ComposerConfig
+
+LANGUAGE_ORDER: list[str] = [
+    "צרפתית",
+    "אנגלית",
+    "יוונית",
+    "גרמנית",
+    "יידיש",
+    "ספרדית",
+    "ספרדית / פורטוגזית",
+    "פורטוגזית",
+    "איטלקית",
+    "סיאמית / תאילנדית",
+    "עממי אפריקאי",
+]
+
+
+def _parse_dur_sec(dur: str) -> int:
+    if not dur:
+        return 0
+    parts = [p for p in str(dur).strip().split(":") if p.isdigit()]
+    if len(parts) == 2:
+        return int(parts[0]) * 60 + int(parts[1])
+    if len(parts) == 3:
+        return int(parts[0]) * 3600 + int(parts[1]) * 60 + int(parts[2])
+    return 0
+
+
+def _format_total_dur(total_sec: int) -> str:
+    hrs = total_sec // 3600
+    mins = (total_sec % 3600) // 60
+    if hrs > 0:
+        return f"{hrs}:{mins:02d} שע'"
+    return f"{mins} דק'"
+
+
+def _year_int(val: Any, fallback: int = 9999) -> int:
+    s = str(val or "").strip()
+    return int(s) if s.isdigit() else fallback
+
+
+def _extract_poet(role_label: str) -> str:
+    if not role_label:
+        return "אחר"
+    m = re.search(r"מילים:\s*([^·|]+)", role_label)
+    if not m:
+        return "אחר"
+    poet = m.group(1).strip()
+    if any(k in poet for k in ("מקורות", "תהילים", "ישעיהו", "שיר השירים", "קהלת", "תנ\"ך")):
+        return "מן המקורות ותנ\"ך"
+    return poet
+
+
+def _lang_rank(lang: str) -> tuple[int, str]:
+    if not lang:
+        return (len(LANGUAGE_ORDER) + 1, "ללא ציון שפה")
+    for idx, key in enumerate(LANGUAGE_ORDER):
+        if lang == key:
+            return (idx, lang)
+    return (len(LANGUAGE_ORDER), lang)
+
+
+def _load_spotify_matches(cfg: ComposerConfig) -> dict[tuple[str, str], dict[str, str]]:
+    """Load existing ISRC/track metadata keyed by ``(title, performer)``."""
+    sp_path = cfg.dir / "spotify_export" / "spotify_streaming_matches.json"
+    if not sp_path.exists():
+        return {}
+    try:
+        raw = json.loads(sp_path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out: dict[tuple[str, str], dict[str, str]] = {}
+    for row in raw.get("tracks", []):
+        isrc = (row.get("isrc") or "").strip()
+        if not isrc:
+            continue
+        title_key = (row.get("catalog_title") or "").strip()
+        perf_key = (row.get("youtube_performer") or "").strip()
+        if not title_key:
+            continue
+        rec = {
+            "title": (row.get("stream_title") or title_key).strip(),
+            "artist": (row.get("stream_artist") or perf_key).strip(),
+            "album": (row.get("stream_album") or "").strip(),
+            "isrc": isrc,
+        }
+        out[(title_key, perf_key)] = rec
+        # Keep first fallback by title only as a secondary lookup
+        out.setdefault((title_key, ""), rec)
+    return out
+
+
+def _matches_rule(entry: dict[str, Any], sjs: dict[str, Any], rule: dict[str, Any]) -> bool:
+    blk = sjs.get("blk") or ""
+    if "blocks" in rule and blk not in rule["blocks"]:
+        return False
+    if "exclude_blocks" in rule and blk in rule["exclude_blocks"]:
+        return False
+
+    raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
+    if "exclude_titles" in rule and raw_title in rule["exclude_titles"]:
+        return False
+
+    # Explicit title inclusion (overrides other content predicates when listed)
+    explicit_list = rule.get("exact_order_titles")
+    if explicit_list is not None:
+        return raw_title in explicit_list
+
+    inc_titles = set(rule.get("include_titles") or [])
+    if raw_title in inc_titles:
+        return True
+
+    matched = False
+    has_predicate = False
+
+    if "performer_contains_any" in rule:
+        has_predicate = True
+        perf = (sjs.get("perf") or "").strip()
+        if any(k in perf for k in rule["performer_contains_any"]):
+            matched = True
+
+    if "role_categories" in rule:
+        has_predicate = True
+        rc = (sjs.get("role_cat") or entry.get("role_category") or "").strip()
+        if rc in rule["role_categories"]:
+            matched = True
+        elif rule.get("include_with_orig_lang") and (sjs.get("orig_lang") or sjs.get("orig_title")):
+            matched = True
+
+    if rule.get("has_musical"):
+        has_predicate = True
+        if (sjs.get("musical") or "").strip():
+            matched = True
+
+    if "album_groups_any" in rule:
+        has_predicate = True
+        ag = (sjs.get("alb_group") or entry.get("album_group") or "").strip()
+        if any(k in ag for k in rule["album_groups_any"]):
+            matched = True
+
+    if "album_contains_any" in rule:
+        has_predicate = True
+        blob = " ".join([
+            sjs.get("alb_group") or "",
+            sjs.get("alb") or "",
+            sjs.get("musical") or "",
+        ])
+        if any(k in blob for k in rule["album_contains_any"]):
+            matched = True
+
+    if not has_predicate:
+        return True
+    return matched
+
+
+def _sort_and_group(
+    items: list[tuple[dict[str, Any], dict[str, Any]]],
+    rule: dict[str, Any],
+) -> tuple[list[tuple[dict[str, Any], dict[str, Any]]], dict[str, str]]:
+    """Return ordered ``(entry, sjs)`` list and ``vid -> group_label`` mapping."""
+    order_mode = rule.get("order", "canonical")
+    group_by_vid: dict[str, str] = {}
+
+    if order_mode == "explicit_order":
+        order_map = {t: i for i, t in enumerate(rule.get("exact_order_titles") or [])}
+        items.sort(key=lambda pair: (order_map.get(pair[1].get("raw_title") or pair[0].get("title"), 9999), pair[1].get("n", 9999)))
+        return items, group_by_vid
+
+    if order_mode == "chrono":
+        use_song = bool(rule.get("chrono_by_song_year", False))
+        if use_song:
+            items.sort(key=lambda pair: (
+                _year_int(pair[1].get("song_year") or pair[1].get("rec_year") or pair[1].get("year")),
+                _year_int(pair[1].get("rec_year") or pair[1].get("year")),
+                pair[1].get("n", 9999),
+            ))
+        else:
+            items.sort(key=lambda pair: (
+                _year_int(pair[1].get("rec_year") or pair[1].get("year") or pair[1].get("song_year")),
+                _year_int(pair[1].get("song_year")),
+                pair[1].get("n", 9999),
+            ))
+        return items, group_by_vid
+
+    if order_mode == "by_language":
+        items.sort(key=lambda pair: (
+            _lang_rank(pair[1].get("orig_lang") or "")[0],
+            _year_int(pair[1].get("song_year") or pair[1].get("rec_year")),
+            pair[1].get("n", 9999),
+        ))
+        for _, sjs in items:
+            lang = (sjs.get("orig_lang") or "").strip() or "ללא ציון שפה"
+            group_by_vid[sjs["vid"]] = lang
+        return items, group_by_vid
+
+    if order_mode == "by_poet":
+        poet_counts = Counter(_extract_poet(sjs.get("role_label") or "") for _, sjs in items)
+        items.sort(key=lambda pair: (
+            -poet_counts[_extract_poet(pair[1].get("role_label") or "")],
+            0 if _extract_poet(pair[1].get("role_label") or "") != "מן המקורות ותנ\"ך" else -1,
+            _extract_poet(pair[1].get("role_label") or ""),
+            _year_int(pair[1].get("song_year") or pair[1].get("rec_year")),
+            pair[1].get("n", 9999),
+        ))
+        for _, sjs in items:
+            group_by_vid[sjs["vid"]] = _extract_poet(sjs.get("role_label") or "")
+        return items, group_by_vid
+
+    if order_mode == "by_production":
+        prod_min_year: dict[str, int] = {}
+        prod_min_idx: dict[str, int] = {}
+        for _, sjs in items:
+            prod = (sjs.get("musical") or "הפקות נוספות").strip()
+            yr = _year_int(sjs.get("song_year") or sjs.get("rec_year"))
+            idx = sjs.get("n", 9999)
+            prod_min_year[prod] = min(prod_min_year.get(prod, 9999), yr)
+            prod_min_idx[prod] = min(prod_min_idx.get(prod, 9999), idx)
+        items.sort(key=lambda pair: (
+            prod_min_year.get((pair[1].get("musical") or "הפקות נוספות").strip(), 9999),
+            prod_min_idx.get((pair[1].get("musical") or "הפקות נוספות").strip(), 9999),
+            pair[1].get("n", 9999),
+        ))
+        for _, sjs in items:
+            group_by_vid[sjs["vid"]] = (sjs.get("musical") or "הפקות נוספות").strip()
+        return items, group_by_vid
+
+    # Default: canonical
+    items.sort(key=lambda pair: pair[1].get("n", 9999))
+    return items, group_by_vid
+
+
+def resolve_collections(
+    matched_entries: list[dict[str, Any]],
+    songs_js: list[dict[str, Any]],
+    cfg: ComposerConfig,
+) -> list[dict[str, Any]]:
+    """Resolve all configured sub-playlists against the current playlist."""
+    if not cfg.collections:
+        return []
+
+    sjs_by_vid = {s["vid"]: s for s in songs_js if s.get("vid")}
+    resolved: list[dict[str, Any]] = []
+
+    for col in cfg.collections:
+        cid = str(col["id"]).strip()
+        title = str(col["title"]).strip()
+        short = str(col.get("short") or title).strip()
+        desc = str(col.get("description") or f"{title} — מתוך {cfg.playlist_title_he}").strip()
+        export_spotify = bool(col.get("export_spotify", True))
+        one_per_song = bool(col.get("one_per_song", False))
+        limit = int(col["limit"]) if col.get("limit") else 0
+
+        picked: list[tuple[dict[str, Any], dict[str, Any]]] = []
+        seen_titles: set[str] = set()
+        seen_vids: set[str] = set()
+
+        for entry in matched_entries:
+            sel = entry.get("selected_video") or {}
+            vid = sel.get("video_id")
+            if not vid or vid in seen_vids:
+                continue
+            sjs = sjs_by_vid.get(vid)
+            if not sjs:
+                continue
+            if not _matches_rule(entry, sjs, col):
+                continue
+            raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
+            if one_per_song and raw_title in seen_titles:
+                continue
+            seen_titles.add(raw_title)
+            seen_vids.add(vid)
+            picked.append((entry, sjs))
+
+        picked, group_by_vid = _sort_and_group(picked, col)
+        if limit > 0:
+            picked = picked[:limit]
+
+        total_sec = sum(_parse_dur_sec(sjs.get("dur") or "") for _, sjs in picked)
+        resolved.append({
+            "id": cid,
+            "title": title,
+            "short": short,
+            "description": desc,
+            "export_spotify": export_spotify,
+            "items": picked,
+            "groups": group_by_vid,
+            "total_sec": total_sec,
+            "total_dur_label": _format_total_dur(total_sec),
+        })
+
+    return resolved
+
+
+def _render_collection_create_js(
+    col: dict[str, Any],
+    cfg: ComposerConfig,
+) -> str:
+    video_ids = [sjs["vid"] for _, sjs in col["items"]]
+    fn_name = "createCollection_" + re.sub(r"[^A-Za-z0-9_]", "_", col["id"])
+    full_title = f"{col['title']} – {cfg.name_he}" if cfg.name_he and cfg.name_he not in col["title"] else col["title"]
+    desc_literal = json.dumps(col["description"], ensure_ascii=False)
+    title_literal = json.dumps(full_title, ensure_ascii=False)
+
+    return f"""// ============================================================================
+// יצירת פלייליסט משנה: "{full_title}" ({len(video_ids)} קטעים, ~{col['total_dur_label']})
+// הוראות הפעלה:
+// 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
+// 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
+// 3. הדבק את כל הקוד ולחץ Enter.
+// ============================================================================
+(async function {fn_name}() {{
+  const VIDEO_IDS = {json.dumps(video_ids, ensure_ascii=False)};
+  const PLAYLIST_TITLE = {title_literal};
+  const PLAYLIST_DESC = {desc_literal};
+
+  if (!window.ytcfg || typeof window.ytcfg.get !== "function") {{
+    alert("שגיאה: יש להריץ את הסקריפט מתוך לשונית פתוחה של https://www.youtube.com");
+    return;
+  }}
+
+  function getCookie(name) {{
+    const m = document.cookie.match(new RegExp("(?:^|; )" + name.replace(/([.$?*|{{}}()\\[\\]\\\\/+^])/g, "\\\\$1") + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : null;
+  }}
+
+  const sapisid = getCookie("SAPISID") || getCookie("__Secure-3PAPISID");
+  if (!sapisid) {{
+    alert("שגיאה: לא נמצא חיבור לחשבון יוטיוב. אנא התחבר ב-https://www.youtube.com ונסה שוב.");
+    return;
+  }}
+
+  async function makeSapisidHash(origin) {{
+    const ts = Math.floor(Date.now() / 1000);
+    const input = ts + " " + sapisid + " " + origin;
+    const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(input));
+    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    return "SAPISIDHASH " + ts + "_" + hex;
+  }}
+
+  async function ytPost(endpoint, bodyObj) {{
+    const origin = window.location.origin;
+    const auth = await makeSapisidHash(origin);
+    const headers = {{
+      "Content-Type": "application/json",
+      "Authorization": auth,
+      "X-Origin": origin,
+      "X-Goog-AuthUser": String(window.ytcfg.get("SESSION_INDEX") ?? "0"),
+    }};
+    const visitor = window.ytcfg.get("VISITOR_DATA");
+    if (visitor) headers["X-Goog-Visitor-Id"] = visitor;
+
+    const resp = await fetch(origin + endpoint + "?prettyPrint=false", {{
+      method: "POST",
+      credentials: "same-origin",
+      headers,
+      body: JSON.stringify({{
+        context: window.ytcfg.get("INNERTUBE_CONTEXT"),
+        ...bodyObj
+      }})
+    }});
+    if (!resp.ok) {{
+      const txt = await resp.text();
+      throw new Error("HTTP " + resp.status + ": " + txt.slice(0, 300));
+    }}
+    return resp.json();
+  }}
+
+  console.log("🚀 יוצר פלייליסט משנה ביוטיוב:", PLAYLIST_TITLE);
+  const createRes = await ytPost("/youtubei/v1/playlist/create", {{
+    title: PLAYLIST_TITLE,
+    description: PLAYLIST_DESC,
+    privacyStatus: "UNLISTED"
+  }});
+
+  const playlistId = createRes.playlistId;
+  if (!playlistId) throw new Error("לא התקבל playlistId מיוטיוב.");
+
+  const BATCH_SIZE = 50;
+  for (let i = 0; i < VIDEO_IDS.length; i += BATCH_SIZE) {{
+    const chunk = VIDEO_IDS.slice(i, i + BATCH_SIZE);
+    await ytPost("/youtubei/v1/browse/edit_playlist", {{
+      playlistId,
+      actions: chunk.map(videoId => ({{ action: "ACTION_ADD_VIDEO", addedVideoId: videoId }}))
+    }});
+    console.log(`  ➕ נוספו ${{Math.min(i + BATCH_SIZE, VIDEO_IDS.length)}}/${{VIDEO_IDS.length}}`);
+  }}
+
+  const url = "https://www.youtube.com/playlist?list=" + playlistId;
+  console.log("🎉 הושלם! פלייליסט חדש:", url);
+  window.open(url, "_blank");
+}})();
+"""
+
+
+def export_collections(
+    matched_entries: list[dict[str, Any]],
+    songs_js: list[dict[str, Any]],
+    cfg: ComposerConfig,
+) -> tuple[list[dict[str, Any]], list[Path]]:
+    """Resolve collections, write scripts/CSVs/README, and return UI payload."""
+    resolved = resolve_collections(matched_entries, songs_js, cfg)
+    if not resolved:
+        return [], []
+
+    out_dir = cfg.dir / "collections"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    sp_map = _load_spotify_matches(cfg)
+
+    generated: list[Path] = []
+    client_payload: list[dict[str, Any]] = []
+    readme_lines = [
+        f"# פלייליסטי משנה — {cfg.playlist_title_he}",
+        "",
+        "קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.",
+        "",
+        "| # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |",
+        "|---|---|---|---|---|---|---|",
+    ]
+
+    for idx, col in enumerate(resolved, 1):
+        cid = col["id"]
+        js_path = out_dir / f"create_{cid}.js"
+        js_path.write_text(_render_collection_create_js(col, cfg), encoding="utf-8")
+        generated.append(js_path)
+
+        sp_rows: list[dict[str, str]] = []
+        if col["export_spotify"]:
+            for entry, sjs in col["items"]:
+                title_key = (sjs.get("raw_title") or entry.get("title") or "").strip()
+                perf_key = (sjs.get("perf") or "").strip()
+                rec = sp_map.get((title_key, perf_key))
+                if rec:
+                    sp_rows.append(rec)
+            csv_path = out_dir / f"{cid}_spotify.csv"
+            with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=["title", "artist", "album", "isrc"])
+                writer.writeheader()
+                for r in sp_rows:
+                    writer.writerow(r)
+            generated.append(csv_path)
+            sp_cell = f"`{len(sp_rows)}`"
+            csv_cell = f"[`{cid}_spotify.csv`](./{cid}_spotify.csv)"
+        else:
+            sp_cell = "—"
+            csv_cell = "יוטיוב בלבד"
+
+        readme_lines.append(
+            f"| {idx} | **{col['title']}** | `{len(col['items'])}` | {col['total_dur_label']} | {sp_cell} | "
+            f"[`create_{cid}.js`](./create_{cid}.js) | {csv_cell} |"
+        )
+
+        # Compact client payload for player.js
+        payload_item: dict[str, Any] = {
+            "id": cid,
+            "title": col["title"],
+            "short": col["short"],
+            "desc": col["description"],
+            "dur": col["total_dur_label"],
+            "vids": [sjs["vid"] for _, sjs in col["items"]],
+        }
+        if col["groups"]:
+            payload_item["groups"] = col["groups"]
+        client_payload.append(payload_item)
+
+    readme_path = out_dir / "README.md"
+    readme_path.write_text("\n".join(readme_lines) + "\n", encoding="utf-8")
+    generated.append(readme_path)
+
+    return client_payload, generated
