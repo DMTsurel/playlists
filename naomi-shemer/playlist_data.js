@@ -2301,6 +2301,13 @@ window.PLAYLIST_DATA = {
           "ch": "Hamishiya Kamerit",
           "dur": "2:08",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "T6uA3caQekc",
+          "vtitle": "אור",
+          "ch": "Tamar Giladi - Topic",
+          "dur": "3:10",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -4567,13 +4574,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         },
         {
-          "vid": "JX7UZAOECis",
-          "vtitle": "בני אמדורסקי - העיר באפור (1970) | Benny Amdursky",
-          "ch": "אוצר הזמר העברי",
-          "dur": "2:53",
-          "src": "same_song_performance"
-        },
-        {
           "vid": "L7SIZBSQ6DM",
           "vtitle": "העיר באפור הדודאים מילים לחן ועיבוד נעמי שמר 1967",
           "ch": "רחל פרומן קומלוש",
@@ -5940,6 +5940,13 @@ window.PLAYLIST_DATA = {
           "ch": "הגבעטרון | האלבומים הגדולים",
           "dur": "2:41",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "rbQ0DR-jMcE",
+          "vtitle": "בשדות בית לחם| מאיר בנאי| שירים שהתחבאו",
+          "ch": "מאיר בנאי – הערוץ הרשמי",
+          "dur": "3:19",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -6027,6 +6034,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
           "ch": "Idan Raichel - Topic",
           "dur": "2:06",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0jTNUUzeRFs",
+          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
+          "ch": "TamarGiladi",
+          "dur": "3:20",
           "src": "same_song_performance"
         }
       ]
@@ -9186,13 +9200,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [
-        {
-          "vid": "pHz8535fqMo",
-          "vtitle": "יפה ירקוני - שיר סתיו / נעמי שמר (1975)",
-          "ch": "Shir ivri",
-          "dur": "1:26",
-          "src": "direct_alternative"
-        },
         {
           "vid": "gkPyKqEFNSE",
           "vtitle": "נעמי שמר - שיר סתיו",
@@ -12977,13 +12984,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [
-        {
-          "vid": "8CG4uUvNoeU",
-          "vtitle": "יפה ירקוני - שבת (שמש שקעה מעבר ים) - בס / שמר (1975)",
-          "ch": "Shir ivri",
-          "dur": "1:41",
-          "src": "direct_alternative"
-        },
         {
           "vid": "DSDXBWGW78A",
           "vtitle": "ערב שבת יפה ירקוני מינה חפץ יצחק אדל 1958",
@@ -28451,6 +28451,13 @@ window.PLAYLIST_DATA = {
           "ch": "mussai22",
           "dur": "4:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "8c_AnTBL4sI",
+          "vtitle": "על ראש שמחתי",
+          "ch": "Tamar Giladi - Topic",
+          "dur": "3:12",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34107,6 +34114,13 @@ window.PLAYLIST_DATA = {
           "ch": "Bograshov",
           "dur": "1:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "T6uA3caQekc",
+          "vtitle": "אור",
+          "ch": "Tamar Giladi - Topic",
+          "dur": "3:10",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -34191,6 +34205,13 @@ window.PLAYLIST_DATA = {
           "ch": "Bograshov",
           "dur": "1:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "L-qU-BInVno",
+          "vtitle": "החמישיה הקאמרית - אור",
+          "ch": "Hamishiya Kamerit",
+          "dur": "2:08",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -35811,6 +35832,13 @@ window.PLAYLIST_DATA = {
           "ch": "Release - Topic",
           "dur": "2:45",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "49G3RbluTLU",
+          "vtitle": "שירו של אבא",
+          "ch": "Naomi Shemer - Topic",
+          "dur": "2:23",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -36321,6 +36349,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "3:05",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "ZGxfJ1ba5IQ",
+          "vtitle": "העיר הלבנה",
+          "ch": "Ariel Horowitz - Topic",
+          "dur": "3:50",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -36396,6 +36431,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "שמעון בר - עיר לבנה",
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "3:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Hn3qURvHgUE",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:30",
           "src": "same_song_performance"
         }
       ],
@@ -37283,13 +37325,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר עד - העיר באפור - מילים ולחן: נעמי שמר | ביצוע: הדודאים, 1967 - The Dudaim",
           "ch": "שיר עד - Shir Ad",
           "dur": "2:36",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "JX7UZAOECis",
-          "vtitle": "בני אמדורסקי - העיר באפור (1970) | Benny Amdursky",
-          "ch": "אוצר הזמר העברי",
-          "dur": "2:53",
           "src": "same_song_performance"
         },
         {
@@ -38632,6 +38667,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "2:16",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "rbQ0DR-jMcE",
+          "vtitle": "בשדות בית לחם| מאיר בנאי| שירים שהתחבאו",
+          "ch": "מאיר בנאי – הערוץ הרשמי",
+          "dur": "3:19",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -38717,6 +38759,13 @@ window.PLAYLIST_DATA = {
           "ch": "Israphon Music (‫ישראפון‬‎)",
           "dur": "2:16",
           "src": "same_song_performance"
+        },
+        {
+          "vid": "Sn0vSoeVXpI",
+          "vtitle": "Hagevatron | בשדות בית לחם - הגבעטרון - אחר קציר",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "2:41",
+          "src": "same_song_performance"
         }
       ]
     },
@@ -38783,6 +38832,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
           "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
           "dur": "2:18",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0jTNUUzeRFs",
+          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
+          "ch": "TamarGiladi",
+          "dur": "3:20",
           "src": "same_song_performance"
         }
       ],
@@ -38872,6 +38928,13 @@ window.PLAYLIST_DATA = {
           "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
           "ch": "Idan Raichel - Topic",
           "dur": "2:06",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0jTNUUzeRFs",
+          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
+          "ch": "TamarGiladi",
+          "dur": "3:20",
           "src": "same_song_performance"
         }
       ]
@@ -45751,13 +45814,6 @@ window.PLAYLIST_DATA = {
       ],
       "alts": [
         {
-          "vid": "8CG4uUvNoeU",
-          "vtitle": "יפה ירקוני - שבת (שמש שקעה מעבר ים) - בס / שמר (1975)",
-          "ch": "Shir ivri",
-          "dur": "1:41",
-          "src": "direct_alternative"
-        },
-        {
           "vid": "V8CR6u84pXU",
           "vtitle": "שיר עד - שבת (שמש שקעה) - מילים: שמואל בס | לחן: נעמי שמר | שירה: יפה ירקוני, 1958 - Yaffa Yarkoni",
           "ch": "שיר עד - Shir Ad",
@@ -50162,6 +50218,13 @@ window.PLAYLIST_DATA = {
           "ch": "mussai22",
           "dur": "4:52",
           "src": "direct_alternative"
+        },
+        {
+          "vid": "_FhoSjLL61A",
+          "vtitle": "על ראש שמחתי",
+          "ch": "Riki Gal - Topic",
+          "dur": "4:52",
+          "src": "same_song_performance"
         }
       ]
     },
