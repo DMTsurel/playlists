@@ -62,7 +62,7 @@ jobs:
           with open("/tmp/heal_summary.json", encoding="utf-8") as f:
               s = json.load(f)
           porcelain = subprocess.check_output(
-              ["git", "status", "--porcelain", "--", slug, "index.html"],
+              ["git", "status", "--porcelain", "--", slug, "index.html", "README.md"],
               text=True,
           ).strip()
           healed = int(s.get("healed_count", 0))
@@ -94,7 +94,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A index.html "${{ matrix.slug }}/"
+          git add -A index.html README.md "${{ matrix.slug }}/"
           git commit -m "$COMMIT_MSG"
           git pull --rebase
           git push

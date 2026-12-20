@@ -6,9 +6,12 @@
 
 ## 📂 אוספים זמינים
 
-* **[נעמי שמר (`naomi-shemer/`)](naomi-shemer/README.md)** — `705` ביצועי יוטיוב על פני `370` שירים + `81` שירי ארכיון משלימים (`451` שירים בקטלוג).
+<!-- AUTO:CREATORS_START -->
+* **[נעמי שמר (`naomi-shemer/`)](naomi-shemer/README.md)** — `683` ביצועי יוטיוב על פני `369` שירים + `81` שירי ארכיון משלימים (`450` שירים בקטלוג).
   * 🌐 **הנגן האינטראקטיבי:** https://dmtsurel.github.io/playlists/naomi-shemer/
   * ▶️ **פלייליסט ב-YouTube:** https://www.youtube.com/playlist?list=PLFHErlX6i22g
+  * 🎧 **פלייליסט ב-Spotify:** https://open.spotify.com/playlist/3gBqaKJNaSURTDOyyZ2EMH
+<!-- AUTO:CREATORS_END -->
 
 ## 🏗️ ארכיטקטורה משותפת ובנייה
 

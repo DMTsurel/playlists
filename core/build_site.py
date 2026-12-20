@@ -6,6 +6,7 @@ import csv
 import hashlib
 import html
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -1765,6 +1766,11 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
     secondary_paths = sync_all_secondary_exports(data, cfg)
     generated_paths.extend(secondary_paths)
 
+    matched_videos_cnt, matched_songs_cnt, unmatched_songs_cnt, total_songs_cnt = _read_composer_counts(cfg)
+    readme_path = sync_composer_readme(cfg, matched_videos_cnt, matched_songs_cnt, unmatched_songs_cnt, total_songs_cnt)
+    if readme_path:
+        generated_paths.append(readme_path)
+
     if rebuild_hub:
         generated_paths.append(build_hub())
 
@@ -1801,6 +1807,107 @@ def _read_composer_counts(cfg: ComposerConfig) -> tuple[int, int, int, int]:
         len(unmatched),
         len({x["title"] for x in playlist}),
     )
+
+
+def sync_composer_readme(
+    cfg: ComposerConfig,
+    matched_videos: int,
+    matched_songs: int,
+    unmatched_songs: int,
+    total_songs: int,
+) -> Path | None:
+    """Keep `<slug>/README.md` count badges and Spotify link in sync with current playlist data."""
+    readme_path = cfg.dir / "README.md"
+    if not readme_path.exists():
+        return None
+    orig = readme_path.read_text(encoding="utf-8")
+    updated = orig
+    updated = re.sub(r"כל \d+ שירי", f"כל {total_songs} שירי", updated)
+    updated = re.sub(
+        r"פלייליסט יוטיוב מקיף \(\d+ ביצועים על פני \d+ שירים\)",
+        f"פלייליסט יוטיוב מקיף ({matched_videos} ביצועים על פני {matched_songs} שירים)",
+        updated,
+    )
+    updated = re.sub(
+        r"ביצוע אחד לכל שיר \(\d+\)",
+        f"ביצוע אחד לכל שיר ({matched_songs})",
+        updated,
+    )
+    updated = re.sub(
+        r"ארכיון משלים \(\d+ שירים נדירים",
+        f"ארכיון משלים ({unmatched_songs} שירים נדירים",
+        updated,
+    )
+    updated = re.sub(
+        r"\(\d+ ביצועי יוטיוב \+ \d+ שירי ארכיון\)",
+        f"({matched_videos} ביצועי יוטיוב + {unmatched_songs} שירי ארכיון)",
+        updated,
+    )
+    updated = re.sub(
+        r"קטלוג \d+ השירים והאלבומים",
+        f"קטלוג {total_songs} השירים והאלבומים",
+        updated,
+    )
+    if cfg.spotify_playlist_url:
+        sp_line = f"* 🎧 **הפלייליסט ב-Spotify:** {cfg.spotify_playlist_url}"
+        if re.search(r"^\* 🎧 \*\*הפלייליסט ב-Spotify:\*\*.*$", updated, flags=re.MULTILINE):
+            updated = re.sub(
+                r"^\* 🎧 \*\*הפלייליסט ב-Spotify:\*\*.*$",
+                sp_line,
+                updated,
+                flags=re.MULTILINE,
+            )
+        elif re.search(r"^\* ▶️ \*\*הפלייליסט המלא ב-YouTube:\*\*.*$", updated, flags=re.MULTILINE):
+            updated = re.sub(
+                r"^(\* ▶️ \*\*הפלייליסט המלא ב-YouTube:\*\*.*)$",
+                rf"\1\n{sp_line}",
+                updated,
+                count=1,
+                flags=re.MULTILINE,
+            )
+    if updated != orig:
+        readme_path.write_text(updated, encoding="utf-8")
+    return readme_path
+
+
+def sync_root_readme(reg: dict[str, Any]) -> Path | None:
+    """Refresh the `AUTO:CREATORS` section of root `README.md` from `creators.json` and composer stats."""
+    readme_path = REPO_ROOT / "README.md"
+    if not readme_path.exists():
+        return None
+    orig = readme_path.read_text(encoding="utf-8")
+    start_marker = "<!-- AUTO:CREATORS_START -->"
+    end_marker = "<!-- AUTO:CREATORS_END -->"
+    if start_marker not in orig or end_marker not in orig:
+        return None
+
+    base_url = reg.get("base_url", "https://dmtsurel.github.io/playlists").rstrip("/") + "/"
+    blocks: list[str] = []
+    for entry in reg.get("creators", []):
+        if not entry.get("enabled", True):
+            continue
+        cfg = load_composer(entry["slug"])
+        matched_videos, matched_songs, unmatched_songs, total_songs = _read_composer_counts(cfg)
+        lines = [
+            f"* **[{cfg.name_he} (`{cfg.slug}/`)]({cfg.slug}/README.md)** — "
+            f"`{matched_videos}` ביצועי יוטיוב על פני `{matched_songs}` שירים + "
+            f"`{unmatched_songs}` שירי ארכיון משלימים (`{total_songs}` שירים בקטלוג).",
+            f"  * 🌐 **הנגן האינטראקטיבי:** {base_url}{cfg.slug}/",
+        ]
+        if cfg.youtube_playlist_id:
+            lines.append(
+                f"  * ▶️ **פלייליסט ב-YouTube:** https://www.youtube.com/playlist?list={cfg.youtube_playlist_id}"
+            )
+        if cfg.spotify_playlist_url:
+            lines.append(f"  * 🎧 **פלייליסט ב-Spotify:** {cfg.spotify_playlist_url}")
+        blocks.append("\n".join(lines))
+
+    new_inner = "\n".join(blocks)
+    pattern = re.compile(rf"{re.escape(start_marker)}.*?{re.escape(end_marker)}", re.DOTALL)
+    updated = pattern.sub(f"{start_marker}\n{new_inner}\n{end_marker}", orig, count=1)
+    if updated != orig:
+        readme_path.write_text(updated, encoding="utf-8")
+    return readme_path
 
 
 def build_hub() -> Path:
@@ -2105,6 +2212,7 @@ def build_hub() -> Path:
 """
     hub_path = REPO_ROOT / "index.html"
     hub_path.write_text(hub_html, encoding="utf-8")
+    sync_root_readme(reg)
     return hub_path
 
 
