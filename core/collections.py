@@ -234,6 +234,7 @@ def _sort_and_group(
         items.sort(key=lambda pair: (
             prod_min_year.get((pair[1].get("musical") or "הפקות נוספות").strip(), 9999),
             prod_min_idx.get((pair[1].get("musical") or "הפקות נוספות").strip(), 9999),
+            int(pair[1].get("alb_trk") or 999),
             pair[1].get("n", 9999),
         ))
         for _, sjs in items:
