@@ -6,7 +6,7 @@
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_kids() {
-  const VIDEO_IDS = ["dZtHel6cUW8", "tz4ISVJyEfI", "06dUzmJF7H0", "SgzeIwaaGMU", "V8CR6u84pXU", "RJd_8iW_4AQ", "yKAUdNGyVpA", "-7qKw4AIGP4", "6EEIW68j5lY", "pCK483hwY-0", "YrJtArqXavk", "85QDrN6FB8Q", "_nDa2esEWJk", "qrvKQtQgb2s", "dDXngW-5jV0", "R-oz2dlpbvY", "UgXcD55HXzc", "49G3RbluTLU", "zZHynZGet5g", "D13BJwfsQu8", "-4bnvgAYqmo", "m58C3mRgm5E", "hw_SJRb1uEk", "G5RVx22SVzs", "BnKrb-46CNI", "Ue8yK2cnLTA", "xam-JFkXggk", "e9lQpiSO6XM", "AxnQ3qrsp64", "SDCkIuEiWWY", "sdlmzqJiT5M", "pjCtGobuuSE", "BBUtEBZLJFQ", "2o1uo7sstSI", "RqHN-so83M4", "zuYjR6RNeIw", "kF_MJiReEn0", "qpbBemLcsUE", "vQjWwS6X7CI", "pDLQ_FrzKL4", "E3V70DpK_EI", "JvQBz3CHrK0", "Luu_LIPtx-M", "WxdVdudBKeE", "OzrUXu1pKkg"];
+  const VIDEO_IDS = ["dZtHel6cUW8", "tz4ISVJyEfI", "06dUzmJF7H0", "SgzeIwaaGMU", "RJd_8iW_4AQ", "V8CR6u84pXU", "yKAUdNGyVpA", "-7qKw4AIGP4", "6EEIW68j5lY", "pCK483hwY-0", "YrJtArqXavk", "85QDrN6FB8Q", "_nDa2esEWJk", "qrvKQtQgb2s", "dDXngW-5jV0", "R-oz2dlpbvY", "UgXcD55HXzc", "49G3RbluTLU", "zZHynZGet5g", "D13BJwfsQu8", "-4bnvgAYqmo", "m58C3mRgm5E", "hw_SJRb1uEk", "G5RVx22SVzs", "BnKrb-46CNI", "Ue8yK2cnLTA", "xam-JFkXggk", "e9lQpiSO6XM", "AxnQ3qrsp64", "SDCkIuEiWWY", "pjCtGobuuSE", "2o1uo7sstSI", "RqHN-so83M4", "zuYjR6RNeIw", "sdlmzqJiT5M", "BBUtEBZLJFQ", "kF_MJiReEn0", "qpbBemLcsUE", "vQjWwS6X7CI", "pDLQ_FrzKL4", "E3V70DpK_EI", "JvQBz3CHrK0", "Luu_LIPtx-M", "WxdVdudBKeE", "OzrUXu1pKkg"];
   const PLAYLIST_TITLE = "נעמי שמר - שירי ילדים";
   const PLAYLIST_DESC = "שירי הילדים האהובים של נעמי שמר - מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.";
 
