@@ -1,5 +1,5 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "הצגות, מחזות זמר וקולנוע – נעמי שמר" (70 קטעים, ~3:02 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - הצגות, מחזות זמר וקולנוע" (70 קטעים, ~3:02 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
@@ -7,8 +7,8 @@
 // ============================================================================
 (async function createCollection_musicals() {
   const VIDEO_IDS = ["_6La2mK-PqU", "jOpau37GjhY", "erKzXsvfheA", "2vq22hm-TnI", "PEamc15DDeY", "z91zsr8vHnU", "J1mbZ9eGho0", "kRxN5b9yhKU", "GZW3RhiQeyY", "q3XGUpCCTJs", "DATGdPiFqVA", "R1tJE7-evoQ", "Kc3Z01Zqr24", "3iQEC7mO3YY", "jYVg9ERVMv0", "9XgKm2xg3iA", "eUam8viOqxs", "jMlzihkguOU", "k8u50w4T-1g", "L8jFWAH86Hw", "SnARDknXrZQ", "_nDa2esEWJk", "tWs6g7hg0BI", "0IPY0etp8eE", "UwhEUsWVdPg", "C-rohkw6OX8", "EEq9IuWDBlM", "pUFhGuyD6j4", "LYoIOT8VvK0", "CMhfrA5uDjE", "g-477LqGTr4", "SfPOduJnKvk", "MFrjlagc8rE", "NhX0XzGmv9A", "XKbvfLzHms4", "cAOakJcPmGs", "Y5aCrfJLjIM", "xypLh9F1IXk", "GMvIdyO0Poc", "yWVoMYXeBpM", "t_qzuM6V2Co", "rGRBY2iPjpk", "bnl-cjqYOwk", "E-jZMuDEvLQ", "Vimcno4QbUw", "E-G-dnLO99U", "cCftnvA1iJo", "KEOx2onVNDs", "Ur53Ai6WISA", "nOa7P6X2I-8", "e1c2MjdU9T8", "zUWmMkqQMQg", "t6jXzPCR0NA", "L7_tsGSLGTs", "8UcwA-Zk3JQ", "xam-JFkXggk", "jk6lOLldgT4", "aKAvYLWF97U", "hZirnyIx1Tw", "VeeEHBwsyQw", "Ti6nFst0JaE", "P35Ek5tTy4I", "DLilbBb5C-k", "sdqrr4rdUPA", "0yT4idCIsSE", "qiWE67WQSBY", "1D4_GtYfmUE", "gfYmkBTQVD4", "kA1Gl5w3ydI", "JfJ3DrI7-6w"];
-  const PLAYLIST_TITLE = "הצגות, מחזות זמר וקולנוע – נעמי שמר";
-  const PLAYLIST_DESC = "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) — מסודרים לפי הפקה.";
+  const PLAYLIST_TITLE = "נעמי שמר - הצגות, מחזות זמר וקולנוע";
+  const PLAYLIST_DESC = "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) - מסודרים לפי הפקה.";
 
   if (!window.ytcfg || typeof window.ytcfg.get !== "function") {
     alert("שגיאה: יש להריץ את הסקריפט מתוך לשונית פתוחה של https://www.youtube.com");

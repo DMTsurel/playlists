@@ -14,8 +14,8 @@
   const COLLECTIONS = [
   {
     "id": "top40",
-    "title": "מיטב נעמי שמר — 40 הגדולים",
-    "description": "שער הכניסה המרוכז ליצירת נעמי שמר — 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).",
+    "title": "נעמי שמר - 40 הגדולים",
+    "description": "שער הכניסה המרוכז ליצירת נעמי שמר - 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).",
     "playlistId": "PLMCIQ3pAyWB8",
     "videoIds": [
       "IUxt7faTExY",
@@ -62,7 +62,7 @@
   },
   {
     "id": "classics",
-    "title": "הקלאסיקות הגדולות – נעמי שמר",
+    "title": "נעמי שמר - הקלאסיקות הגדולות",
     "description": "כל שירי הקלאסיקות הגדולות של נעמי שמר, כולל ביצועיה האישיים של נעמי שמר עצמה לצד המבצעים המקוריים.",
     "playlistId": "PLSYgp5Op8Ez0",
     "videoIds": [
@@ -217,8 +217,8 @@
   },
   {
     "id": "naomi_sings",
-    "title": "נעמי שמר שרה נעמי שמר",
-    "description": "מסע כרונולוגי בקולה של נעמי שמר עצמה — סולו ודואטים נבחרים לאורך הקריירה.",
+    "title": "נעמי שמר - שרה משיריה",
+    "description": "מסע כרונולוגי בקולה של נעמי שמר עצמה - סולו ודואטים נבחרים לאורך הקריירה.",
     "playlistId": "PLWpFtNA948gU",
     "videoIds": [
       "5xj4ycn0TY8",
@@ -339,8 +339,8 @@
   },
   {
     "id": "translated",
-    "title": "השירים המתורגמים – נעמי שמר",
-    "description": "תרגומי נעמי שמר משנסונים צרפתיים, פולק אנגלי, הביטלס, מחזות זמר ('המלך ואני') ושירי עולם — מקובצים לפי שפת מקור.",
+    "title": "נעמי שמר - השירים המתורגמים",
+    "description": "תרגומי נעמי שמר משנסונים צרפתיים, פולק אנגלי, הביטלס, מחזות זמר ('המלך ואני') ושירי עולם - מקובצים לפי שפת מקור.",
     "playlistId": "PLQzyghM6uHGs",
     "videoIds": [
       "_LilpxfdvKc",
@@ -411,8 +411,8 @@
   },
   {
     "id": "poets",
-    "title": "נעמי שמר מלחינה משוררים ומקורות",
-    "description": "לחניה של נעמי שמר למיטב המשוררים (אלתרמן, רחל, טשרניחובסקי, לאה גולדברג, ביאליק, ע. הלל ועוד) ולפסוקים מן המקורות — מקובצים לפי משורר.",
+    "title": "נעמי שמר - שירי משוררים",
+    "description": "לחניה של נעמי שמר למיטב המשוררים (אלתרמן, רחל, טשרניחובסקי, לאה גולדברג, ביאליק, ע. הלל ועוד) ולפסוקים מן המקורות - מקובצים לפי משורר.",
     "playlistId": "PLeNh9Vxs97xE",
     "videoIds": [
       "3iQEC7mO3YY",
@@ -471,8 +471,8 @@
   },
   {
     "id": "musicals",
-    "title": "הצגות, מחזות זמר וקולנוע – נעמי שמר",
-    "description": "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) — מסודרים לפי הפקה.",
+    "title": "נעמי שמר - הצגות, מחזות זמר וקולנוע",
+    "description": "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) - מסודרים לפי הפקה.",
     "playlistId": "PLXVRSb1D-t84",
     "videoIds": [
       "_6La2mK-PqU",
@@ -549,8 +549,8 @@
   },
   {
     "id": "kids",
-    "title": "שירי ילדים – נעמי שמר",
-    "description": "שירי הילדים האהובים של נעמי שמר — מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.",
+    "title": "נעמי שמר - שירי ילדים",
+    "description": "שירי הילדים האהובים של נעמי שמר - מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.",
     "playlistId": "PLHBJV--xVBNk",
     "videoIds": [
       "dZtHel6cUW8",
@@ -608,8 +608,8 @@
   },
   {
     "id": "holidays",
-    "title": "מעגל השנה — חגים, שבת ועונות – נעמי שמר",
-    "description": "שירי חגים, שבת ועונות השנה של נעמי שמר — מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
+    "title": "נעמי שמר - חגים, שבת ועונות",
+    "description": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
     "playlistId": "PLd7OWfq047X8",
     "videoIds": [
       "85QDrN6FB8Q",
@@ -640,8 +640,8 @@
   },
   {
     "id": "military",
-    "title": "נעמי שמר והלהקות הצבאיות",
-    "description": "הביצועים של להקת הנח\"ל, פיקוד המרכז, פיקוד הצפון, פיקוד הדרום, גייסות השריון, חיל הים וחיל האוויר — בסדר כרונולוגי.",
+    "title": "נעמי שמר - הלהקות הצבאיות",
+    "description": "הביצועים של להקת הנח\"ל, פיקוד המרכז, פיקוד הצפון, פיקוד הדרום, גייסות השריון, חיל הים וחיל האוויר - בסדר כרונולוגי.",
     "playlistId": "PLPll4FoW-B0k",
     "videoIds": [
       "jOpau37GjhY",
@@ -700,7 +700,7 @@
   },
   {
     "id": "tv_sketches",
-    "title": "תוכניות טלוויזיה וסקיצות – נעמי שמר",
+    "title": "נעמי שמר - תוכניות טלוויזיה וסקיצות",
     "description": "הקלטות נדירות, סקיצות אולפן, ראיונות ותוכניות טלוויזיה ומופעים מלאים ביוטיוב בלבד.",
     "playlistId": "PLQRVWsgIkmVM",
     "videoIds": [
@@ -884,12 +884,18 @@
     const tokens = [];
     const seenTokens = new Set();
     const first = await ytPost("/youtubei/v1/browse", { browseId: "VL" + plId, params: "wgYCCAA=" });
+    const curTitle = (
+      first?.metadata?.playlistMetadataRenderer?.title ||
+      first?.header?.playlistHeaderRenderer?.title?.simpleText ||
+      (first?.header?.playlistHeaderRenderer?.title?.runs || []).map(r => r.text).join("") ||
+      ""
+    ).trim();
     extractVideosAndContinuation(getFirstSectionRoot(first), plId, items, tokens, seenTokens);
     while (tokens.length > 0) {
       const next = await ytPost("/youtubei/v1/browse", { continuation: tokens.shift() });
       extractVideosAndContinuation(next, plId, items, tokens, seenTokens);
     }
-    return items;
+    return { items, curTitle };
   }
 
   function findLibraryTitleToId(node, mapOut, depth = 0) {
@@ -978,8 +984,11 @@
       if (plId) {
         // Check if playlist still exists & inspect current items
         let curItems = null;
+        let curTitle = "";
         try {
-          curItems = await fetchPlaylistItems(plId);
+          const fetched = await fetchPlaylistItems(plId);
+          curItems = fetched.items;
+          curTitle = fetched.curTitle;
         } catch (e) {
           console.warn(`⚠️ ${label}: מזהה ${plId} לא נגיש, יוצר מחדש...`);
           plId = "";
@@ -987,9 +996,20 @@
         if (plId && curItems !== null) {
           const curIds = curItems.map(x => x.videoId || "");
           const isExact = (curIds.length === col.videoIds.length) && curIds.every((v, i) => v === col.videoIds[i]);
-          if (isExact) {
+          const needsRename = curTitle !== col.title;
+          if (isExact && !needsRename) {
             status = `ללא שינוי (${col.videoIds.length})`;
-            console.log(`✅ ${label} — ${status}`);
+            console.log(`✅ ${label} - ${status}`);
+          } else if (isExact && needsRename) {
+            await ytPost("/youtubei/v1/browse/edit_playlist", {
+              playlistId: plId,
+              actions: [
+                { action: "ACTION_SET_PLAYLIST_NAME", playlistName: col.title },
+                { action: "ACTION_SET_PLAYLIST_DESCRIPTION", playlistDescription: col.description },
+              ]
+            });
+            status = `שם עודכן (${col.videoIds.length})`;
+            console.log(`🏷️ ${label} - ${status} (מ-"${curTitle || "לא ידוע"}")`);
           } else {
             console.log(`🔄 ${label}: מעדכן (${curIds.length} → ${col.videoIds.length})...`);
             try {
@@ -1003,10 +1023,10 @@
             } catch (e) {}
             if (curItems.length > 0) await clearPlaylist(plId, curItems);
             await addVideosInBatches(plId, col.videoIds);
-            const after = await fetchPlaylistItems(plId);
+            const after = (await fetchPlaylistItems(plId)).items;
             const ok = after.length === col.videoIds.length && after.every((x, i) => x.videoId === col.videoIds[i]);
             status = ok ? `עודכן ואומת (${after.length})` : `עודכן (${after.length}/${col.videoIds.length})`;
-            console.log(`${ok ? "✅" : "⚠️"} ${label} — ${status}`);
+            console.log(`${ok ? "✅" : "⚠️"} ${label} - ${status}`);
           }
         }
       }

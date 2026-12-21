@@ -309,13 +309,20 @@ def resolve_collections(
     return resolved
 
 
+def _format_collection_yt_title(col: dict[str, Any], cfg: ComposerConfig) -> str:
+    title = str(col["title"]).strip()
+    if cfg.name_he and cfg.name_he not in title:
+        return f"{cfg.name_he} - {title}"
+    return title
+
+
 def _render_collection_create_js(
     col: dict[str, Any],
     cfg: ComposerConfig,
 ) -> str:
     video_ids = [sjs["vid"] for _, sjs in col["items"]]
     fn_name = "createCollection_" + re.sub(r"[^A-Za-z0-9_]", "_", col["id"])
-    full_title = f"{col['title']} – {cfg.name_he}" if cfg.name_he and cfg.name_he not in col["title"] else col["title"]
+    full_title = _format_collection_yt_title(col, cfg)
     desc_literal = json.dumps(col["description"], ensure_ascii=False)
     title_literal = json.dumps(full_title, ensure_ascii=False)
 
@@ -419,11 +426,7 @@ def _render_sync_all_collections_js(
     storage_key = f"playlists_yt_col_ids_{cfg.slug}"
     entries = []
     for col in resolved:
-        full_title = (
-            f"{col['title']} – {cfg.name_he}"
-            if cfg.name_he and cfg.name_he not in col["title"]
-            else col["title"]
-        )
+        full_title = _format_collection_yt_title(col, cfg)
         entries.append({
             "id": col["id"],
             "title": full_title,
@@ -604,12 +607,18 @@ def _render_sync_all_collections_js(
     const tokens = [];
     const seenTokens = new Set();
     const first = await ytPost("/youtubei/v1/browse", {{ browseId: "VL" + plId, params: "wgYCCAA=" }});
+    const curTitle = (
+      first?.metadata?.playlistMetadataRenderer?.title ||
+      first?.header?.playlistHeaderRenderer?.title?.simpleText ||
+      (first?.header?.playlistHeaderRenderer?.title?.runs || []).map(r => r.text).join("") ||
+      ""
+    ).trim();
     extractVideosAndContinuation(getFirstSectionRoot(first), plId, items, tokens, seenTokens);
     while (tokens.length > 0) {{
       const next = await ytPost("/youtubei/v1/browse", {{ continuation: tokens.shift() }});
       extractVideosAndContinuation(next, plId, items, tokens, seenTokens);
     }}
-    return items;
+    return {{ items, curTitle }};
   }}
 
   function findLibraryTitleToId(node, mapOut, depth = 0) {{
@@ -698,8 +707,11 @@ def _render_sync_all_collections_js(
       if (plId) {{
         // Check if playlist still exists & inspect current items
         let curItems = null;
+        let curTitle = "";
         try {{
-          curItems = await fetchPlaylistItems(plId);
+          const fetched = await fetchPlaylistItems(plId);
+          curItems = fetched.items;
+          curTitle = fetched.curTitle;
         }} catch (e) {{
           console.warn(`⚠️ ${{label}}: מזהה ${{plId}} לא נגיש, יוצר מחדש...`);
           plId = "";
@@ -707,9 +719,20 @@ def _render_sync_all_collections_js(
         if (plId && curItems !== null) {{
           const curIds = curItems.map(x => x.videoId || "");
           const isExact = (curIds.length === col.videoIds.length) && curIds.every((v, i) => v === col.videoIds[i]);
-          if (isExact) {{
+          const needsRename = curTitle !== col.title;
+          if (isExact && !needsRename) {{
             status = `ללא שינוי (${{col.videoIds.length}})`;
-            console.log(`✅ ${{label}} — ${{status}}`);
+            console.log(`✅ ${{label}} - ${{status}}`);
+          }} else if (isExact && needsRename) {{
+            await ytPost("/youtubei/v1/browse/edit_playlist", {{
+              playlistId: plId,
+              actions: [
+                {{ action: "ACTION_SET_PLAYLIST_NAME", playlistName: col.title }},
+                {{ action: "ACTION_SET_PLAYLIST_DESCRIPTION", playlistDescription: col.description }},
+              ]
+            }});
+            status = `שם עודכן (${{col.videoIds.length}})`;
+            console.log(`🏷️ ${{label}} - ${{status}} (מ-"${{curTitle || "לא ידוע"}}")`);
           }} else {{
             console.log(`🔄 ${{label}}: מעדכן (${{curIds.length}} → ${{col.videoIds.length}})...`);
             try {{
@@ -723,10 +746,10 @@ def _render_sync_all_collections_js(
             }} catch (e) {{}}
             if (curItems.length > 0) await clearPlaylist(plId, curItems);
             await addVideosInBatches(plId, col.videoIds);
-            const after = await fetchPlaylistItems(plId);
+            const after = (await fetchPlaylistItems(plId)).items;
             const ok = after.length === col.videoIds.length && after.every((x, i) => x.videoId === col.videoIds[i]);
             status = ok ? `עודכן ואומת (${{after.length}})` : `עודכן (${{after.length}}/${{col.videoIds.length}})`;
-            console.log(`${{ok ? "✅" : "⚠️"}} ${{label}} — ${{status}}`);
+            console.log(`${{ok ? "✅" : "⚠️"}} ${{label}} - ${{status}}`);
           }}
         }}
       }}

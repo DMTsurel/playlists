@@ -1,5 +1,5 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "מיטב נעמי שמר — 40 הגדולים" (40 קטעים, ~2:03 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - 40 הגדולים" (40 קטעים, ~2:03 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
@@ -7,8 +7,8 @@
 // ============================================================================
 (async function createCollection_top40() {
   const VIDEO_IDS = ["IUxt7faTExY", "9xETAic8buQ", "PL0HmLqbxpw", "V4QSoLFj-NM", "mw9uiMMvFGk", "jk6lOLldgT4", "Zr-iKRNRzQk", "TFIrOcriazY", "zN2CRXhVJ3o", "unyzPkoPBEs", "85QDrN6FB8Q", "dwUst6vBhs0", "ryXmue6dutA", "sFB_B3wTXLE", "4_Laz5PQV-Y", "tWs6g7hg0BI", "BfKQ4bj0JJk", "gTXgnxD6Cuc", "JfJ3DrI7-6w", "NxoJzDVw4cc", "zpFGk2nz_-A", "MFrjlagc8rE", "M38vdprLLok", "418kExn65Ug", "ei2FcAMuRAw", "oNmwW4s3AuI", "vrJcb0mauz8", "Zs1s0_fs9EI", "vQjWwS6X7CI", "2iljNf6XqsA", "whmUk6hiVE4", "-nzLbN3sFRQ", "5kl6qHnbp9Y", "BnKrb-46CNI", "zZHynZGet5g", "e9lQpiSO6XM", "2QMxLPxD25g", "_NylGW8syfw", "0IPY0etp8eE", "pWGF4nqxi9c"];
-  const PLAYLIST_TITLE = "מיטב נעמי שמר — 40 הגדולים";
-  const PLAYLIST_DESC = "שער הכניסה המרוכז ליצירת נעמי שמר — 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).";
+  const PLAYLIST_TITLE = "נעמי שמר - 40 הגדולים";
+  const PLAYLIST_DESC = "שער הכניסה המרוכז ליצירת נעמי שמר - 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).";
 
   if (!window.ytcfg || typeof window.ytcfg.get !== "function") {
     alert("שגיאה: יש להריץ את הסקריפט מתוך לשונית פתוחה של https://www.youtube.com");
