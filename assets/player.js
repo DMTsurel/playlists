@@ -54,6 +54,8 @@ const SONGS = PLAYLIST_DATA.songs || [];
 const ARCHIVE_SONGS = PLAYLIST_DATA.archiveSongs || [];
 const COLLECTIONS = Array.isArray(PLAYLIST_DATA.collections) ? PLAYLIST_DATA.collections : [];
 const COLLECTIONS_BY_ID = new Map(COLLECTIONS.map(c => [c.id, c]));
+const SPOTIFY_TRACKS = Array.isArray(PLAYLIST_DATA.spotifyTracks) ? PLAYLIST_DATA.spotifyTracks : [];
+let spotifyTableRendered = false;
 const STORAGE_PREFIX = COMPOSER_CFG.storage_prefix || "playlist_";
 const CREATOR_NAME_HE = COMPOSER_CFG.name_he || "";
 const COLLECTION_PREFIX_HE = COMPOSER_CFG.collection_prefix_he || (CREATOR_NAME_HE ? `משירי ${CREATOR_NAME_HE}` : "פלייליסט");
@@ -360,7 +362,7 @@ function updateMiniPlayerVisibility() {
   if (!bar) return;
   const st = (ytApiReady && ytPlayer && typeof ytPlayer.getPlayerState === "function") ? ytPlayer.getPlayerState() : -1;
   const isActivePlayback = (st === 1 || st === 2 || st === 3 || hasUserStartedPlayback);
-  const shouldShow = (currentTab === "yt" && !isMainPlayerVisible) || (currentTab === "arch" && isActivePlayback);
+  const shouldShow = (currentTab === "yt" && !isMainPlayerVisible) || (currentTab !== "yt" && isActivePlayback);
   bar.classList.toggle("visible", Boolean(shouldShow));
   updateBackToTopVisibility();
 }
@@ -806,14 +808,20 @@ function syncStickyOffsets() {
 }
 
 function switchTab(tab, skipSync = false) {
-  currentTab = tab === "arch" ? "arch" : "yt";
+  const hasSpTab = Boolean(document.getElementById("tabSpContent"));
+  currentTab = (tab === "arch") ? "arch" : (tab === "sp" && hasSpTab) ? "sp" : "yt";
   const isYt = currentTab === "yt";
+  const isArch = currentTab === "arch";
+  const isSp = currentTab === "sp";
   const ytTabEl = document.getElementById("tabYtContent");
   if (ytTabEl) {
     ytTabEl.style.display = "block";
     ytTabEl.classList.toggle("tab-offscreen", !isYt);
   }
-  document.getElementById("tabArchContent").style.display = isYt ? "none" : "block";
+  const archTabEl = document.getElementById("tabArchContent");
+  if (archTabEl) archTabEl.style.display = isArch ? "block" : "none";
+  const spTabEl = document.getElementById("tabSpContent");
+  if (spTabEl) spTabEl.style.display = isSp ? "block" : "none";
   const tabBtnYt = document.getElementById("tabBtnYt");
   if (tabBtnYt) {
     tabBtnYt.classList.toggle("active", isYt);
@@ -821,8 +829,23 @@ function switchTab(tab, skipSync = false) {
   }
   const tabBtnArch = document.getElementById("tabBtnArch");
   if (tabBtnArch) {
-    tabBtnArch.classList.toggle("active", !isYt);
-    tabBtnArch.setAttribute("aria-selected", isYt ? "false" : "true");
+    tabBtnArch.classList.toggle("active", isArch);
+    tabBtnArch.setAttribute("aria-selected", isArch ? "true" : "false");
+  }
+  const tabBtnSp = document.getElementById("tabBtnSp");
+  if (tabBtnSp) {
+    tabBtnSp.classList.toggle("active", isSp);
+    tabBtnSp.setAttribute("aria-selected", isSp ? "true" : "false");
+  }
+  if (isSp) {
+    const emb = document.getElementById("spotifyEmbedFrame");
+    if (emb && !emb.getAttribute("src") && emb.getAttribute("data-src")) {
+      emb.setAttribute("src", emb.getAttribute("data-src"));
+    }
+    if (!spotifyTableRendered) {
+      spotifyTableRendered = true;
+      renderSpotifyTable();
+    }
   }
   updateMiniPlayerVisibility();
   syncStickyOffsets();
@@ -945,26 +968,24 @@ function toggleAdvancedFilters() {
 }
 
 function updateSearchClearUI(which) {
-  if (which === "arch") {
-    const inp = document.getElementById("archSearchInput");
-    const clr = document.getElementById("archSearchClearBtn");
-    const kbd = document.getElementById("archSearchKbd");
-    const hasVal = inp && inp.value.length > 0;
-    if (clr) clr.style.display = hasVal ? "inline-flex" : "none";
-    if (kbd) kbd.style.display = hasVal ? "none" : "inline";
-  } else {
-    const inp = document.getElementById("searchInput");
-    const clr = document.getElementById("searchClearBtn");
-    const kbd = document.getElementById("searchKbd");
-    const hasVal = inp && inp.value.length > 0;
-    if (clr) clr.style.display = hasVal ? "inline-flex" : "none";
-    if (kbd) kbd.style.display = hasVal ? "none" : "inline";
-  }
+  const map = {
+    arch: ["archSearchInput", "archSearchClearBtn", "archSearchKbd"],
+    sp: ["spSearchInput", "spSearchClearBtn", "spSearchKbd"],
+    yt: ["searchInput", "searchClearBtn", "searchKbd"]
+  };
+  const ids = map[which] || map.yt;
+  const inp = document.getElementById(ids[0]);
+  const clr = document.getElementById(ids[1]);
+  const kbd = document.getElementById(ids[2]);
+  const hasVal = inp && inp.value.length > 0;
+  if (clr) clr.style.display = hasVal ? "inline-flex" : "none";
+  if (kbd) kbd.style.display = hasVal ? "none" : "inline";
 }
 
 function onSearchInput(which) {
   updateSearchClearUI(which);
   if (which === "arch") renderArchiveTable();
+  else if (which === "sp") renderSpotifyTable();
   else renderTable();
 }
 
@@ -974,6 +995,11 @@ function clearSearch(which) {
     if (inp) { inp.value = ""; inp.focus(); }
     updateSearchClearUI("arch");
     renderArchiveTable();
+  } else if (which === "sp") {
+    const inp = document.getElementById("spSearchInput");
+    if (inp) { inp.value = ""; inp.focus(); }
+    updateSearchClearUI("sp");
+    renderSpotifyTable();
   } else {
     const inp = document.getElementById("searchInput");
     if (inp) {
@@ -2144,6 +2170,8 @@ document.addEventListener("keydown", function(ev) {
         clearSearch("yt");
       } else if (target.id === "archSearchInput" && target.value) {
         clearSearch("arch");
+      } else if (target.id === "spSearchInput" && target.value) {
+        clearSearch("sp");
       } else {
         target.blur();
       }
@@ -2157,7 +2185,11 @@ document.addEventListener("keydown", function(ev) {
   if (ev.key === " " && isInteractive) return;
   if (ev.key === "/" ) {
     ev.preventDefault();
-    const inp = currentTab === "arch" ? document.getElementById("archSearchInput") : document.getElementById("searchInput");
+    const inp = currentTab === "arch"
+      ? document.getElementById("archSearchInput")
+      : currentTab === "sp"
+        ? document.getElementById("spSearchInput")
+        : document.getElementById("searchInput");
     if (inp) { inp.focus(); inp.select(); }
   } else if (ev.key === " " || ev.key === "k" || ev.key === "K") {
     ev.preventDefault();
@@ -2186,15 +2218,71 @@ document.addEventListener("keydown", function(ev) {
   bar.addEventListener("keydown", function(ev) {
     if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight" && ev.key !== "Home" && ev.key !== "End") return;
     ev.preventDefault();
+    const order = document.getElementById("tabBtnSp") ? ["yt", "arch", "sp"] : ["yt", "arch"];
+    const curIdx = Math.max(0, order.indexOf(currentTab));
     let nextTab = currentTab;
-    if (ev.key === "Home") nextTab = "yt";
-    else if (ev.key === "End") nextTab = "arch";
-    else nextTab = (currentTab === "yt") ? "arch" : "yt";
+    if (ev.key === "Home") nextTab = order[0];
+    else if (ev.key === "End") nextTab = order[order.length - 1];
+    else if (ev.key === "ArrowLeft") nextTab = order[(curIdx + 1) % order.length];
+    else nextTab = order[(curIdx - 1 + order.length) % order.length];
     switchTab(nextTab);
-    const nextBtn = document.getElementById(nextTab === "arch" ? "tabBtnArch" : "tabBtnYt");
+    const btnId = nextTab === "arch" ? "tabBtnArch" : nextTab === "sp" ? "tabBtnSp" : "tabBtnYt";
+    const nextBtn = document.getElementById(btnId);
     if (nextBtn) nextBtn.focus();
   });
 })();
+
+function renderSpotifyTable() {
+  const tbody = document.getElementById("spBody");
+  if (!tbody) return;
+  const qRaw = ((document.getElementById("spSearchInput") || {}).value || "").trim();
+  const qLow = qRaw.toLowerCase();
+  const filt = ((document.getElementById("spFilterSelect") || {}).value) || "ALL";
+  const rows = SPOTIFY_TRACKS.filter(t => {
+    if (filt === "isrc" && !t.isrc) return false;
+    if (filt === "yt" && !t.yt_vid) return false;
+    if (filt === "arch" && !t.arch) return false;
+    if (!qLow) return true;
+    const blob = `${t.title} ${t.stitle} ${t.perf} ${t.sartist} ${t.salbum} ${t.isrc} ${t.year}`.toLowerCase();
+    return blob.includes(qLow);
+  });
+  const chip = document.getElementById("spCountChip");
+  if (chip) {
+    if (qRaw || filt !== "ALL") {
+      chip.textContent = `${rows.length} / ${SPOTIFY_TRACKS.length}`;
+      chip.style.display = "inline-flex";
+    } else {
+      chip.style.display = "none";
+    }
+  }
+  if (!rows.length) {
+    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:26px 12px;">לא נמצאו רצועות תואמות לחיפוש.</td></tr>';
+    return;
+  }
+  tbody.innerHTML = rows.map(t => {
+    const spQuery = encodeURIComponent(`${t.sartist || t.perf} ${t.stitle || t.title}`.trim());
+    const spHref = `https://open.spotify.com/search/${spQuery}`;
+    const provLbl = (t.prov || "").startsWith("deezer") ? "Deezer ↗" : (t.prov || "").startsWith("itunes") ? "Apple ↗" : "מקור ↗";
+    const provHtml = t.purl ? `<a class="arch-pill" href="${esc(t.purl)}" target="_blank" rel="noopener noreferrer">${provLbl}</a>` : "";
+    const ytBtn = t.yt_vid ? `<button type="button" class="arch-pill sp-yt-jump" onclick="openSpotifyTrackInYt('${esc(t.yt_vid)}')" title="נגן ביצוע זה בנגן YouTube">▶ YT</button>` : "";
+    const isrcHtml = t.isrc ? `<span class="sp-isrc-pill" title="קוד ISRC מאומת">${esc(t.isrc)}</span>` : "";
+    const archBadge = t.arch ? '<span class="sp-arch-badge">תגלית ארכיון</span>' : "";
+    const yrHtml = t.year ? `<span class="song-year">(${esc(t.year)})</span>` : "";
+    return `<tr>
+      <td style="text-align:center;color:var(--muted);font-size:12px;">${t.n}</td>
+      <td><div class="song-title-cell"><span class="song-name">${highlightText(t.title, qRaw)}</span> ${yrHtml} ${archBadge}</div>${t.stitle && t.stitle !== t.title ? `<div class="sp-sub-title">${highlightText(t.stitle, qRaw)}</div>` : ""}</td>
+      <td><div class="perf-primary">${highlightText(t.perf || t.sartist, qRaw)}</div>${t.salbum ? `<div class="perf-album">${highlightText(t.salbum, qRaw)}</div>` : ""}</td>
+      <td class="dur-cell">${esc(t.dur || "")}</td>
+      <td><div class="archive-pills"><a class="arch-pill sp-search-pill" href="${spHref}" target="_blank" rel="noopener noreferrer">Spotify ↗</a>${provHtml}${ytBtn}${isrcHtml}</div></td>
+    </tr>`;
+  }).join("");
+}
+
+function openSpotifyTrackInYt(vid) {
+  if (!vid) return;
+  switchTab("yt");
+  playSongByVid(vid);
+}
 
 let lastModalTrigger = null;
 
@@ -2397,6 +2485,7 @@ function copyReportText() {
     syncArchAudioOnlyUI();
   }
   if (tabParam === "arch") switchTab("arch", true);
+  else if (tabParam === "sp") switchTab("sp", true);
 
   renderTable(true);
   renderArchiveTable(true);

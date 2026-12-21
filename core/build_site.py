@@ -1430,6 +1430,125 @@ def _render_player_html(
         unmatched_songs=unmatched_songs_count,
     ) or meta_desc
 
+    sp_match = re.search(r"playlist/([A-Za-z0-9]+)", cfg.spotify_playlist_url or "")
+    spotify_playlist_id = sp_match.group(1) if sp_match else ""
+    spotify_tracks_js = playlist_data_obj.get("spotifyTracks") or []
+    spotify_stats = playlist_data_obj.get("spotifyStats") or {}
+    has_spotify_tab = bool(spotify_playlist_id or spotify_tracks_js)
+
+    sp_tab_btn_html = (
+        f"""
+          <button id="tabBtnSp" class="tab-btn tab-btn-sp" type="button" role="tab" aria-selected="false" aria-controls="tabSpContent" onclick="switchTab('sp')">
+            Spotify <span class="tab-count">({len(spotify_tracks_js)})</span>
+          </button>"""
+        if has_spotify_tab
+        else ""
+    )
+
+    sp_tab_content_html = ""
+    if has_spotify_tab:
+        sp_embed_html = (
+            f"""          <div class="sp-embed-wrap">
+            <iframe id="spotifyEmbedFrame" title="נגן Spotify - {html.escape(cfg.playlist_title_he)}" data-src="https://open.spotify.com/embed/playlist/{html.escape(spotify_playlist_id)}?utm_source=generator&amp;theme=0" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>"""
+            if spotify_playlist_id
+            else ""
+        )
+        sp_open_btn = (
+            f'<a class="btn btn-spotify" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">פתח את הפלייליסט ב-Spotify ↗</a>'
+            if cfg.spotify_playlist_url
+            else ""
+        )
+        sp_col_links = []
+        for c in collections_list:
+            if c.get("sp_url"):
+                sp_col_links.append(
+                    f'<a class="sp-csv-pill is-live" href="{html.escape(c["sp_url"])}" target="_blank" rel="noopener">{html.escape(c["short"])} ↗</a>'
+                )
+            elif (cfg.dir / "collections" / f"{c['id']}_spotify.csv").exists():
+                sp_col_links.append(
+                    f'<a class="sp-csv-pill" href="./collections/{html.escape(c["id"])}_spotify.csv" download>{html.escape(c["short"])} (CSV)</a>'
+                )
+        sp_main_csv = cfg.dir / "spotify_export" / "soundiiz_full_all.csv"
+        sp_main_csv_btn = (
+            '<a class="btn btn-outline btn-sm" href="./spotify_export/soundiiz_full_all.csv" download>הורד CSV מלא (Soundiiz)</a>'
+            if sp_main_csv.exists()
+            else ""
+        )
+        sp_col_block = (
+            f'<div class="sp-csv-section"><div class="sp-csv-title">אוספי משנה ל-Spotify (קישור חי או קובץ CSV ל-Soundiiz):</div><div class="sp-csv-grid">{"".join(sp_col_links)}</div></div>'
+            if sp_col_links
+            else ""
+        )
+        sp_total = int(spotify_stats.get("total", len(spotify_tracks_js)))
+        sp_unique = int(spotify_stats.get("unique", 0))
+        sp_isrc = int(spotify_stats.get("isrc_exact", 0))
+        sp_arch_disc = int(spotify_stats.get("archive_disc", 0))
+        sp_tab_content_html = f"""
+    <!-- לשונית 3: Spotify וסטרימינג -->
+    <div id="tabSpContent" role="tabpanel" aria-labelledby="tabBtnSp" style="display:none;">
+      <div class="sp-layout">
+        <div class="card sp-hero-card">
+{sp_embed_html}
+          <div class="sp-info-side">
+            <div class="sp-head">
+              <h3 class="arch-heading">האזנה ב-Spotify וקטלוג סטרימינג</h3>
+              <p class="arch-subtitle">התאמות מאומתות דרך Deezer ISRC ו-iTunes IL לשימוש ישיר ב-Spotify או לייבוא דרך Soundiiz.</p>
+            </div>
+            <div class="about-stats-grid">
+              <div class="about-stat sp-stat"><strong>{sp_total}</strong><span>רצועות מותאמות</span></div>
+              <div class="about-stat sp-stat"><strong>{sp_unique}</strong><span>שירים ייחודיים</span></div>
+              <div class="about-stat sp-stat"><strong>{sp_isrc}</strong><span>מאומתי ISRC</span></div>
+            </div>
+            <div class="sp-actions-row">
+              {sp_open_btn}
+              {sp_main_csv_btn}
+            </div>
+            {sp_col_block}
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sp-list-controls">
+            <div class="search-hero" role="search">
+              <div class="search-wrap search-wrap-hero">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7.5"></circle>
+                  <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+                </svg>
+                <input type="text" id="spSearchInput" role="searchbox" aria-label="חיפוש ברשימת Spotify לפי שיר, מבצע, אלבום או ISRC" placeholder="חיפוש שיר, מבצע, אלבום או ISRC..." oninput="onSearchInput('sp')" />
+                <span id="spSearchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
+                <button id="spSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('sp')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+              </div>
+            </div>
+            <div class="toolbar">
+              <select id="spFilterSelect" aria-label="סינון רצועות סטרימינג" onchange="renderSpotifyTable()">
+                <option value="ALL">כל ההתאמות ({len(spotify_tracks_js)})</option>
+                <option value="isrc">מאומתי ISRC בלבד ({sp_isrc})</option>
+                <option value="yt">קיימים גם ביוטיוב</option>
+                <option value="arch">תגליות ארכיון בלבד ({sp_arch_disc})</option>
+              </select>
+              <span id="spCountChip" class="count-chip" style="display:none;"></span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="songs-table sp-table">
+              <thead>
+                <tr>
+                  <th style="text-align:center;">#</th>
+                  <th>שיר ושנה</th>
+                  <th>מבצע ואלבום</th>
+                  <th>אורך</th>
+                  <th>קישורים</th>
+                </tr>
+              </thead>
+              <tbody id="spBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>"""
+
     reg = load_registry()
     repo_url = reg.get("repo_url", "https://github.com/DMTsurel/playlists").rstrip("/")
     site_title_he = reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג")
@@ -1550,7 +1669,7 @@ def _render_player_html(
           </button>
           <button id="tabBtnArch" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tabArchContent" onclick="switchTab('arch')">
             <span class="tab-lbl-full">ארכיון נדירים</span><span class="tab-lbl-short">ארכיון</span> <span class="tab-count">({unmatched_songs_count})</span>
-          </button>
+          </button>{sp_tab_btn_html}
         </div>
 
         <div class="header-actions">
@@ -1737,6 +1856,7 @@ def _render_player_html(
         </div>
       </div>
     </div>
+{sp_tab_content_html}
 
     <footer class="site-footer">
       <div class="site-footer-meta">
@@ -1904,6 +2024,56 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
 
     collections_js, collection_paths = export_collections(matched_entries, songs_js, cfg)
 
+    sp_tracks_payload: list[dict[str, Any]] = []
+    sp_stats_payload: dict[str, Any] = {}
+    sp_matches_path = cfg.dir / "spotify_export" / "spotify_streaming_matches.json"
+    if sp_matches_path.exists():
+        try:
+            sp_raw = json.loads(sp_matches_path.read_text(encoding="utf-8"))
+            yt_idx_to_vid = {s["n"]: s["vid"] for s in songs_js if s.get("vid")}
+            raw_list = list(sp_raw.get("tracks") or [])
+            seen_isrc = {str(t.get("isrc") or "") for t in raw_list if t.get("isrc")}
+            for ad in sp_raw.get("archive_discoveries") or []:
+                isrc_k = str(ad.get("isrc") or "")
+                if not isrc_k or isrc_k not in seen_isrc:
+                    raw_list.append(ad)
+                    if isrc_k:
+                        seen_isrc.add(isrc_k)
+            for idx_sp, t in enumerate(raw_list, 1):
+                yt_n = t.get("youtube_index")
+                yt_vid = yt_idx_to_vid.get(yt_n, "") if not t.get("is_archive_discovery") else ""
+                dur_s = int(t.get("duration_sec") or 0)
+                sp_tracks_payload.append({
+                    "n": idx_sp,
+                    "title": t.get("catalog_title") or t.get("stream_title") or "",
+                    "stitle": t.get("stream_title") or "",
+                    "year": str(t.get("year") or ""),
+                    "perf": t.get("youtube_performer") or t.get("stream_artist") or "",
+                    "sartist": t.get("stream_artist") or "",
+                    "salbum": t.get("stream_album") or "",
+                    "dur": f"{dur_s // 60}:{dur_s % 60:02d}" if dur_s > 0 else "",
+                    "isrc": t.get("isrc") or "",
+                    "prov": t.get("provider") or "",
+                    "purl": t.get("provider_url") or "",
+                    "yt_vid": yt_vid,
+                    "arch": bool(t.get("is_archive_discovery")),
+                })
+            st_raw = sp_raw.get("stats") or {}
+            sp_stats_payload = {
+                "total": len(sp_tracks_payload),
+                "unique": int(st_raw.get("unique_songs_covered") or len({x["title"] for x in sp_tracks_payload})),
+                "isrc_exact": int(st_raw.get("deezer_isrc_exact") or sum(1 for x in sp_tracks_payload if x["isrc"])),
+                "archive_disc": int(st_raw.get("archive_discoveries") or sum(1 for x in sp_tracks_payload if x["arch"])),
+            }
+        except Exception as exc:
+            print(f"[warn] could not read spotify matches for {cfg.slug}: {exc}")
+
+    sp_id_m = re.search(r"playlist/([A-Za-z0-9]+)", cfg.spotify_playlist_url or "")
+    if sp_id_m:
+        config_payload["spotify_playlist_id"] = sp_id_m.group(1)
+    if cfg.spotify_playlist_url:
+        config_payload["spotify_playlist_url"] = cfg.spotify_playlist_url
+
     playlist_data_obj: dict[str, Any] = {
         "config": config_payload,
         "songs": songs_js,
@@ -1911,6 +2081,9 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
     }
     if collections_js:
         playlist_data_obj["collections"] = collections_js
+    if sp_tracks_payload:
+        playlist_data_obj["spotifyTracks"] = sp_tracks_payload
+        playlist_data_obj["spotifyStats"] = sp_stats_payload
     safe_pd_json = json.dumps(playlist_data_obj, ensure_ascii=False, indent=2).replace("</script>", "<\\/script>")
     cfg.playlist_data_js.write_text(f"window.PLAYLIST_DATA = {safe_pd_json};\n", encoding="utf-8")
 

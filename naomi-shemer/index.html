@@ -102,7 +102,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@600;700;800&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/player.css?v=72ab4ee4" />
+  <link rel="stylesheet" href="../assets/player.css?v=6261fa68" />
 </head>
 <body>
   <div class="container">
@@ -122,6 +122,9 @@
           </button>
           <button id="tabBtnArch" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tabArchContent" onclick="switchTab('arch')">
             <span class="tab-lbl-full">ארכיון נדירים</span><span class="tab-lbl-short">ארכיון</span> <span class="tab-count">(81)</span>
+          </button>
+          <button id="tabBtnSp" class="tab-btn tab-btn-sp" type="button" role="tab" aria-selected="false" aria-controls="tabSpContent" onclick="switchTab('sp')">
+            Spotify <span class="tab-count">(378)</span>
           </button>
         </div>
 
@@ -341,6 +344,72 @@
       </div>
     </div>
 
+    <!-- לשונית 3: Spotify וסטרימינג -->
+    <div id="tabSpContent" role="tabpanel" aria-labelledby="tabBtnSp" style="display:none;">
+      <div class="sp-layout">
+        <div class="card sp-hero-card">
+          <div class="sp-embed-wrap">
+            <iframe id="spotifyEmbedFrame" title="נגן Spotify - אלף שירים ושיר - שירי נעמי שמר" data-src="https://open.spotify.com/embed/playlist/3gBqaKJNaSURTDOyyZ2EMH?utm_source=generator&amp;theme=0" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+          <div class="sp-info-side">
+            <div class="sp-head">
+              <h3 class="arch-heading">האזנה ב-Spotify וקטלוג סטרימינג</h3>
+              <p class="arch-subtitle">התאמות מאומתות דרך Deezer ISRC ו-iTunes IL לשימוש ישיר ב-Spotify או לייבוא דרך Soundiiz.</p>
+            </div>
+            <div class="about-stats-grid">
+              <div class="about-stat sp-stat"><strong>378</strong><span>רצועות מותאמות</span></div>
+              <div class="about-stat sp-stat"><strong>269</strong><span>שירים ייחודיים</span></div>
+              <div class="about-stat sp-stat"><strong>359</strong><span>מאומתי ISRC</span></div>
+            </div>
+            <div class="sp-actions-row">
+              <a class="btn btn-spotify" href="https://open.spotify.com/playlist/3gBqaKJNaSURTDOyyZ2EMH" target="_blank" rel="noopener">פתח את הפלייליסט ב-Spotify ↗</a>
+              <a class="btn btn-outline btn-sm" href="./spotify_export/soundiiz_full_all.csv" download>הורד CSV מלא (Soundiiz)</a>
+            </div>
+            <div class="sp-csv-section"><div class="sp-csv-title">אוספי משנה ל-Spotify (קישור חי או קובץ CSV ל-Soundiiz):</div><div class="sp-csv-grid"><a class="sp-csv-pill" href="./collections/classics_spotify.csv" download>קלאסיקות (CSV)</a><a class="sp-csv-pill" href="./collections/naomi_sings_spotify.csv" download>נעמי שרה (CSV)</a><a class="sp-csv-pill" href="./collections/translated_spotify.csv" download>מתורגמים (CSV)</a><a class="sp-csv-pill" href="./collections/poets_spotify.csv" download>שירי משוררים (CSV)</a><a class="sp-csv-pill" href="./collections/musicals_spotify.csv" download>מחזות זמר וקולנוע (CSV)</a><a class="sp-csv-pill" href="./collections/kids_spotify.csv" download>שירי ילדים (CSV)</a><a class="sp-csv-pill" href="./collections/holidays_spotify.csv" download>חגים ועונות (CSV)</a><a class="sp-csv-pill" href="./collections/military_spotify.csv" download>להקות צבאיות (CSV)</a></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sp-list-controls">
+            <div class="search-hero" role="search">
+              <div class="search-wrap search-wrap-hero">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7.5"></circle>
+                  <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+                </svg>
+                <input type="text" id="spSearchInput" role="searchbox" aria-label="חיפוש ברשימת Spotify לפי שיר, מבצע, אלבום או ISRC" placeholder="חיפוש שיר, מבצע, אלבום או ISRC..." oninput="onSearchInput('sp')" />
+                <span id="spSearchKbd" class="search-kbd" title="קיצור מקלדת לחיפוש" aria-hidden="true">/</span>
+                <button id="spSearchClearBtn" class="search-clear" type="button" onclick="clearSearch('sp')" title="נקה חיפוש (Esc)" aria-label="נקה חיפוש"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+              </div>
+            </div>
+            <div class="toolbar">
+              <select id="spFilterSelect" aria-label="סינון רצועות סטרימינג" onchange="renderSpotifyTable()">
+                <option value="ALL">כל ההתאמות (378)</option>
+                <option value="isrc">מאומתי ISRC בלבד (359)</option>
+                <option value="yt">קיימים גם ביוטיוב</option>
+                <option value="arch">תגליות ארכיון בלבד (1)</option>
+              </select>
+              <span id="spCountChip" class="count-chip" style="display:none;"></span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="songs-table sp-table">
+              <thead>
+                <tr>
+                  <th style="text-align:center;">#</th>
+                  <th>שיר ושנה</th>
+                  <th>מבצע ואלבום</th>
+                  <th>אורך</th>
+                  <th>קישורים</th>
+                </tr>
+              </thead>
+              <tbody id="spBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <footer class="site-footer">
       <div class="site-footer-meta">
         <span>קטלוג שירי נעמי שמר</span>
@@ -462,7 +531,7 @@
   </div>
   <div id="shareToast" class="share-toast" role="status" aria-live="polite">הקישור הישיר לשיר הועתק</div>
 
-  <script src="./playlist_data.js?v=5a1e03bb"></script>
-  <script src="../assets/player.js?v=95de2924"></script>
+  <script src="./playlist_data.js?v=9ec81c22"></script>
+  <script src="../assets/player.js?v=990f277a"></script>
 </body>
 </html>
