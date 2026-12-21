@@ -1204,7 +1204,11 @@
       "one_per_song": true,
       "order": "explicit_order",
       "export_spotify": true,
-      "youtube_playlist_id": "PLd7OWfq047X8"
+      "youtube_playlist_id": "PLd7OWfq047X8",
+      "prefer_video_ids": {
+        "בראש השנה": "kF5Lpl7IL6w",
+        "שלומית בונה סוכה": "-4bnvgAYqmo"
+      }
     },
     {
       "id": "military",

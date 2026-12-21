@@ -13,6 +13,6 @@
 | 4 | **נעמי שמר - שירי משוררים** | `51` | 2:25 שע' | `24` | [YouTube ↗](https://www.youtube.com/playlist?list=PLeNh9Vxs97xE) · [`create_poets.js`](./create_poets.js) | [`poets_spotify.csv`](./poets_spotify.csv) |
 | 5 | **נעמי שמר - הצגות, מחזות זמר וקולנוע** | `70` | 3:02 שע' | `42` | [YouTube ↗](https://www.youtube.com/playlist?list=PLXVRSb1D-t84) · [`create_musicals.js`](./create_musicals.js) | [`musicals_spotify.csv`](./musicals_spotify.csv) |
 | 6 | **נעמי שמר - שירי ילדים** | `45` | 1:38 שע' | `32` | [YouTube ↗](https://www.youtube.com/playlist?list=PLHBJV--xVBNk) · [`create_kids.js`](./create_kids.js) | [`kids_spotify.csv`](./kids_spotify.csv) |
-| 7 | **נעמי שמר - שירי חגים, שבת ועונות** | `24` | 1:05 שע' | `14` | [YouTube ↗](https://www.youtube.com/playlist?list=PLd7OWfq047X8) · [`create_holidays.js`](./create_holidays.js) | [`holidays_spotify.csv`](./holidays_spotify.csv) |
+| 7 | **נעמי שמר - שירי חגים, שבת ועונות** | `24` | 1:05 שע' | `15` | [YouTube ↗](https://www.youtube.com/playlist?list=PLd7OWfq047X8) · [`create_holidays.js`](./create_holidays.js) | [`holidays_spotify.csv`](./holidays_spotify.csv) |
 | 8 | **נעמי שמר - הלהקות הצבאיות** | `52` | 2:31 שע' | `24` | [YouTube ↗](https://www.youtube.com/playlist?list=PLPll4FoW-B0k) · [`create_military.js`](./create_military.js) | [`military_spotify.csv`](./military_spotify.csv) |
 | 9 | **נעמי שמר - תוכניות טלוויזיה וסקיצות** | `20` | 12:05 שע' | — | [YouTube ↗](https://www.youtube.com/playlist?list=PLQRVWsgIkmVM) · [`create_tv_sketches.js`](./create_tv_sketches.js) | יוטיוב בלבד |
