@@ -298,6 +298,8 @@ def resolve_collections(
             "short": short,
             "description": desc,
             "export_spotify": export_spotify,
+            "youtube_playlist_id": str(col.get("youtube_playlist_id") or "").strip(),
+            "spotify_playlist_url": str(col.get("spotify_playlist_url") or "").strip(),
             "items": picked,
             "groups": group_by_vid,
             "total_sec": total_sec,
@@ -408,6 +410,362 @@ def _render_collection_create_js(
 """
 
 
+def _render_sync_all_collections_js(
+    resolved: list[dict[str, Any]],
+    cfg: ComposerConfig,
+) -> str:
+    """Generate a single idempotent browser script that creates or syncs all collections."""
+    fn_name = "syncAllCollections_" + re.sub(r"[^A-Za-z0-9_]", "_", cfg.slug)
+    storage_key = f"playlists_yt_col_ids_{cfg.slug}"
+    entries = []
+    for col in resolved:
+        full_title = (
+            f"{col['title']} – {cfg.name_he}"
+            if cfg.name_he and cfg.name_he not in col["title"]
+            else col["title"]
+        )
+        entries.append({
+            "id": col["id"],
+            "title": full_title,
+            "description": col["description"],
+            "playlistId": col.get("youtube_playlist_id", ""),
+            "videoIds": [sjs["vid"] for _, sjs in col["items"]],
+        })
+    entries_literal = json.dumps(entries, ensure_ascii=False, indent=2)
+
+    return f"""// ============================================================================
+// יצירה ועדכון אוטומטי של כל {len(entries)} פלייליסטי המשנה ({cfg.playlist_title_he}) בהדבקה אחת!
+// אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל — אם הוא מעודכן הוא יידלג (0 כתיבות),
+// ואם השתנו שירים הוא יעודכן במקום לסדר המדויק!
+//
+// הוראות הפעלה:
+// 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
+// 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
+// 3. הדבק את כל הקוד ולחץ Enter.
+// 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) — הדבק אותו חזרה בשיחה
+//    כדי שנשמור אותם קבוע ב-composer.json וגם באתר!
+// ============================================================================
+(async function {fn_name}() {{
+  const COLLECTIONS = {entries_literal};
+  const STORAGE_KEY = {json.dumps(storage_key, ensure_ascii=False)};
+
+  if (!window.ytcfg || typeof window.ytcfg.get !== "function") {{
+    alert("שגיאה: יש להריץ את הסקריפט מתוך לשונית פתוחה של https://www.youtube.com");
+    return;
+  }}
+
+  function getCookie(name) {{
+    const m = document.cookie.match(new RegExp("(?:^|; )" + name.replace(/([.$?*|{{}}()\\[\\]\\\\/+^])/g, "\\\\$1") + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : null;
+  }}
+
+  const sapisid = getCookie("SAPISID") || getCookie("__Secure-3PAPISID");
+  if (!sapisid) {{
+    alert("שגיאה: לא נמצא חיבור לחשבון יוטיוב. אנא התחבר ב-https://www.youtube.com ונסה שוב.");
+    return;
+  }}
+
+  async function makeSapisidHash(origin) {{
+    const ts = Math.floor(Date.now() / 1000);
+    const input = ts + " " + sapisid + " " + origin;
+    const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(input));
+    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    return "SAPISIDHASH " + ts + "_" + hex;
+  }}
+
+  async function ytPost(endpoint, bodyObj) {{
+    const origin = window.location.origin;
+    const auth = await makeSapisidHash(origin);
+    const headers = {{
+      "Content-Type": "application/json",
+      "Authorization": auth,
+      "X-Origin": origin,
+      "X-Goog-AuthUser": String(window.ytcfg.get("SESSION_INDEX") ?? "0"),
+    }};
+    const visitor = window.ytcfg.get("VISITOR_DATA");
+    if (visitor) headers["X-Goog-Visitor-Id"] = visitor;
+    const resp = await fetch(origin + endpoint + "?prettyPrint=false", {{
+      method: "POST",
+      credentials: "same-origin",
+      headers,
+      body: JSON.stringify({{ context: window.ytcfg.get("INNERTUBE_CONTEXT"), ...bodyObj }})
+    }});
+    if (!resp.ok) {{
+      const txt = await resp.text();
+      throw new Error("HTTP " + resp.status + ": " + txt.slice(0, 300));
+    }}
+    return resp.json();
+  }}
+
+  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
+  function loadStoredIds() {{
+    try {{ return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{{}}") || {{}}; }}
+    catch (e) {{ return {{}}; }}
+  }}
+  function saveStoredIds(map) {{
+    try {{ localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); }} catch (e) {{}}
+  }}
+
+  function findSetVideoId(node, depth = 0) {{
+    if (!node || typeof node !== "object" || depth > 22) return null;
+    if (typeof node.setVideoId === "string" && node.setVideoId) return node.setVideoId;
+    if (Array.isArray(node)) {{
+      for (const el of node) {{ const f = findSetVideoId(el, depth + 1); if (f) return f; }}
+      return null;
+    }}
+    for (const k of Object.keys(node)) {{ const f = findSetVideoId(node[k], depth + 1); if (f) return f; }}
+    return null;
+  }}
+
+  function findWatchVideoId(node, depth = 0) {{
+    if (!node || typeof node !== "object" || depth > 10) return null;
+    if (node.watchEndpoint && typeof node.watchEndpoint.videoId === "string" && node.watchEndpoint.videoId) {{
+      return node.watchEndpoint.videoId;
+    }}
+    if (Array.isArray(node)) {{
+      for (const el of node) {{ const f = findWatchVideoId(el, depth + 1); if (f) return f; }}
+      return null;
+    }}
+    for (const k of Object.keys(node)) {{
+      if (k === "menuButton") continue;
+      const f = findWatchVideoId(node[k], depth + 1); if (f) return f;
+    }}
+    return null;
+  }}
+
+  function nodeBelongsToPlaylist(node, plId, depth = 0) {{
+    if (!node || typeof node !== "object" || depth > 14) return false;
+    if (node.playlistId === plId) return true;
+    if (Array.isArray(node)) return node.some(el => nodeBelongsToPlaylist(el, plId, depth + 1));
+    for (const k of Object.keys(node)) {{ if (nodeBelongsToPlaylist(node[k], plId, depth + 1)) return true; }}
+    return false;
+  }}
+
+  function findContinuationTokens(node, tokensOut, seenTokens, depth = 0) {{
+    if (!node || typeof node !== "object" || depth > 16) return;
+    if (node.continuationCommand && typeof node.continuationCommand.token === "string") {{
+      const tok = node.continuationCommand.token;
+      if (tok && tok.startsWith("4qmF") && !seenTokens.has(tok)) {{ seenTokens.add(tok); tokensOut.push(tok); }}
+    }}
+    if (node.nextContinuationData && typeof node.nextContinuationData.continuation === "string") {{
+      const tok = node.nextContinuationData.continuation;
+      if (tok && !seenTokens.has(tok)) {{ seenTokens.add(tok); tokensOut.push(tok); }}
+    }}
+    if (Array.isArray(node)) {{
+      for (const el of node) findContinuationTokens(el, tokensOut, seenTokens, depth + 1);
+      return;
+    }}
+    for (const k of Object.keys(node)) findContinuationTokens(node[k], tokensOut, seenTokens, depth + 1);
+  }}
+
+  function extractVideosAndContinuation(obj, plId, itemsOut, tokensOut, seenTokens) {{
+    if (!obj || typeof obj !== "object") return;
+    if (Array.isArray(obj)) {{
+      for (const el of obj) extractVideosAndContinuation(el, plId, itemsOut, tokensOut, seenTokens);
+      return;
+    }}
+    if (obj.reelShelfRenderer || obj.shelfRenderer || obj.horizontalCardListRenderer) return;
+    if (obj.playlistVideoRenderer) {{
+      const r = obj.playlistVideoRenderer;
+      const svid = r.setVideoId || findSetVideoId(r) || null;
+      if ((r.videoId || svid) && (svid || nodeBelongsToPlaylist(r, plId))) {{
+        itemsOut.push({{ videoId: r.videoId || null, setVideoId: svid }});
+      }}
+      return;
+    }}
+    if (obj.lockupViewModel) {{
+      const lv = obj.lockupViewModel;
+      const vid = lv.contentId || findWatchVideoId(lv);
+      const svid = findSetVideoId(lv);
+      const isVidType = lv.contentType === "LOCKUP_CONTENT_TYPE_VIDEO" || !lv.contentType;
+      if (((vid && isVidType) || svid) && (svid || nodeBelongsToPlaylist(lv, plId))) {{
+        itemsOut.push({{ videoId: vid || null, setVideoId: svid }});
+      }}
+      return;
+    }}
+    if (obj.continuationItemRenderer || obj.continuationItemViewModel) {{
+      findContinuationTokens(obj, tokensOut, seenTokens);
+      return;
+    }}
+    if (obj.continuations && Array.isArray(obj.continuations)) {{
+      findContinuationTokens(obj.continuations, tokensOut, seenTokens);
+    }}
+    for (const k of Object.keys(obj)) extractVideosAndContinuation(obj[k], plId, itemsOut, tokensOut, seenTokens);
+  }}
+
+  function getFirstSectionRoot(browseData) {{
+    const sc = browseData?.contents?.twoColumnBrowseResultsRenderer?.tabs?.[0]?.tabRenderer?.content?.sectionListRenderer?.contents;
+    return (Array.isArray(sc) && sc.length > 0) ? sc[0] : browseData;
+  }}
+
+  async function fetchPlaylistItems(plId) {{
+    const items = [];
+    const tokens = [];
+    const seenTokens = new Set();
+    const first = await ytPost("/youtubei/v1/browse", {{ browseId: "VL" + plId, params: "wgYCCAA=" }});
+    extractVideosAndContinuation(getFirstSectionRoot(first), plId, items, tokens, seenTokens);
+    while (tokens.length > 0) {{
+      const next = await ytPost("/youtubei/v1/browse", {{ continuation: tokens.shift() }});
+      extractVideosAndContinuation(next, plId, items, tokens, seenTokens);
+    }}
+    return items;
+  }}
+
+  function findLibraryTitleToId(node, mapOut, depth = 0) {{
+    if (!node || typeof node !== "object" || depth > 18) return;
+    if (node.playlistRenderer && node.playlistRenderer.playlistId) {{
+      const title = node.playlistRenderer.title?.simpleText || (node.playlistRenderer.title?.runs || []).map(r => r.text).join("");
+      if (title && !mapOut[title]) mapOut[title] = node.playlistRenderer.playlistId;
+    }}
+    if (node.gridPlaylistRenderer && node.gridPlaylistRenderer.playlistId) {{
+      const title = node.gridPlaylistRenderer.title?.simpleText || (node.gridPlaylistRenderer.title?.runs || []).map(r => r.text).join("");
+      if (title && !mapOut[title]) mapOut[title] = node.gridPlaylistRenderer.playlistId;
+    }}
+    if (node.lockupViewModel && node.lockupViewModel.contentType === "LOCKUP_CONTENT_TYPE_PLAYLIST" && node.lockupViewModel.contentId) {{
+      const title = node.lockupViewModel.metadata?.lockupMetadataViewModel?.title?.content || "";
+      if (title && !mapOut[title]) mapOut[title] = node.lockupViewModel.contentId;
+    }}
+    if (Array.isArray(node)) {{
+      for (const el of node) findLibraryTitleToId(el, mapOut, depth + 1);
+      return;
+    }}
+    for (const k of Object.keys(node)) findLibraryTitleToId(node[k], mapOut, depth + 1);
+  }}
+
+  async function discoverLibraryPlaylists() {{
+    const map = {{}};
+    for (const browseId of ["FEplaylist_aggregation", "FElibrary"]) {{
+      try {{
+        const data = await ytPost("/youtubei/v1/browse", {{ browseId }});
+        findLibraryTitleToId(data, map);
+      }} catch (e) {{}}
+    }}
+    return map;
+  }}
+
+  async function addVideosInBatches(plId, videoIds) {{
+    const BATCH = 50;
+    for (let i = 0; i < videoIds.length; i += BATCH) {{
+      const chunk = videoIds.slice(i, i + BATCH);
+      await ytPost("/youtubei/v1/browse/edit_playlist", {{
+        playlistId: plId,
+        actions: chunk.map(videoId => ({{ action: "ACTION_ADD_VIDEO", addedVideoId: videoId }}))
+      }});
+      await sleep(300);
+    }}
+  }}
+
+  async function clearPlaylist(plId, items) {{
+    const actions = [];
+    const seenVid = new Set();
+    for (const it of items) {{
+      if (it.setVideoId) actions.push({{ action: "ACTION_REMOVE_VIDEO", setVideoId: it.setVideoId }});
+      else if (it.videoId && !seenVid.has(it.videoId)) {{
+        seenVid.add(it.videoId);
+        actions.push({{ action: "ACTION_REMOVE_VIDEO_BY_VIDEO_ID", removedVideoId: it.videoId }});
+      }}
+    }}
+    const BATCH = 50;
+    for (let i = 0; i < actions.length; i += BATCH) {{
+      const batch = actions.slice(i, i + BATCH);
+      try {{
+        await ytPost("/youtubei/v1/browse/edit_playlist", {{ playlistId: plId, actions: batch }});
+      }} catch (err) {{
+        for (const act of batch) {{
+          try {{ await ytPost("/youtubei/v1/browse/edit_playlist", {{ playlistId: plId, actions: [act] }}); }}
+          catch (e) {{}}
+          await sleep(120);
+        }}
+      }}
+      await sleep(250);
+    }}
+  }}
+
+  console.log(`🚀 מסנכרן ${{COLLECTIONS.length}} פלייליסטי משנה ביוטיוב...`);
+  const stored = loadStoredIds();
+  const byTitle = await discoverLibraryPlaylists();
+  const resultIds = {{}};
+  const summary = [];
+
+  for (let idx = 0; idx < COLLECTIONS.length; idx++) {{
+    const col = COLLECTIONS[idx];
+    const label = `[${{idx + 1}}/${{COLLECTIONS.length}}] ${{col.title}}`;
+    let plId = col.playlistId || stored[col.id] || byTitle[col.title] || "";
+    let status = "";
+
+    try {{
+      if (plId) {{
+        // Check if playlist still exists & inspect current items
+        let curItems = null;
+        try {{
+          curItems = await fetchPlaylistItems(plId);
+        }} catch (e) {{
+          console.warn(`⚠️ ${{label}}: מזהה ${{plId}} לא נגיש, יוצר מחדש...`);
+          plId = "";
+        }}
+        if (plId && curItems !== null) {{
+          const curIds = curItems.map(x => x.videoId || "");
+          const isExact = (curIds.length === col.videoIds.length) && curIds.every((v, i) => v === col.videoIds[i]);
+          if (isExact) {{
+            status = `ללא שינוי (${{col.videoIds.length}})`;
+            console.log(`✅ ${{label}} — ${{status}}`);
+          }} else {{
+            console.log(`🔄 ${{label}}: מעדכן (${{curIds.length}} → ${{col.videoIds.length}})...`);
+            try {{
+              await ytPost("/youtubei/v1/browse/edit_playlist", {{
+                playlistId: plId,
+                actions: [
+                  {{ action: "ACTION_SET_PLAYLIST_NAME", playlistName: col.title }},
+                  {{ action: "ACTION_SET_PLAYLIST_DESCRIPTION", playlistDescription: col.description }},
+                ]
+              }});
+            }} catch (e) {{}}
+            if (curItems.length > 0) await clearPlaylist(plId, curItems);
+            await addVideosInBatches(plId, col.videoIds);
+            const after = await fetchPlaylistItems(plId);
+            const ok = after.length === col.videoIds.length && after.every((x, i) => x.videoId === col.videoIds[i]);
+            status = ok ? `עודכן ואומת (${{after.length}})` : `עודכן (${{after.length}}/${{col.videoIds.length}})`;
+            console.log(`${{ok ? "✅" : "⚠️"}} ${{label}} — ${{status}}`);
+          }}
+        }}
+      }}
+
+      if (!plId) {{
+        console.log(`🆕 ${{label}}: יוצר פלייליסט חדש (${{col.videoIds.length}} קטעים)...`);
+        const createRes = await ytPost("/youtubei/v1/playlist/create", {{
+          title: col.title,
+          description: col.description,
+          privacyStatus: "UNLISTED"
+        }});
+        plId = createRes.playlistId;
+        if (!plId) throw new Error("לא התקבל playlistId מיוטיוב");
+        stored[col.id] = plId;
+        saveStoredIds(stored);
+        await addVideosInBatches(plId, col.videoIds);
+        status = `נוצר חדש (${{col.videoIds.length}})`;
+        console.log(`✅ ${{label}} — ${{status}}`);
+      }} else {{
+        stored[col.id] = plId;
+        saveStoredIds(stored);
+      }}
+
+      resultIds[col.id] = plId;
+      summary.push({{ id: col.id, title: col.title, status, url: "https://www.youtube.com/playlist?list=" + plId }});
+    }} catch (err) {{
+      console.error(`❌ ${{label}}: שגיאה:`, err);
+      summary.push({{ id: col.id, title: col.title, status: "שגיאה: " + err.message, url: "" }});
+    }}
+    await sleep(400);
+  }}
+
+  console.table(summary);
+  console.log("📋 העתק את הבלוק הזה והדבק בשיחה כדי לשמור את כל המזהים קבוע ב-composer.json ובאתר:");
+  console.log(JSON.stringify(resultIds, null, 2));
+}})();
+"""
+
+
 def export_collections(
     matched_entries: list[dict[str, Any]],
     songs_js: list[dict[str, Any]],
@@ -429,9 +787,16 @@ def export_collections(
         "",
         "קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.",
         "",
+        "> **⚡ הרצה אחת לכל 10 האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**",
+        "> [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)",
+        "",
         "| # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |",
         "|---|---|---|---|---|---|---|",
     ]
+
+    sync_all_path = out_dir / "sync_all_collections_in_browser.js"
+    sync_all_path.write_text(_render_sync_all_collections_js(resolved, cfg), encoding="utf-8")
+    generated.append(sync_all_path)
 
     for idx, col in enumerate(resolved, 1):
         cid = col["id"]

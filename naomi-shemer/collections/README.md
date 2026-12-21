@@ -2,6 +2,9 @@
 
 קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.
 
+> **⚡ הרצה אחת לכל 10 האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**
+> [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)
+
 | # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |
 |---|---|---|---|---|---|---|
 | 1 | **מיטב נעמי שמר — 40 הגדולים** | `40` | 2:03 שע' | `33` | [`create_top40.js`](./create_top40.js) | [`top40_spotify.csv`](./top40_spotify.csv) |
