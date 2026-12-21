@@ -1053,7 +1053,10 @@
       "one_per_song": true,
       "order": "by_language",
       "export_spotify": true,
-      "youtube_playlist_id": "PLQzyghM6uHGs"
+      "youtube_playlist_id": "PLQzyghM6uHGs",
+      "exclude_titles": [
+        "הכול בגלל מסמר"
+      ]
     },
     {
       "id": "poets",
