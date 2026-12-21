@@ -1070,7 +1070,10 @@
       "one_per_song": true,
       "order": "by_poet",
       "export_spotify": true,
-      "youtube_playlist_id": "PLeNh9Vxs97xE"
+      "youtube_playlist_id": "PLeNh9Vxs97xE",
+      "exclude_titles": [
+        "צירצורים"
+      ]
     },
     {
       "id": "musicals",
