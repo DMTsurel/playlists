@@ -2,12 +2,15 @@ window.PLAYLIST_DATA = {
   "config": {
     "slug": "naomi-shemer",
     "name_he": "נעמי שמר",
+    "playlist_title_he": "אלף שירים ושיר - שירי נעמי שמר",
     "collection_prefix_he": "משירי נעמי שמר",
     "storage_prefix": "naomi_playlist_",
     "is_performer": true,
     "creator_album_tiers": [
       "1_album_naomi"
     ],
+    "public_url": "https://dmtsurel.github.io/playlists/naomi-shemer/",
+    "repo_url": "https://github.com/DMTsurel/playlists",
     "block_meta": {
       "p1": {
         "label": "הקלאסיקות הגדולות",

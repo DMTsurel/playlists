@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dmtsurel.github.io/playlists/sitemap.xml

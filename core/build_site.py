@@ -7,8 +7,10 @@ import hashlib
 import html
 import json
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 from core.artists import (
     clean_artist_name,
@@ -1428,6 +1430,61 @@ def _render_player_html(
         unmatched_songs=unmatched_songs_count,
     ) or meta_desc
 
+    reg = load_registry()
+    repo_url = reg.get("repo_url", "https://github.com/DMTsurel/playlists").rstrip("/")
+    site_title_he = reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג")
+    report_issue_url = f"{repo_url}/issues/new"
+    collections_summary = [
+        {
+            "@type": "MusicPlaylist",
+            "name": c["title"],
+            "numTracks": len(c["vids"]),
+            "url": f"{cfg.public_url}?collection={c['id']}",
+        }
+        for c in collections_list
+    ]
+    same_as_links = []
+    if cfg.youtube_playlist_id:
+        same_as_links.append(f"https://www.youtube.com/playlist?list={cfg.youtube_playlist_id}")
+    if cfg.spotify_playlist_url:
+        same_as_links.append(cfg.spotify_playlist_url)
+    player_ld: dict[str, Any] = {
+        "@context": "https://schema.org",
+        "@type": "MusicPlaylist",
+        "name": cfg.playlist_title_he,
+        "description": meta_desc,
+        "url": cfg.public_url,
+        "inLanguage": "he",
+        "numTracks": total_videos,
+        "image": f"https://i.ytimg.com/vi/{first_vid}/hqdefault.jpg" if first_vid else "",
+        "author": {"@type": "Person", "name": cfg.name_he},
+        "isPartOf": {"@type": "WebSite", "name": site_title_he, "url": reg.get("base_url", "https://dmtsurel.github.io/playlists").rstrip("/") + "/"},
+    }
+    if not player_ld["image"]:
+        player_ld.pop("image", None)
+    if same_as_links:
+        player_ld["sameAs"] = same_as_links
+    if collections_summary:
+        player_ld["hasPart"] = collections_summary
+    player_ld_json = json.dumps(player_ld, ensure_ascii=False, indent=2).replace("</", "<\\/")
+
+    about_desc_text = cfg.playlist_description_he or meta_desc
+    about_collections_li = (
+        f"<li><strong>{len(collections_list)} אוספי משנה</strong> ממוקדים לפי נושא, תקופה והפקה (זמינים בתפריט הבחירה).</li>"
+        if collections_list
+        else ""
+    )
+    about_yt_link = (
+        f'<a class="btn btn-youtube btn-sm" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">פלייליסט ב-YouTube ↗</a>'
+        if cfg.youtube_playlist_id
+        else ""
+    )
+    about_sp_link = (
+        f'<a class="btn btn-spotify btn-sm" href="{html.escape(cfg.spotify_playlist_url)}" target="_blank" rel="noopener">פלייליסט ב-Spotify ↗</a>'
+        if cfg.spotify_playlist_url
+        else ""
+    )
+
     if standalone:
         css_text = (ASSETS_DIR / "player.css").read_text(encoding="utf-8")
         js_text = (ASSETS_DIR / "player.js").read_text(encoding="utf-8")
@@ -1453,16 +1510,23 @@ def _render_player_html(
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים ביוטיוב + {unmatched_songs_count} שירי ארכיון)</title>
+  <link rel="canonical" href="{html.escape(cfg.public_url)}" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23fbbf24'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
   <meta name="description" content="{html.escape(meta_desc)}" />
   <meta property="og:title" content="{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
   <meta property="og:description" content="{html.escape(og_desc)}" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:site_name" content="{html.escape(site_title_he)}" />
   <meta property="og:url" content="{html.escape(cfg.public_url)}" />
   <meta property="og:image" content="https://i.ytimg.com/vi/{html.escape(first_vid)}/hqdefault.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
+  <meta name="twitter:description" content="{html.escape(og_desc)}" />
   <meta name="twitter:image" content="https://i.ytimg.com/vi/{html.escape(first_vid)}/hqdefault.jpg" />
+  <script type="application/ld+json">
+{player_ld_json}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@600;700;800&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1491,6 +1555,7 @@ def _render_player_html(
 
         <div class="header-actions">
           <button id="playPlaylistBtn" class="btn btn-gold btn-hero-play" type="button" onclick="startPlaylistPlayback()"><svg class="ui-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg> <span>נגן פלייליסט</span></button>{yt_playlist_btn_html}{spotify_playlist_btn_html}
+          <button id="aboutHeaderBtn" class="icon-btn icon-btn-sm header-info-btn" type="button" onclick="openModal('aboutModal', this)" title="אודות האוסף והמקורות" aria-label="אודות האוסף והמקורות"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="12" y1="16" x2="12" y2="11.5"/><circle cx="12" cy="8" r="0.7" fill="currentColor" stroke="none"/></svg></button>
         </div>
       </div>
     </header>
@@ -1532,6 +1597,7 @@ def _render_player_html(
                 <button class="icon-btn icon-btn-sm" type="button" onclick="scrollToActiveRow()" title="גלול לשיר המתנגן בטבלה" aria-label="גלול לשיר המתנגן בטבלה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
                 <button id="npShareBtn" class="icon-btn icon-btn-sm" type="button" onclick="copyShareUrl()" title="שתף או העתק קישור ישיר לשיר זה" aria-label="שתף או העתק קישור ישיר לשיר זה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button>
                 <button id="npFavBtn" class="icon-btn icon-btn-sm" type="button" onclick="toggleCurrentFavorite()" aria-pressed="false" title="הוסף / הסר מהמועדפים (F)" aria-label="הוסף או הסר מהמועדפים"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                <button id="npReportBtn" class="icon-btn icon-btn-sm" type="button" onclick="openReportModal('song', this)" title="דווח על טעות או הצע ביצוע לשיר זה" aria-label="דווח על טעות או הצע ביצוע לשיר זה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4"/><path d="M4 5h12l-2 4 2 4H4"/></svg></button>
               </div>
             </div>
             <div id="nowPlayingMeta" class="np-meta"></div>
@@ -1671,6 +1737,99 @@ def _render_player_html(
         </div>
       </div>
     </div>
+
+    <footer class="site-footer">
+      <div class="site-footer-meta">
+        <span>{html.escape(cfg.footer_label_he or cfg.playlist_title_he)}</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span>{total_videos} ביצועים · {unique_songs_count} שירים מנוגנים · {unmatched_songs_count} בארכיון</span>
+      </div>
+      <div class="site-footer-actions">
+        <button class="footer-link-btn" type="button" onclick="openModal('aboutModal', this)">אודות האוסף</button>
+        <button class="footer-link-btn footer-link-accent" type="button" onclick="openReportModal('general', this)">דווח על טעות / הצע ביצוע</button>
+        <a class="footer-link" href="../">כל האוספים</a>
+        <a class="footer-link" href="{html.escape(repo_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- חלון אודות האוסף -->
+  <div id="aboutModal" class="modal-backdrop" hidden onclick="onModalBackdropClick(event, 'aboutModal')">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+      <div class="modal-header">
+        <h2 id="aboutModalTitle" class="modal-title">אודות {html.escape(cfg.playlist_title_he)}</h2>
+        <button class="icon-btn icon-btn-sm" type="button" onclick="closeModal('aboutModal')" aria-label="סגור חלון אודות"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">{html.escape(about_desc_text)}</p>
+        <div class="about-stats-grid">
+          <div class="about-stat"><strong>{total_catalog_songs}</strong><span>שירים בקטלוג</span></div>
+          <div class="about-stat"><strong>{total_videos}</strong><span>ביצועים ביוטיוב</span></div>
+          <div class="about-stat"><strong>{unmatched_songs_count}</strong><span>באוסף הארכיון</span></div>
+        </div>
+        <h3 class="modal-section-title">מבנה האוסף ומקורות</h3>
+        <ul class="modal-list">
+          <li>נתוני השירים, הקרדיטים והשנים אומתו מול <strong>אקו&quot;ם</strong>, <strong>הספרייה הלאומית</strong> (בית לזמר העברי), <strong>שירונט</strong>, <strong>זמרשת</strong>, <strong>ויקיפדיה</strong>, <strong>סטריאו ומונו</strong>, <strong>פזמונט</strong>, <strong>Discogs</strong> ו־<strong>MusicBrainz</strong>.</li>
+          <li>הסדר הראשי מחלק בין <strong>קלאסיקות מובילות</strong>, <strong>אלבומים ותקופות</strong> בפרקים נושאיים, <strong>ביצועים נוספים</strong> ו<strong>תוכניות טלוויזיה מלאות</strong> — וניתן לעבור גם למיון כרונולוגי, לפי אלבום או תפוצה.</li>
+          {about_collections_li}
+          <li>בדיקת תקינות אוטומטית עוקבת אחר קישורי YouTube ושומרת גיבויים חלופיים למניעת היעלמות שירים.</li>
+        </ul>
+        <h3 class="modal-section-title">קיצורי מקלדת</h3>
+        <div class="shortcuts-grid">
+          <div><kbd>Space</kbd> / <kbd>K</kbd> <span>ניגון / השהיה</span></div>
+          <div><kbd>N</kbd> / <kbd>P</kbd> <span>שיר הבא / קודם</span></div>
+          <div><kbd>S</kbd> <span>ניגון אקראי</span></div>
+          <div><kbd>R</kbd> <span>חזרה על שיר</span></div>
+          <div><kbd>F</kbd> <span>הוספה למועדפים</span></div>
+          <div><kbd>/</kbd> <span>חיפוש מהיר</span></div>
+          <div><kbd>Esc</kbd> <span>סגירת חלון / ניקוי חיפוש</span></div>
+        </div>
+        <div class="modal-links-row">
+          {about_yt_link}
+          {about_sp_link}
+          <button class="btn btn-outline btn-sm" type="button" onclick="closeModal('aboutModal'); openReportModal('general', this);">דווח על טעות / הצע ביצוע</button>
+          <a class="btn btn-ghost btn-sm" href="{html.escape(repo_url)}" target="_blank" rel="noopener">קוד ונתונים ב-GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- חלון דיווח על טעות / הצעת ביצוע -->
+  <div id="reportModal" class="modal-backdrop" hidden onclick="onModalBackdropClick(event, 'reportModal')">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+      <div class="modal-header">
+        <h2 id="reportModalTitle" class="modal-title">דווח על טעות / הצע ביצוע</h2>
+        <button class="icon-btn icon-btn-sm" type="button" onclick="closeModal('reportModal')" aria-label="סגור חלון דיווח"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">מצאתם שנת הקלטה שגויה, קרדיט חסר, קישור שבור או ביצוע שראוי להוסיף לאוסף? מלאו פרטים קצרים ופתיחת הפנייה ב־GitHub תיטען מראש.</p>
+        <form id="reportForm" class="report-form" onsubmit="return submitReportForm(event)">
+          <label class="form-field">
+            <span>סוג הפנייה</span>
+            <select id="reportType" onchange="updateReportPreview()">
+              <option value="metadata">תיקון פרטים (שנה, מבצע, אלבום או קרדיט)</option>
+              <option value="broken">סרטון שבור, חסום או לא זמין</option>
+              <option value="suggest">הצעת ביצוע / שיר חדש להוספה</option>
+              <option value="order">הערה על סדר, קטגוריה או פלייליסט משנה</option>
+              <option value="other">הערה כללית / שיפור לנגן</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>שיר / ביצוע קשור (אופציונלי)</span>
+            <input type="text" id="reportSongInput" placeholder="למשל: ירושלים של זהב — נעמי שמר" oninput="updateReportPreview()" />
+          </label>
+          <label class="form-field">
+            <span>פרטים (מה לתקן, קישור למקור או ל־YouTube)</span>
+            <textarea id="reportDetails" rows="4" placeholder="כתבו בקצרה מה לא מדויק ומה התיקון המוצע, או הדביקו קישור לביצוע מומלץ..." oninput="updateReportPreview()"></textarea>
+          </label>
+          <div class="report-actions">
+            <a id="reportGithubLink" class="btn btn-gold" href="{html.escape(report_issue_url)}" target="_blank" rel="noopener noreferrer">פתח דיווח ב-GitHub ↗</a>
+            <button class="btn btn-outline" type="button" onclick="copyReportText()">העתק פרטי דיווח</button>
+          </div>
+          <p class="report-hint">אין חשבון GitHub? לחצו על &ldquo;העתק פרטי דיווח&rdquo; והדביקו בכל ערוץ שתרצו.</p>
+        </form>
+      </div>
+    </div>
   </div>
 
   <button id="backToTopBtn" class="back-to-top-btn" type="button" onclick="window.scrollTo({{top: 0, behavior: 'smooth'}})" title="חזרה לראש הרשימה" aria-label="חזרה לראש הרשימה"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg></button>
@@ -1726,13 +1885,17 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
     browser_paths = generate_browser_scripts(matched_entries, cfg)
     songs_js, archive_songs_js, counts = _build_songs_and_archive_payloads(matched_entries, unmatched_entries, cfg)
 
+    reg = load_registry()
     config_payload: dict[str, Any] = {
         "slug": cfg.slug,
         "name_he": cfg.name_he,
+        "playlist_title_he": cfg.playlist_title_he,
         "collection_prefix_he": cfg.collection_prefix_he,
         "storage_prefix": cfg.storage_prefix,
         "is_performer": cfg.is_performer,
         "creator_album_tiers": cfg.creator_album_tiers,
+        "public_url": cfg.public_url,
+        "repo_url": reg.get("repo_url", "https://github.com/DMTsurel/playlists").rstrip("/"),
     }
     if cfg.block_meta:
         config_payload["block_meta"] = cfg.block_meta
@@ -1935,16 +2098,45 @@ def build_hub() -> Path:
     repo_url = reg.get("repo_url", "https://github.com/DMTsurel/playlists")
 
     cards_html: list[str] = []
+    sitemap_entries: list[tuple[str, str, str]] = []
+    hub_playlists_ld: list[dict[str, Any]] = []
+    first_hub_image = ""
+    latest_lastmod = ""
     for entry in reg.get("creators", []):
         if not entry.get("enabled", True):
             continue
         cfg = load_composer(entry["slug"])
         matched_videos, matched_songs, unmatched_songs, total_songs = _read_composer_counts(cfg)
+        lastmod = (
+            datetime.fromtimestamp(cfg.playlist_json.stat().st_mtime, tz=timezone.utc).strftime("%Y-%m-%d")
+            if cfg.playlist_json.exists()
+            else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        )
+        if lastmod > latest_lastmod:
+            latest_lastmod = lastmod
+        sitemap_entries.append((cfg.public_url, lastmod, "0.9"))
+        if not first_hub_image and cfg.playlist_json.exists():
+            try:
+                pl_data = json.loads(cfg.playlist_json.read_text(encoding="utf-8")).get("playlist", [])
+                first_match = next((it.get("selected_video", {}).get("video_id", "") for it in pl_data if it.get("selected_video")), "")
+                if first_match:
+                    first_hub_image = f"https://i.ytimg.com/vi/{first_match}/hqdefault.jpg"
+            except Exception:
+                pass
         desc = cfg.hub_description_he.format(
             matched_videos=matched_videos,
             matched_songs=matched_songs,
             unmatched_songs=unmatched_songs,
             total_songs=total_songs,
+        )
+        hub_playlists_ld.append(
+            {
+                "@type": "MusicPlaylist",
+                "name": cfg.playlist_title_he,
+                "url": cfg.public_url,
+                "numTracks": matched_videos,
+                "author": {"@type": "Person", "name": cfg.name_he},
+            }
         )
         yt_btn = (
             f'\n          <a class="btn btn-youtube" href="https://www.youtube.com/playlist?list={html.escape(cfg.youtube_playlist_id)}" target="_blank" rel="noopener">פלייליסט ב-YouTube ↗</a>'
@@ -1981,17 +2173,51 @@ def build_hub() -> Path:
         )
 
     cards_joined = "\n\n".join(cards_html)
+    hub_title = reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג")
+    hub_desc = "פלייליסטים וקטלוגים מקיפים ומקוטלגים של מלחינים ישראלים ממאגרי אקו\"ם, הספרייה הלאומית, שירונט, זמרשת, ויקיפדיה, Discogs ו-MusicBrainz."
+    hub_ld: dict[str, Any] = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": hub_title,
+        "description": hub_desc,
+        "url": base_url,
+        "inLanguage": "he",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": hub_title,
+            "url": base_url,
+        },
+        "hasPart": hub_playlists_ld,
+    }
+    hub_ld_json = json.dumps(hub_ld, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    hub_og_img_html = (
+        f'\n  <meta property="og:image" content="{html.escape(first_hub_image)}" />'
+        f'\n  <meta name="twitter:image" content="{html.escape(first_hub_image)}" />'
+        if first_hub_image
+        else ""
+    )
+    hub_issue_url = f"{repo_url.rstrip('/')}/issues/new?title={quote('הצעת מלחין או דיווח כללי')}"
     hub_html = f"""<!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג"))}</title>
+  <title>{html.escape(hub_title)}</title>
+  <link rel="canonical" href="{html.escape(base_url)}" />
+  <meta name="description" content="{html.escape(hub_desc)}" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220' stroke='%23f5b942' stroke-width='3'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23f5b942'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
-  <meta property="og:title" content="{html.escape(reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג"))}" />
-  <meta property="og:description" content="פלייליסטים מקיפים ומקוטלגים ממאגרי אקו&quot;ם, הספרייה הלאומית, שירונט, זמרשת ועוד." />
+  <meta property="og:title" content="{html.escape(hub_title)}" />
+  <meta property="og:description" content="{html.escape(hub_desc)}" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="{html.escape(base_url)}" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:site_name" content="{html.escape(hub_title)}" />
+  <meta property="og:url" content="{html.escape(base_url)}" />{hub_og_img_html}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{html.escape(hub_title)}" />
+  <meta name="twitter:description" content="{html.escape(hub_desc)}" />
+  <script type="application/ld+json">
+{hub_ld_json}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@600;700;800&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -2222,7 +2448,10 @@ def build_hub() -> Path:
 
     <footer class="hub-footer">
       <span>DMTsurel Playlists · GitHub Pages</span>
-      <a href="{html.escape(repo_url)}" target="_blank" rel="noopener">קוד המאגר והנתונים ב-GitHub ↗</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
+        <a href="{html.escape(hub_issue_url)}" target="_blank" rel="noopener">דווח על טעות / הצע מלחין ↗</a>
+        <a href="{html.escape(repo_url)}" target="_blank" rel="noopener">קוד המאגר והנתונים ב-GitHub ↗</a>
+      </div>
     </footer>
   </div>
 </body>
@@ -2230,6 +2459,28 @@ def build_hub() -> Path:
 """
     hub_path = REPO_ROOT / "index.html"
     hub_path.write_text(hub_html, encoding="utf-8")
+
+    if not latest_lastmod:
+        latest_lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    all_urls = [(base_url, latest_lastmod, "1.0"), *sitemap_entries]
+    url_blocks = "\n".join(
+        f"  <url>\n    <loc>{html.escape(u)}</loc>\n    <lastmod>{lm}</lastmod>\n    <priority>{pr}</priority>\n  </url>"
+        for u, lm, pr in all_urls
+    )
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{url_blocks}\n"
+        "</urlset>\n"
+    )
+    (REPO_ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    robots_txt = (
+        "User-agent: *\n"
+        "Allow: /\n\n"
+        f"Sitemap: {base_url}sitemap.xml\n"
+    )
+    (REPO_ROOT / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
     sync_root_readme(reg)
     return hub_path
 

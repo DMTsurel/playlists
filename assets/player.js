@@ -2128,6 +2128,14 @@ function renderArchiveTable(skipSync = false) {
 }
 
 document.addEventListener("keydown", function(ev) {
+  if (ev.key === "Escape") {
+    const openModalEl = document.querySelector(".modal-backdrop:not([hidden])");
+    if (openModalEl) {
+      ev.preventDefault();
+      closeModal(openModalEl.id);
+      return;
+    }
+  }
   const target = ev.target;
   const tag = (target && target.tagName) ? target.tagName.toLowerCase() : "";
   if (tag === "input" || tag === "textarea" || tag === "select" || (target && target.isContentEditable)) {
@@ -2142,6 +2150,7 @@ document.addEventListener("keydown", function(ev) {
     }
     return;
   }
+  if (document.querySelector(".modal-backdrop:not([hidden])")) return;
   if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
   const roleAttr = target && target.getAttribute ? target.getAttribute("role") : "";
   const isInteractive = tag === "button" || tag === "a" || tag === "summary" || roleAttr === "button" || roleAttr === "tab" || roleAttr === "slider" || Boolean(target && target.classList && target.classList.contains("song-row"));
@@ -2186,6 +2195,113 @@ document.addEventListener("keydown", function(ev) {
     if (nextBtn) nextBtn.focus();
   });
 })();
+
+let lastModalTrigger = null;
+
+function openModal(modalId, triggerEl) {
+  const el = document.getElementById(modalId);
+  if (!el) return;
+  document.querySelectorAll(".modal-backdrop:not([hidden])").forEach(m => {
+    if (m.id !== modalId) m.hidden = true;
+  });
+  lastModalTrigger = triggerEl || document.activeElement || null;
+  el.hidden = false;
+  document.body.classList.add("modal-open");
+  const focusTarget = el.querySelector("select, input, textarea, button, a");
+  if (focusTarget) {
+    setTimeout(() => { try { focusTarget.focus(); } catch (e) {} }, 20);
+  }
+}
+
+function closeModal(modalId) {
+  const el = document.getElementById(modalId);
+  if (!el) return;
+  el.hidden = true;
+  if (!document.querySelector(".modal-backdrop:not([hidden])")) {
+    document.body.classList.remove("modal-open");
+  }
+  if (lastModalTrigger && typeof lastModalTrigger.focus === "function") {
+    try { lastModalTrigger.focus(); } catch (e) {}
+    lastModalTrigger = null;
+  }
+}
+
+function onModalBackdropClick(ev, modalId) {
+  if (ev.target && ev.target.id === modalId) closeModal(modalId);
+}
+
+function openReportModal(mode, triggerEl) {
+  const typeEl = document.getElementById("reportType");
+  const songEl = document.getElementById("reportSongInput");
+  if (typeEl) {
+    if (mode === "song") typeEl.value = "metadata";
+  }
+  if (songEl) {
+    if (mode === "song" && playingSong) {
+      const yr = playingSong.year ? ` (${playingSong.year})` : "";
+      const perf = playingSong.perf ? ` — ${playingSong.perf}` : "";
+      songEl.value = `#${playingSong.n} ${playingSong.raw_title || playingSong.title}${perf}${yr}`;
+    } else if (mode === "general" && !songEl.value && playingSong) {
+      songEl.value = "";
+    }
+  }
+  updateReportPreview();
+  openModal("reportModal", triggerEl);
+}
+
+function buildReportPayload() {
+  const typeEl = document.getElementById("reportType");
+  const songEl = document.getElementById("reportSongInput");
+  const detailsEl = document.getElementById("reportDetails");
+  const typeLabels = {
+    metadata: "תיקון פרטים",
+    broken: "סרטון שבור / לא זמין",
+    suggest: "הצעת ביצוע / שיר",
+    order: "סדר / פלייליסט משנה",
+    other: "הערה כללית"
+  };
+  const typeKey = (typeEl && typeEl.value) || "metadata";
+  const typeLabel = typeLabels[typeKey] || "דיווח";
+  const songText = (songEl && songEl.value || "").trim();
+  const detailsText = (detailsEl && detailsEl.value || "").trim();
+  const composerName = COMPOSER_CFG.name_he || COMPOSER_CFG.playlist_title_he || "";
+  const includeVid = Boolean(songText && playingSong && playingSong.vid && songText.includes(playingSong.raw_title || playingSong.title));
+  const title = `[${composerName}] ${typeLabel}${songText ? `: ${songText}` : ""}`;
+  const lines = [
+    `**סוג פנייה:** ${typeLabel}`,
+    composerName ? `**אוסף:** ${composerName} (\`${COMPOSER_CFG.slug || ""}\`)` : "",
+    songText ? `**שיר / ביצוע:** ${songText}` : "",
+    includeVid ? `**מזהה סרטון:** \`${playingSong.vid}\` (https://www.youtube.com/watch?v=${playingSong.vid})` : "",
+    `**קישור עמוד:** ${window.location.href}`,
+    "",
+    "**פרטים:**",
+    detailsText || "_(השלימו כאן את פרטי התיקון או הקישור לביצוע)_"
+  ].filter((l, i, arr) => l !== "" || (i > 0 && arr[i - 1] !== ""));
+  return { title, body: lines.join("\n") };
+}
+
+function updateReportPreview() {
+  const link = document.getElementById("reportGithubLink");
+  if (!link) return;
+  const repoUrl = (COMPOSER_CFG.repo_url || "https://github.com/DMTsurel/playlists").replace(/\/+$/, "");
+  const payload = buildReportPayload();
+  const url = `${repoUrl}/issues/new?title=${encodeURIComponent(payload.title)}&body=${encodeURIComponent(payload.body)}`;
+  link.href = url;
+}
+
+function submitReportForm(ev) {
+  ev.preventDefault();
+  updateReportPreview();
+  const link = document.getElementById("reportGithubLink");
+  if (link && link.href) window.open(link.href, "_blank", "noopener,noreferrer");
+  return false;
+}
+
+function copyReportText() {
+  const payload = buildReportPayload();
+  const txt = `${payload.title}\n\n${payload.body}`;
+  copyTextWithToast(txt, null, "פרטי הדיווח הועתקו ללוח");
+}
 
 (function initApp() {
   let saved = {};
