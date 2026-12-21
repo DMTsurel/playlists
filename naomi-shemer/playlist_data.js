@@ -85,7 +85,7 @@ window.PLAYLIST_DATA = {
   "songs": [
     {
       "n": 1,
-      "chrono_n": 192,
+      "chrono_n": 193,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -186,7 +186,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 2,
-      "chrono_n": 191,
+      "chrono_n": 192,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -2388,7 +2388,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 26,
-      "chrono_n": 175,
+      "chrono_n": 176,
       "canon_score": 861.8,
       "acum_v": 162,
       "layer": 1,
@@ -2469,7 +2469,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 27,
-      "chrono_n": 185,
+      "chrono_n": 186,
       "canon_score": 847.5,
       "acum_v": 119,
       "layer": 1,
@@ -5693,7 +5693,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 64,
-      "chrono_n": 187,
+      "chrono_n": 188,
       "canon_score": 513.7,
       "acum_v": 39,
       "layer": 1,
@@ -7240,7 +7240,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 81,
-      "chrono_n": 194,
+      "chrono_n": 195,
       "canon_score": 409.4,
       "acum_v": 1,
       "layer": 1,
@@ -8098,7 +8098,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 91,
-      "chrono_n": 176,
+      "chrono_n": 177,
       "canon_score": 337.8,
       "acum_v": 48,
       "layer": 1,
@@ -8705,7 +8705,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 98,
-      "chrono_n": 189,
+      "chrono_n": 190,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -8878,7 +8878,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 100,
-      "chrono_n": 184,
+      "chrono_n": 185,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -10542,7 +10542,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 120,
-      "chrono_n": 183,
+      "chrono_n": 184,
       "canon_score": 228.3,
       "acum_v": 23,
       "layer": 1,
@@ -11281,7 +11281,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 129,
-      "chrono_n": 182,
+      "chrono_n": 183,
       "canon_score": 211.9,
       "acum_v": 41,
       "layer": 1,
@@ -12015,7 +12015,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 138,
-      "chrono_n": 177,
+      "chrono_n": 178,
       "canon_score": 192.0,
       "acum_v": 30,
       "layer": 1,
@@ -17498,7 +17498,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 224,
-      "chrono_n": 298,
+      "chrono_n": 299,
       "canon_score": 106.5,
       "acum_v": 12,
       "layer": 2,
@@ -19959,7 +19959,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 263,
-      "chrono_n": 179,
+      "chrono_n": 180,
       "canon_score": 59.1,
       "acum_v": 7,
       "layer": 2,
@@ -20033,7 +20033,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 264,
-      "chrono_n": 188,
+      "chrono_n": 189,
       "canon_score": 60.2,
       "acum_v": 6,
       "layer": 2,
@@ -20107,7 +20107,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 265,
-      "chrono_n": 190,
+      "chrono_n": 191,
       "canon_score": 144.9,
       "acum_v": 17,
       "layer": 2,
@@ -20190,7 +20190,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 266,
-      "chrono_n": 186,
+      "chrono_n": 187,
       "canon_score": 75.5,
       "acum_v": 17,
       "layer": 2,
@@ -20254,7 +20254,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 267,
-      "chrono_n": 195,
+      "chrono_n": 175,
       "canon_score": 210.3,
       "acum_v": 24,
       "layer": 2,
@@ -20272,7 +20272,7 @@ window.PLAYLIST_DATA = {
       "ver_total": 3,
       "year": "1967",
       "rec_year": "1967",
-      "song_year": "1967",
+      "song_year": "1962",
       "year_src": "topic_album",
       "decade": "1960s",
       "vid": "qrvKQtQgb2s",
@@ -20346,7 +20346,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 268,
-      "chrono_n": 299,
+      "chrono_n": 297,
       "canon_score": 210.3,
       "acum_v": 24,
       "layer": 2,
@@ -20364,7 +20364,7 @@ window.PLAYLIST_DATA = {
       "ver_total": 3,
       "year": "1973",
       "rec_year": "1973",
-      "song_year": "1967",
+      "song_year": "1962",
       "year_src": "archive_desc",
       "decade": "1970s",
       "vid": "04AcSZS8K3s",
@@ -31004,7 +31004,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 432,
-      "chrono_n": 193,
+      "chrono_n": 194,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
@@ -37173,7 +37173,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 500,
-      "chrono_n": 181,
+      "chrono_n": 182,
       "canon_score": 617.8,
       "acum_v": 93,
       "layer": 1,
@@ -37245,7 +37245,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 501,
-      "chrono_n": 386,
+      "chrono_n": 387,
       "canon_score": 617.8,
       "acum_v": 93,
       "layer": 1,
@@ -41602,7 +41602,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 550,
-      "chrono_n": 180,
+      "chrono_n": 181,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -42062,7 +42062,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 555,
-      "chrono_n": 384,
+      "chrono_n": 385,
       "canon_score": 337.8,
       "acum_v": 48,
       "layer": 1,
@@ -47818,7 +47818,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 628,
-      "chrono_n": 178,
+      "chrono_n": 179,
       "canon_score": 106.5,
       "acum_v": 12,
       "layer": 2,
@@ -47974,7 +47974,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 630,
-      "chrono_n": 297,
+      "chrono_n": 298,
       "canon_score": 60.6,
       "acum_v": 7,
       "layer": 2,
@@ -48584,7 +48584,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 638,
-      "chrono_n": 387,
+      "chrono_n": 384,
       "canon_score": 210.3,
       "acum_v": 24,
       "layer": 2,
@@ -48602,7 +48602,7 @@ window.PLAYLIST_DATA = {
       "ver_total": 3,
       "year": "1977",
       "rec_year": "1977",
-      "song_year": "1967",
+      "song_year": "1962",
       "year_src": "canonical_album",
       "decade": "1970s",
       "vid": "JAY_uZjqmIA",
@@ -49393,7 +49393,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 649,
-      "chrono_n": 385,
+      "chrono_n": 386,
       "canon_score": 67.8,
       "acum_v": 11,
       "layer": 2,
@@ -54137,8 +54137,8 @@ window.PLAYLIST_DATA = {
         "T5o_o8lO-1M",
         "yKAUdNGyVpA",
         "vczM9eWy1yw",
-        "OLQITmFP3Xo",
         "04AcSZS8K3s",
+        "OLQITmFP3Xo",
         "cpp8XENcuBk",
         "Brq81oCuNKc",
         "gkPyKqEFNSE",
@@ -54622,7 +54622,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי ילדים",
       "short": "שירי ילדים",
       "desc": "שירי הילדים האהובים של נעמי שמר - מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.",
-      "dur": "1:59 שע'",
+      "dur": "1:38 שע'",
       "vids": [
         "dZtHel6cUW8",
         "tz4ISVJyEfI",
@@ -54634,21 +54634,18 @@ window.PLAYLIST_DATA = {
         "-7qKw4AIGP4",
         "6EEIW68j5lY",
         "pCK483hwY-0",
+        "YrJtArqXavk",
         "85QDrN6FB8Q",
         "_nDa2esEWJk",
-        "sCRw6hfgQTM",
+        "qrvKQtQgb2s",
+        "dDXngW-5jV0",
         "R-oz2dlpbvY",
         "UgXcD55HXzc",
         "49G3RbluTLU",
-        "qrvKQtQgb2s",
         "zZHynZGet5g",
         "D13BJwfsQu8",
-        "COoXTOZQYQ4",
-        "7t6dTKHZY6U",
-        "zpFGk2nz_-A",
-        "-T6mxux7wKM",
+        "-4bnvgAYqmo",
         "m58C3mRgm5E",
-        "ud8TFvfUJ8M",
         "hw_SJRb1uEk",
         "G5RVx22SVzs",
         "BnKrb-46CNI",
@@ -54663,18 +54660,15 @@ window.PLAYLIST_DATA = {
         "2o1uo7sstSI",
         "RqHN-so83M4",
         "zuYjR6RNeIw",
-        "chw7OpsTH1A",
         "kF_MJiReEn0",
         "qpbBemLcsUE",
         "vQjWwS6X7CI",
-        "KXjJoVHJsQw",
         "pDLQ_FrzKL4",
         "E3V70DpK_EI",
         "JvQBz3CHrK0",
         "Luu_LIPtx-M",
         "WxdVdudBKeE",
-        "OzrUXu1pKkg",
-        "OxafdSA-QkE"
+        "OzrUXu1pKkg"
       ],
       "yt_id": "PLHBJV--xVBNk"
     },
