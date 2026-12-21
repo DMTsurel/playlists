@@ -269,20 +269,39 @@ def resolve_collections(
         picked: list[tuple[dict[str, Any], dict[str, Any]]] = []
         seen_titles: set[str] = set()
         seen_vids: set[str] = set()
+        prefer_vids: dict[str, str] = dict(col.get("prefer_video_ids") or {})
 
+        # Collect candidates matching the rule first so prefer_video_ids only
+        # overrides when the preferred video is actually present in the pool.
+        candidates: list[tuple[dict[str, Any], dict[str, Any]]] = []
         for entry in matched_entries:
             sel = entry.get("selected_video") or {}
             vid = sel.get("video_id")
-            if not vid or vid in seen_vids:
+            if not vid:
                 continue
             sjs = sjs_by_vid.get(vid)
             if not sjs:
                 continue
             if not _matches_rule(entry, sjs, col):
                 continue
-            raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
-            if one_per_song and raw_title in seen_titles:
+            candidates.append((entry, sjs))
+
+        available_vids_by_title: dict[str, set[str]] = defaultdict(set)
+        for entry, sjs in candidates:
+            rt = (sjs.get("raw_title") or entry.get("title") or "").strip()
+            available_vids_by_title[rt].add(sjs["vid"])
+
+        for entry, sjs in candidates:
+            vid = sjs["vid"]
+            if vid in seen_vids:
                 continue
+            raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
+            if one_per_song:
+                pref_vid = prefer_vids.get(raw_title)
+                if pref_vid and pref_vid in available_vids_by_title[raw_title] and vid != pref_vid:
+                    continue
+                if raw_title in seen_titles:
+                    continue
             seen_titles.add(raw_title)
             seen_vids.add(vid)
             picked.append((entry, sjs))
@@ -810,7 +829,7 @@ def export_collections(
         "",
         "קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.",
         "",
-        "> **⚡ הרצה אחת לכל 10 האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**",
+        f"> **⚡ הרצה אחת לכל {len(resolved)} האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**",
         "> [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)",
         "",
         "| # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |",

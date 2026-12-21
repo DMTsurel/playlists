@@ -998,30 +998,28 @@
   ],
   "collections": [
     {
-      "id": "top40",
-      "title": "נעמי שמר - 40 הגדולים",
-      "short": "40 הגדולים",
-      "description": "שער הכניסה המרוכז ליצירת נעמי שמר - 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).",
-      "blocks": [
-        "p1"
-      ],
-      "one_per_song": true,
-      "limit": 40,
-      "order": "canonical",
-      "export_spotify": true,
-      "youtube_playlist_id": "PLMCIQ3pAyWB8"
-    },
-    {
       "id": "classics",
       "title": "נעמי שמר - הקלאסיקות הגדולות",
       "short": "קלאסיקות",
-      "description": "כל שירי הקלאסיקות הגדולות של נעמי שמר, כולל ביצועיה האישיים של נעמי שמר עצמה לצד המבצעים המקוריים.",
+      "description": "כל הקלאסיקות הגדולות של נעמי שמר - ביצוע אחד נבחר לכל שיר, ללא חזרות.",
       "blocks": [
         "p1"
       ],
       "order": "canonical",
       "export_spotify": true,
-      "youtube_playlist_id": "PLSYgp5Op8Ez0"
+      "youtube_playlist_id": "PLSYgp5Op8Ez0",
+      "one_per_song": true,
+      "prefer_video_ids": {
+        "לו יהי": "KaovY--ET14",
+        "שירת העשבים": "Xe4H1sCCAJo",
+        "שלומית בונה סוכה": "-4bnvgAYqmo",
+        "שירו של אבא": "07aL8h1LyJk",
+        "הטיול הקטן": "dDXngW-5jV0",
+        "אורחים לקיץ": "6OWfRHNgEtg",
+        "בראש השנה": "kF5Lpl7IL6w",
+        "נועה": "Q5N5gxqjDFc",
+        "הדואר בא": "T5o_o8lO-1M"
+      }
     },
     {
       "id": "naomi_sings",
