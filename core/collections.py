@@ -114,6 +114,8 @@ def _matches_rule(entry: dict[str, Any], sjs: dict[str, Any], rule: dict[str, An
         return False
 
     raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
+    if "exclude_video_ids" in rule and sjs.get("vid") in rule["exclude_video_ids"]:
+        return False
     if "exclude_titles" in rule and raw_title in rule["exclude_titles"]:
         return False
 

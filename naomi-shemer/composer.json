@@ -1035,7 +1035,12 @@
       ],
       "order": "chrono",
       "export_spotify": true,
-      "youtube_playlist_id": "PLWpFtNA948gU"
+      "youtube_playlist_id": "PLWpFtNA948gU",
+      "exclude_video_ids": [
+        "He8KKInGwAE",
+        "mpPxqJrum-M",
+        "ud8TFvfUJ8M"
+      ]
     },
     {
       "id": "translated",
