@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - תוכניות טלוויזיה וסקיצות" (20 קטעים, ~12:05 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - תוכניות טלוויזיה וסקיצות" (21 קטעים, ~12:12 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_tv_sketches() {
-  const VIDEO_IDS = ["k0RE3k8k1pQ", "qgyoXwMKJXg", "Yk82zpkqZjw", "oo8IRR00H30", "YJKhOidPJhc", "6Z2BOKloo7k", "SdrmUgN92O4", "lmTSkGSnxzw", "YYVengVA5V8", "nMxKk66pAzc", "oMZHElIjza4", "mnXZeefSK8w", "fs14OduKHd4", "9d8hI1wc_Bs", "gNm10K_0jXk", "XTAB4420mHg", "ZPxXDfuBLKQ", "TrELISx_z3w", "k_zZebapVsw", "A0Gr0L_E3UQ"];
+  const VIDEO_IDS = ["k0RE3k8k1pQ", "qgyoXwMKJXg", "Yk82zpkqZjw", "oo8IRR00H30", "YJKhOidPJhc", "B7rC1GyPlqM", "6Z2BOKloo7k", "SdrmUgN92O4", "lmTSkGSnxzw", "YYVengVA5V8", "nMxKk66pAzc", "oMZHElIjza4", "mnXZeefSK8w", "fs14OduKHd4", "9d8hI1wc_Bs", "gNm10K_0jXk", "XTAB4420mHg", "ZPxXDfuBLKQ", "TrELISx_z3w", "k_zZebapVsw", "A0Gr0L_E3UQ"];
   const PLAYLIST_TITLE = "נעמי שמר - תוכניות טלוויזיה וסקיצות";
   const PLAYLIST_DESC = "הקלטות נדירות, סקיצות אולפן, ראיונות ותוכניות טלוויזיה ומופעים מלאים ביוטיוב בלבד.";
 
