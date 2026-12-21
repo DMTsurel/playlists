@@ -6,11 +6,11 @@
     "total_playlist_videos": 694,
     "unmatched_songs": 81,
     "by_tier": {
-      "4. ביצוע מקורי": 193,
+      "4. ביצוע מקורי": 194,
       "1. אלבום של נעמי שמר": 62,
-      "2. אלבום של המבצע המקורי / אוסף רשמי": 229,
+      "2. אלבום של המבצע המקורי / אוסף רשמי": 230,
       "3. ביצוע של נעמי שמר": 69,
-      "5. ביצוע מחודש / קאבר": 141,
+      "5. ביצוע מחודש / קאבר": 139,
       "6. לא נמצא סרטון תואם": 81
     },
     "total_videos": 694,
@@ -18,11 +18,11 @@
     "matched_videos": 694,
     "total_catalog_songs": 450,
     "tier_breakdown": {
-      "4_original_performance": 193,
+      "4_original_performance": 194,
       "1_album_naomi": 62,
-      "2_album_original": 229,
+      "2_album_original": 230,
       "3_naomi_performance": 69,
-      "5_cover": 141,
+      "5_cover": 139,
       "6_not_found": 81
     }
   },
@@ -1426,7 +1426,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 674,
+      "chrono_index": 673,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -1904,7 +1904,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 373,
+      "chrono_index": 372,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -2081,7 +2081,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 442,
+      "chrono_index": 441,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -2424,7 +2424,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 441,
+      "chrono_index": 440,
       "canonical_score": 1455.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -4334,7 +4334,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 102,
+      "chrono_index": 103,
       "canonical_score": 861.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -4485,7 +4485,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 176,
+      "chrono_index": 177,
       "canonical_score": 861.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -4668,7 +4668,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 186,
+      "chrono_index": 187,
       "canonical_score": 847.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -5315,7 +5315,7 @@
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 127,
-      "dual_role": "additional_performance",
+      "dual_role": "original_performance",
       "ver_idx": 1,
       "ver_total": 2,
       "song_year": "1972",
@@ -5774,7 +5774,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 133,
+      "chrono_index": 135,
       "canonical_score": 734.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -6541,7 +6541,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 115,
+      "chrono_index": 116,
       "canonical_score": 701.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7000,7 +7000,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 137,
+      "chrono_index": 139,
       "canonical_score": 629.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7806,7 +7806,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 169,
+      "chrono_index": 171,
       "canonical_score": 622.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -7986,7 +7986,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 668,
+      "chrono_index": 667,
       "canonical_score": 622.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8128,7 +8128,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 123,
+      "chrono_index": 124,
       "canonical_score": 622.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -8291,7 +8291,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 140,
+      "chrono_index": 142,
       "canonical_score": 617.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -9769,7 +9769,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 109,
+      "chrono_index": 110,
       "canonical_score": 563.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -10200,7 +10200,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 170,
+      "chrono_index": 172,
       "canonical_score": 521.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -10216,8 +10216,8 @@
       "title": "חבלי משיח",
       "alt_titles": [],
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
-      "year": "1967",
-      "album_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
         "author",
@@ -10244,7 +10244,7 @@
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014789"
         }
       ],
-      "notes": "",
+      "notes": "מופיע במהדורה הדיגיטלית 'נעמי שמר שרה נעמי שמר' (Visart, 2019); הקלטה שונה מאלבום 1981 (3:41 מול 3:25)",
       "sources": [
         "wikipedia",
         "shironet",
@@ -10304,7 +10304,7 @@
         "tier": "1_album_naomi",
         "tier_label": "1. אלבום של נעמי שמר",
         "matched_performer": "נעמי שמר",
-        "matched_album": "נעמי שמר שרה נעמי שמר",
+        "matched_album": "",
         "score": 2100
       },
       "alternative_videos": [
@@ -10345,17 +10345,17 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 188,
+      "chrono_index": 679,
       "canonical_score": 513.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 39,
-      "dual_role": "original_performance",
+      "dual_role": "naomi_performance",
       "ver_idx": 1,
       "ver_total": 3,
-      "song_year": "1967",
-      "recording_year": "1967",
-      "year_source": "video_title"
+      "song_year": "1978",
+      "recording_year": "",
+      "year_source": ""
     },
     {
       "index": 65,
@@ -11294,8 +11294,8 @@
         "במסע"
       ],
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
+      "year": "1962",
+      "album_group": "היו לילות (1962)",
       "album_track_number": "",
       "dual_role": "additional_performance",
       "roles": [
@@ -11392,9 +11392,10 @@
         "description": "מילים ולחן: נעמי שמר דרך רב הגדוד הלך אל המדבר על תהום שבילו פסח וגם עבר דרך אין קצה לו עד מראש הסלע קול החצוצרות קרא: ליל בא אל ...",
         "tier": "4_original_performance",
         "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "אסתר עופרים ושמעון ישראלי",
-        "matched_album": "",
-        "score": 1751
+        "matched_performer": "אסתר עופרים",
+        "matched_album": "היו לילות (1962)",
+        "score": 1751,
+        "performer_detail": "עיבוד: שמעון כהן"
       },
       "alternative_videos": [
         {
@@ -11452,7 +11453,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 658,
+      "chrono_index": 93,
       "canonical_score": 484.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -11460,8 +11461,8 @@
       "ver_idx": 1,
       "ver_total": 5,
       "song_year": "1958",
-      "recording_year": "",
-      "year_source": ""
+      "recording_year": "1962",
+      "year_source": "manual_verified"
     },
     {
       "index": 72,
@@ -12261,7 +12262,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 382,
+      "chrono_index": 381,
       "canonical_score": 450.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -12544,7 +12545,8 @@
         "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
         "matched_performer": "בצל ירוק",
         "matched_album": "",
-        "score": 3900
+        "score": 3900,
+        "performer_detail": "מתוך \"כביסת הרש\" (ינואר 1958)"
       },
       "alternative_videos": [
         {
@@ -12654,8 +12656,8 @@
         "דרך ארכה היא ורבה רבה"
       ],
       "opening_line": "הדרך ארוכה היא ורבה רבה",
-      "year": "1967",
-      "album_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
+      "year": "",
+      "album_group": "משירי זמר נודד",
       "album_track_number": "",
       "roles": [
         "author",
@@ -12743,7 +12745,7 @@
         "tier": "1_album_naomi",
         "tier_label": "1. אלבום של נעמי שמר",
         "matched_performer": "נעמי שמר",
-        "matched_album": "נעמי שמר שרה נעמי שמר",
+        "matched_album": "משירי זמר נודד",
         "score": 3000
       },
       "alternative_videos": [
@@ -12829,7 +12831,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 174,
+      "chrono_index": 658,
       "canonical_score": 418.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -12838,8 +12840,8 @@
       "ver_idx": 2,
       "ver_total": 8,
       "song_year": "1958",
-      "recording_year": "1967",
-      "year_source": "canonical_album"
+      "recording_year": "",
+      "year_source": ""
     },
     {
       "index": 80,
@@ -14026,7 +14028,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 144,
+      "chrono_index": 146,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -14603,7 +14605,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 110,
+      "chrono_index": 111,
       "canonical_score": 337.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -14766,7 +14768,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 177,
+      "chrono_index": 178,
       "canonical_score": 337.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -15946,7 +15948,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 159,
+      "chrono_index": 161,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -16108,7 +16110,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 185,
+      "chrono_index": 186,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -16261,7 +16263,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 378,
+      "chrono_index": 377,
       "canonical_score": 292.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -17306,7 +17308,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 117,
+      "chrono_index": 118,
       "canonical_score": 272.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -17435,7 +17437,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 164,
+      "chrono_index": 166,
       "canonical_score": 268.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18150,7 +18152,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 165,
+      "chrono_index": 167,
       "canonical_score": 254.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18371,7 +18373,8 @@
         "tier_label": "4. ביצוע מקורי",
         "matched_performer": "בצל ירוק",
         "matched_album": "בצל ירוק",
-        "score": 1760
+        "score": 1760,
+        "performer_detail": "מתוך \"הופ עברנו\" (אוקטובר 1958)"
       },
       "alternative_videos": [
         {
@@ -18530,7 +18533,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 128,
+      "chrono_index": 130,
       "canonical_score": 243.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18808,7 +18811,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 158,
+      "chrono_index": 160,
       "canonical_score": 228.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -18961,7 +18964,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 184,
+      "chrono_index": 185,
       "canonical_score": 228.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -20014,7 +20017,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 157,
+      "chrono_index": 159,
       "canonical_score": 211.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -20158,7 +20161,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 183,
+      "chrono_index": 184,
       "canonical_score": 211.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -20683,7 +20686,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 677,
+      "chrono_index": 676,
       "canonical_score": 200.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21245,7 +21248,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 101,
+      "chrono_index": 102,
       "canonical_score": 192.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21391,7 +21394,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 178,
+      "chrono_index": 179,
       "canonical_score": 192.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -21412,7 +21415,7 @@
       "opening_line": "לו היתה לי קרן סהר קרן סהר שלי",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 4,
+      "album_track_number": "3",
       "roles": [
         "author",
         "composer"
@@ -22373,7 +22376,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 132,
+      "chrono_index": 134,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -23668,7 +23671,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 98,
+      "chrono_index": 99,
       "canonical_score": 76.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -24044,7 +24047,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 113,
+      "chrono_index": 114,
       "canonical_score": 106.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -24246,7 +24249,7 @@
         "score": 3940
       },
       "alternative_videos": [],
-      "chrono_index": 120,
+      "chrono_index": 121,
       "canonical_score": 14.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -24318,7 +24321,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 172,
+      "chrono_index": 174,
       "canonical_score": 6.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -24428,7 +24431,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 187,
+      "chrono_index": 188,
       "canonical_score": 75.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -26541,7 +26544,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 103,
+      "chrono_index": 104,
       "canonical_score": 15.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -26609,7 +26612,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 104,
+      "chrono_index": 105,
       "canonical_score": 14.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -26678,7 +26681,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 105,
+      "chrono_index": 106,
       "canonical_score": 14.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -26784,7 +26787,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 106,
+      "chrono_index": 107,
       "canonical_score": 46.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27011,7 +27014,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 107,
+      "chrono_index": 108,
       "canonical_score": 81.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27136,7 +27139,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 108,
+      "chrono_index": 109,
       "canonical_score": 91.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27203,7 +27206,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 111,
+      "chrono_index": 112,
       "canonical_score": 14.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27299,7 +27302,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 129,
+      "chrono_index": 131,
       "canonical_score": 16.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27321,10 +27324,10 @@
         "זה לא כדאי אופליה"
       ],
       "opening_line": "זה לא כדאי אופליה זה לא כדאי",
-      "year": "",
+      "year": "1964",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
-      "dual_role": "additional_performance",
+      "dual_role": "original_performance",
       "roles": [
         "author",
         "composer",
@@ -27389,7 +27392,8 @@
         "tier_label": "4. ביצוע מקורי",
         "matched_performer": "רביעיית \"שייקספיר איננו\"",
         "matched_album": "",
-        "score": 2900
+        "score": 2900,
+        "performer_detail": "להקת החמאם · מתוך הקברט \"שייקספיר איננו\""
       },
       "alternative_videos": [
         {
@@ -27429,7 +27433,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 663,
+      "chrono_index": 127,
       "canonical_score": 60.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27438,8 +27442,8 @@
       "ver_total": 4,
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
       "song_year": "1964",
-      "recording_year": "",
-      "year_source": "",
+      "recording_year": "1964",
+      "year_source": "manual_verified",
       "musical": "ההצגה \"שייקספיר איננו\""
     },
     {
@@ -27454,7 +27458,7 @@
       "year": "1966",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
-      "dual_role": "original_performance",
+      "dual_role": "naomi_performance",
       "roles": [
         "author",
         "composer",
@@ -27559,7 +27563,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 143,
+      "chrono_index": 145,
       "canonical_score": 60.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27682,7 +27686,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 122,
+      "chrono_index": 123,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27805,7 +27809,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 664,
+      "chrono_index": 663,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -27925,7 +27929,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 116,
+      "chrono_index": 117,
       "canonical_score": 44.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28037,7 +28041,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 114,
+      "chrono_index": 115,
       "canonical_score": 42.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28218,7 +28222,7 @@
         "score": 1930
       },
       "alternative_videos": [],
-      "chrono_index": 118,
+      "chrono_index": 119,
       "canonical_score": 20.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28306,7 +28310,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 121,
+      "chrono_index": 122,
       "canonical_score": 33.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -28381,7 +28385,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 125,
+      "chrono_index": 126,
       "canonical_score": 8.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29500,7 +29504,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 366,
+      "chrono_index": 365,
       "canonical_score": 31.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29585,7 +29589,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 367,
+      "chrono_index": 366,
       "canonical_score": 37.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29663,7 +29667,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 369,
+      "chrono_index": 368,
       "canonical_score": 34.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29728,7 +29732,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 370,
+      "chrono_index": 369,
       "canonical_score": 18.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29792,7 +29796,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 371,
+      "chrono_index": 370,
       "canonical_score": 18.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29858,7 +29862,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 372,
+      "chrono_index": 371,
       "canonical_score": 18.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -29925,7 +29929,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 374,
+      "chrono_index": 373,
       "canonical_score": 18.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30015,7 +30019,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 375,
+      "chrono_index": 374,
       "canonical_score": 32.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30077,7 +30081,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 376,
+      "chrono_index": 375,
       "canonical_score": 18.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30143,7 +30147,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 377,
+      "chrono_index": 376,
       "canonical_score": 12.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30252,7 +30256,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 145,
+      "chrono_index": 147,
       "canonical_score": 43.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30334,7 +30338,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 146,
+      "chrono_index": 148,
       "canonical_score": 36.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30418,7 +30422,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 147,
+      "chrono_index": 149,
       "canonical_score": 37.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30501,7 +30505,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 148,
+      "chrono_index": 150,
       "canonical_score": 36.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30586,7 +30590,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 149,
+      "chrono_index": 151,
       "canonical_score": 37.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30670,7 +30674,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 150,
+      "chrono_index": 152,
       "canonical_score": 36.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30751,7 +30755,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 151,
+      "chrono_index": 153,
       "canonical_score": 37.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30835,7 +30839,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 152,
+      "chrono_index": 154,
       "canonical_score": 36.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30911,7 +30915,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 153,
+      "chrono_index": 155,
       "canonical_score": 30.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -30994,7 +30998,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 154,
+      "chrono_index": 156,
       "canonical_score": 36.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -31079,7 +31083,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 155,
+      "chrono_index": 157,
       "canonical_score": 37.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -31169,7 +31173,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 156,
+      "chrono_index": 158,
       "canonical_score": 38.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -31915,7 +31919,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 100,
+      "chrono_index": 101,
       "canonical_score": 40.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32097,7 +32101,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 112,
+      "chrono_index": 113,
       "canonical_score": 12.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32165,7 +32169,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 161,
+      "chrono_index": 163,
       "canonical_score": 13.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32251,7 +32255,7 @@
         "score": 1440
       },
       "alternative_videos": [],
-      "chrono_index": 162,
+      "chrono_index": 164,
       "canonical_score": 32.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32310,7 +32314,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 163,
+      "chrono_index": 165,
       "canonical_score": 6.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32387,7 +32391,7 @@
         "score": 3820
       },
       "alternative_videos": [],
-      "chrono_index": 168,
+      "chrono_index": 170,
       "canonical_score": 19.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -32505,7 +32509,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 171,
+      "chrono_index": 173,
       "canonical_score": 47.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -36032,7 +36036,7 @@
         "tier_label": "4. ביצוע מקורי"
       },
       "alternative_videos": [],
-      "chrono_index": 672,
+      "chrono_index": 671,
       "canonical_score": 25.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -37663,7 +37667,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 384,
+      "chrono_index": 383,
       "canonical_score": 47.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -38121,7 +38125,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 175,
+      "chrono_index": 176,
       "canonical_score": 210.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -38465,7 +38469,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 166,
+      "chrono_index": 168,
       "canonical_score": 6.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -40644,7 +40648,7 @@
         "score": 3500
       },
       "alternative_videos": [],
-      "chrono_index": 379,
+      "chrono_index": 378,
       "canonical_score": 6.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -40702,7 +40706,7 @@
         "score": 4000
       },
       "alternative_videos": [],
-      "chrono_index": 380,
+      "chrono_index": 379,
       "canonical_score": 6.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -41772,8 +41776,8 @@
       "catalog_albums": [
         "שמר - הפ (א), 78"
       ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
       "selected_video": {
         "video_id": "OzrUXu1pKkg",
         "url": "https://www.youtube.com/watch?v=OzrUXu1pKkg",
@@ -41781,8 +41785,8 @@
         "channel": "נעמי שמר - Topic",
         "duration": "2:16",
         "description": "Provided to YouTube · נעמי שמר · מתוך האלבום: ט\"ו בשבט שלי",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
         "matched_performer": "יעל ארנון ורד ובן ורד",
         "matched_album": "ט\"ו בשבט שלי",
         "score": 5000
@@ -42013,7 +42017,7 @@
         "score": 1920
       },
       "alternative_videos": [],
-      "chrono_index": 130,
+      "chrono_index": 132,
       "canonical_score": 22.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42095,7 +42099,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 131,
+      "chrono_index": 133,
       "canonical_score": 22.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42177,7 +42181,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 160,
+      "chrono_index": 162,
       "canonical_score": 20.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -42337,7 +42341,7 @@
       "opening_line": "כפות רגליך לבנות לבנות כשושנים של מות",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 5,
+      "album_track_number": "4",
       "roles": [
         "composer"
       ],
@@ -42443,7 +42447,7 @@
       "opening_line": "כמה יפה השלג בחרמון",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 7,
+      "album_track_number": "8",
       "roles": [
         "composer"
       ],
@@ -42545,7 +42549,7 @@
       "opening_line": "הם בלבד נותרו לי",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 8,
+      "album_track_number": "11",
       "dual_role": "original_performance",
       "roles": [
         "composer",
@@ -43325,7 +43329,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 675,
+      "chrono_index": 674,
       "canonical_score": 58.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -43407,7 +43411,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 676,
+      "chrono_index": 675,
       "canonical_score": 23.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -43527,7 +43531,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 381,
+      "chrono_index": 380,
       "canonical_score": 51.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -44429,7 +44433,7 @@
         "score": 1880
       },
       "alternative_videos": [],
-      "chrono_index": 119,
+      "chrono_index": 120,
       "canonical_score": 8.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -44507,7 +44511,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 665,
+      "chrono_index": 664,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -45161,7 +45165,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 141,
+      "chrono_index": 143,
       "canonical_score": 59.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -45277,7 +45281,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 180,
+      "chrono_index": 181,
       "canonical_score": 59.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -45359,7 +45363,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 173,
+      "chrono_index": 175,
       "canonical_score": 14.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -53755,7 +53759,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 97,
+      "chrono_index": 98,
       "canonical_score": 1432.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -53948,7 +53952,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 136,
+      "chrono_index": 138,
       "canonical_score": 1432.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -56199,7 +56203,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 167,
+      "chrono_index": 169,
       "canonical_score": 847.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -57617,7 +57621,7 @@
         "יום יום חג"
       ],
       "opening_line": "כשתאלם תרועת הפסטיבלים ילבלבו שירי אהבתי",
-      "year": "1976",
+      "year": "1977",
       "album_group": "הטיול הקטן – כל שירי נעמי שמר לילדים",
       "album_track_number": "",
       "roles": [
@@ -57742,17 +57746,17 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 364,
+      "chrono_index": 394,
       "canonical_score": 756.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 127,
-      "dual_role": "original_performance",
+      "dual_role": "additional_performance",
       "ver_idx": 2,
       "ver_total": 2,
       "song_year": "1972",
-      "recording_year": "1976",
-      "year_source": "manual_verified"
+      "recording_year": "1977",
+      "year_source": "canonical_album"
     },
     {
       "index": 480,
@@ -60359,7 +60363,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 389,
+      "chrono_index": 388,
       "canonical_score": 629.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -60499,7 +60503,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 388,
+      "chrono_index": 387,
       "canonical_score": 629.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -61878,7 +61882,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 182,
+      "chrono_index": 183,
       "canonical_score": 617.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -62042,7 +62046,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 393,
+      "chrono_index": 392,
       "canonical_score": 617.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -62785,7 +62789,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 368,
+      "chrono_index": 367,
       "canonical_score": 594.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -63699,7 +63703,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 365,
+      "chrono_index": 364,
       "canonical_score": 522.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -63845,15 +63849,15 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 440,
+      "chrono_index": 442,
       "canonical_score": 513.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 39,
-      "dual_role": "naomi_performance",
+      "dual_role": "original_performance",
       "ver_idx": 2,
       "ver_total": 3,
-      "song_year": "1967",
+      "song_year": "1978",
       "recording_year": "1981",
       "year_source": "video_title"
     },
@@ -63981,7 +63985,7 @@
       "dual_role": "additional_performance",
       "ver_idx": 3,
       "ver_total": 3,
-      "song_year": "1967",
+      "song_year": "1978",
       "recording_year": "2018",
       "year_source": "manual_verified"
     },
@@ -64562,7 +64566,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 671,
+      "chrono_index": 670,
       "canonical_score": 504.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -65835,7 +65839,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 134,
+      "chrono_index": 136,
       "canonical_score": 484.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -68538,7 +68542,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 99,
+      "chrono_index": 100,
       "canonical_score": 418.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -69761,7 +69765,7 @@
       "alt_titles": [],
       "opening_line": "אסוף את המעשים את המלים והאותות",
       "year": "1982",
-      "album_group": "סינגל / ביצוע בודד",
+      "album_group": "שירי נעמי שמר – על הדבש ועל העוקץ ועוד (1982)",
       "album_track_number": "",
       "dual_role": "additional_performance",
       "roles": [
@@ -69829,7 +69833,7 @@
         "tier": "5_cover",
         "tier_label": "5. ביצוע מחודש / קאבר",
         "matched_performer": "מיכל טל",
-        "matched_album": "על הדבש ועל העוקץ",
+        "matched_album": "שירי נעמי שמר – על הדבש ועל העוקץ ועוד (1982)",
         "score": 3793
       },
       "alternative_videos": [
@@ -70295,7 +70299,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 181,
+      "chrono_index": 182,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -71063,7 +71067,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 391,
+      "chrono_index": 390,
       "canonical_score": 337.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -71083,7 +71087,7 @@
       "opening_line": "כל הכוכבים דולקים הלילה כאן",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": "",
+      "album_track_number": "12",
       "roles": [
         "author",
         "composer",
@@ -71384,7 +71388,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 386,
+      "chrono_index": 385,
       "canonical_score": 333.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -71849,7 +71853,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 387,
+      "chrono_index": 386,
       "canonical_score": 326.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -72688,7 +72692,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 669,
+      "chrono_index": 668,
       "canonical_score": 312.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -73419,7 +73423,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 679,
+      "chrono_index": 678,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -74069,7 +74073,7 @@
       "opening_line": "בקר וערב לך ועליך לך ועליך שרו שירי",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 2,
+      "album_track_number": "1",
       "roles": [
         "composer",
         "performer"
@@ -74751,7 +74755,7 @@
       "opening_line": "בגני נטעתיך בגני המצנע בלבי",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 6,
+      "album_track_number": "6",
       "roles": [
         "composer"
       ],
@@ -76159,7 +76163,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 135,
+      "chrono_index": 137,
       "canonical_score": 221.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -77340,7 +77344,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 667,
+      "chrono_index": 666,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
@@ -77470,7 +77474,7 @@
       "opening_line": "בקיץ הוא אותה אהב בחרף עזבה",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 3,
+      "album_track_number": "2",
       "roles": [
         "author",
         "composer"
@@ -77760,7 +77764,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 179,
+      "chrono_index": 180,
       "canonical_score": 106.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -78285,7 +78289,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 127,
+      "chrono_index": 129,
       "canonical_score": 112.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -78373,7 +78377,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 126,
+      "chrono_index": 128,
       "canonical_score": 17.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -79470,7 +79474,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 95,
+      "chrono_index": 96,
       "canonical_score": 35.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -79557,7 +79561,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 138,
+      "chrono_index": 140,
       "canonical_score": 15.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80045,7 +80049,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 142,
+      "chrono_index": 144,
       "canonical_score": 44.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80476,7 +80480,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 673,
+      "chrono_index": 672,
       "canonical_score": 42.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80754,7 +80758,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 94,
+      "chrono_index": 95,
       "canonical_score": 26.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80845,7 +80849,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 96,
+      "chrono_index": 97,
       "canonical_score": 20.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -80917,7 +80921,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 139,
+      "chrono_index": 141,
       "canonical_score": 12.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81532,7 +81536,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 383,
+      "chrono_index": 382,
       "canonical_score": 27.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81651,7 +81655,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 385,
+      "chrono_index": 384,
       "canonical_score": 48.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81784,7 +81788,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 93,
+      "chrono_index": 94,
       "canonical_score": 70.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -81805,7 +81809,7 @@
       "opening_line": "ירק הוא הברוש ותכל הוא הים",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": 1,
+      "album_track_number": "13",
       "dual_role": "additional_performance",
       "roles": [
         "author",
@@ -82088,7 +82092,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 390,
+      "chrono_index": 389,
       "canonical_score": 210.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -82214,7 +82218,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 392,
+      "chrono_index": 391,
       "canonical_score": 67.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -82960,7 +82964,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 678,
+      "chrono_index": 677,
       "canonical_score": 76.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -83778,7 +83782,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 394,
+      "chrono_index": 393,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -83880,7 +83884,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 670,
+      "chrono_index": 669,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -84041,7 +84045,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 124,
+      "chrono_index": 125,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -84119,7 +84123,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 666,
+      "chrono_index": 665,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
@@ -84264,7 +84268,7 @@
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
       "year": "1968",
       "album_group": "שולי נתן שרה נעמי שמר",
-      "album_track_number": "",
+      "album_track_number": "5",
       "roles": [
         "author",
         "composer",
@@ -84319,8 +84323,8 @@
         "נעמי שמר - שרה נעמי שמר (ירושלים של זהב) (1967)",
         "נעמי שמר - כל השירים"
       ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "selected_video": {
         "video_id": "A9erliXTS6o",
         "url": "https://www.youtube.com/watch?v=A9erliXTS6o",
@@ -84328,8 +84332,8 @@
         "channel": "שולי נתן - הערוץ הרשמי",
         "duration": "2:37",
         "description": "ביצוע: שולי נתן (שולי נתן שרה נעמי שמר (1968))",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
         "matched_performer": "שולי נתן",
         "matched_album": "שולי נתן שרה נעמי שמר (1968)",
         "score": 3000
@@ -86512,8 +86516,8 @@
         "performer"
       ],
       "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: רחל המשוררת",
-      "co_creators_heb": "מילים: רחל המשוררת",
+      "role_label_heb": "טקס פרידה והלוויה · משדר ארכיון מלא (שם הרי גולן, חורשת האקליפטוס, לשיר זה כמו להיות ירדן, נועה)",
+      "co_creators_heb": "",
       "archive_links": [],
       "sources": [
         "wikipedia",
@@ -87369,15 +87373,15 @@
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "opening_line": "",
-      "year": "",
+      "year": "1967",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום / נוסח עברי: נעמי שמר",
-      "co_creators_heb": "",
+      "role_label_heb": "תרגום: נעמי שמר (מקור: שיר עם בוכרי / טג'יקי)",
+      "co_creators_heb": "מקור: שיר עם בוכרי / טג'יקי (נחלת הכלל)",
       "archive_links": [
         {
           "source": "nli_audio",
@@ -87403,7 +87407,7 @@
       "selected_video": null,
       "alternative_videos": [],
       "chrono_index": null,
-      "song_year": "",
+      "song_year": "1967",
       "recording_year": "",
       "original_title": "שיר עם מסורתי",
       "original_language": "בוכרית"
@@ -87901,8 +87905,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום / נוסח עברי: נעמי שמר",
-      "co_creators_heb": "",
+      "role_label_heb": "תרגום: נעמי שמר (מקור: שיר עם יידי / נחלת הכלל)",
+      "co_creators_heb": "מקור: שיר עם יידי (נחלת הכלל)",
       "archive_links": [
         {
           "source": "nli",
@@ -89182,8 +89186,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום / נוסח עברי: נעמי שמר",
-      "co_creators_heb": "",
+      "role_label_heb": "תרגום: נעמי שמר (מקור: משירי האחים ז'אק)",
+      "co_creators_heb": "מקור: משירי האחים ז'אק (כתב יד)",
       "archive_links": [
         {
           "source": "nli",
@@ -89814,8 +89818,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום / נוסח עברי: נעמי שמר",
-      "co_creators_heb": "",
+      "role_label_heb": "תרגום: נעמי שמר (מקור: ניגון יידי עממי / נחלת הכלל)",
+      "co_creators_heb": "מקור: ניגון יידי עממי (נחלת הכלל)",
       "archive_links": [
         {
           "source": "nli",
