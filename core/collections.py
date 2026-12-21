@@ -122,6 +122,10 @@ def _matches_rule(entry: dict[str, Any], sjs: dict[str, Any], rule: dict[str, An
     if explicit_list is not None:
         return raw_title in explicit_list
 
+    explicit_vids = set(rule.get("include_video_ids") or [])
+    if sjs.get("vid") in explicit_vids:
+        return True
+
     inc_titles = set(rule.get("include_titles") or [])
     if raw_title in inc_titles:
         return True

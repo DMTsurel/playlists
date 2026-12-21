@@ -1232,7 +1232,12 @@
       ],
       "order": "chrono",
       "export_spotify": true,
-      "youtube_playlist_id": "PLPll4FoW-B0k"
+      "youtube_playlist_id": "PLPll4FoW-B0k",
+      "include_video_ids": [
+        "kx96l5hmqUA",
+        "7yMw3vG4_kU",
+        "URuGgQXkQpQ"
+      ]
     },
     {
       "id": "tv_sketches",

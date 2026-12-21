@@ -54711,7 +54711,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - הלהקות הצבאיות",
       "short": "להקות צבאיות",
       "desc": "הביצועים של להקת הנח\"ל, פיקוד המרכז, פיקוד הצפון, פיקוד הדרום, גייסות השריון, חיל הים וחיל האוויר - בסדר כרונולוגי.",
-      "dur": "2:31 שע'",
+      "dur": "2:39 שע'",
       "vids": [
         "jOpau37GjhY",
         "neNKCSaT1T8",
@@ -54750,6 +54750,7 @@ window.PLAYLIST_DATA = {
         "BfKQ4bj0JJk",
         "2aQJz8v_KkU",
         "TFIrOcriazY",
+        "kx96l5hmqUA",
         "FZrRqLdaH5E",
         "COoXTOZQYQ4",
         "vQPSLn2e4FY",
@@ -54764,7 +54765,9 @@ window.PLAYLIST_DATA = {
         "s0923q2OCPM",
         "UOD51gynvJQ",
         "CeRvSDeJx-I",
-        "MMvUubXAI4Y"
+        "URuGgQXkQpQ",
+        "MMvUubXAI4Y",
+        "7yMw3vG4_kU"
       ],
       "yt_id": "PLPll4FoW-B0k"
     },

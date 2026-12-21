@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - הלהקות הצבאיות" (52 קטעים, ~2:31 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - הלהקות הצבאיות" (55 קטעים, ~2:39 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_military() {
-  const VIDEO_IDS = ["jOpau37GjhY", "neNKCSaT1T8", "0XhvBFzatFc", "_6La2mK-PqU", "Pxm7UgJ1JiE", "-eINxqt2z0A", "_aoBikUYiBY", "Ya2SuHzZAXo", "OfsdkuisiNo", "ZSYQh_YatoU", "IXn5sqpAhqc", "DtlDXf6tveY", "acNmIrbrp0k", "XixXG6ffyy0", "8y5KQ8UWi0A", "LR_zCS48QV0", "sCQfgFoAQu4", "cITPhRNWoq0", "hSaod2F6TA8", "tWs6g7hg0BI", "0IPY0etp8eE", "UwhEUsWVdPg", "wO3U1xG7Um0", "R-oz2dlpbvY", "C-rohkw6OX8", "EEq9IuWDBlM", "pUFhGuyD6j4", "LYoIOT8VvK0", "CMhfrA5uDjE", "g-477LqGTr4", "SfPOduJnKvk", "-nzLbN3sFRQ", "0pdyuulvbzo", "Eff5K5VrmKE", "BfKQ4bj0JJk", "2aQJz8v_KkU", "TFIrOcriazY", "FZrRqLdaH5E", "COoXTOZQYQ4", "vQPSLn2e4FY", "2iljNf6XqsA", "oNmwW4s3AuI", "sFB_B3wTXLE", "UeP8K2lXml8", "Xoh_DVe4WcA", "ITgt-B5IdFk", "S9QL3kDf8gA", "MtwqXXIN6Xs", "s0923q2OCPM", "UOD51gynvJQ", "CeRvSDeJx-I", "MMvUubXAI4Y"];
+  const VIDEO_IDS = ["jOpau37GjhY", "neNKCSaT1T8", "0XhvBFzatFc", "_6La2mK-PqU", "Pxm7UgJ1JiE", "-eINxqt2z0A", "_aoBikUYiBY", "Ya2SuHzZAXo", "OfsdkuisiNo", "ZSYQh_YatoU", "IXn5sqpAhqc", "DtlDXf6tveY", "acNmIrbrp0k", "XixXG6ffyy0", "8y5KQ8UWi0A", "LR_zCS48QV0", "sCQfgFoAQu4", "cITPhRNWoq0", "hSaod2F6TA8", "tWs6g7hg0BI", "0IPY0etp8eE", "UwhEUsWVdPg", "wO3U1xG7Um0", "R-oz2dlpbvY", "C-rohkw6OX8", "EEq9IuWDBlM", "pUFhGuyD6j4", "LYoIOT8VvK0", "CMhfrA5uDjE", "g-477LqGTr4", "SfPOduJnKvk", "-nzLbN3sFRQ", "0pdyuulvbzo", "Eff5K5VrmKE", "BfKQ4bj0JJk", "2aQJz8v_KkU", "TFIrOcriazY", "kx96l5hmqUA", "FZrRqLdaH5E", "COoXTOZQYQ4", "vQPSLn2e4FY", "2iljNf6XqsA", "oNmwW4s3AuI", "sFB_B3wTXLE", "UeP8K2lXml8", "Xoh_DVe4WcA", "ITgt-B5IdFk", "S9QL3kDf8gA", "MtwqXXIN6Xs", "s0923q2OCPM", "UOD51gynvJQ", "CeRvSDeJx-I", "URuGgQXkQpQ", "MMvUubXAI4Y", "7yMw3vG4_kU"];
   const PLAYLIST_TITLE = "נעמי שמר - הלהקות הצבאיות";
   const PLAYLIST_DESC = "הביצועים של להקת הנח\"ל, פיקוד המרכז, פיקוד הצפון, פיקוד הדרום, גייסות השריון, חיל הים וחיל האוויר - בסדר כרונולוגי.";
 
