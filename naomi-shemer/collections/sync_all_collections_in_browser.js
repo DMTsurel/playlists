@@ -1,14 +1,13 @@
 // ============================================================================
 // יצירה ועדכון אוטומטי של כל 9 פלייליסטי המשנה (אלף שירים ושיר - שירי נעמי שמר) בהדבקה אחת!
 // אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל — אם הוא מעודכן הוא יידלג (0 כתיבות),
-// ואם השתנו שירים הוא יעודכן במקום לסדר המדויק!
+// ואם השתנו שירים או כותרת הוא יעודכן במקום לסדר המדויק ויאומת מול יוטיוב!
 //
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) — הדבק אותו חזרה בשיחה
-//    כדי שנשמור אותם קבוע ב-composer.json וגם באתר!
 // ============================================================================
 (async function syncAllCollections_naomi_shemer() {
   const COLLECTIONS = [
@@ -893,6 +892,9 @@
           curItems = fetched.items;
           curTitle = fetched.curTitle;
         } catch (e) {
+          if (col.protectExisting) {
+            throw new Error("לא ניתן לקרוא את הפלייליסט הקיים " + plId + " (מדלג כדי למנוע שכפול): " + e.message);
+          }
           console.warn(`⚠️ ${label}: מזהה ${plId} לא נגיש, יוצר מחדש...`);
           plId = "";
         }
@@ -924,11 +926,45 @@
                 ]
               });
             } catch (e) {}
-            if (curItems.length > 0) await clearPlaylist(plId, curItems);
+            if (curItems.length > 0) {
+              await clearPlaylist(plId, curItems);
+              if (curItems.length > 100) await sleep(1000);
+            }
             await addVideosInBatches(plId, col.videoIds);
-            const after = (await fetchPlaylistItems(plId)).items;
-            const ok = after.length === col.videoIds.length && after.every((x, i) => x.videoId === col.videoIds[i]);
-            status = ok ? `עודכן ואומת (${after.length})` : `עודכן (${after.length}/${col.videoIds.length})`;
+            if (col.videoIds.length > 100) await sleep(1200);
+            let after = (await fetchPlaylistItems(plId)).items;
+            let afterIds = after.map(x => x.videoId || "");
+            let ok = afterIds.length === col.videoIds.length && afterIds.every((v, i) => v === col.videoIds[i]);
+            if (!ok) {
+              const afterSet = new Set(afterIds);
+              const missing = col.videoIds.filter(v => !afterSet.has(v));
+              if (missing.length > 0 && missing.length <= 40) {
+                console.log(`🔧 ${label}: מנסה להוסיף שוב ${missing.length} סרטונים חסרים...`);
+                for (const vid of missing) {
+                  try {
+                    await ytPost("/youtubei/v1/browse/edit_playlist", {
+                      playlistId: plId,
+                      actions: [{ action: "ACTION_ADD_VIDEO", addedVideoId: vid }]
+                    });
+                  } catch (err) {
+                    console.error(`  ❌ יוטיוב דחה את ${vid}:`, err.message);
+                  }
+                  await sleep(250);
+                }
+                await sleep(1000);
+                after = (await fetchPlaylistItems(plId)).items;
+                afterIds = after.map(x => x.videoId || "");
+                ok = afterIds.length === col.videoIds.length && afterIds.every((v, i) => v === col.videoIds[i]);
+              }
+              if (!ok) {
+                const finalSet = new Set(afterIds);
+                const stillMissing = col.videoIds.filter(v => !finalSet.has(v));
+                if (stillMissing.length > 0) {
+                  console.warn(`⚠️ ${label} — סרטונים חסרים:`, stillMissing);
+                }
+              }
+            }
+            status = ok ? `עודכן ואומת (${afterIds.length})` : `עודכן (${afterIds.length}/${col.videoIds.length})`;
             console.log(`${ok ? "✅" : "⚠️"} ${label} - ${status}`);
           }
         }

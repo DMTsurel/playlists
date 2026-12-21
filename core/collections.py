@@ -446,11 +446,25 @@ def _render_collection_create_js(
 def _render_sync_all_collections_js(
     resolved: list[dict[str, Any]],
     cfg: ComposerConfig,
+    main_playlist: dict[str, Any] | None = None,
 ) -> str:
-    """Generate a single idempotent browser script that creates or syncs all collections."""
-    fn_name = "syncAllCollections_" + re.sub(r"[^A-Za-z0-9_]", "_", cfg.slug)
+    """Generate a single idempotent browser script syncing sub-collections (and optionally main playlist)."""
+    is_combined = main_playlist is not None
+    fn_name = (
+        ("syncEverything_" if is_combined else "syncAllCollections_")
+        + re.sub(r"[^A-Za-z0-9_]", "_", cfg.slug)
+    )
     storage_key = f"playlists_yt_col_ids_{cfg.slug}"
-    entries = []
+    entries: list[dict[str, Any]] = []
+    if main_playlist is not None:
+        entries.append({
+            "id": "main",
+            "title": main_playlist["title"],
+            "description": main_playlist["description"],
+            "playlistId": main_playlist["playlistId"],
+            "videoIds": main_playlist["videoIds"],
+            "protectExisting": True,
+        })
     for col in resolved:
         full_title = _format_collection_yt_title(col, cfg)
         entries.append({
@@ -461,18 +475,27 @@ def _render_sync_all_collections_js(
             "videoIds": [sjs["vid"] for _, sjs in col["items"]],
         })
     entries_literal = json.dumps(entries, ensure_ascii=False, indent=2)
+    header_line = (
+        f"// סנכרון מלא בהדבקה אחת: הפלייליסט הראשי + כל {len(resolved)} פלייליסטי המשנה ({cfg.playlist_title_he})"
+        if is_combined
+        else f"// יצירה ועדכון אוטומטי של כל {len(entries)} פלייליסטי המשנה ({cfg.playlist_title_he}) בהדבקה אחת!"
+    )
+    footer_note = (
+        "// הפלייליסט הראשי מוגן (לא ייווצר כפול במקרה של שגיאת רשת). אין רענון דף באמצע הריצה."
+        if is_combined
+        else "// 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) — הדבק אותו חזרה בשיחה"
+    )
 
     return f"""// ============================================================================
-// יצירה ועדכון אוטומטי של כל {len(entries)} פלייליסטי המשנה ({cfg.playlist_title_he}) בהדבקה אחת!
+{header_line}
 // אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל — אם הוא מעודכן הוא יידלג (0 כתיבות),
-// ואם השתנו שירים הוא יעודכן במקום לסדר המדויק!
+// ואם השתנו שירים או כותרת הוא יעודכן במקום לסדר המדויק ויאומת מול יוטיוב!
 //
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
-// 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) — הדבק אותו חזרה בשיחה
-//    כדי שנשמור אותם קבוע ב-composer.json וגם באתר!
+{footer_note}
 // ============================================================================
 (async function {fn_name}() {{
   const COLLECTIONS = {entries_literal};
@@ -739,6 +762,9 @@ def _render_sync_all_collections_js(
           curItems = fetched.items;
           curTitle = fetched.curTitle;
         }} catch (e) {{
+          if (col.protectExisting) {{
+            throw new Error("לא ניתן לקרוא את הפלייליסט הקיים " + plId + " (מדלג כדי למנוע שכפול): " + e.message);
+          }}
           console.warn(`⚠️ ${{label}}: מזהה ${{plId}} לא נגיש, יוצר מחדש...`);
           plId = "";
         }}
@@ -770,11 +796,45 @@ def _render_sync_all_collections_js(
                 ]
               }});
             }} catch (e) {{}}
-            if (curItems.length > 0) await clearPlaylist(plId, curItems);
+            if (curItems.length > 0) {{
+              await clearPlaylist(plId, curItems);
+              if (curItems.length > 100) await sleep(1000);
+            }}
             await addVideosInBatches(plId, col.videoIds);
-            const after = (await fetchPlaylistItems(plId)).items;
-            const ok = after.length === col.videoIds.length && after.every((x, i) => x.videoId === col.videoIds[i]);
-            status = ok ? `עודכן ואומת (${{after.length}})` : `עודכן (${{after.length}}/${{col.videoIds.length}})`;
+            if (col.videoIds.length > 100) await sleep(1200);
+            let after = (await fetchPlaylistItems(plId)).items;
+            let afterIds = after.map(x => x.videoId || "");
+            let ok = afterIds.length === col.videoIds.length && afterIds.every((v, i) => v === col.videoIds[i]);
+            if (!ok) {{
+              const afterSet = new Set(afterIds);
+              const missing = col.videoIds.filter(v => !afterSet.has(v));
+              if (missing.length > 0 && missing.length <= 40) {{
+                console.log(`🔧 ${{label}}: מנסה להוסיף שוב ${{missing.length}} סרטונים חסרים...`);
+                for (const vid of missing) {{
+                  try {{
+                    await ytPost("/youtubei/v1/browse/edit_playlist", {{
+                      playlistId: plId,
+                      actions: [{{ action: "ACTION_ADD_VIDEO", addedVideoId: vid }}]
+                    }});
+                  }} catch (err) {{
+                    console.error(`  ❌ יוטיוב דחה את ${{vid}}:`, err.message);
+                  }}
+                  await sleep(250);
+                }}
+                await sleep(1000);
+                after = (await fetchPlaylistItems(plId)).items;
+                afterIds = after.map(x => x.videoId || "");
+                ok = afterIds.length === col.videoIds.length && afterIds.every((v, i) => v === col.videoIds[i]);
+              }}
+              if (!ok) {{
+                const finalSet = new Set(afterIds);
+                const stillMissing = col.videoIds.filter(v => !finalSet.has(v));
+                if (stillMissing.length > 0) {{
+                  console.warn(`⚠️ ${{label}} — סרטונים חסרים:`, stillMissing);
+                }}
+              }}
+            }}
+            status = ok ? `עודכן ואומת (${{afterIds.length}})` : `עודכן (${{afterIds.length}}/${{col.videoIds.length}})`;
             console.log(`${{ok ? "✅" : "⚠️"}} ${{label}} - ${{status}}`);
           }}
         }}
@@ -836,7 +896,10 @@ def export_collections(
         "",
         "קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.",
         "",
-        f"> **⚡ הרצה אחת לכל {len(resolved)} האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**",
+        "> **סנכרון מלא בהדבקה אחת (ראשי + כל פלייליסטי המשנה):**",
+        "> [`../sync_everything_in_browser.js`](../sync_everything_in_browser.js)",
+        "",
+        f"> **הרצה אחת לכל {len(resolved)} אוספי המשנה בלבד:**",
         "> [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)",
         "",
         "| # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |",
@@ -846,6 +909,20 @@ def export_collections(
     sync_all_path = out_dir / "sync_all_collections_in_browser.js"
     sync_all_path.write_text(_render_sync_all_collections_js(resolved, cfg), encoding="utf-8")
     generated.append(sync_all_path)
+
+    if cfg.youtube_playlist_id:
+        main_spec = {
+            "title": cfg.playlist_title_he,
+            "description": cfg.playlist_description_he,
+            "playlistId": cfg.youtube_playlist_id,
+            "videoIds": [sjs["vid"] for sjs in songs_js if sjs.get("vid")],
+        }
+        sync_everything_path = cfg.dir / "sync_everything_in_browser.js"
+        sync_everything_path.write_text(
+            _render_sync_all_collections_js(resolved, cfg, main_playlist=main_spec),
+            encoding="utf-8",
+        )
+        generated.append(sync_everything_path)
 
     for idx, col in enumerate(resolved, 1):
         cid = col["id"]

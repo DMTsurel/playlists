@@ -2,7 +2,10 @@
 
 קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.
 
-> **⚡ הרצה אחת לכל 9 האוספים ביוטיוב (ליצירה וגם לעדכון חוזר בלי כפילויות):**
+> **סנכרון מלא בהדבקה אחת (ראשי + כל פלייליסטי המשנה):**
+> [`../sync_everything_in_browser.js`](../sync_everything_in_browser.js)
+
+> **הרצה אחת לכל 9 אוספי המשנה בלבד:**
 > [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)
 
 | # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |
