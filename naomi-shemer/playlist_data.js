@@ -54019,7 +54019,8 @@ window.PLAYLIST_DATA = {
         "_NylGW8syfw",
         "0IPY0etp8eE",
         "pWGF4nqxi9c"
-      ]
+      ],
+      "yt_id": "PLMCIQ3pAyWB8"
     },
     {
       "id": "classics",
@@ -54175,7 +54176,8 @@ window.PLAYLIST_DATA = {
         "Ba1W41IDnhI",
         "vbG5B1wswQc",
         "DZCXER0nGaM"
-      ]
+      ],
+      "yt_id": "PLSYgp5Op8Ez0"
     },
     {
       "id": "naomi_sings",
@@ -54298,7 +54300,8 @@ window.PLAYLIST_DATA = {
         "iz3Et-1Ywe8",
         "H9f2NJOxcz0",
         "ydCddPTqZmo"
-      ]
+      ],
+      "yt_id": "PLWpFtNA948gU"
     },
     {
       "id": "translated",
@@ -54372,6 +54375,7 @@ window.PLAYLIST_DATA = {
         "YMdqSo7wMUk",
         "LR_zCS48QV0"
       ],
+      "yt_id": "PLQzyghM6uHGs",
       "groups": {
         "_LilpxfdvKc": "צרפתית",
         "HH2wou4FvsA": "צרפתית",
@@ -54499,6 +54503,7 @@ window.PLAYLIST_DATA = {
         "wONNxGvP9S4",
         "BAliJ1ieJrI"
       ],
+      "yt_id": "PLeNh9Vxs97xE",
       "groups": {
         "3iQEC7mO3YY": "נתן אלתרמן",
         "vbG5B1wswQc": "נתן אלתרמן",
@@ -54632,6 +54637,7 @@ window.PLAYLIST_DATA = {
         "kA1Gl5w3ydI",
         "JfJ3DrI7-6w"
       ],
+      "yt_id": "PLXVRSb1D-t84",
       "groups": {
         "_6La2mK-PqU": "המחזמר \"חמש חמש\"",
         "jOpau37GjhY": "המחזמר \"חמש חמש\"",
@@ -54763,7 +54769,8 @@ window.PLAYLIST_DATA = {
         "WxdVdudBKeE",
         "OzrUXu1pKkg",
         "OxafdSA-QkE"
-      ]
+      ],
+      "yt_id": "PLHBJV--xVBNk"
     },
     {
       "id": "holidays",
@@ -54796,7 +54803,8 @@ window.PLAYLIST_DATA = {
         "_aoBikUYiBY",
         "SzfqrHxbpug",
         "vQjWwS6X7CI"
-      ]
+      ],
+      "yt_id": "PLd7OWfq047X8"
     },
     {
       "id": "military",
@@ -54857,7 +54865,8 @@ window.PLAYLIST_DATA = {
         "UOD51gynvJQ",
         "CeRvSDeJx-I",
         "MMvUubXAI4Y"
-      ]
+      ],
+      "yt_id": "PLPll4FoW-B0k"
     },
     {
       "id": "tv_sketches",
@@ -54886,7 +54895,8 @@ window.PLAYLIST_DATA = {
         "TrELISx_z3w",
         "k_zZebapVsw",
         "A0Gr0L_E3UQ"
-      ]
+      ],
+      "yt_id": "PLQRVWsgIkmVM"
     }
   ]
 };

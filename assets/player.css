@@ -1571,6 +1571,30 @@ tr.song-row.active .playing-ind { display: inline; }
   color: var(--gold-soft);
   background: rgba(245, 158, 11, 0.12);
 }
+.filter-chip-yt,
+.filter-chip-yt:visited {
+  text-decoration: none;
+  background: rgba(239, 68, 68, 0.16);
+  color: #fecaca;
+  border-color: rgba(239, 68, 68, 0.65);
+}
+.filter-chip-yt:hover {
+  background: rgba(239, 68, 68, 0.28);
+  color: #fff;
+  border-color: #f87171;
+}
+.filter-chip-sp,
+.filter-chip-sp:visited {
+  text-decoration: none;
+  background: rgba(29, 185, 84, 0.16);
+  color: #bbf7d0;
+  border-color: rgba(29, 185, 84, 0.65);
+}
+.filter-chip-sp:hover {
+  background: rgba(29, 185, 84, 0.28);
+  color: #fff;
+  border-color: #4ade80;
+}
 .collection-desc-line {
   flex: 1 0 100%;
   font-size: 12px;

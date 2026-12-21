@@ -16,7 +16,7 @@
     "id": "top40",
     "title": "מיטב נעמי שמר — 40 הגדולים",
     "description": "שער הכניסה המרוכז ליצירת נעמי שמר — 40 הקלאסיקות הגדולות, ביצוע מוביל אחד לכל שיר (כשעתיים של האזנה).",
-    "playlistId": "",
+    "playlistId": "PLMCIQ3pAyWB8",
     "videoIds": [
       "IUxt7faTExY",
       "9xETAic8buQ",
@@ -64,7 +64,7 @@
     "id": "classics",
     "title": "הקלאסיקות הגדולות – נעמי שמר",
     "description": "כל שירי הקלאסיקות הגדולות של נעמי שמר, כולל ביצועיה האישיים של נעמי שמר עצמה לצד המבצעים המקוריים.",
-    "playlistId": "",
+    "playlistId": "PLSYgp5Op8Ez0",
     "videoIds": [
       "IUxt7faTExY",
       "H8V8yhc2eYI",
@@ -219,7 +219,7 @@
     "id": "naomi_sings",
     "title": "נעמי שמר שרה נעמי שמר",
     "description": "מסע כרונולוגי בקולה של נעמי שמר עצמה — סולו ודואטים נבחרים לאורך הקריירה.",
-    "playlistId": "",
+    "playlistId": "PLWpFtNA948gU",
     "videoIds": [
       "5xj4ycn0TY8",
       "ZcKAuoZSzWQ",
@@ -341,7 +341,7 @@
     "id": "translated",
     "title": "השירים המתורגמים – נעמי שמר",
     "description": "תרגומי נעמי שמר משנסונים צרפתיים, פולק אנגלי, הביטלס, מחזות זמר ('המלך ואני') ושירי עולם — מקובצים לפי שפת מקור.",
-    "playlistId": "",
+    "playlistId": "PLQzyghM6uHGs",
     "videoIds": [
       "_LilpxfdvKc",
       "HH2wou4FvsA",
@@ -413,7 +413,7 @@
     "id": "poets",
     "title": "נעמי שמר מלחינה משוררים ומקורות",
     "description": "לחניה של נעמי שמר למיטב המשוררים (אלתרמן, רחל, טשרניחובסקי, לאה גולדברג, ביאליק, ע. הלל ועוד) ולפסוקים מן המקורות — מקובצים לפי משורר.",
-    "playlistId": "",
+    "playlistId": "PLeNh9Vxs97xE",
     "videoIds": [
       "3iQEC7mO3YY",
       "vbG5B1wswQc",
@@ -473,7 +473,7 @@
     "id": "musicals",
     "title": "הצגות, מחזות זמר וקולנוע – נעמי שמר",
     "description": "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) — מסודרים לפי הפקה.",
-    "playlistId": "",
+    "playlistId": "PLXVRSb1D-t84",
     "videoIds": [
       "_6La2mK-PqU",
       "jOpau37GjhY",
@@ -551,7 +551,7 @@
     "id": "kids",
     "title": "שירי ילדים – נעמי שמר",
     "description": "שירי הילדים האהובים של נעמי שמר — מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.",
-    "playlistId": "",
+    "playlistId": "PLHBJV--xVBNk",
     "videoIds": [
       "dZtHel6cUW8",
       "tz4ISVJyEfI",
@@ -610,7 +610,7 @@
     "id": "holidays",
     "title": "מעגל השנה — חגים, שבת ועונות – נעמי שמר",
     "description": "שירי חגים, שבת ועונות השנה של נעמי שמר — מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-    "playlistId": "",
+    "playlistId": "PLd7OWfq047X8",
     "videoIds": [
       "85QDrN6FB8Q",
       "V8CR6u84pXU",
@@ -642,7 +642,7 @@
     "id": "military",
     "title": "נעמי שמר והלהקות הצבאיות",
     "description": "הביצועים של להקת הנח\"ל, פיקוד המרכז, פיקוד הצפון, פיקוד הדרום, גייסות השריון, חיל הים וחיל האוויר — בסדר כרונולוגי.",
-    "playlistId": "",
+    "playlistId": "PLPll4FoW-B0k",
     "videoIds": [
       "jOpau37GjhY",
       "neNKCSaT1T8",
@@ -702,7 +702,7 @@
     "id": "tv_sketches",
     "title": "תוכניות טלוויזיה וסקיצות – נעמי שמר",
     "description": "הקלטות נדירות, סקיצות אולפן, ראיונות ותוכניות טלוויזיה ומופעים מלאים ביוטיוב בלבד.",
-    "playlistId": "",
+    "playlistId": "PLQRVWsgIkmVM",
     "videoIds": [
       "k0RE3k8k1pQ",
       "qgyoXwMKJXg",

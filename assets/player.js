@@ -1782,13 +1782,19 @@ function renderTable(skipSync = false) {
       const shareColHtml = activeCol
         ? `<button type="button" class="filter-chip filter-chip-share" onclick="copyCollectionShareUrl()">שתף אוסף</button>`
         : "";
+      const colYtHtml = (activeCol && activeCol.yt_id)
+        ? `<a class="filter-chip filter-chip-yt" href="https://www.youtube.com/playlist?list=${encodeURIComponent(activeCol.yt_id)}" target="_blank" rel="noopener">YouTube ↗</a>`
+        : "";
+      const colSpHtml = (activeCol && activeCol.sp_url)
+        ? `<a class="filter-chip filter-chip-sp" href="${esc(activeCol.sp_url)}" target="_blank" rel="noopener">Spotify ↗</a>`
+        : "";
       const shareFavHtml = ((favOnly || (sharedFavVids && sharedFavVids.size > 0)) && filteredSongs.length > 0)
         ? `<button type="button" class="filter-chip filter-chip-share" onclick="copyFavoritesShareUrl()">שתף מועדפים</button>`
         : "";
       const colDescHtml = (activeCol && activeCol.desc)
         ? `<div class="collection-desc-line">${esc(activeCol.desc)}</div>`
         : "";
-      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${shareColHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>${colDescHtml}`;
+      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${colYtHtml}${colSpHtml}${shareColHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>${colDescHtml}`;
       chipsBox.style.display = "flex";
     } else {
       chipsBox.style.display = "none";

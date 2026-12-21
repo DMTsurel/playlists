@@ -825,9 +825,18 @@ def export_collections(
             sp_cell = "—"
             csv_cell = "יוטיוב בלבד"
 
+        yt_pl_id = col.get("youtube_playlist_id", "")
+        sp_pl_url = col.get("spotify_playlist_url", "")
+        yt_cell = (
+            f"[YouTube ↗](https://www.youtube.com/playlist?list={yt_pl_id}) · [`create_{cid}.js`](./create_{cid}.js)"
+            if yt_pl_id
+            else f"[`create_{cid}.js`](./create_{cid}.js)"
+        )
+        if col["export_spotify"] and sp_pl_url:
+            csv_cell = f"[Spotify ↗]({sp_pl_url}) · [`{cid}_spotify.csv`](./{cid}_spotify.csv)"
         readme_lines.append(
             f"| {idx} | **{col['title']}** | `{len(col['items'])}` | {col['total_dur_label']} | {sp_cell} | "
-            f"[`create_{cid}.js`](./create_{cid}.js) | {csv_cell} |"
+            f"{yt_cell} | {csv_cell} |"
         )
 
         # Compact client payload for player.js
@@ -839,6 +848,10 @@ def export_collections(
             "dur": col["total_dur_label"],
             "vids": [sjs["vid"] for _, sjs in col["items"]],
         }
+        if yt_pl_id:
+            payload_item["yt_id"] = yt_pl_id
+        if sp_pl_url:
+            payload_item["sp_url"] = sp_pl_url
         if col["groups"]:
             payload_item["groups"] = col["groups"]
         client_payload.append(payload_item)

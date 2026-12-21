@@ -1008,7 +1008,8 @@
       "one_per_song": true,
       "limit": 40,
       "order": "canonical",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLMCIQ3pAyWB8"
     },
     {
       "id": "classics",
@@ -1019,7 +1020,8 @@
         "p1"
       ],
       "order": "canonical",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLSYgp5Op8Ez0"
     },
     {
       "id": "naomi_sings",
@@ -1034,7 +1036,8 @@
         "נעמי שמר"
       ],
       "order": "chrono",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLWpFtNA948gU"
     },
     {
       "id": "translated",
@@ -1051,7 +1054,8 @@
       "include_with_orig_lang": true,
       "one_per_song": true,
       "order": "by_language",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLQzyghM6uHGs"
     },
     {
       "id": "poets",
@@ -1067,7 +1071,8 @@
       ],
       "one_per_song": true,
       "order": "by_poet",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLeNh9Vxs97xE"
     },
     {
       "id": "musicals",
@@ -1081,7 +1086,8 @@
       "has_musical": true,
       "one_per_song": true,
       "order": "by_production",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLXVRSb1D-t84"
     },
     {
       "id": "kids",
@@ -1148,7 +1154,8 @@
       "one_per_song": true,
       "order": "chrono",
       "chrono_by_song_year": true,
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLHBJV--xVBNk"
     },
     {
       "id": "holidays",
@@ -1187,7 +1194,8 @@
       ],
       "one_per_song": true,
       "order": "explicit_order",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLd7OWfq047X8"
     },
     {
       "id": "military",
@@ -1210,7 +1218,8 @@
         "צוות הווי"
       ],
       "order": "chrono",
-      "export_spotify": true
+      "export_spotify": true,
+      "youtube_playlist_id": "PLPll4FoW-B0k"
     },
     {
       "id": "tv_sketches",
@@ -1222,7 +1231,8 @@
         "tv"
       ],
       "order": "canonical",
-      "export_spotify": false
+      "export_spotify": false,
+      "youtube_playlist_id": "PLQRVWsgIkmVM"
     }
   ]
 }
