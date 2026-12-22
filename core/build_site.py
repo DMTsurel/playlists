@@ -1459,24 +1459,14 @@ def _render_player_html(
             if cfg.spotify_playlist_url
             else ""
         )
-        sp_col_links = []
-        for c in collections_list:
-            if c.get("sp_url"):
-                sp_col_links.append(
-                    f'<a class="sp-csv-pill is-live" href="{html.escape(c["sp_url"])}" target="_blank" rel="noopener">{html.escape(c["short"])} ↗</a>'
-                )
-            elif (cfg.dir / "collections" / f"{c['id']}_spotify.csv").exists():
-                sp_col_links.append(
-                    f'<a class="sp-csv-pill" href="./collections/{html.escape(c["id"])}_spotify.csv" download>{html.escape(c["short"])} (CSV)</a>'
-                )
-        sp_main_csv = cfg.dir / "spotify_export" / "soundiiz_full_all.csv"
-        sp_main_csv_btn = (
-            '<a class="btn btn-outline btn-sm" href="./spotify_export/soundiiz_full_all.csv" download>הורד CSV מלא (Soundiiz)</a>'
-            if sp_main_csv.exists()
-            else ""
-        )
+        sp_col_links = [
+            f'<a class="sp-csv-pill is-live" href="{html.escape(c["sp_url"])}" target="_blank" rel="noopener">{html.escape(c["short"])} ↗</a>'
+            for c in collections_list
+            if c.get("sp_url")
+        ]
+        sp_main_csv_btn = ""
         sp_col_block = (
-            f'<div class="sp-csv-section"><div class="sp-csv-title">אוספי משנה ל-Spotify (קישור חי או קובץ CSV ל-Soundiiz):</div><div class="sp-csv-grid">{"".join(sp_col_links)}</div></div>'
+            f'<div class="sp-csv-section"><div class="sp-csv-title">אוספי משנה ב-Spotify:</div><div class="sp-csv-grid">{"".join(sp_col_links)}</div></div>'
             if sp_col_links
             else ""
         )
