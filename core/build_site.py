@@ -1493,7 +1493,6 @@ def _render_player_html(
           <div class="sp-info-side">
             <div class="sp-head">
               <h3 class="arch-heading">האזנה ב-Spotify וקטלוג סטרימינג</h3>
-              <p class="arch-subtitle">התאמות מאומתות דרך Deezer ISRC ו-iTunes IL לשימוש ישיר ב-Spotify או לייבוא דרך Soundiiz.</p>
             </div>
             <div class="about-stats-grid">
               <div class="about-stat sp-stat"><strong>{sp_total}</strong><span>רצועות מותאמות</span></div>
