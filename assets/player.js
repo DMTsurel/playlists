@@ -1339,7 +1339,7 @@ function updateNowPlayingCard(s) {
   const albSpan = cleanAlb
     ? ` · <span class="clickable-meta" role="button" tabindex="0" onclick="filterBySongTitle(event, ${albEscAttr})" onkeydown="handleActivatableKey(event)" title="לחץ לסינון כל שירי האלבום">${esc(cleanAlb)}</span>`
     : "";
-  const songYrSpan = (syNp && (!ryNp || ryNp !== syNp))
+  const songYrSpan = (ryNp && syNp && ryNp !== syNp)
     ? ` · <span class="song-year">שיר מ־${esc(syNp)}</span>`
     : "";
   const trimSpan = (Number(s.start) > 0 || Number(s.end) > 0)
