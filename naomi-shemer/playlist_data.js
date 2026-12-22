@@ -11531,6 +11531,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
+      "note": "מבוסס על הפתגם האנגלי For Want of a Nail (לחן ומילים מקוריים של נעמי שמר)",
       "perf_detail": "סולן: לוליק לוי"
     },
     {
@@ -45675,7 +45676,8 @@ window.PLAYLIST_DATA = {
           "dur": "4:09",
           "src": "direct_alternative"
         }
-      ]
+      ],
+      "note": "מבוסס על הפתגם האנגלי For Want of a Nail (לחן ומילים מקוריים של נעמי שמר)"
     },
     {
       "n": 599,

@@ -1369,6 +1369,9 @@ function updateNowPlayingCard(s) {
       const origBody = s.orig_title ? `: <bdi dir="auto">${esc(s.orig_title)}</bdi>` : "";
       creditParts.push(`<span>${origPrefix}${origBody}</span>`);
     }
+    if (s.note) {
+      creditParts.push(`<span>${esc(s.note)}</span>`);
+    }
     creditsEl.innerHTML = creditParts.join('<span class="meta-sep"> · </span>');
   }
 
@@ -1986,6 +1989,7 @@ function renderTable(skipSync = false) {
     const origSub = (s.orig_title || s.orig_lang)
       ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
       : "";
+    const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
     <tr class="song-row ${i === currentIndex ? "active" : ""}${isCurrentSectionCollapsed ? " section-collapsed-row" : ""}"${secKeyAttr} tabindex="0" onclick="playSongAt(${i}, false)" onkeydown="onSongRowKeydown(event, ${i})">
@@ -2001,6 +2005,7 @@ function renderTable(skipSync = false) {
           ${roleSub}
           ${musicalSub}
           ${origSub}
+          ${noteSub}
         </div>
       </td>
       <td class="col-perf">

@@ -1271,6 +1271,8 @@ def _build_songs_and_archive_payloads(
             song_obj["orig_title"] = item["original_title"]
         if item.get("original_language"):
             song_obj["orig_lang"] = item["original_language"]
+        if item.get("display_note"):
+            song_obj["note"] = item["display_note"]
         perf_detail = str(sel.get("performer_detail") or "").strip()
         if perf_detail:
             song_obj["perf_detail"] = perf_detail
