@@ -13715,6 +13715,70 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 165,
+      "chrono_n": 190,
+      "canon_score": 75.5,
+      "acum_v": 17,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 1: להקות צבאיות, הווי וארץ ישראל",
+      "title": "מה אמרו הציפורים (לחן ב') (1967)",
+      "raw_title": "מה אמרו הציפורים (לחן ב')",
+      "alt_titles": [
+        "מה אמרו הצפרים",
+        "מה אמרו",
+        "מה אמרו הצפורים"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1967",
+      "rec_year": "1967",
+      "song_year": "1967",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "jqQTqr1gHEI",
+      "vtitle": "נעמי שמר - מה אמרו הציפורים (לחן 2)",
+      "ch": "Shir Yafe",
+      "dur": "2:35",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "מה אמרו הציפורים הנודדות",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042190205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4756"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021731"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "JY7Gy9EXjmY",
+          "vtitle": "מה אמרו הציפורים אילנית",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:46",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 166,
       "chrono_n": 116,
       "canon_score": 106.5,
       "acum_v": 12,
@@ -13799,7 +13863,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 166,
+      "n": 167,
       "chrono_n": 302,
       "canon_score": 106.5,
       "acum_v": 12,
@@ -13884,7 +13948,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 167,
+      "n": 168,
       "chrono_n": 123,
       "canon_score": 14.2,
       "acum_v": 1,
@@ -13933,7 +13997,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 168,
+      "n": 169,
       "chrono_n": 176,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -13981,70 +14045,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר השייטת - חבורת בית רוטשילד (1965)",
           "ch": "אפי נצר - הערוץ הרשמי",
           "dur": "2:49",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 169,
-      "chrono_n": 190,
-      "canon_score": 75.5,
-      "acum_v": 17,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 1: להקות צבאיות, הווי וארץ ישראל",
-      "title": "מה אמרו הציפורים (לחן ב') (1967)",
-      "raw_title": "מה אמרו הציפורים (לחן ב')",
-      "alt_titles": [
-        "מה אמרו הצפרים",
-        "מה אמרו",
-        "מה אמרו הצפורים"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1967",
-      "rec_year": "1967",
-      "song_year": "1967",
-      "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "jqQTqr1gHEI",
-      "vtitle": "נעמי שמר - מה אמרו הציפורים (לחן 2)",
-      "ch": "Shir Yafe",
-      "dur": "2:35",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "מה אמרו הציפורים הנודדות",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042190205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4756"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021731"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "JY7Gy9EXjmY",
-          "vtitle": "מה אמרו הציפורים אילנית",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:46",
           "src": "direct_alternative"
         }
       ]
@@ -57100,7 +57100,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012400502",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2703173792",
-      "yt_vid": "OLQITmFP3Xo",
+      "yt_vid": "0pdyuulvbzo",
       "arch": false
     },
     {
@@ -57130,7 +57130,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1058800040",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/392599122",
-      "yt_vid": "gEacqh5DPk4",
+      "yt_vid": "Eff5K5VrmKE",
       "arch": false
     },
     {

@@ -23925,6 +23925,116 @@
     },
     {
       "index": 165,
+      "title": "מה אמרו הציפורים (לחן ב')",
+      "alt_titles": [
+        "מה אמרו הצפרים",
+        "מה אמרו",
+        "מה אמרו הצפורים"
+      ],
+      "opening_line": "מה אמרו הציפורים הנודדות",
+      "year": "1967",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer",
+        "arranger"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042190205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4756"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021731"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "להקת גייסות השריון",
+        "אילנית",
+        "אילנה בן עמי",
+        "רוני בר נוף",
+        "גבי ברלין",
+        "שולה חן",
+        "צוות הווי נח\"ל"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "1 נעמי שמר - אסיף",
+        "ארצי מולדתי שיריה היפים של נעמי שמר",
+        "1968-1986 להקת גייסות השריון",
+        "3 גבי ברלין האוסף המשולש",
+        "3 סימן שאתה צעיר שנות ה-60 ב",
+        "אוסף שירים בנושא ציפורים",
+        "ארצי מולדתי-שירי שמר",
+        "ההיסטוריה מזמרת",
+        "הלהקות הצבאיות-הלהיטים",
+        "הקלטות נדירות",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - כל השירים"
+      ],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "jqQTqr1gHEI",
+        "url": "https://www.youtube.com/watch?v=jqQTqr1gHEI",
+        "video_title": "נעמי שמר - מה אמרו הציפורים (לחן 2)",
+        "channel": "Shir Yafe",
+        "duration": "2:35",
+        "description": "מילים ולחן: נעמי שמר עיבוד: יצחק גרציאני.",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "",
+        "score": 2840
+      },
+      "alternative_videos": [
+        {
+          "video_id": "JY7Gy9EXjmY",
+          "url": "https://www.youtube.com/watch?v=JY7Gy9EXjmY",
+          "video_title": "מה אמרו הציפורים אילנית",
+          "channel": "רחל פרומן קומלוש",
+          "duration": "2:46",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 190,
+      "canonical_score": 75.5,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 17,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1967",
+      "recording_year": "1967",
+      "year_source": "manual_verified",
+      "layer2_chapter": "פרק 1: להקות צבאיות, הווי וארץ ישראל"
+    },
+    {
+      "index": 166,
       "title": "זהירות בונים כאן",
       "alt_titles": [
         "זהירות, בונים!",
@@ -24058,7 +24168,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 166,
+      "index": 167,
       "title": "זהירות בונים כאן",
       "alt_titles": [
         "זהירות, בונים!",
@@ -24192,7 +24302,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 167,
+      "index": 168,
       "title": "מצד אל צד",
       "alt_titles": [
         "טויסט"
@@ -24260,7 +24370,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות, הווי וארץ ישראל"
     },
     {
-      "index": 168,
+      "index": 169,
       "title": "שיר השייטת",
       "alt_titles": [
         "שיר השיטת",
@@ -24328,116 +24438,6 @@
       "ver_total": 1,
       "song_year": "1966",
       "recording_year": "1966",
-      "year_source": "manual_verified",
-      "layer2_chapter": "פרק 1: להקות צבאיות, הווי וארץ ישראל"
-    },
-    {
-      "index": 169,
-      "title": "מה אמרו הציפורים (לחן ב')",
-      "alt_titles": [
-        "מה אמרו הצפרים",
-        "מה אמרו",
-        "מה אמרו הצפורים"
-      ],
-      "opening_line": "מה אמרו הציפורים הנודדות",
-      "year": "1967",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer",
-        "arranger"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042190205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4756"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021731"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "להקת גייסות השריון",
-        "אילנית",
-        "אילנה בן עמי",
-        "רוני בר נוף",
-        "גבי ברלין",
-        "שולה חן",
-        "צוות הווי נח\"ל"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "1 נעמי שמר - אסיף",
-        "ארצי מולדתי שיריה היפים של נעמי שמר",
-        "1968-1986 להקת גייסות השריון",
-        "3 גבי ברלין האוסף המשולש",
-        "3 סימן שאתה צעיר שנות ה-60 ב",
-        "אוסף שירים בנושא ציפורים",
-        "ארצי מולדתי-שירי שמר",
-        "ההיסטוריה מזמרת",
-        "הלהקות הצבאיות-הלהיטים",
-        "הקלטות נדירות",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - כל השירים"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "jqQTqr1gHEI",
-        "url": "https://www.youtube.com/watch?v=jqQTqr1gHEI",
-        "video_title": "נעמי שמר - מה אמרו הציפורים (לחן 2)",
-        "channel": "Shir Yafe",
-        "duration": "2:35",
-        "description": "מילים ולחן: נעמי שמר עיבוד: יצחק גרציאני.",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "",
-        "score": 2840
-      },
-      "alternative_videos": [
-        {
-          "video_id": "JY7Gy9EXjmY",
-          "url": "https://www.youtube.com/watch?v=JY7Gy9EXjmY",
-          "video_title": "מה אמרו הציפורים אילנית",
-          "channel": "רחל פרומן קומלוש",
-          "duration": "2:46",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 190,
-      "canonical_score": 75.5,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 17,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1967",
-      "recording_year": "1967",
       "year_source": "manual_verified",
       "layer2_chapter": "פרק 1: להקות צבאיות, הווי וארץ ישראל"
     },
