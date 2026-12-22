@@ -11531,8 +11531,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "orig_title": "For Want of a Nail",
-      "orig_lang": "אנגלית",
       "perf_detail": "סולן: לוליק לוי"
     },
     {
@@ -45677,9 +45675,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:09",
           "src": "direct_alternative"
         }
-      ],
-      "orig_title": "For Want of a Nail",
-      "orig_lang": "אנגלית"
+      ]
     },
     {
       "n": 599,
