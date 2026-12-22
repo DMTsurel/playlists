@@ -1829,12 +1829,19 @@ function renderTable(skipSync = false) {
   }
 
   const blockCounts = {};
+  const chCounts = {};
   if (sortBy === "canonical") {
     filteredSongs.forEach(s => {
       const b = s.blk || "p1";
       blockCounts[b] = (blockCounts[b] || 0) + 1;
+      if (b === "p2" && s.ch_lbl) {
+        chCounts[s.ch_lbl] = (chCounts[s.ch_lbl] || 0) + 1;
+      }
     });
   }
+  const hasPromotedChapters = Object.keys(chCounts).length > 0;
+  let markedFirstP2Header = false;
+  const formatChapterTitle = (lbl) => String(lbl || "").replace(/^פרק\s+\d+:\s*/, "").trim();
   const presentGroups = JUMP_GROUPS.map(g => {
     const count = g.blocks.reduce((sum, b) => sum + (blockCounts[b] || 0), 0);
     const firstBlk = g.blocks.find(b => blockCounts[b] > 0) || "";
@@ -1909,26 +1916,35 @@ function renderTable(skipSync = false) {
       }
     } else if (sortBy === "canonical" && !activeCol && filteredSongs.length > 1) {
       const bId = s.blk || "p1";
-      currentSectionKey = "blk:" + bId;
-      isCurrentSectionCollapsed = !ignoreCollapsed && collapsedSections.has(currentSectionKey);
-      if (bId !== lastBlockId) {
-        lastBlockId = bId;
-        lastSubChapter = null;
-        const bMeta = BLOCK_META[bId] || { label: bId };
-        htmlRows.push(buildCollapsibleSectionHeaderRow(
-          currentSectionKey,
-          `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>`,
-          isCurrentSectionCollapsed,
-          bId
-        ));
-      }
-      if (bId === "p2" && s.ch_lbl && s.ch_lbl !== lastSubChapter) {
-        lastSubChapter = s.ch_lbl;
-        htmlRows.push(`
-          <tr class="sub-chapter-header${isCurrentSectionCollapsed ? " section-collapsed-row" : ""}" data-section-key="${esc(currentSectionKey)}">
-            <td colspan="4">${esc(s.ch_lbl)}</td>
-          </tr>
-        `);
+      if (bId === "p2" && hasPromotedChapters && s.ch_lbl) {
+        currentSectionKey = "ch:" + bId + ":" + s.ch_lbl;
+        isCurrentSectionCollapsed = !ignoreCollapsed && collapsedSections.has(currentSectionKey);
+        if (bId !== lastBlockId || s.ch_lbl !== lastSubChapter) {
+          lastBlockId = bId;
+          lastSubChapter = s.ch_lbl;
+          const jumpTag = markedFirstP2Header ? "" : bId;
+          markedFirstP2Header = true;
+          htmlRows.push(buildCollapsibleSectionHeaderRow(
+            currentSectionKey,
+            `${esc(formatChapterTitle(s.ch_lbl))} <span class="album-group-count">${chCounts[s.ch_lbl] || 0}</span>`,
+            isCurrentSectionCollapsed,
+            jumpTag
+          ));
+        }
+      } else {
+        currentSectionKey = "blk:" + bId;
+        isCurrentSectionCollapsed = !ignoreCollapsed && collapsedSections.has(currentSectionKey);
+        if (bId !== lastBlockId) {
+          lastBlockId = bId;
+          lastSubChapter = null;
+          const bMeta = BLOCK_META[bId] || { label: bId };
+          htmlRows.push(buildCollapsibleSectionHeaderRow(
+            currentSectionKey,
+            `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>`,
+            isCurrentSectionCollapsed,
+            bId
+          ));
+        }
       }
     } else if (sortBy === "albums") {
       const grp = normalizeAlbGrp(s.alb_group);
