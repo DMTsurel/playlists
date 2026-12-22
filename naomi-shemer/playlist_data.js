@@ -34173,97 +34173,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 467,
-      "chrono_n": 625,
-      "canon_score": 1038.1,
-      "acum_v": 175,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "אור [ביצוע: תמר גלעדי] (2011)",
-      "raw_title": "אור",
-      "alt_titles": [
-        "אור עולה בבוקר על אגם רחוק זוכרת",
-        "אור עולה בבוקר"
-      ],
-      "ver_idx": 2,
-      "ver_total": 3,
-      "year": "2011",
-      "rec_year": "2011",
-      "song_year": "1988",
-      "year_src": "topic_album",
-      "decade": "1990s+",
-      "vid": "T6uA3caQekc",
-      "vtitle": "אור",
-      "ch": "Tamar Giladi - Topic",
-      "dur": "3:10",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "תמר גלעדי",
-      "alb": "בלוז לנעמי (2011)",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "4_Laz5PQV-Y",
-          "vtitle": "אור",
-          "ch": "Shoshana Damari - Topic",
-          "dur": "1:55",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "MYFsfG4j7v4",
-          "vtitle": "שושנה דמארי - אור",
-          "ch": "Guy Alon",
-          "dur": "1:49",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "7KxpbrQNJFc",
-          "vtitle": "שושנה דמארי - אור",
-          "ch": "Eyatn",
-          "dur": "1:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "-GIcUpr0d60",
-          "vtitle": "Shoshana Damari - Or | שושנה דמארי - אור",
-          "ch": "Bograshov",
-          "dur": "1:52",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "L-qU-BInVno",
-          "vtitle": "החמישיה הקאמרית - אור",
-          "ch": "Hamishiya Kamerit",
-          "dur": "2:08",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 468,
       "chrono_n": 686,
       "canon_score": 1038.1,
       "acum_v": 175,
@@ -34277,7 +34186,7 @@ window.PLAYLIST_DATA = {
         "אור עולה בבוקר על אגם רחוק זוכרת",
         "אור עולה בבוקר"
       ],
-      "ver_idx": 3,
+      "ver_idx": 2,
       "ver_total": 3,
       "year": "",
       "rec_year": "",
@@ -34349,6 +34258,97 @@ window.PLAYLIST_DATA = {
           "vtitle": "אור",
           "ch": "Tamar Giladi - Topic",
           "dur": "3:10",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 468,
+      "chrono_n": 625,
+      "canon_score": 1038.1,
+      "acum_v": 175,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "אור [ביצוע: תמר גלעדי] (2011)",
+      "raw_title": "אור",
+      "alt_titles": [
+        "אור עולה בבוקר על אגם רחוק זוכרת",
+        "אור עולה בבוקר"
+      ],
+      "ver_idx": 3,
+      "ver_total": 3,
+      "year": "2011",
+      "rec_year": "2011",
+      "song_year": "1988",
+      "year_src": "topic_album",
+      "decade": "1990s+",
+      "vid": "T6uA3caQekc",
+      "vtitle": "אור",
+      "ch": "Tamar Giladi - Topic",
+      "dur": "3:10",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "תמר גלעדי",
+      "alb": "בלוז לנעמי (2011)",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "4_Laz5PQV-Y",
+          "vtitle": "אור",
+          "ch": "Shoshana Damari - Topic",
+          "dur": "1:55",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "MYFsfG4j7v4",
+          "vtitle": "שושנה דמארי - אור",
+          "ch": "Guy Alon",
+          "dur": "1:49",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "7KxpbrQNJFc",
+          "vtitle": "שושנה דמארי - אור",
+          "ch": "Eyatn",
+          "dur": "1:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "-GIcUpr0d60",
+          "vtitle": "Shoshana Damari - Or | שושנה דמארי - אור",
+          "ch": "Bograshov",
+          "dur": "1:52",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "L-qU-BInVno",
+          "vtitle": "החמישיה הקאמרית - אור",
+          "ch": "Hamishiya Kamerit",
+          "dur": "2:08",
           "src": "same_song_performance"
         }
       ]
@@ -59699,7 +59699,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%A9%D7%A0%D7%99%D7%9D-%D7%A2%D7%A9%D7%A8-%D7%99%D7%A8%D7%97%D7%99%D7%9D/1462269013?i=1462269093&uo=4",
-      "yt_vid": "T6uA3caQekc",
+      "yt_vid": "L-qU-BInVno",
       "arch": false
     },
     {
@@ -59714,7 +59714,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002411",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088382",
-      "yt_vid": "L-qU-BInVno",
+      "yt_vid": "T6uA3caQekc",
       "arch": false
     },
     {

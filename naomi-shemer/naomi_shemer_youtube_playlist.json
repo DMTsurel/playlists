@@ -55735,158 +55735,6 @@
         "אור עולה בבוקר"
       ],
       "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
-      "year": "2011",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "pizmonet",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "שושנה דמארי",
-        "דנדן ויאן",
-        "תזמורת שפיה",
-        "שרה'לה שרון",
-        "צליל שלם",
-        "שושנה דמארי ותזמורת סימפונית",
-        "ורדה זמיר ויונתן בר גיורא",
-        "חבורת זמר מפרדס חנה",
-        "חבורת הזמר תלמה"
-      ],
-      "catalog_albums": [
-        "2 נעמי שמר - אסיף",
-        "דנדן ויאן-נעמי שמר והביטלס",
-        "משירי נעמי שמר",
-        "נעמי שמר על כל אלה",
-        "שירי נעמי שמר",
-        "1 אני אוהבת את ישראל/ נכס צאן ברזל",
-        "1 שירת נעמי דיסק",
-        "113 א",
-        "16/9/95 השתלמות",
-        "19 אוסף",
-        "2 ביה\"ס הרוקד אשקלון תשע\"ז",
-        "2 לשיר איתה",
-        "2 ממיטב שירי ישראל",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
-        "האוסף השלם: 100 שירים נבחרים",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - סימני דרך"
-      ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "selected_video": {
-        "video_id": "T6uA3caQekc",
-        "url": "https://www.youtube.com/watch?v=T6uA3caQekc",
-        "video_title": "אור",
-        "channel": "Tamar Giladi - Topic",
-        "duration": "3:10",
-        "description": "ביצוע: תמר גלעדי (בלוז לנעמי (2011))",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
-        "matched_performer": "תמר גלעדי",
-        "matched_album": "בלוז לנעמי (2011)",
-        "score": 3000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "4_Laz5PQV-Y",
-          "url": "https://www.youtube.com/watch?v=4_Laz5PQV-Y",
-          "video_title": "אור",
-          "channel": "Shoshana Damari - Topic",
-          "duration": "1:55",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "MYFsfG4j7v4",
-          "url": "https://www.youtube.com/watch?v=MYFsfG4j7v4",
-          "video_title": "שושנה דמארי - אור",
-          "channel": "Guy Alon",
-          "duration": "1:49",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "7KxpbrQNJFc",
-          "url": "https://www.youtube.com/watch?v=7KxpbrQNJFc",
-          "video_title": "שושנה דמארי - אור",
-          "channel": "Eyatn",
-          "duration": "1:50",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "-GIcUpr0d60",
-          "url": "https://www.youtube.com/watch?v=-GIcUpr0d60",
-          "video_title": "Shoshana Damari - Or | שושנה דמארי - אור",
-          "channel": "Bograshov",
-          "duration": "1:52",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "L-qU-BInVno",
-          "url": "https://www.youtube.com/watch?v=L-qU-BInVno",
-          "video_title": "החמישיה הקאמרית - אור",
-          "channel": "Hamishiya Kamerit",
-          "duration": "2:08",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 625,
-      "canonical_score": 1038.1,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "acum_versions_count": 175,
-      "ver_idx": 2,
-      "ver_total": 3,
-      "dual_role": "additional_performance",
-      "song_year": "1988",
-      "recording_year": "2011",
-      "year_source": "topic_album"
-    },
-    {
-      "index": 468,
-      "title": "אור",
-      "alt_titles": [
-        "אור עולה בבוקר על אגם רחוק זוכרת",
-        "אור עולה בבוקר"
-      ],
-      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
       "year": "",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
@@ -56024,12 +55872,164 @@
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "acum_versions_count": 175,
-      "ver_idx": 3,
+      "ver_idx": 2,
       "ver_total": 3,
       "dual_role": "additional_performance",
       "song_year": "1988",
       "recording_year": "",
       "year_source": ""
+    },
+    {
+      "index": 468,
+      "title": "אור",
+      "alt_titles": [
+        "אור עולה בבוקר על אגם רחוק זוכרת",
+        "אור עולה בבוקר"
+      ],
+      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
+      "year": "2011",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "שושנה דמארי",
+        "דנדן ויאן",
+        "תזמורת שפיה",
+        "שרה'לה שרון",
+        "צליל שלם",
+        "שושנה דמארי ותזמורת סימפונית",
+        "ורדה זמיר ויונתן בר גיורא",
+        "חבורת זמר מפרדס חנה",
+        "חבורת הזמר תלמה"
+      ],
+      "catalog_albums": [
+        "2 נעמי שמר - אסיף",
+        "דנדן ויאן-נעמי שמר והביטלס",
+        "משירי נעמי שמר",
+        "נעמי שמר על כל אלה",
+        "שירי נעמי שמר",
+        "1 אני אוהבת את ישראל/ נכס צאן ברזל",
+        "1 שירת נעמי דיסק",
+        "113 א",
+        "16/9/95 השתלמות",
+        "19 אוסף",
+        "2 ביה\"ס הרוקד אשקלון תשע\"ז",
+        "2 לשיר איתה",
+        "2 ממיטב שירי ישראל",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - סימני דרך"
+      ],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "T6uA3caQekc",
+        "url": "https://www.youtube.com/watch?v=T6uA3caQekc",
+        "video_title": "אור",
+        "channel": "Tamar Giladi - Topic",
+        "duration": "3:10",
+        "description": "ביצוע: תמר גלעדי (בלוז לנעמי (2011))",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "תמר גלעדי",
+        "matched_album": "בלוז לנעמי (2011)",
+        "score": 3000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "4_Laz5PQV-Y",
+          "url": "https://www.youtube.com/watch?v=4_Laz5PQV-Y",
+          "video_title": "אור",
+          "channel": "Shoshana Damari - Topic",
+          "duration": "1:55",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "MYFsfG4j7v4",
+          "url": "https://www.youtube.com/watch?v=MYFsfG4j7v4",
+          "video_title": "שושנה דמארי - אור",
+          "channel": "Guy Alon",
+          "duration": "1:49",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "7KxpbrQNJFc",
+          "url": "https://www.youtube.com/watch?v=7KxpbrQNJFc",
+          "video_title": "שושנה דמארי - אור",
+          "channel": "Eyatn",
+          "duration": "1:50",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "-GIcUpr0d60",
+          "url": "https://www.youtube.com/watch?v=-GIcUpr0d60",
+          "video_title": "Shoshana Damari - Or | שושנה דמארי - אור",
+          "channel": "Bograshov",
+          "duration": "1:52",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "L-qU-BInVno",
+          "url": "https://www.youtube.com/watch?v=L-qU-BInVno",
+          "video_title": "החמישיה הקאמרית - אור",
+          "channel": "Hamishiya Kamerit",
+          "duration": "2:08",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 625,
+      "canonical_score": 1038.1,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 175,
+      "ver_idx": 3,
+      "ver_total": 3,
+      "dual_role": "additional_performance",
+      "song_year": "1988",
+      "recording_year": "2011",
+      "year_source": "topic_album"
     },
     {
       "index": 469,
