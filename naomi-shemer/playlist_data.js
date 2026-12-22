@@ -30710,310 +30710,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 429,
-      "chrono_n": 221,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: אריק איינשטיין] (1968)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 3,
-      "ver_total": 9,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "1967",
-      "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "fCi5ISYIy1U",
-      "vtitle": "אריק איינשטיין - ירושלים של זהב",
-      "ch": "אריק איינשטיין | NMC",
-      "dur": "3:49",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "אריק איינשטיין",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "_Xdn0wodpmo",
-          "vtitle": "אריק איינשטיין שיר מספר 159 - ירושלים של זהב. תקליטון אני מרגיש כמו מלך 1967",
-          "ch": "אבי דבש",
-          "dur": "3:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "qvBk0IVkKRE",
-          "vtitle": "הגבעטרון - ירושלים של זהב",
-          "ch": "הגבעטרון | האלבומים הגדולים",
-          "dur": "4:08",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "aG2s9Sp7tKg",
-          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-          "ch": "מוזיקה ישראלית",
-          "dur": "5:29",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "W6i7v9rr12o",
-          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "4:37",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 430,
-      "chrono_n": 527,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: הגבעטרון] (1988)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 4,
-      "ver_total": 9,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1967",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "qvBk0IVkKRE",
-      "vtitle": "הגבעטרון - ירושלים של זהב",
-      "ch": "הגבעטרון | האלבומים הגדולים",
-      "dur": "4:08",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "הגבעטרון",
-      "alb": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988) (#15)",
-      "alb_group": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988)",
-      "alb_trk": 15,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "novK6BWMPgA",
-          "vtitle": "נעמי שמר - על ירושלים של זהב וארץ ישראל",
-          "ch": "Itamar Rabi",
-          "dur": "4:19",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "730I9ZVPA2U",
-          "vtitle": "ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:53",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "fCi5ISYIy1U",
-          "vtitle": "אריק איינשטיין - ירושלים של זהב",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:49",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "aG2s9Sp7tKg",
-          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-          "ch": "מוזיקה ישראלית",
-          "dur": "5:29",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 431,
-      "chrono_n": 591,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: עפרה חזה] (1998)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 5,
-      "ver_total": 9,
-      "year": "1998",
-      "rec_year": "1998",
-      "song_year": "1967",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "aG2s9Sp7tKg",
-      "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-      "ch": "מוזיקה ישראלית",
-      "dur": "5:29",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "עפרה חזה",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "fCi5ISYIy1U",
-          "vtitle": "אריק איינשטיין - ירושלים של זהב",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:49",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "qvBk0IVkKRE",
-          "vtitle": "הגבעטרון - ירושלים של זהב",
-          "ch": "הגבעטרון | האלבומים הגדולים",
-          "dur": "4:08",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "W6i7v9rr12o",
-          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "4:37",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "ciO3saZTmVs",
-          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "3:58",
-          "src": "same_song_performance"
-        }
-      ],
-      "perf_detail": "פעמוני היובל"
-    },
-    {
-      "n": 432,
       "chrono_n": 196,
       "canon_score": 2941.9,
       "acum_v": 552,
@@ -31030,7 +30726,7 @@ window.PLAYLIST_DATA = {
         "ירושלים שטאט פון גאלד",
         "ירושלים שלי"
       ],
-      "ver_idx": 6,
+      "ver_idx": 3,
       "ver_total": 9,
       "year": "1967",
       "rec_year": "1967",
@@ -31115,7 +30811,175 @@ window.PLAYLIST_DATA = {
       "perf_detail": "יידיש"
     },
     {
-      "n": 433,
+      "n": 430,
+      "chrono_n": 199,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: עדנה גורן] (1967)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 4,
+      "ver_total": 9,
+      "year": "1967",
+      "rec_year": "1967",
+      "song_year": "1967",
+      "year_src": "archive_desc",
+      "decade": "1960s",
+      "vid": "NMoPmpCcjqU",
+      "vtitle": "ירושלים של זהב - עדנה גורן",
+      "ch": "דוד קריבושי - הערוץ הרשמי",
+      "dur": "4:01",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "עדנה גורן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "XR0qv9Y6QV8",
+          "vtitle": "עדנה גורן ירושלים של זהב",
+          "ch": "Israeli Classics קלאסיקה ישראלית",
+          "dur": "4:01",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: דוד קריבושי"
+    },
+    {
+      "n": 431,
+      "chrono_n": 221,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: אריק איינשטיין] (1968)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 5,
+      "ver_total": 9,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "1967",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "fCi5ISYIy1U",
+      "vtitle": "אריק איינשטיין - ירושלים של זהב",
+      "ch": "אריק איינשטיין | NMC",
+      "dur": "3:49",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "אריק איינשטיין",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "_Xdn0wodpmo",
+          "vtitle": "אריק איינשטיין שיר מספר 159 - ירושלים של זהב. תקליטון אני מרגיש כמו מלך 1967",
+          "ch": "אבי דבש",
+          "dur": "3:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 432,
       "chrono_n": 219,
       "canon_score": 2941.9,
       "acum_v": 552,
@@ -31132,7 +30996,7 @@ window.PLAYLIST_DATA = {
         "ירושלים שטאט פון גאלד",
         "ירושלים שלי"
       ],
-      "ver_idx": 7,
+      "ver_idx": 6,
       "ver_total": 9,
       "year": "1968",
       "rec_year": "1968",
@@ -31215,6 +31079,107 @@ window.PLAYLIST_DATA = {
         }
       ],
       "perf_detail": "צרפתית"
+    },
+    {
+      "n": 433,
+      "chrono_n": 527,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: הגבעטרון] (1988)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 7,
+      "ver_total": 9,
+      "year": "1988",
+      "rec_year": "1988",
+      "song_year": "1967",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "qvBk0IVkKRE",
+      "vtitle": "הגבעטרון - ירושלים של זהב",
+      "ch": "הגבעטרון | האלבומים הגדולים",
+      "dur": "4:08",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "הגבעטרון",
+      "alb": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988) (#15)",
+      "alb_group": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988)",
+      "alb_trk": 15,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "novK6BWMPgA",
+          "vtitle": "נעמי שמר - על ירושלים של זהב וארץ ישראל",
+          "ch": "Itamar Rabi",
+          "dur": "4:19",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "730I9ZVPA2U",
+          "vtitle": "ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:53",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        }
+      ]
     },
     {
       "n": 434,
@@ -31320,14 +31285,14 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 435,
-      "chrono_n": 199,
+      "chrono_n": 591,
       "canon_score": 2941.9,
       "acum_v": 552,
       "layer": 1,
       "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
       "blk": "e1",
       "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: עדנה גורן] (1967)",
+      "title": "ירושלים של זהב [ביצוע: עפרה חזה] (1998)",
       "raw_title": "ירושלים של זהב",
       "alt_titles": [
         "דער קילער ווינט ווי וויין איז",
@@ -31338,18 +31303,18 @@ window.PLAYLIST_DATA = {
       ],
       "ver_idx": 9,
       "ver_total": 9,
-      "year": "1967",
-      "rec_year": "1967",
+      "year": "1998",
+      "rec_year": "1998",
       "song_year": "1967",
-      "year_src": "archive_desc",
-      "decade": "1960s",
-      "vid": "NMoPmpCcjqU",
-      "vtitle": "ירושלים של זהב - עדנה גורן",
-      "ch": "דוד קריבושי - הערוץ הרשמי",
-      "dur": "4:01",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "aG2s9Sp7tKg",
+      "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+      "ch": "מוזיקה ישראלית",
+      "dur": "5:29",
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "עדנה גורן",
+      "perf": "עפרה חזה",
       "alb": "",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
@@ -31376,14 +31341,49 @@ window.PLAYLIST_DATA = {
       ],
       "alts": [
         {
-          "vid": "XR0qv9Y6QV8",
-          "vtitle": "עדנה גורן ירושלים של זהב",
-          "ch": "Israeli Classics קלאסיקה ישראלית",
-          "dur": "4:01",
-          "src": "direct_alternative"
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ciO3saZTmVs",
+          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:58",
+          "src": "same_song_performance"
         }
       ],
-      "perf_detail": "עיבוד: דוד קריבושי"
+      "perf_detail": "פעמוני היובל"
     },
     {
       "n": 436,
@@ -31862,6 +31862,67 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 441,
+      "chrono_n": 312,
+      "canon_score": 1797.4,
+      "acum_v": 289,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "לו יהי [ביצוע: נירה גל] (1973)",
+      "raw_title": "לו יהי",
+      "alt_titles": [],
+      "ver_idx": 5,
+      "ver_total": 6,
+      "year": "1973",
+      "rec_year": "1973",
+      "song_year": "1973",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "mLDm7Eqpj48",
+      "vtitle": "לו יהי - נירה גל (1973)",
+      "ch": "נירה גל - הערוץ הרשמי",
+      "dur": "4:13",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "נירה גל",
+      "alb": "מלחמה ושלום - משירי מלחמת יום כיפור (1973)",
+      "alb_group": "מלחמה ושלום - משירי מלחמת יום כיפור (1973)",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037026720205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=30031"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1020186"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "17ohL3lPhmM",
+          "vtitle": "נירה גל לו יהי",
+          "ch": "Israeli Classics קלאסיקה ישראלית",
+          "dur": "4:09",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: אריה לבנון"
+    },
+    {
+      "n": 442,
       "chrono_n": 611,
       "canon_score": 1797.4,
       "acum_v": 289,
@@ -31872,7 +31933,7 @@ window.PLAYLIST_DATA = {
       "title": "לו יהי [ביצוע: שרית חדד] (2004)",
       "raw_title": "לו יהי",
       "alt_titles": [],
-      "ver_idx": 5,
+      "ver_idx": 6,
       "ver_total": 6,
       "year": "2004",
       "rec_year": "2004",
@@ -31940,67 +32001,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ]
-    },
-    {
-      "n": 442,
-      "chrono_n": 312,
-      "canon_score": 1797.4,
-      "acum_v": 289,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "לו יהי [ביצוע: נירה גל] (1973)",
-      "raw_title": "לו יהי",
-      "alt_titles": [],
-      "ver_idx": 6,
-      "ver_total": 6,
-      "year": "1973",
-      "rec_year": "1973",
-      "song_year": "1973",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "mLDm7Eqpj48",
-      "vtitle": "לו יהי - נירה גל (1973)",
-      "ch": "נירה גל - הערוץ הרשמי",
-      "dur": "4:13",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "נירה גל",
-      "alb": "מלחמה ושלום - משירי מלחמת יום כיפור (1973)",
-      "alb_group": "מלחמה ושלום - משירי מלחמת יום כיפור (1973)",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037026720205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=30031"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1020186"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "17ohL3lPhmM",
-          "vtitle": "נירה גל לו יהי",
-          "ch": "Israeli Classics קלאסיקה ישראלית",
-          "dur": "4:09",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "עיבוד: אריה לבנון"
     },
     {
       "n": 443,
@@ -34173,97 +34173,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 467,
-      "chrono_n": 686,
-      "canon_score": 1038.1,
-      "acum_v": 175,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "אור [ביצוע: החמישייה הקאמרית] (שיר מ־1988)",
-      "raw_title": "אור",
-      "alt_titles": [
-        "אור עולה בבוקר על אגם רחוק זוכרת",
-        "אור עולה בבוקר"
-      ],
-      "ver_idx": 2,
-      "ver_total": 3,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1988",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "L-qU-BInVno",
-      "vtitle": "החמישיה הקאמרית - אור",
-      "ch": "Hamishiya Kamerit",
-      "dur": "2:08",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "החמישייה הקאמרית",
-      "alb": "החמישייה הקאמרית",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "4_Laz5PQV-Y",
-          "vtitle": "אור",
-          "ch": "Shoshana Damari - Topic",
-          "dur": "1:55",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "MYFsfG4j7v4",
-          "vtitle": "שושנה דמארי - אור",
-          "ch": "Guy Alon",
-          "dur": "1:49",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "7KxpbrQNJFc",
-          "vtitle": "שושנה דמארי - אור",
-          "ch": "Eyatn",
-          "dur": "1:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "-GIcUpr0d60",
-          "vtitle": "Shoshana Damari - Or | שושנה דמארי - אור",
-          "ch": "Bograshov",
-          "dur": "1:52",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "T6uA3caQekc",
-          "vtitle": "אור",
-          "ch": "Tamar Giladi - Topic",
-          "dur": "3:10",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 468,
       "chrono_n": 625,
       "canon_score": 1038.1,
       "acum_v": 175,
@@ -34277,7 +34186,7 @@ window.PLAYLIST_DATA = {
         "אור עולה בבוקר על אגם רחוק זוכרת",
         "אור עולה בבוקר"
       ],
-      "ver_idx": 3,
+      "ver_idx": 2,
       "ver_total": 3,
       "year": "2011",
       "rec_year": "2011",
@@ -34349,6 +34258,97 @@ window.PLAYLIST_DATA = {
           "vtitle": "החמישיה הקאמרית - אור",
           "ch": "Hamishiya Kamerit",
           "dur": "2:08",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 468,
+      "chrono_n": 686,
+      "canon_score": 1038.1,
+      "acum_v": 175,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "אור [ביצוע: החמישייה הקאמרית] (שיר מ־1988)",
+      "raw_title": "אור",
+      "alt_titles": [
+        "אור עולה בבוקר על אגם רחוק זוכרת",
+        "אור עולה בבוקר"
+      ],
+      "ver_idx": 3,
+      "ver_total": 3,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1988",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "L-qU-BInVno",
+      "vtitle": "החמישיה הקאמרית - אור",
+      "ch": "Hamishiya Kamerit",
+      "dur": "2:08",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "החמישייה הקאמרית",
+      "alb": "החמישייה הקאמרית",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "4_Laz5PQV-Y",
+          "vtitle": "אור",
+          "ch": "Shoshana Damari - Topic",
+          "dur": "1:55",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "MYFsfG4j7v4",
+          "vtitle": "שושנה דמארי - אור",
+          "ch": "Guy Alon",
+          "dur": "1:49",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "7KxpbrQNJFc",
+          "vtitle": "שושנה דמארי - אור",
+          "ch": "Eyatn",
+          "dur": "1:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "-GIcUpr0d60",
+          "vtitle": "Shoshana Damari - Or | שושנה דמארי - אור",
+          "ch": "Bograshov",
+          "dur": "1:52",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "T6uA3caQekc",
+          "vtitle": "אור",
+          "ch": "Tamar Giladi - Topic",
+          "dur": "3:10",
           "src": "same_song_performance"
         }
       ]
@@ -35890,6 +35890,62 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 486,
+      "chrono_n": 340,
+      "canon_score": 710.2,
+      "acum_v": 65,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "שירו של אבא [ביצוע: מקהלת הרבנות הצבאית הראשית] (1975)",
+      "raw_title": "שירו של אבא",
+      "alt_titles": [
+        "שירו של אבא יבנה המקדש",
+        "יבנה המקדש",
+        "ייבנה המקדש"
+      ],
+      "ver_idx": 6,
+      "ver_total": 7,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "o1ih9z_fgnA",
+      "vtitle": "מקהלת הרבנות הצבאית הראשית שירו של אבא",
+      "ch": "Israeli Classics קלאסיקה ישראלית",
+      "dur": "1:39",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "מקהלת הרבנות הצבאית הראשית",
+      "alb": "כולם שרים את נעמי שמר (1975) (#13)",
+      "alb_group": "כולם שרים את נעמי שמר (1975)",
+      "alb_trk": 13,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אם בהר חצבת אבן להקים בנין חדש",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041280205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4375"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034112"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 487,
       "chrono_n": 639,
       "canon_score": 710.2,
       "acum_v": 65,
@@ -35904,7 +35960,7 @@ window.PLAYLIST_DATA = {
         "יבנה המקדש",
         "ייבנה המקדש"
       ],
-      "ver_idx": 6,
+      "ver_idx": 7,
       "ver_total": 7,
       "year": "2016",
       "rec_year": "2016",
@@ -35979,62 +36035,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ]
-    },
-    {
-      "n": 487,
-      "chrono_n": 340,
-      "canon_score": 710.2,
-      "acum_v": 65,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "שירו של אבא [ביצוע: מקהלת הרבנות הצבאית הראשית] (1975)",
-      "raw_title": "שירו של אבא",
-      "alt_titles": [
-        "שירו של אבא יבנה המקדש",
-        "יבנה המקדש",
-        "ייבנה המקדש"
-      ],
-      "ver_idx": 7,
-      "ver_total": 7,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "o1ih9z_fgnA",
-      "vtitle": "מקהלת הרבנות הצבאית הראשית שירו של אבא",
-      "ch": "Israeli Classics קלאסיקה ישראלית",
-      "dur": "1:39",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "מקהלת הרבנות הצבאית הראשית",
-      "alb": "כולם שרים את נעמי שמר (1975) (#13)",
-      "alb_group": "כולם שרים את נעמי שמר (1975)",
-      "alb_trk": 13,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אם בהר חצבת אבן להקים בנין חדש",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041280205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4375"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1034112"
-        }
-      ],
-      "alts": []
     },
     {
       "n": 488,
@@ -36472,6 +36472,69 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 493,
+      "chrono_n": 335,
+      "canon_score": 635.5,
+      "acum_v": 58,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "עיר לבנה [ביצוע: שלמה ארצי] (1975)",
+      "raw_title": "עיר לבנה",
+      "alt_titles": [
+        "העיר הלבנה"
+      ],
+      "ver_idx": 4,
+      "ver_total": 6,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1959",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "9l5mx2VVa2E",
+      "vtitle": "עיר לבנה",
+      "ch": "Shlomo Artzi - Topic",
+      "dur": "2:36",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "שלמה ארצי",
+      "alb": "כולם שרים את נעמי שמר (1975) (#3)",
+      "alb_group": "כולם שרים את נעמי שמר (1975)",
+      "alb_trk": 3,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "VWxi6JhHWTU",
+          "vtitle": "שלמה ארצי - עיר לבנה",
+          "ch": "Israeli Classics קלאסיקה ישראלית",
+          "dur": "2:36",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: ד. שליט"
+    },
+    {
+      "n": 494,
       "chrono_n": 485,
       "canon_score": 635.5,
       "acum_v": 58,
@@ -36484,7 +36547,7 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "העיר הלבנה"
       ],
-      "ver_idx": 4,
+      "ver_idx": 5,
       "ver_total": 6,
       "year": "1984",
       "rec_year": "1984",
@@ -36554,7 +36617,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 494,
+      "n": 495,
       "chrono_n": 658,
       "canon_score": 635.5,
       "acum_v": 58,
@@ -36567,7 +36630,7 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "העיר הלבנה"
       ],
-      "ver_idx": 5,
+      "ver_idx": 6,
       "ver_total": 6,
       "year": "2026",
       "rec_year": "2026",
@@ -36636,69 +36699,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "perf_detail": "בהשתתפות דניאל רובין"
-    },
-    {
-      "n": 495,
-      "chrono_n": 335,
-      "canon_score": 635.5,
-      "acum_v": 58,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "עיר לבנה [ביצוע: שלמה ארצי] (1975)",
-      "raw_title": "עיר לבנה",
-      "alt_titles": [
-        "העיר הלבנה"
-      ],
-      "ver_idx": 6,
-      "ver_total": 6,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1959",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "9l5mx2VVa2E",
-      "vtitle": "עיר לבנה",
-      "ch": "Shlomo Artzi - Topic",
-      "dur": "2:36",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "שלמה ארצי",
-      "alb": "כולם שרים את נעמי שמר (1975) (#3)",
-      "alb_group": "כולם שרים את נעמי שמר (1975)",
-      "alb_trk": 3,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "VWxi6JhHWTU",
-          "vtitle": "שלמה ארצי - עיר לבנה",
-          "ch": "Israeli Classics קלאסיקה ישראלית",
-          "dur": "2:36",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "עיבוד: ד. שליט"
     },
     {
       "n": 496,
@@ -37173,6 +37173,71 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 501,
+      "chrono_n": 341,
+      "canon_score": 623.0,
+      "acum_v": 83,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "אנחנו שנינו מאותו הכפר [ביצוע: דודו זכאי] (1975)",
+      "raw_title": "אנחנו שנינו מאותו הכפר",
+      "alt_titles": [
+        "אנחנו מאותו הכפר",
+        "שנינו מאותו הכפר",
+        "ובלילות שישי כשרוח חרישי"
+      ],
+      "ver_idx": 5,
+      "ver_total": 6,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1968",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "gdIqoGUnMkA",
+      "vtitle": "דודו זכאי שנינו מאותו הכפר",
+      "ch": "Israeli Classics קלאסיקה ישראלית",
+      "dur": "3:42",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "דודו זכאי",
+      "alb": "כולם שרים את נעמי שמר (1975) (#5)",
+      "alb_group": "כולם שרים את נעמי שמר (1975)",
+      "alb_trk": 5,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אנחנו שנינו מאותו הכפר",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041300205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4356"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035357"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "PScQodBQLjk",
+          "vtitle": "דודו זכאי - שנינו מאותו הכפר",
+          "ch": "Yaron Gozanie",
+          "dur": "",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: אריה לבנון"
+    },
+    {
+      "n": 502,
       "chrono_n": 530,
       "canon_score": 623.0,
       "acum_v": 83,
@@ -37187,7 +37252,7 @@ window.PLAYLIST_DATA = {
         "שנינו מאותו הכפר",
         "ובלילות שישי כשרוח חרישי"
       ],
-      "ver_idx": 5,
+      "ver_idx": 6,
       "ver_total": 6,
       "year": "1988",
       "rec_year": "1988",
@@ -37271,71 +37336,6 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 502,
-      "chrono_n": 341,
-      "canon_score": 623.0,
-      "acum_v": 83,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "אנחנו שנינו מאותו הכפר [ביצוע: דודו זכאי] (1975)",
-      "raw_title": "אנחנו שנינו מאותו הכפר",
-      "alt_titles": [
-        "אנחנו מאותו הכפר",
-        "שנינו מאותו הכפר",
-        "ובלילות שישי כשרוח חרישי"
-      ],
-      "ver_idx": 6,
-      "ver_total": 6,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1968",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "gdIqoGUnMkA",
-      "vtitle": "דודו זכאי שנינו מאותו הכפר",
-      "ch": "Israeli Classics קלאסיקה ישראלית",
-      "dur": "3:42",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "דודו זכאי",
-      "alb": "כולם שרים את נעמי שמר (1975) (#5)",
-      "alb_group": "כולם שרים את נעמי שמר (1975)",
-      "alb_trk": 5,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אנחנו שנינו מאותו הכפר",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041300205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4356"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035357"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "PScQodBQLjk",
-          "vtitle": "דודו זכאי - שנינו מאותו הכפר",
-          "ch": "Yaron Gozanie",
-          "dur": "",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "עיבוד: אריה לבנון"
-    },
-    {
       "n": 503,
       "chrono_n": 208,
       "canon_score": 622.0,
@@ -37416,6 +37416,72 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 504,
+      "chrono_n": 339,
+      "canon_score": 622.0,
+      "acum_v": 87,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "כנרת [ביצוע: נתנאלה] (1975)",
+      "raw_title": "כנרת",
+      "alt_titles": [
+        "כנרת (שם הרי גולן)",
+        "כנרת - שם הרי גולן",
+        "שם הרי גולן",
+        "שם הרי גולן הושט היד וגע בם"
+      ],
+      "ver_idx": 3,
+      "ver_total": 4,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1964",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "1RCLqQ5Jsjo",
+      "vtitle": "נתנאלה כנרת",
+      "ch": "Israeli Classics קלאסיקה ישראלית",
+      "dur": "2:36",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "נתנאלה",
+      "alb": "כולם שרים את נעמי שמר (1975) (#8)",
+      "alb_group": "כולם שרים את נעמי שמר (1975)",
+      "alb_trk": 8,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: רחל המשוררת",
+      "co_creators": "מילים: רחל המשוררת",
+      "opening_line": "שם הרי גולן הושט היד וגע בם",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037055990205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1685"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019172"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "t1_jq8I0mms",
+          "vtitle": "כנרת שם הרי גולן נתנאלה",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:38",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: מתי כספי"
+    },
+    {
+      "n": 505,
       "chrono_n": 487,
       "canon_score": 622.0,
       "acum_v": 87,
@@ -37431,7 +37497,7 @@ window.PLAYLIST_DATA = {
         "שם הרי גולן",
         "שם הרי גולן הושט היד וגע בם"
       ],
-      "ver_idx": 3,
+      "ver_idx": 4,
       "ver_total": 4,
       "year": "1984",
       "rec_year": "1984",
@@ -37492,72 +37558,6 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ]
-    },
-    {
-      "n": 505,
-      "chrono_n": 339,
-      "canon_score": 622.0,
-      "acum_v": 87,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "כנרת [ביצוע: נתנאלה] (1975)",
-      "raw_title": "כנרת",
-      "alt_titles": [
-        "כנרת (שם הרי גולן)",
-        "כנרת - שם הרי גולן",
-        "שם הרי גולן",
-        "שם הרי גולן הושט היד וגע בם"
-      ],
-      "ver_idx": 4,
-      "ver_total": 4,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1964",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "1RCLqQ5Jsjo",
-      "vtitle": "נתנאלה כנרת",
-      "ch": "Israeli Classics קלאסיקה ישראלית",
-      "dur": "2:36",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "נתנאלה",
-      "alb": "כולם שרים את נעמי שמר (1975) (#8)",
-      "alb_group": "כולם שרים את נעמי שמר (1975)",
-      "alb_trk": 8,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: רחל המשוררת",
-      "co_creators": "מילים: רחל המשוררת",
-      "opening_line": "שם הרי גולן הושט היד וגע בם",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037055990205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=1685"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019172"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "t1_jq8I0mms",
-          "vtitle": "כנרת שם הרי גולן נתנאלה",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:38",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "עיבוד: מתי כספי"
     },
     {
       "n": 506,
@@ -38322,84 +38322,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 515,
-      "chrono_n": 604,
-      "canon_score": 563.3,
-      "acum_v": 86,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "מטרייה בשניים [ביצוע: דני רובס ואילנית] (2002)",
-      "raw_title": "מטרייה בשניים",
-      "alt_titles": [
-        "מטריה בשניים",
-        "מטריה בשנים"
-      ],
-      "ver_idx": 3,
-      "ver_total": 4,
-      "year": "2002",
-      "rec_year": "2002",
-      "song_year": "1963",
-      "year_src": "video_title",
-      "decade": "1990s+",
-      "vid": "ziATm-51Zc0",
-      "vtitle": "מטריה בשניים(שנינו יחד תחת מטריה אחת)-דני רובס ואילנית",
-      "ch": "alon eingev",
-      "dur": "3:19",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "דני רובס ואילנית",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "איזה מזל החלטתי לגשת אל הצגת הקולנוע השניה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041470205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52942"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1022751"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "0IPY0etp8eE",
-          "vtitle": "מטריה בשניים",
-          "ch": "Release - Topic",
-          "dur": "2:43",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "kx96l5hmqUA",
-          "vtitle": "מטריה בשניים",
-          "ch": "Shula Chen - Topic",
-          "dur": "2:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "J8vmTovE2x0",
-          "vtitle": "מטריה בשניים אסתר עופרים וחיים טופול 1968-באנגלית",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:47",
-          "src": "same_song_performance"
-        }
-      ],
-      "perf_detail": "פסטיבל עין-גב"
-    },
-    {
-      "n": 516,
       "chrono_n": 206,
       "canon_score": 563.3,
       "acum_v": 86,
@@ -38413,7 +38335,7 @@ window.PLAYLIST_DATA = {
         "מטריה בשניים",
         "מטריה בשנים"
       ],
-      "ver_idx": 4,
+      "ver_idx": 3,
       "ver_total": 4,
       "year": "1968",
       "rec_year": "1968",
@@ -38475,6 +38397,84 @@ window.PLAYLIST_DATA = {
         }
       ],
       "perf_detail": "באנגלית"
+    },
+    {
+      "n": 516,
+      "chrono_n": 604,
+      "canon_score": 563.3,
+      "acum_v": 86,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "מטרייה בשניים [ביצוע: דני רובס ואילנית] (2002)",
+      "raw_title": "מטרייה בשניים",
+      "alt_titles": [
+        "מטריה בשניים",
+        "מטריה בשנים"
+      ],
+      "ver_idx": 4,
+      "ver_total": 4,
+      "year": "2002",
+      "rec_year": "2002",
+      "song_year": "1963",
+      "year_src": "video_title",
+      "decade": "1990s+",
+      "vid": "ziATm-51Zc0",
+      "vtitle": "מטריה בשניים(שנינו יחד תחת מטריה אחת)-דני רובס ואילנית",
+      "ch": "alon eingev",
+      "dur": "3:19",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "דני רובס ואילנית",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "איזה מזל החלטתי לגשת אל הצגת הקולנוע השניה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041470205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=52942"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1022751"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "0IPY0etp8eE",
+          "vtitle": "מטריה בשניים",
+          "ch": "Release - Topic",
+          "dur": "2:43",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "kx96l5hmqUA",
+          "vtitle": "מטריה בשניים",
+          "ch": "Shula Chen - Topic",
+          "dur": "2:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "J8vmTovE2x0",
+          "vtitle": "מטריה בשניים אסתר עופרים וחיים טופול 1968-באנגלית",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:47",
+          "src": "same_song_performance"
+        }
+      ],
+      "perf_detail": "פסטיבל עין-גב"
     },
     {
       "n": 517,
@@ -39159,176 +39159,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 525,
-      "chrono_n": 642,
-      "canon_score": 504.0,
-      "acum_v": 58,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "סימני דרך [ביצוע: עידן רייכל] (2017)",
-      "raw_title": "סימני דרך",
-      "alt_titles": [],
-      "ver_idx": 2,
-      "ver_total": 4,
-      "year": "2017",
-      "rec_year": "2017",
-      "song_year": "1982",
-      "year_src": "topic_album",
-      "decade": "1990s+",
-      "vid": "9NbtBvkX2TI",
-      "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
-      "ch": "Idan Raichel - Topic",
-      "dur": "2:06",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "עידן רייכל",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5622"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026258"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "DdET9qVDfRI",
-          "vtitle": "יהורם גאון  סימני דרך",
-          "ch": "YehoramGaonOfficial",
-          "dur": "3:26",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "vLhN2olc06o",
-          "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
-          "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
-          "dur": "2:18",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "0jTNUUzeRFs",
-          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
-          "ch": "TamarGiladi",
-          "dur": "3:20",
-          "src": "same_song_performance"
-        }
-      ],
-      "perf_detail": "אמפי שוני"
-    },
-    {
-      "n": 526,
-      "chrono_n": 657,
-      "canon_score": 504.0,
-      "acum_v": 58,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "סימני דרך [ביצוע: חנן בן ארי] (2025)",
-      "raw_title": "סימני דרך",
-      "alt_titles": [],
-      "ver_idx": 3,
-      "ver_total": 4,
-      "year": "2025",
-      "rec_year": "2025",
-      "song_year": "1982",
-      "year_src": "existing_curated",
-      "decade": "1990s+",
-      "vid": "vLhN2olc06o",
-      "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
-      "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
-      "dur": "2:18",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "חנן בן ארי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5622"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026258"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "DdET9qVDfRI",
-          "vtitle": "יהורם גאון  סימני דרך",
-          "ch": "YehoramGaonOfficial",
-          "dur": "3:26",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "7I5kNJ_NjGs",
-          "vtitle": "יהורם גאון- המיטב - סימני דרך",
-          "ch": "YehoramGaonOfficial",
-          "dur": "3:29",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "gsw1z4xANfs",
-          "vtitle": "יהורם גאון - סימני דרך",
-          "ch": "משירי ארץ ישראל הישנה והטובה",
-          "dur": "3:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "TcTOqEg-htw",
-          "vtitle": "ללי שמר על מופע משירי נעמי שמר במלאת 95 להולדתה (2025)",
-          "ch": "ללי שמר",
-          "dur": "1:03",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "9NbtBvkX2TI",
-          "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
-          "ch": "Idan Raichel - Topic",
-          "dur": "2:06",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "0jTNUUzeRFs",
-          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
-          "ch": "TamarGiladi",
-          "dur": "3:20",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 527,
       "chrono_n": 623,
       "canon_score": 504.0,
       "acum_v": 58,
@@ -39339,7 +39169,7 @@ window.PLAYLIST_DATA = {
       "title": "סימני דרך [ביצוע: תמר גלעדי] (2011)",
       "raw_title": "סימני דרך",
       "alt_titles": [],
-      "ver_idx": 4,
+      "ver_idx": 2,
       "ver_total": 4,
       "year": "2011",
       "rec_year": "2011",
@@ -39418,6 +39248,176 @@ window.PLAYLIST_DATA = {
           "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
           "ch": "Idan Raichel - Topic",
           "dur": "2:06",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 526,
+      "chrono_n": 642,
+      "canon_score": 504.0,
+      "acum_v": 58,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "סימני דרך [ביצוע: עידן רייכל] (2017)",
+      "raw_title": "סימני דרך",
+      "alt_titles": [],
+      "ver_idx": 3,
+      "ver_total": 4,
+      "year": "2017",
+      "rec_year": "2017",
+      "song_year": "1982",
+      "year_src": "topic_album",
+      "decade": "1990s+",
+      "vid": "9NbtBvkX2TI",
+      "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
+      "ch": "Idan Raichel - Topic",
+      "dur": "2:06",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "עידן רייכל",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5622"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026258"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "DdET9qVDfRI",
+          "vtitle": "יהורם גאון  סימני דרך",
+          "ch": "YehoramGaonOfficial",
+          "dur": "3:26",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "vLhN2olc06o",
+          "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
+          "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
+          "dur": "2:18",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0jTNUUzeRFs",
+          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
+          "ch": "TamarGiladi",
+          "dur": "3:20",
+          "src": "same_song_performance"
+        }
+      ],
+      "perf_detail": "אמפי שוני"
+    },
+    {
+      "n": 527,
+      "chrono_n": 657,
+      "canon_score": 504.0,
+      "acum_v": 58,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "סימני דרך [ביצוע: חנן בן ארי] (2025)",
+      "raw_title": "סימני דרך",
+      "alt_titles": [],
+      "ver_idx": 4,
+      "ver_total": 4,
+      "year": "2025",
+      "rec_year": "2025",
+      "song_year": "1982",
+      "year_src": "existing_curated",
+      "decade": "1990s+",
+      "vid": "vLhN2olc06o",
+      "vtitle": "חנן בן ארי - סימני דרך Hanan Ben Ari",
+      "ch": "Hanan Ben Ari Official חנן בן ארי הערוץ הרשמי",
+      "dur": "2:18",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "חנן בן ארי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5622"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026258"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "DdET9qVDfRI",
+          "vtitle": "יהורם גאון  סימני דרך",
+          "ch": "YehoramGaonOfficial",
+          "dur": "3:26",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "7I5kNJ_NjGs",
+          "vtitle": "יהורם גאון- המיטב - סימני דרך",
+          "ch": "YehoramGaonOfficial",
+          "dur": "3:29",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "gsw1z4xANfs",
+          "vtitle": "יהורם גאון - סימני דרך",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "TcTOqEg-htw",
+          "vtitle": "ללי שמר על מופע משירי נעמי שמר במלאת 95 להולדתה (2025)",
+          "ch": "ללי שמר",
+          "dur": "1:03",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "9NbtBvkX2TI",
+          "vtitle": "סימני דרך - הקלטות נבחרות מאמפי שוני",
+          "ch": "Idan Raichel - Topic",
+          "dur": "2:06",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "0jTNUUzeRFs",
+          "vtitle": "תמר גלעדי - סימני דרך (בלוז לנעמי) (קליפ רשמי)",
+          "ch": "TamarGiladi",
+          "dur": "3:20",
           "src": "same_song_performance"
         }
       ]
@@ -55664,7 +55664,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1057800008",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/145701112",
-      "yt_vid": "Hn3qURvHgUE",
+      "yt_vid": "9l5mx2VVa2E",
       "arch": false
     },
     {
@@ -55769,7 +55769,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087778",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241162",
-      "yt_vid": "Pef5mRmx0fA",
+      "yt_vid": "gdIqoGUnMkA",
       "arch": false
     },
     {
@@ -59474,7 +59474,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5841823467",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/607540702",
-      "yt_vid": "aG2s9Sp7tKg",
+      "yt_vid": "fCi5ISYIy1U",
       "arch": false
     },
     {
@@ -59699,7 +59699,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%A9%D7%A0%D7%99%D7%9D-%D7%A2%D7%A9%D7%A8-%D7%99%D7%A8%D7%97%D7%99%D7%9D/1462269013?i=1462269093&uo=4",
-      "yt_vid": "L-qU-BInVno",
+      "yt_vid": "T6uA3caQekc",
       "arch": false
     },
     {
@@ -59714,7 +59714,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002411",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088382",
-      "yt_vid": "T6uA3caQekc",
+      "yt_vid": "L-qU-BInVno",
       "arch": false
     },
     {
@@ -59849,7 +59849,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011098746",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/3468950471",
-      "yt_vid": "jd4eLSSa1Xs",
+      "yt_vid": "o1ih9z_fgnA",
       "arch": false
     },
     {
@@ -59864,7 +59864,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102595",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398958522",
-      "yt_vid": "o1ih9z_fgnA",
+      "yt_vid": "jd4eLSSa1Xs",
       "arch": false
     },
     {
@@ -59924,7 +59924,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011098805",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/566928222",
-      "yt_vid": "9l5mx2VVa2E",
+      "yt_vid": "ZGxfJ1ba5IQ",
       "arch": false
     },
     {
@@ -59984,7 +59984,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011120432",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1027033912",
-      "yt_vid": "1RCLqQ5Jsjo",
+      "yt_vid": "1dDug8M2AYs",
       "arch": false
     },
     {
@@ -60044,7 +60044,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005455",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862372",
-      "yt_vid": "ziATm-51Zc0",
+      "yt_vid": "J8vmTovE2x0",
       "arch": false
     },
     {
@@ -60119,7 +60119,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012502302",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/4432962431",
-      "yt_vid": "0jTNUUzeRFs",
+      "yt_vid": "vLhN2olc06o",
       "arch": false
     },
     {
