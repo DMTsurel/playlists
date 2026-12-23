@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - הצגות, מחזות זמר וקולנוע" (70 קטעים, ~3:02 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - הצגות, מחזות זמר וקולנוע" (70 קטעים, ~3:01 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_musicals() {
-  const VIDEO_IDS = ["J1mbZ9eGho0", "_6La2mK-PqU", "jOpau37GjhY", "erKzXsvfheA", "2vq22hm-TnI", "PEamc15DDeY", "z91zsr8vHnU", "kRxN5b9yhKU", "GZW3RhiQeyY", "q3XGUpCCTJs", "DATGdPiFqVA", "R1tJE7-evoQ", "Kc3Z01Zqr24", "9XgKm2xg3iA", "3iQEC7mO3YY", "jYVg9ERVMv0", "eUam8viOqxs", "k8u50w4T-1g", "L8jFWAH86Hw", "jMlzihkguOU", "SnARDknXrZQ", "_nDa2esEWJk", "tWs6g7hg0BI", "C-rohkw6OX8", "EEq9IuWDBlM", "pUFhGuyD6j4", "LYoIOT8VvK0", "CMhfrA5uDjE", "g-477LqGTr4", "0IPY0etp8eE", "UwhEUsWVdPg", "SfPOduJnKvk", "MFrjlagc8rE", "NhX0XzGmv9A", "XKbvfLzHms4", "cAOakJcPmGs", "Y5aCrfJLjIM", "xypLh9F1IXk", "GMvIdyO0Poc", "yWVoMYXeBpM", "t_qzuM6V2Co", "rGRBY2iPjpk", "bnl-cjqYOwk", "E-jZMuDEvLQ", "Vimcno4QbUw", "E-G-dnLO99U", "cCftnvA1iJo", "KEOx2onVNDs", "Ur53Ai6WISA", "nOa7P6X2I-8", "e1c2MjdU9T8", "zUWmMkqQMQg", "t6jXzPCR0NA", "L7_tsGSLGTs", "8UcwA-Zk3JQ", "xam-JFkXggk", "hZirnyIx1Tw", "VeeEHBwsyQw", "kA1Gl5w3ydI", "Ti6nFst0JaE", "P35Ek5tTy4I", "DLilbBb5C-k", "sdqrr4rdUPA", "jk6lOLldgT4", "0yT4idCIsSE", "qiWE67WQSBY", "1D4_GtYfmUE", "gfYmkBTQVD4", "aKAvYLWF97U", "JfJ3DrI7-6w"];
+  const VIDEO_IDS = ["4ApYhj2Mqeo", "XeD27Barwbk", "6yrG087cato", "Jzkgm9A3Ooc", "PIqHAidM99g", "dfPBgVKT_H8", "J1mbZ9eGho0", "kRxN5b9yhKU", "GZW3RhiQeyY", "q3XGUpCCTJs", "DATGdPiFqVA", "R1tJE7-evoQ", "Kc3Z01Zqr24", "9XgKm2xg3iA", "3iQEC7mO3YY", "jYVg9ERVMv0", "eUam8viOqxs", "k8u50w4T-1g", "L8jFWAH86Hw", "jMlzihkguOU", "SnARDknXrZQ", "_nDa2esEWJk", "tWs6g7hg0BI", "C-rohkw6OX8", "EEq9IuWDBlM", "pUFhGuyD6j4", "LYoIOT8VvK0", "CMhfrA5uDjE", "g-477LqGTr4", "0IPY0etp8eE", "UwhEUsWVdPg", "SfPOduJnKvk", "MFrjlagc8rE", "NhX0XzGmv9A", "XKbvfLzHms4", "cAOakJcPmGs", "Y5aCrfJLjIM", "xypLh9F1IXk", "GMvIdyO0Poc", "yWVoMYXeBpM", "t_qzuM6V2Co", "rGRBY2iPjpk", "bnl-cjqYOwk", "E-jZMuDEvLQ", "Vimcno4QbUw", "E-G-dnLO99U", "cCftnvA1iJo", "KEOx2onVNDs", "Ur53Ai6WISA", "nOa7P6X2I-8", "e1c2MjdU9T8", "zUWmMkqQMQg", "t6jXzPCR0NA", "L7_tsGSLGTs", "8UcwA-Zk3JQ", "xam-JFkXggk", "hZirnyIx1Tw", "VeeEHBwsyQw", "kA1Gl5w3ydI", "Ti6nFst0JaE", "P35Ek5tTy4I", "DLilbBb5C-k", "sdqrr4rdUPA", "jk6lOLldgT4", "0yT4idCIsSE", "qiWE67WQSBY", "1D4_GtYfmUE", "gfYmkBTQVD4", "aKAvYLWF97U", "JfJ3DrI7-6w"];
   const PLAYLIST_TITLE = "נעמי שמר - הצגות, מחזות זמר וקולנוע";
   const PLAYLIST_DESC = "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) - מסודרים לפי הפקה.";
 
