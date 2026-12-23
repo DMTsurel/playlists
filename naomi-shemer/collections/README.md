@@ -7,7 +7,7 @@
 
 | # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |
 |---|---|---|---|---|---|---|
-| 1 | **נעמי שמר - הקלאסיקות הגדולות** | `105` | 5:19 שע' | `81` | [YouTube ↗](https://www.youtube.com/playlist?list=PLSYgp5Op8Ez0) · [`create_classics.js`](./create_classics.js) | [`classics_spotify.csv`](./classics_spotify.csv) |
+| 1 | **נעמי שמר - הקלאסיקות הגדולות** | `107` | 5:25 שע' | `83` | [YouTube ↗](https://www.youtube.com/playlist?list=PLSYgp5Op8Ez0) · [`create_classics.js`](./create_classics.js) | [`classics_spotify.csv`](./classics_spotify.csv) |
 | 2 | **נעמי שמר - שרה משיריה** | `111` | 4:55 שע' | `64` | [YouTube ↗](https://www.youtube.com/playlist?list=PLWpFtNA948gU) · [`create_naomi_sings.js`](./create_naomi_sings.js) | [`naomi_sings_spotify.csv`](./naomi_sings_spotify.csv) |
 | 3 | **נעמי שמר - השירים המתורגמים** | `63` | 3:11 שע' | `43` | [YouTube ↗](https://www.youtube.com/playlist?list=PLQzyghM6uHGs) · [`create_translated.js`](./create_translated.js) | [`translated_spotify.csv`](./translated_spotify.csv) |
 | 4 | **נעמי שמר - שירי משוררים** | `51` | 2:25 שע' | `24` | [YouTube ↗](https://www.youtube.com/playlist?list=PLeNh9Vxs97xE) · [`create_poets.js`](./create_poets.js) | [`poets_spotify.csv`](./poets_spotify.csv) |

@@ -22068,6 +22068,130 @@
     },
     {
       "index": 144,
+      "title": "הטיול הגדול",
+      "alt_titles": [],
+      "opening_line": "יצאנו בבקר אלול לצעוד ארבעים קילומטר",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 7,
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042080205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4683"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1010694"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "להקת הנח\"ל",
+        "רחלי חיים",
+        "מיקי קם",
+        "אסנת פז",
+        "החרצופים",
+        "הינשופים",
+        "ורדה זמיר ויונתן בר גיורא"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "1 נעמי שמר אסיף",
+        "שירי נעמי שמר",
+        "1 לטיול יצאנו",
+        "1 שירי טיול",
+        "1 שירת נעמי דיסק",
+        "1953-1968 להקת הנח\"ל",
+        "2 אוסף",
+        "7 אוסף מס",
+        "אצלנו בחצר",
+        "אצלנו בפסנתר",
+        "אסיף",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - כל השירים"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "g-477LqGTr4",
+        "url": "https://www.youtube.com/watch?v=g-477LqGTr4",
+        "video_title": "הטיול הגדול",
+        "channel": "Release - Topic",
+        "duration": "2:55",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "Po8BzNZK6nc",
+          "url": "https://www.youtube.com/watch?v=Po8BzNZK6nc",
+          "video_title": "שיר עד - הטיול הגדול - מילים ולחן: נעמי שמר | ביצוע: להקת הנח\"ל, 1963 - Nahal Variety Group",
+          "channel": "שיר עד - Shir Ad",
+          "duration": "3:24",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "VAR7BSSWmpw",
+          "url": "https://www.youtube.com/watch?v=VAR7BSSWmpw",
+          "video_title": "שיר ישראלי - רון בכר - הטיול הגדול  - להקת הנח\"ל  מילים ולחן: נעמי שמר",
+          "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+          "duration": "3:26",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "z-dJVu6Es6M",
+          "url": "https://www.youtube.com/watch?v=z-dJVu6Es6M",
+          "video_title": "מיקי קם - הטיול הגדול",
+          "channel": "Eyatn",
+          "duration": "3:49",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 112,
+      "canonical_score": 91.2,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 21,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 145,
       "title": "ספני שלמה המלך (לחן ב')",
       "alt_titles": [
         "ספני שלמה המלך",
@@ -22190,7 +22314,128 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 145,
+      "index": 146,
+      "title": "עוד לא אכלנו",
+      "alt_titles": [
+        "שיר האוכל"
+      ],
+      "opening_line": "אמר מי שאמר וטעמיו היו אתו",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 6,
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042150205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4696"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032990"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת הנח\"ל",
+        "להקות צה\"ל",
+        "מקהלה",
+        "מקהלת הדיסקונטאים",
+        "מקהלת נהריים",
+        "יענקלה מנדל",
+        "טוביה צפיר, שולה חן וחנן יובל",
+        "צוות ארץ נהדרת"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "1 נעמי שמר אסיף",
+        "1 DVD הלהקות הצבאיות",
+        "1953-1968 להקת הנח\"ל",
+        "2 DVD הלהקות הצבאיות",
+        "51 השירים לאייל",
+        "הלהיטים הגדולים-להקת הנח\"ל",
+        "להיטי הנח\"ל הלהיטים הגדולים",
+        "אסיף",
+        "נעמי שמר - אסיף"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "CMhfrA5uDjE",
+        "url": "https://www.youtube.com/watch?v=CMhfrA5uDjE",
+        "video_title": "עוד לא אכלנו",
+        "channel": "Release - Topic",
+        "duration": "2:57",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "0oHBUo9nsMc",
+          "url": "https://www.youtube.com/watch?v=0oHBUo9nsMc",
+          "video_title": "עוד לא אכלנו | להקת הנח\"ל עם אתי עמית | \"שמש במדבר\" משירי נעמי שמר",
+          "channel": "אתי עמית - הערוץ הרשמי",
+          "duration": "3:20",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "ErnaHqEOZ8Y",
+          "url": "https://www.youtube.com/watch?v=ErnaHqEOZ8Y",
+          "video_title": "להקת הנח''ל - עוד לא אכלנו [(נעמי שמר) נעמי שמר] - הקלטת-האלבום המקורית, 1963",
+          "channel": "Adi Kadmon",
+          "duration": "3:23",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "ZUUwM3kBOU8",
+          "url": "https://www.youtube.com/watch?v=ZUUwM3kBOU8",
+          "video_title": "להקת הנח\"ל - עוד לא אכלנו שום דבר",
+          "channel": "Guy Alon",
+          "duration": "2:59",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 111,
+      "canonical_score": 81.9,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "acum_versions_count": 13,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 147,
       "title": "תפוח בדבש",
       "alt_titles": [],
       "opening_line": "מה חדש תפוח בדבש",
@@ -22276,7 +22521,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 146,
+      "index": 148,
       "title": "מסעות בנימין מטודלה",
       "alt_titles": [],
       "opening_line": "עם אור שחר ביום לא עבות מעירו אשר",
@@ -22388,7 +22633,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 147,
+      "index": 149,
       "title": "שבולת ירוקת העין",
       "alt_titles": [
         "שבלת ירוקת העין",
@@ -22487,7 +22732,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 148,
+      "index": 150,
       "title": "הורה נחל עוז",
       "alt_titles": [
         "הורה נחל עז"
@@ -22554,7 +22799,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 149,
+      "index": 151,
       "title": "יום ח' בשבוע",
       "alt_titles": [
         "יום ח’ בשבוע",
@@ -22659,7 +22904,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 150,
+      "index": 152,
       "title": "יום ח' בשבוע",
       "alt_titles": [
         "יום ח’ בשבוע",
@@ -22763,7 +23008,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 151,
+      "index": 153,
       "title": "אני ואחא רון",
       "alt_titles": [],
       "opening_line": "כשרון אחי ואנכי נולדנו תאומים לי קראו",
@@ -22836,7 +23081,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 152,
+      "index": 154,
       "title": "בקיץ",
       "alt_titles": [],
       "opening_line": "בקיץ הוא אותה אהב בחרף עזבה",
@@ -22949,7 +23194,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 153,
+      "index": 155,
       "title": "בתיה הסיירת",
       "alt_titles": [
         "בתיה הסירת"
@@ -23010,7 +23255,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 154,
+      "index": 156,
       "title": "ירדנה",
       "alt_titles": [],
       "opening_line": "תכירו שמי ירדנה ילדות עוד קטנטונת",
@@ -23096,7 +23341,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 155,
+      "index": 157,
       "title": "קרנבל",
       "alt_titles": [],
       "opening_line": "שוב נתבים זקוקים לשמים כבר הרקיע הפך",
@@ -23179,7 +23424,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 156,
+      "index": 158,
       "title": "בלדה על מושבה נידחת",
       "alt_titles": [
         "בלדה על מושבה נדחת",
@@ -23240,7 +23485,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 157,
+      "index": 159,
       "title": "היי שלי",
       "alt_titles": [
         "הי שלי לי די בפת במלח",
@@ -23303,7 +23548,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 158,
+      "index": 160,
       "title": "נעלה צפונה",
       "alt_titles": [],
       "opening_line": "כבר ירדו פלגים לחולה מלבנון ומחרמון",
@@ -23369,7 +23614,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 159,
+      "index": 161,
       "title": "מי רוכב על מי",
       "alt_titles": [],
       "opening_line": "כשבא אלברטו לצבא כן המפקד ישבו עליו ברכיבה",
@@ -23436,7 +23681,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 160,
+      "index": 162,
       "title": "אל מחנה השחרורים",
       "alt_titles": [
         "אל מחנה שחרורים"
@@ -23496,7 +23741,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 161,
+      "index": 163,
       "title": "רות ושות'",
       "alt_titles": [
         "'רות ושות"
@@ -23556,7 +23801,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 162,
+      "index": 164,
       "title": "חיילים יצאו לדרך",
       "alt_titles": [
         "חילים יצאו לדרך",
@@ -23683,7 +23928,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 163,
+      "index": 165,
       "title": "מה אמרו הציפורים (לחן א')",
       "alt_titles": [
         "מה אמרו הצפרים",
@@ -23805,7 +24050,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 164,
+      "index": 166,
       "title": "מה אמרו הציפורים (לחן א')",
       "alt_titles": [
         "מה אמרו הצפרים",
@@ -23925,7 +24170,7 @@
       "year_source": ""
     },
     {
-      "index": 165,
+      "index": 167,
       "title": "מה אמרו הציפורים (לחן ב')",
       "alt_titles": [
         "מה אמרו הצפרים",
@@ -24035,7 +24280,520 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 166,
+      "index": 168,
+      "title": "סוף העולם",
+      "alt_titles": [
+        "סוף העולם אמצע המדבר שם הכל שעמום"
+      ],
+      "opening_line": "סוף העולם אמצע המדבר שבתון שעמום",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 2,
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043710205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026094"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת הנח\"ל"
+      ],
+      "catalog_albums": [
+        "חיילים יצאו לזמר-ב",
+        "שמר - מד 48"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "C-rohkw6OX8",
+        "url": "https://www.youtube.com/watch?v=C-rohkw6OX8",
+        "video_title": "סוף העולם - להקת הנח\"ל (1963)",
+        "channel": "ללי שמר",
+        "duration": "3:08",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר (1963)",
+        "score": 4000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "AUm3hkHaOKo",
+          "url": "https://www.youtube.com/watch?v=AUm3hkHaOKo",
+          "video_title": "סוף העולם",
+          "channel": "Release - Topic",
+          "duration": "3:07",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "DY0Cw2wP6kM",
+          "url": "https://www.youtube.com/watch?v=DY0Cw2wP6kM",
+          "video_title": "שיר עד - סוף העולם - מילים ולחן: נעמי שמר | ביצוע: להקת הנח\"ל, 1964 - The Nahal Troupe",
+          "channel": "שיר עד - Shir Ad",
+          "duration": "3:22",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "d9pbNfB26wc",
+          "url": "https://www.youtube.com/watch?v=d9pbNfB26wc",
+          "video_title": "שיר עד - סוף העולם - מילים ולחן: נעמי שמר | שירה: חיים טופול, 1966 - Chaim Topol",
+          "channel": "שיר עד - Shir Ad",
+          "duration": "3:54",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 107,
+      "canonical_score": 15.0,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 1,
+      "dual_role": "original_performance",
+      "ver_idx": 1,
+      "ver_total": 2,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "video_title",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 169,
+      "title": "בלי מילים",
+      "alt_titles": [
+        "בלי מלים"
+      ],
+      "opening_line": "",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 3,
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046280205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473750"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת הנח\"ל"
+      ],
+      "catalog_albums": [],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "EEq9IuWDBlM",
+        "url": "https://www.youtube.com/watch?v=EEq9IuWDBlM",
+        "video_title": "בלי מילים",
+        "channel": "Release - Topic",
+        "duration": "1:48",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [],
+      "chrono_index": 108,
+      "canonical_score": 14.6,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 1,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 170,
+      "title": "בלדה על סל תפירה",
+      "alt_titles": [
+        "איפה הימים"
+      ],
+      "opening_line": "עלמה צנועה תמיד היתה נוהגת לשבת לה",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 4,
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042690205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473751"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת הנח\"ל"
+      ],
+      "catalog_albums": [
+        "הד 24 (1), 76"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "pUFhGuyD6j4",
+        "url": "https://www.youtube.com/watch?v=pUFhGuyD6j4",
+        "video_title": "בלדה על סל תפירה",
+        "channel": "Release - Topic",
+        "duration": "3:00",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [],
+      "chrono_index": 109,
+      "canonical_score": 14.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 1,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 171,
+      "title": "מדם בלוזון המרגלת",
+      "alt_titles": [
+        "מדאם בלוזון המרגלת",
+        "מאדם בלוזון המרגלת",
+        "מאדאם בלוזון המרגלת"
+      ],
+      "opening_line": "נא לכבות את החשמל על יד הדלת",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 5,
+      "dual_role": "original_performance",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043740205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4748"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021697"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "להקת הנח\"ל",
+        "שושיק שני",
+        "שרון איסבין",
+        "מירי אלוני",
+        "תזמורת סימפונט רעננה"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "נעמי שמר - כל השירים"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "LYoIOT8VvK0",
+        "url": "https://www.youtube.com/watch?v=LYoIOT8VvK0",
+        "video_title": "מדם בלוזון המרגלת",
+        "channel": "Release - Topic",
+        "duration": "2:15",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "xdj8UWyGpFg",
+          "url": "https://www.youtube.com/watch?v=xdj8UWyGpFg",
+          "video_title": "מדאם בלוזון המרגלת מאת נעמי שמר, שרה נעמי שמר, עיבד יצחק גרציאני",
+          "channel": "ללי שמר",
+          "duration": "2:44",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "b9Vxv861vb4",
+          "url": "https://www.youtube.com/watch?v=b9Vxv861vb4",
+          "video_title": "מאדם בלוזון המרגלת | להקת הנח\"ל ואתי עמית | מתוך \"שמש במדבר\"",
+          "channel": "אתי עמית - הערוץ הרשמי",
+          "duration": "2:34",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 110,
+      "canonical_score": 46.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 7,
+      "ver_idx": 1,
+      "ver_total": 2,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 172,
+      "title": "מדם בלוזון המרגלת",
+      "alt_titles": [
+        "מדאם בלוזון המרגלת",
+        "מאדם בלוזון המרגלת",
+        "מאדאם בלוזון המרגלת"
+      ],
+      "opening_line": "נא לכבות את החשמל על יד הדלת",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "dual_role": "naomi_performance",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043740205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4748"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021697"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "להקת הנח\"ל",
+        "שושיק שני",
+        "שרון איסבין",
+        "מירי אלוני",
+        "תזמורת סימפונט רעננה"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "נעמי שמר - כל השירים"
+      ],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "xdj8UWyGpFg",
+        "url": "https://www.youtube.com/watch?v=xdj8UWyGpFg",
+        "video_title": "מדאם בלוזון המרגלת מאת נעמי שמר, שרה נעמי שמר, עיבד יצחק גרציאני",
+        "channel": "ללי שמר",
+        "duration": "2:44",
+        "description": "הקלטה נדירה של \"מדאם בלוזון המרגלת\" מאת נעמי שמר שנכתב במקורו ללהקת הנח\"ל (1963) והפעם כעבור כמה שנים מפי המחברת עצמה בעיבוד ...",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "נעמי שמר שרה נעמי שמר",
+        "score": 2837
+      },
+      "alternative_videos": [
+        {
+          "video_id": "LYoIOT8VvK0",
+          "url": "https://www.youtube.com/watch?v=LYoIOT8VvK0",
+          "video_title": "מדם בלוזון המרגלת",
+          "channel": "Release - Topic",
+          "duration": "2:15",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "b9Vxv861vb4",
+          "url": "https://www.youtube.com/watch?v=b9Vxv861vb4",
+          "video_title": "מאדם בלוזון המרגלת | להקת הנח\"ל ואתי עמית | מתוך \"שמש במדבר\"",
+          "channel": "אתי עמית - הערוץ הרשמי",
+          "duration": "2:34",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 666,
+      "canonical_score": 46.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 7,
+      "ver_idx": 2,
+      "ver_total": 2,
+      "song_year": "1963",
+      "recording_year": "",
+      "year_source": "",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
+    },
+    {
+      "index": 173,
+      "title": "אצל ורדה השמנה",
+      "alt_titles": [],
+      "opening_line": "תשע בערב אצל ורדה השמנה יש אוירה ומשקאות",
+      "year": "1963",
+      "album_group": "שמש במדבר (להקת הנח\"ל)",
+      "album_track_number": 10,
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044390205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473752"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת הנח\"ל"
+      ],
+      "catalog_albums": [
+        "הד 24 (1), 85"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "SfPOduJnKvk",
+        "url": "https://www.youtube.com/watch?v=SfPOduJnKvk",
+        "video_title": "אצל ורדה השמנה",
+        "channel": "Release - Topic",
+        "duration": "2:17",
+        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת הנח\"ל",
+        "matched_album": "שמש במדבר",
+        "score": 4000
+      },
+      "alternative_videos": [],
+      "chrono_index": 115,
+      "canonical_score": 14.2,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 1,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1963",
+      "recording_year": "1963",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
+      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+    },
+    {
+      "index": 174,
       "title": "זהירות בונים כאן",
       "alt_titles": [
         "זהירות, בונים!",
@@ -24169,7 +24927,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 167,
+      "index": 175,
       "title": "זהירות בונים כאן",
       "alt_titles": [
         "זהירות, בונים!",
@@ -24303,7 +25061,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 168,
+      "index": 176,
       "title": "מצד אל צד",
       "alt_titles": [
         "טויסט"
@@ -24371,7 +25129,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 169,
+      "index": 177,
       "title": "שיר השייטת",
       "alt_titles": [
         "שיר השיטת",
@@ -24443,7 +25201,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 170,
+      "index": 178,
       "title": "שיר לחג עשור",
       "alt_titles": [
         "כל הבקר הכנרת לא חדלה לסער"
@@ -24577,7 +25335,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 171,
+      "index": 179,
       "title": "שיר לחג עשור",
       "alt_titles": [
         "כל הבקר הכנרת לא חדלה לסער"
@@ -24711,7 +25469,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 172,
+      "index": 180,
       "title": "שיר המכביה",
       "alt_titles": [
         "כאן מכביה",
@@ -24811,7 +25569,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 173,
+      "index": 181,
       "title": "עיר ואם",
       "alt_titles": [],
       "opening_line": "עיר ואם לב פועם עין כל רואה",
@@ -24930,7 +25688,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 174,
+      "index": 182,
       "title": "יובל",
       "alt_titles": [],
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
@@ -25051,7 +25809,7 @@
       "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
-      "index": 175,
+      "index": 183,
       "title": "רב האור והתכלת",
       "alt_titles": [],
       "opening_line": "רב האור והתכלת וכלי בהם טובלת היום",
@@ -25201,7 +25959,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 176,
+      "index": 184,
       "title": "בא הגדוד",
       "alt_titles": [
         "הגיע גדוד אל המושב באנו אל המושב"
@@ -25290,7 +26048,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 177,
+      "index": 185,
       "title": "רומנס בכפר",
       "alt_titles": [
         "ערב טוב"
@@ -25370,7 +26128,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 178,
+      "index": 186,
       "title": "שיר הבר",
       "alt_titles": [
         "טנגו",
@@ -25491,7 +26249,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 179,
+      "index": 187,
       "title": "סמוך על התרנגול",
       "alt_titles": [
         "תרנגול בן גבר",
@@ -25626,7 +26384,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 180,
+      "index": 188,
       "title": "חפש את האישה",
       "alt_titles": [
         "חפש את האשה"
@@ -25715,7 +26473,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
-      "index": 181,
+      "index": 189,
       "title": "שיר עבודה",
       "alt_titles": [
         "ארוך התלם",
@@ -25777,7 +26535,7 @@
       "display_note": "מוכר גם בשם 'ארוך התלם' (רצועה 11 בתקליט המחזמר מ-1965)"
     },
     {
-      "index": 182,
+      "index": 190,
       "title": "כף",
       "alt_titles": [],
       "opening_line": "",
@@ -25839,7 +26597,7 @@
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "index": 183,
+      "index": 191,
       "title": "מגדל בודד",
       "alt_titles": [],
       "opening_line": "מגדל בודד בלילה אורו נודד בלילה",
@@ -25933,7 +26691,7 @@
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "index": 184,
+      "index": 192,
       "title": "בלדה מודרנית",
       "alt_titles": [],
       "opening_line": "כשהוא היה אדם פעוט עולל בין עוללים",
@@ -25994,7 +26752,7 @@
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 185,
+      "index": 193,
       "title": "קיצור החדשות",
       "alt_titles": [
         "קצור החדשות",
@@ -26078,7 +26836,7 @@
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 186,
+      "index": 194,
       "title": "מצעד האביב",
       "alt_titles": [],
       "opening_line": "אם יבשו שלוליות ואם פרחו הפרדסים",
@@ -26213,7 +26971,7 @@
       "musical": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 187,
+      "index": 195,
       "title": "ספני שלמה המלך (לחן א')",
       "alt_titles": [
         "ספני שלמה המלך",
@@ -26294,7 +27052,7 @@
       "musical": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 188,
+      "index": 196,
       "title": "השד יודע",
       "alt_titles": [],
       "opening_line": "מה פתאום קבלתי שושנה מאלמוני",
@@ -26390,7 +27148,7 @@
       "musical": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 189,
+      "index": 197,
       "title": "אוכל אדם",
       "alt_titles": [
         "אוכל-אדם"
@@ -26485,7 +27243,7 @@
       "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
     },
     {
-      "index": 190,
+      "index": 198,
       "title": "עשרת הצדיקים",
       "alt_titles": [
         "כצעקתה הכצעקתה"
@@ -26553,766 +27311,6 @@
       "year_source": "canonical_album",
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
       "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
-    },
-    {
-      "index": 191,
-      "title": "סוף העולם",
-      "alt_titles": [
-        "סוף העולם אמצע המדבר שם הכל שעמום"
-      ],
-      "opening_line": "סוף העולם אמצע המדבר שבתון שעמום",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 2,
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043710205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026094"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת הנח\"ל"
-      ],
-      "catalog_albums": [
-        "חיילים יצאו לזמר-ב",
-        "שמר - מד 48"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "C-rohkw6OX8",
-        "url": "https://www.youtube.com/watch?v=C-rohkw6OX8",
-        "video_title": "סוף העולם - להקת הנח\"ל (1963)",
-        "channel": "ללי שמר",
-        "duration": "3:08",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר (1963)",
-        "score": 4000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "AUm3hkHaOKo",
-          "url": "https://www.youtube.com/watch?v=AUm3hkHaOKo",
-          "video_title": "סוף העולם",
-          "channel": "Release - Topic",
-          "duration": "3:07",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "DY0Cw2wP6kM",
-          "url": "https://www.youtube.com/watch?v=DY0Cw2wP6kM",
-          "video_title": "שיר עד - סוף העולם - מילים ולחן: נעמי שמר | ביצוע: להקת הנח\"ל, 1964 - The Nahal Troupe",
-          "channel": "שיר עד - Shir Ad",
-          "duration": "3:22",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "d9pbNfB26wc",
-          "url": "https://www.youtube.com/watch?v=d9pbNfB26wc",
-          "video_title": "שיר עד - סוף העולם - מילים ולחן: נעמי שמר | שירה: חיים טופול, 1966 - Chaim Topol",
-          "channel": "שיר עד - Shir Ad",
-          "duration": "3:54",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 107,
-      "canonical_score": 15.0,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 1,
-      "dual_role": "original_performance",
-      "ver_idx": 1,
-      "ver_total": 2,
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "video_title",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 192,
-      "title": "בלי מילים",
-      "alt_titles": [
-        "בלי מלים"
-      ],
-      "opening_line": "",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 3,
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046280205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473750"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת הנח\"ל"
-      ],
-      "catalog_albums": [],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "EEq9IuWDBlM",
-        "url": "https://www.youtube.com/watch?v=EEq9IuWDBlM",
-        "video_title": "בלי מילים",
-        "channel": "Release - Topic",
-        "duration": "1:48",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [],
-      "chrono_index": 108,
-      "canonical_score": 14.6,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 1,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 193,
-      "title": "בלדה על סל תפירה",
-      "alt_titles": [
-        "איפה הימים"
-      ],
-      "opening_line": "עלמה צנועה תמיד היתה נוהגת לשבת לה",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 4,
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042690205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473751"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת הנח\"ל"
-      ],
-      "catalog_albums": [
-        "הד 24 (1), 76"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "pUFhGuyD6j4",
-        "url": "https://www.youtube.com/watch?v=pUFhGuyD6j4",
-        "video_title": "בלדה על סל תפירה",
-        "channel": "Release - Topic",
-        "duration": "3:00",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [],
-      "chrono_index": 109,
-      "canonical_score": 14.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 1,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 194,
-      "title": "מדם בלוזון המרגלת",
-      "alt_titles": [
-        "מדאם בלוזון המרגלת",
-        "מאדם בלוזון המרגלת",
-        "מאדאם בלוזון המרגלת"
-      ],
-      "opening_line": "נא לכבות את החשמל על יד הדלת",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 5,
-      "dual_role": "original_performance",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043740205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4748"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021697"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "להקת הנח\"ל",
-        "שושיק שני",
-        "שרון איסבין",
-        "מירי אלוני",
-        "תזמורת סימפונט רעננה"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "נעמי שמר - כל השירים"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "LYoIOT8VvK0",
-        "url": "https://www.youtube.com/watch?v=LYoIOT8VvK0",
-        "video_title": "מדם בלוזון המרגלת",
-        "channel": "Release - Topic",
-        "duration": "2:15",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "xdj8UWyGpFg",
-          "url": "https://www.youtube.com/watch?v=xdj8UWyGpFg",
-          "video_title": "מדאם בלוזון המרגלת מאת נעמי שמר, שרה נעמי שמר, עיבד יצחק גרציאני",
-          "channel": "ללי שמר",
-          "duration": "2:44",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "b9Vxv861vb4",
-          "url": "https://www.youtube.com/watch?v=b9Vxv861vb4",
-          "video_title": "מאדם בלוזון המרגלת | להקת הנח\"ל ואתי עמית | מתוך \"שמש במדבר\"",
-          "channel": "אתי עמית - הערוץ הרשמי",
-          "duration": "2:34",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 110,
-      "canonical_score": 46.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 7,
-      "ver_idx": 1,
-      "ver_total": 2,
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 195,
-      "title": "מדם בלוזון המרגלת",
-      "alt_titles": [
-        "מדאם בלוזון המרגלת",
-        "מאדם בלוזון המרגלת",
-        "מאדאם בלוזון המרגלת"
-      ],
-      "opening_line": "נא לכבות את החשמל על יד הדלת",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "dual_role": "naomi_performance",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043740205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4748"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021697"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "להקת הנח\"ל",
-        "שושיק שני",
-        "שרון איסבין",
-        "מירי אלוני",
-        "תזמורת סימפונט רעננה"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "נעמי שמר - כל השירים"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "xdj8UWyGpFg",
-        "url": "https://www.youtube.com/watch?v=xdj8UWyGpFg",
-        "video_title": "מדאם בלוזון המרגלת מאת נעמי שמר, שרה נעמי שמר, עיבד יצחק גרציאני",
-        "channel": "ללי שמר",
-        "duration": "2:44",
-        "description": "הקלטה נדירה של \"מדאם בלוזון המרגלת\" מאת נעמי שמר שנכתב במקורו ללהקת הנח\"ל (1963) והפעם כעבור כמה שנים מפי המחברת עצמה בעיבוד ...",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "נעמי שמר שרה נעמי שמר",
-        "score": 2837
-      },
-      "alternative_videos": [
-        {
-          "video_id": "LYoIOT8VvK0",
-          "url": "https://www.youtube.com/watch?v=LYoIOT8VvK0",
-          "video_title": "מדם בלוזון המרגלת",
-          "channel": "Release - Topic",
-          "duration": "2:15",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "b9Vxv861vb4",
-          "url": "https://www.youtube.com/watch?v=b9Vxv861vb4",
-          "video_title": "מאדם בלוזון המרגלת | להקת הנח\"ל ואתי עמית | מתוך \"שמש במדבר\"",
-          "channel": "אתי עמית - הערוץ הרשמי",
-          "duration": "2:34",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 666,
-      "canonical_score": 46.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 7,
-      "ver_idx": 2,
-      "ver_total": 2,
-      "song_year": "1963",
-      "recording_year": "",
-      "year_source": "",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
-    },
-    {
-      "index": 196,
-      "title": "עוד לא אכלנו",
-      "alt_titles": [
-        "שיר האוכל"
-      ],
-      "opening_line": "אמר מי שאמר וטעמיו היו אתו",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 6,
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042150205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4696"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032990"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת הנח\"ל",
-        "להקות צה\"ל",
-        "מקהלה",
-        "מקהלת הדיסקונטאים",
-        "מקהלת נהריים",
-        "יענקלה מנדל",
-        "טוביה צפיר, שולה חן וחנן יובל",
-        "צוות ארץ נהדרת"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "1 נעמי שמר אסיף",
-        "1 DVD הלהקות הצבאיות",
-        "1953-1968 להקת הנח\"ל",
-        "2 DVD הלהקות הצבאיות",
-        "51 השירים לאייל",
-        "הלהיטים הגדולים-להקת הנח\"ל",
-        "להיטי הנח\"ל הלהיטים הגדולים",
-        "אסיף",
-        "נעמי שמר - אסיף"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "CMhfrA5uDjE",
-        "url": "https://www.youtube.com/watch?v=CMhfrA5uDjE",
-        "video_title": "עוד לא אכלנו",
-        "channel": "Release - Topic",
-        "duration": "2:57",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "0oHBUo9nsMc",
-          "url": "https://www.youtube.com/watch?v=0oHBUo9nsMc",
-          "video_title": "עוד לא אכלנו | להקת הנח\"ל עם אתי עמית | \"שמש במדבר\" משירי נעמי שמר",
-          "channel": "אתי עמית - הערוץ הרשמי",
-          "duration": "3:20",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "ErnaHqEOZ8Y",
-          "url": "https://www.youtube.com/watch?v=ErnaHqEOZ8Y",
-          "video_title": "להקת הנח''ל - עוד לא אכלנו [(נעמי שמר) נעמי שמר] - הקלטת-האלבום המקורית, 1963",
-          "channel": "Adi Kadmon",
-          "duration": "3:23",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "ZUUwM3kBOU8",
-          "url": "https://www.youtube.com/watch?v=ZUUwM3kBOU8",
-          "video_title": "להקת הנח\"ל - עוד לא אכלנו שום דבר",
-          "channel": "Guy Alon",
-          "duration": "2:59",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 111,
-      "canonical_score": 81.9,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 13,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 197,
-      "title": "הטיול הגדול",
-      "alt_titles": [],
-      "opening_line": "יצאנו בבקר אלול לצעוד ארבעים קילומטר",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 7,
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042080205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4683"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1010694"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "להקת הנח\"ל",
-        "רחלי חיים",
-        "מיקי קם",
-        "אסנת פז",
-        "החרצופים",
-        "הינשופים",
-        "ורדה זמיר ויונתן בר גיורא"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "1 נעמי שמר אסיף",
-        "שירי נעמי שמר",
-        "1 לטיול יצאנו",
-        "1 שירי טיול",
-        "1 שירת נעמי דיסק",
-        "1953-1968 להקת הנח\"ל",
-        "2 אוסף",
-        "7 אוסף מס",
-        "אצלנו בחצר",
-        "אצלנו בפסנתר",
-        "אסיף",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - כל השירים"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "g-477LqGTr4",
-        "url": "https://www.youtube.com/watch?v=g-477LqGTr4",
-        "video_title": "הטיול הגדול",
-        "channel": "Release - Topic",
-        "duration": "2:55",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "Po8BzNZK6nc",
-          "url": "https://www.youtube.com/watch?v=Po8BzNZK6nc",
-          "video_title": "שיר עד - הטיול הגדול - מילים ולחן: נעמי שמר | ביצוע: להקת הנח\"ל, 1963 - Nahal Variety Group",
-          "channel": "שיר עד - Shir Ad",
-          "duration": "3:24",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "VAR7BSSWmpw",
-          "url": "https://www.youtube.com/watch?v=VAR7BSSWmpw",
-          "video_title": "שיר ישראלי - רון בכר - הטיול הגדול  - להקת הנח\"ל  מילים ולחן: נעמי שמר",
-          "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
-          "duration": "3:26",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "z-dJVu6Es6M",
-          "url": "https://www.youtube.com/watch?v=z-dJVu6Es6M",
-          "video_title": "מיקי קם - הטיול הגדול",
-          "channel": "Eyatn",
-          "duration": "3:49",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 112,
-      "canonical_score": 91.2,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 21,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
-    },
-    {
-      "index": 198,
-      "title": "אצל ורדה השמנה",
-      "alt_titles": [],
-      "opening_line": "תשע בערב אצל ורדה השמנה יש אוירה ומשקאות",
-      "year": "1963",
-      "album_group": "שמש במדבר (להקת הנח\"ל)",
-      "album_track_number": 10,
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044390205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1473752"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת הנח\"ל"
-      ],
-      "catalog_albums": [
-        "הד 24 (1), 85"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "SfPOduJnKvk",
-        "url": "https://www.youtube.com/watch?v=SfPOduJnKvk",
-        "video_title": "אצל ורדה השמנה",
-        "channel": "Release - Topic",
-        "duration": "2:17",
-        "description": "Provided to YouTube · להקת הנח\"ל · מתוך האלבום: שמש במדבר",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת הנח\"ל",
-        "matched_album": "שמש במדבר",
-        "score": 4000
-      },
-      "alternative_videos": [],
-      "chrono_index": 115,
-      "canonical_score": 14.2,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 1,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1963",
-      "recording_year": "1963",
-      "year_source": "canonical_album",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
     },
     {
       "index": 199,
