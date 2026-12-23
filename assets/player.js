@@ -1358,7 +1358,7 @@ function updateNowPlayingCard(s) {
           : `<span>${esc(s.role_label)}</span>`
       );
     }
-    if (s.co_creators) {
+    if (s.co_creators && (!s.role_label || !s.role_label.includes(s.co_creators))) {
       creditParts.push(`<span>שותפים ליצירה: ${esc(s.co_creators)}</span>`);
     }
     if (s.musical) {
