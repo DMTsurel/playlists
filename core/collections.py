@@ -317,8 +317,7 @@ def resolve_collections(
                         continue
                     if raw_title in seen_titles:
                         continue
-            if not is_composer_primary:
-                seen_titles.add(raw_title)
+            seen_titles.add(raw_title)
             seen_vids.add(vid)
             picked.append((entry, sjs))
 
