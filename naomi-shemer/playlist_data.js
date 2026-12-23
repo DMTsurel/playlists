@@ -46161,6 +46161,98 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 605,
+      "chrono_n": 392,
+      "canon_score": 210.3,
+      "acum_v": 24,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "חליל מקנה-סוף [ביצוע: נתנאלה] (1977)",
+      "raw_title": "חליל מקנה-סוף",
+      "alt_titles": [
+        "חליל מקנה סוף",
+        "ידידי עשה חליל לי מקנה ירוק של סוף",
+        "ידידי עשה חליל לי מקנה ירק של סוף"
+      ],
+      "ver_idx": 3,
+      "ver_total": 3,
+      "year": "1977",
+      "rec_year": "1977",
+      "song_year": "1962",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "JAY_uZjqmIA",
+      "vtitle": "חליל מקנה סוף",
+      "ch": "Netanela - Topic",
+      "dur": "2:02",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "נתנאלה",
+      "alb": "הטיול הקטן – כל שירי נעמי שמר לילדים",
+      "alb_group": "הטיול הקטן – כל שירי נעמי שמר לילדים",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "ידידי עשה חליל לי מקנה ירק של סוף",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041840205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4729"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1015555"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "wP2eXGYKT0w",
+          "vtitle": "נתנאלה חליל מקנה סוף",
+          "ch": "נוסטלגיה ישראלית",
+          "dur": "2:02",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "blJooo_JcHA",
+          "vtitle": "חליל מקנה סוף - רוחמה רז (1977)",
+          "ch": "רוחמה רז - הערוץ הרשמי",
+          "dur": "2:15",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "kYitjm6rqM4",
+          "vtitle": "חליל מקנה סוף - שולי נתן",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "2:07",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "04AcSZS8K3s",
+          "vtitle": "נעמי שמר - חליל מקנה סוף",
+          "ch": "כאן | מוזיקה",
+          "dur": "4:10",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qrvKQtQgb2s",
+          "vtitle": "חליל מקנה סוף",
+          "ch": "Shuly Natan - Topic",
+          "dur": "1:58",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 606,
       "chrono_n": 59,
       "canon_score": 62.4,
       "acum_v": 15,
@@ -46227,7 +46319,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 606,
+      "n": 607,
       "chrono_n": 203,
       "canon_score": 62.4,
       "acum_v": 15,
@@ -46294,7 +46386,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 607,
+      "n": 608,
       "chrono_n": 55,
       "canon_score": 28.6,
       "acum_v": 5,
@@ -46351,7 +46443,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "אריק איינשטיין, רחל אטאס ויוסי פרוסט"
     },
     {
-      "n": 608,
+      "n": 609,
       "chrono_n": 183,
       "canon_score": 106.5,
       "acum_v": 12,
@@ -46422,7 +46514,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 609,
+      "n": 610,
       "chrono_n": 599,
       "canon_score": 198.9,
       "acum_v": 16,
@@ -46496,7 +46588,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 610,
+      "n": 611,
       "chrono_n": 597,
       "canon_score": 198.9,
       "acum_v": 16,
@@ -46570,7 +46662,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 611,
+      "n": 612,
       "chrono_n": 32,
       "canon_score": 112.3,
       "acum_v": 14,
@@ -46660,7 +46752,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "סולנית: מזל שמור"
     },
     {
-      "n": 612,
+      "n": 613,
       "chrono_n": 33,
       "canon_score": 112.3,
       "acum_v": 14,
@@ -46749,7 +46841,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 613,
+      "n": 614,
       "chrono_n": 2,
       "canon_score": 17.7,
       "acum_v": 2,
@@ -46807,7 +46899,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 614,
+      "n": 615,
       "chrono_n": 23,
       "canon_score": 14.4,
       "acum_v": 1,
@@ -46865,7 +46957,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 615,
+      "n": 616,
       "chrono_n": 51,
       "canon_score": 92.2,
       "acum_v": 7,
@@ -46946,7 +47038,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 616,
+      "n": 617,
       "chrono_n": 7,
       "canon_score": 125.5,
       "acum_v": 23,
@@ -47033,7 +47125,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 617,
+      "n": 618,
       "chrono_n": 53,
       "canon_score": 125.5,
       "acum_v": 23,
@@ -47119,7 +47211,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 618,
+      "n": 619,
       "chrono_n": 622,
       "canon_score": 125.5,
       "acum_v": 23,
@@ -47213,7 +47305,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "הופעה חיה"
     },
     {
-      "n": 619,
+      "n": 620,
       "chrono_n": 5,
       "canon_score": 14.4,
       "acum_v": 1,
@@ -47278,7 +47370,7 @@ window.PLAYLIST_DATA = {
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "n": 620,
+      "n": 621,
       "chrono_n": 11,
       "canon_score": 22.9,
       "acum_v": 2,
@@ -47345,7 +47437,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 621,
+      "n": 622,
       "chrono_n": 54,
       "canon_score": 20.6,
       "acum_v": 1,
@@ -47403,7 +47495,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 622,
+      "n": 623,
       "chrono_n": 335,
       "canon_score": 94.7,
       "acum_v": 24,
@@ -47484,7 +47576,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 623,
+      "n": 624,
       "chrono_n": 99,
       "canon_score": 35.4,
       "acum_v": 2,
@@ -47549,7 +47641,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "אריק איינשטיין ואילנה רובינא"
     },
     {
-      "n": 624,
+      "n": 625,
       "chrono_n": 143,
       "canon_score": 15.0,
       "acum_v": 1,
@@ -47613,7 +47705,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 625,
+      "n": 626,
       "chrono_n": 211,
       "canon_score": 60.6,
       "acum_v": 7,
@@ -47698,7 +47790,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 626,
+      "n": 627,
       "chrono_n": 302,
       "canon_score": 60.6,
       "acum_v": 7,
@@ -47783,7 +47875,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 627,
+      "n": 628,
       "chrono_n": 210,
       "canon_score": 48.9,
       "acum_v": 7,
@@ -47866,7 +47958,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 628,
+      "n": 629,
       "chrono_n": 147,
       "canon_score": 44.6,
       "acum_v": 7,
@@ -47946,7 +48038,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 629,
+      "n": 630,
       "chrono_n": 272,
       "canon_score": 42.4,
       "acum_v": 2,
@@ -48022,7 +48114,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 630,
+      "n": 631,
       "chrono_n": 251,
       "canon_score": 33.6,
       "acum_v": 4,
@@ -48084,7 +48176,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 631,
+      "n": 632,
       "chrono_n": 398,
       "canon_score": 243.2,
       "acum_v": 50,
@@ -48154,7 +48246,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 632,
+      "n": 633,
       "chrono_n": 677,
       "canon_score": 42.7,
       "acum_v": 5,
@@ -48221,7 +48313,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 633,
+      "n": 634,
       "chrono_n": 552,
       "canon_score": 101.7,
       "acum_v": 6,
@@ -48291,7 +48383,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 634,
+      "n": 635,
       "chrono_n": 72,
       "canon_score": 21.4,
       "acum_v": 6,
@@ -48353,7 +48445,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 635,
+      "n": 636,
       "chrono_n": 98,
       "canon_score": 26.1,
       "acum_v": 1,
@@ -48415,7 +48507,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "סולנית: הדסה סיגלוב"
     },
     {
-      "n": 636,
+      "n": 637,
       "chrono_n": 100,
       "canon_score": 20.9,
       "acum_v": 5,
@@ -48476,7 +48568,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "סיאמית / תאילנדית"
     },
     {
-      "n": 637,
+      "n": 638,
       "chrono_n": 144,
       "canon_score": 12.9,
       "acum_v": 1,
@@ -48528,7 +48620,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 638,
+      "n": 639,
       "chrono_n": 235,
       "canon_score": 71.0,
       "acum_v": 12,
@@ -48602,7 +48694,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 639,
+      "n": 640,
       "chrono_n": 279,
       "canon_score": 29.1,
       "acum_v": 2,
@@ -48671,7 +48763,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 640,
+      "n": 641,
       "chrono_n": 618,
       "canon_score": 27.4,
       "acum_v": 4,
@@ -48734,7 +48826,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 641,
+      "n": 642,
       "chrono_n": 619,
       "canon_score": 23.8,
       "acum_v": 2,
@@ -48801,7 +48893,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 642,
+      "n": 643,
       "chrono_n": 689,
       "canon_score": 181.5,
       "acum_v": 14,
@@ -48878,7 +48970,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 643,
+      "n": 644,
       "chrono_n": 385,
       "canon_score": 27.5,
       "acum_v": 0,
@@ -48944,7 +49036,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 644,
+      "n": 645,
       "chrono_n": 387,
       "canon_score": 48.3,
       "acum_v": 4,
@@ -49021,7 +49113,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 645,
+      "n": 646,
       "chrono_n": 97,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -49098,7 +49190,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 646,
+      "n": 647,
       "chrono_n": 204,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -49184,98 +49276,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "שיר ערש לצבעים - נחמה הנדל",
           "ch": "רחל פרומן קומלוש",
           "dur": "2:01",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 647,
-      "chrono_n": 392,
-      "canon_score": 210.3,
-      "acum_v": 24,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות ושירי ילדים קאנוניים",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "חליל מקנה-סוף [ביצוע: נתנאלה] (1977)",
-      "raw_title": "חליל מקנה-סוף",
-      "alt_titles": [
-        "חליל מקנה סוף",
-        "ידידי עשה חליל לי מקנה ירוק של סוף",
-        "ידידי עשה חליל לי מקנה ירק של סוף"
-      ],
-      "ver_idx": 3,
-      "ver_total": 3,
-      "year": "1977",
-      "rec_year": "1977",
-      "song_year": "1962",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "JAY_uZjqmIA",
-      "vtitle": "חליל מקנה סוף",
-      "ch": "Netanela - Topic",
-      "dur": "2:02",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "נתנאלה",
-      "alb": "הטיול הקטן – כל שירי נעמי שמר לילדים",
-      "alb_group": "הטיול הקטן – כל שירי נעמי שמר לילדים",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "ידידי עשה חליל לי מקנה ירק של סוף",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041840205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4729"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1015555"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "wP2eXGYKT0w",
-          "vtitle": "נתנאלה חליל מקנה סוף",
-          "ch": "נוסטלגיה ישראלית",
-          "dur": "2:02",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "blJooo_JcHA",
-          "vtitle": "חליל מקנה סוף - רוחמה רז (1977)",
-          "ch": "רוחמה רז - הערוץ הרשמי",
-          "dur": "2:15",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "kYitjm6rqM4",
-          "vtitle": "חליל מקנה סוף - שולי נתן",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "2:07",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "04AcSZS8K3s",
-          "vtitle": "נעמי שמר - חליל מקנה סוף",
-          "ch": "כאן | מוזיקה",
-          "dur": "4:10",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "qrvKQtQgb2s",
-          "vtitle": "חליל מקנה סוף",
-          "ch": "Shuly Natan - Topic",
-          "dur": "1:58",
           "src": "same_song_performance"
         }
       ]
@@ -57190,7 +57190,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271495",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868347",
-      "yt_vid": "Pk0mm0ly7Og",
+      "yt_vid": "RoUjcDIWqwc",
       "arch": false
     },
     {
@@ -57250,7 +57250,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012400501",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2703173782",
-      "yt_vid": "erKzXsvfheA",
+      "yt_vid": "jOpau37GjhY",
       "arch": false
     },
     {
@@ -57280,7 +57280,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012400504",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2703173812",
-      "yt_vid": "PEamc15DDeY",
+      "yt_vid": "2vq22hm-TnI",
       "arch": false
     },
     {
@@ -57310,7 +57310,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012400506",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2703173832",
-      "yt_vid": "_JG62QmM-QE",
+      "yt_vid": "z91zsr8vHnU",
       "arch": false
     },
     {
@@ -57355,7 +57355,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087771",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241092",
-      "yt_vid": "EEkIbuhQ9dw",
+      "yt_vid": "lXCnVOsgJwo",
       "arch": false
     },
     {
@@ -57385,7 +57385,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1002400905",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/3537042461",
-      "yt_vid": "B86J0eynF9A",
+      "yt_vid": "nNMmAneQsLs",
       "arch": false
     },
     {
@@ -57445,7 +57445,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1060100436",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/131608220",
-      "yt_vid": "chuU4lFZ5iA",
+      "yt_vid": "vxQcorAdAXA",
       "arch": false
     },
     {
@@ -57700,7 +57700,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002356",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398950112",
-      "yt_vid": "weX6vsG96ZY",
+      "yt_vid": "mMEXXehlL54",
       "arch": false
     },
     {
@@ -57775,7 +57775,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010000254",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1027033972",
-      "yt_vid": "_qb0WUb7i5A",
+      "yt_vid": "CwORk-NwrQM",
       "arch": false
     },
     {
@@ -60745,7 +60745,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271480",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868197",
-      "yt_vid": "RoUjcDIWqwc",
+      "yt_vid": "XOJchlUhps0",
       "arch": false
     },
     {
@@ -60760,7 +60760,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001089178",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/686546712",
-      "yt_vid": "cXln3eAat5g",
+      "yt_vid": "Pk0mm0ly7Og",
       "arch": false
     },
     {
@@ -60775,7 +60775,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087782",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241202",
-      "yt_vid": "_6La2mK-PqU",
+      "yt_vid": "cXln3eAat5g",
       "arch": false
     },
     {
@@ -60790,7 +60790,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900699",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1687437297",
-      "yt_vid": "INHBTa-HfSM",
+      "yt_vid": "_6La2mK-PqU",
       "arch": false
     },
     {
@@ -60805,7 +60805,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1012400499",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2703173762",
-      "yt_vid": "jOpau37GjhY",
+      "yt_vid": "INHBTa-HfSM",
       "arch": false
     },
     {
@@ -60820,7 +60820,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1055700004",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/367527011",
-      "yt_vid": "l7qYqiPBzDY",
+      "yt_vid": "F25xFwezdxw",
       "arch": false
     },
     {
@@ -60835,7 +60835,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1060100439",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/131608226",
-      "yt_vid": "lXCnVOsgJwo",
+      "yt_vid": "d9pbNfB26wc",
       "arch": false
     },
     {
