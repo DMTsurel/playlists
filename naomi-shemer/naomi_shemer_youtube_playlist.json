@@ -25738,7 +25738,7 @@
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046350205171/NLI"
         }
       ],
-      "notes": "",
+      "notes": "מוכר גם בשם 'ארוך התלם' (רצועה 11 בתקליט המחזמר מ-1965)",
       "sources": [
         "nli"
       ],
@@ -25773,7 +25773,8 @@
       "recording_year": "1958",
       "year_source": "canonical_album",
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "המחזמר \"חמש חמש\""
+      "musical": "המחזמר \"חמש חמש\"",
+      "display_note": "מוכר גם בשם 'ארוך התלם' (רצועה 11 בתקליט המחזמר מ-1965)"
     },
     {
       "index": 182,
