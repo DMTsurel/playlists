@@ -43129,6 +43129,143 @@
     },
     {
       "index": 364,
+      "title": "כיתה בארץ",
+      "alt_titles": [
+        "כתה בארץ"
+      ],
+      "opening_line": "הבה אשיר על עשרה רעים",
+      "year": "1968",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: ע. הלל",
+      "co_creators_heb": "מילים: ע. הלל",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [
+        "צוות הווי נח\"ל"
+      ],
+      "catalog_albums": [
+        "אתר מינהל חברה ונוער, משרד החינוך"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "COoXTOZQYQ4",
+        "url": "https://www.youtube.com/watch?v=COoXTOZQYQ4",
+        "video_title": "כיתה בארץ - צוות הווי נח\"ל",
+        "channel": "ללי שמר",
+        "duration": "4:18",
+        "description": "מוזמנים להירשם לערוץ \"שיר עד\" לשימור הזמר העברי אל תשכחו ללחוץ על הפעמון . תודה. http://www.youtube.com/c/שירעד מילים: ע.",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "צוות הווי נח\"ל",
+        "matched_album": "צוות הווי נח\"ל (1968)",
+        "score": 1880
+      },
+      "alternative_videos": [
+        {
+          "video_id": "4Xt5gj8m7ds",
+          "url": "https://www.youtube.com/watch?v=4Xt5gj8m7ds",
+          "video_title": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
+          "channel": "שיר עד - Shir Ad",
+          "duration": "4:30",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 234,
+      "canonical_score": 6.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 0,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "1968",
+      "year_source": "manual_verified",
+      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
+    },
+    {
+      "index": 365,
+      "title": "לבנות שפיה",
+      "alt_titles": [],
+      "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
+      "year": "2013",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: חיים נחמן ביאליק",
+      "co_creators_heb": "מילים: חיים נחמן ביאליק",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033716550205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363615"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "תזמורת שפיה",
+        "רפי גורן"
+      ],
+      "catalog_albums": [
+        "משירי נעמי שמר"
+      ],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "mxCqvGI5iu0",
+        "url": "https://www.youtube.com/watch?v=mxCqvGI5iu0",
+        "video_title": "לבנות שפיה 3",
+        "channel": "רפי גורן",
+        "duration": "2:29",
+        "description": "מזהה יוטיוב מתוך מאגרי נעמי שמר (אקו\"ם / סטריאו ומונו / פזמונט)",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "רפי גורן",
+        "matched_album": "",
+        "score": 1810,
+        "performer_detail": "ביצוע ביתי"
+      },
+      "alternative_videos": [],
+      "chrono_index": 632,
+      "canonical_score": 10.2,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 2,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "2013",
+      "year_source": "manual_verified",
+      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
+    },
+    {
+      "index": 366,
       "title": "עמוק בטל",
       "alt_titles": [
         "עמוק בטל (טנא מלא כוכבים)",
@@ -43227,7 +43364,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 365,
+      "index": 367,
       "title": "האומנם",
       "alt_titles": [
         "האמנם",
@@ -43298,7 +43435,167 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 366,
+      "index": 368,
+      "title": "בשלו הפירות בגני",
+      "alt_titles": [
+        "אחותי",
+        "בשלו הפרות בגני"
+      ],
+      "opening_line": "בשלו הפרות בגני וירד לו הטל",
+      "year": "1960",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: אהרן זאב",
+      "co_creators_heb": "מילים: אהרן זאב",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045180205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050639"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נחמה (הלנה) הנדל"
+      ],
+      "catalog_albums": [
+        "שמר - הפ (א), 138"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "0re6w_ZITxg",
+        "url": "https://www.youtube.com/watch?v=0re6w_ZITxg",
+        "video_title": "בשלו הפירות בגני (אחותי) - שרה נחמה הנדל",
+        "channel": "ללי שמר",
+        "duration": "1:40",
+        "description": "Provided to YouTube by NMC United Entertainment Ltd בשלו הפירות בגני · Nechama Hendel נחמה הנדל ℗ 1965 Hed Arzi Ltd.",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "נחמה הנדל",
+        "matched_album": "נחמה הנדל",
+        "score": 3937
+      },
+      "alternative_videos": [
+        {
+          "video_id": "WfesepFfvOo",
+          "url": "https://www.youtube.com/watch?v=WfesepFfvOo",
+          "video_title": "בשלו הפירות בגני",
+          "channel": "Nechama Hendel - Topic",
+          "duration": "1:54",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 84,
+      "canonical_score": 16.4,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 2,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1960",
+      "recording_year": "1960",
+      "year_source": "archive_desc",
+      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
+    },
+    {
+      "index": 369,
+      "title": "שלום על הגלים",
+      "alt_titles": [],
+      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
+      "year": "1965",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: חיים חפר",
+      "co_creators_heb": "מילים: חיים חפר",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "גשר הירקון"
+      ],
+      "catalog_albums": [
+        "2גשר הירקון אוסף דיסק",
+        "שירונט"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "SOOmGDRVIK8",
+        "url": "https://www.youtube.com/watch?v=SOOmGDRVIK8",
+        "video_title": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
+        "channel": "רחל פרומן קומלוש",
+        "duration": "3:07",
+        "description": "שלום על הגלים שלישיית גשר הירקון 1965.שיר שנכתב על אניית שלום רוב הציורים והעבודות הדיגיטליות רחל פרומן קומלוש ואחת תצלום לא שלי.",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "שלישיית גשר הירקון",
+        "matched_album": "",
+        "score": 1840
+      },
+      "alternative_videos": [
+        {
+          "video_id": "2b-FSKAT8pI",
+          "url": "https://www.youtube.com/watch?v=2b-FSKAT8pI",
+          "video_title": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
+          "channel": "אבי דבש",
+          "duration": "2:56",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 136,
+      "canonical_score": 22.7,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
+      "acum_versions_count": 2,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1965",
+      "recording_year": "1965",
+      "year_source": "video_title",
+      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
+    },
+    {
+      "index": 370,
       "title": "בתכול השמים",
       "alt_titles": [
         "בתכול השמיים",
@@ -43390,7 +43687,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 367,
+      "index": 371,
       "title": "היה היתה עיר",
       "alt_titles": [
         "שכב הירדם",
@@ -43461,85 +43758,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 368,
-      "title": "בשלו הפירות בגני",
-      "alt_titles": [
-        "אחותי",
-        "בשלו הפרות בגני"
-      ],
-      "opening_line": "בשלו הפרות בגני וירד לו הטל",
-      "year": "1960",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: אהרן זאב",
-      "co_creators_heb": "מילים: אהרן זאב",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045180205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050639"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נחמה (הלנה) הנדל"
-      ],
-      "catalog_albums": [
-        "שמר - הפ (א), 138"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "0re6w_ZITxg",
-        "url": "https://www.youtube.com/watch?v=0re6w_ZITxg",
-        "video_title": "בשלו הפירות בגני (אחותי) - שרה נחמה הנדל",
-        "channel": "ללי שמר",
-        "duration": "1:40",
-        "description": "Provided to YouTube by NMC United Entertainment Ltd בשלו הפירות בגני · Nechama Hendel נחמה הנדל ℗ 1965 Hed Arzi Ltd.",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "נחמה הנדל",
-        "matched_album": "נחמה הנדל",
-        "score": 3937
-      },
-      "alternative_videos": [
-        {
-          "video_id": "WfesepFfvOo",
-          "url": "https://www.youtube.com/watch?v=WfesepFfvOo",
-          "video_title": "בשלו הפירות בגני",
-          "channel": "Nechama Hendel - Topic",
-          "duration": "1:54",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 84,
-      "canonical_score": 16.4,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 2,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1960",
-      "recording_year": "1960",
-      "year_source": "archive_desc",
-      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
-    },
-    {
-      "index": 369,
+      "index": 372,
       "title": "כי לא יהיה להם יום",
       "alt_titles": [],
       "opening_line": "כמה יפה השלג בחרמון",
@@ -43639,155 +43858,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 370,
-      "title": "שלום על הגלים",
-      "alt_titles": [],
-      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
-      "year": "1965",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: חיים חפר",
-      "co_creators_heb": "מילים: חיים חפר",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "גשר הירקון"
-      ],
-      "catalog_albums": [
-        "2גשר הירקון אוסף דיסק",
-        "שירונט"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "SOOmGDRVIK8",
-        "url": "https://www.youtube.com/watch?v=SOOmGDRVIK8",
-        "video_title": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
-        "channel": "רחל פרומן קומלוש",
-        "duration": "3:07",
-        "description": "שלום על הגלים שלישיית גשר הירקון 1965.שיר שנכתב על אניית שלום רוב הציורים והעבודות הדיגיטליות רחל פרומן קומלוש ואחת תצלום לא שלי.",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "שלישיית גשר הירקון",
-        "matched_album": "",
-        "score": 1840
-      },
-      "alternative_videos": [
-        {
-          "video_id": "2b-FSKAT8pI",
-          "url": "https://www.youtube.com/watch?v=2b-FSKAT8pI",
-          "video_title": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
-          "channel": "אבי דבש",
-          "duration": "2:56",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 136,
-      "canonical_score": 22.7,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 2,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1965",
-      "recording_year": "1965",
-      "year_source": "video_title",
-      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
-    },
-    {
-      "index": 371,
-      "title": "לבנות שפיה",
-      "alt_titles": [],
-      "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
-      "year": "2013",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: חיים נחמן ביאליק",
-      "co_creators_heb": "מילים: חיים נחמן ביאליק",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033716550205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363615"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "תזמורת שפיה",
-        "רפי גורן"
-      ],
-      "catalog_albums": [
-        "משירי נעמי שמר"
-      ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "selected_video": {
-        "video_id": "mxCqvGI5iu0",
-        "url": "https://www.youtube.com/watch?v=mxCqvGI5iu0",
-        "video_title": "לבנות שפיה 3",
-        "channel": "רפי גורן",
-        "duration": "2:29",
-        "description": "מזהה יוטיוב מתוך מאגרי נעמי שמר (אקו\"ם / סטריאו ומונו / פזמונט)",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
-        "matched_performer": "רפי גורן",
-        "matched_album": "",
-        "score": 1810,
-        "performer_detail": "ביצוע ביתי"
-      },
-      "alternative_videos": [],
-      "chrono_index": 632,
-      "canonical_score": 10.2,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 2,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "",
-      "recording_year": "2013",
-      "year_source": "manual_verified",
-      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
-    },
-    {
-      "index": 372,
+      "index": 373,
       "title": "מותי בא לי פתע",
       "alt_titles": [],
       "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
@@ -43870,7 +43941,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 373,
+      "index": 374,
       "title": "תישן חמודי תישן",
       "alt_titles": [
         "תישן חמודי"
@@ -43934,77 +44005,6 @@
       "song_year": "1968",
       "recording_year": "1968",
       "year_source": "topic_album",
-      "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
-    },
-    {
-      "index": 374,
-      "title": "כיתה בארץ",
-      "alt_titles": [
-        "כתה בארץ"
-      ],
-      "opening_line": "הבה אשיר על עשרה רעים",
-      "year": "1968",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: ע. הלל",
-      "co_creators_heb": "מילים: ע. הלל",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [
-        "צוות הווי נח\"ל"
-      ],
-      "catalog_albums": [
-        "אתר מינהל חברה ונוער, משרד החינוך"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "COoXTOZQYQ4",
-        "url": "https://www.youtube.com/watch?v=COoXTOZQYQ4",
-        "video_title": "כיתה בארץ - צוות הווי נח\"ל",
-        "channel": "ללי שמר",
-        "duration": "4:18",
-        "description": "מוזמנים להירשם לערוץ \"שיר עד\" לשימור הזמר העברי אל תשכחו ללחוץ על הפעמון . תודה. http://www.youtube.com/c/שירעד מילים: ע.",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "צוות הווי נח\"ל",
-        "matched_album": "צוות הווי נח\"ל (1968)",
-        "score": 1880
-      },
-      "alternative_videos": [
-        {
-          "video_id": "4Xt5gj8m7ds",
-          "url": "https://www.youtube.com/watch?v=4Xt5gj8m7ds",
-          "video_title": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
-          "channel": "שיר עד - Shir Ad",
-          "duration": "4:30",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 234,
-      "canonical_score": 6.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': אלבומים ותקופות",
-      "acum_versions_count": 0,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "",
-      "recording_year": "1968",
-      "year_source": "manual_verified",
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {

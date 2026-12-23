@@ -26617,6 +26617,106 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 364,
+      "chrono_n": 234,
+      "canon_score": 6.3,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "כיתה בארץ (1968)",
+      "raw_title": "כיתה בארץ",
+      "alt_titles": [
+        "כתה בארץ"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "COoXTOZQYQ4",
+      "vtitle": "כיתה בארץ - צוות הווי נח\"ל",
+      "ch": "ללי שמר",
+      "dur": "4:18",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "צוות הווי נח\"ל",
+      "alb": "צוות הווי נח\"ל (1968)",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: ע. הלל",
+      "co_creators": "מילים: ע. הלל",
+      "opening_line": "הבה אשיר על עשרה רעים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "4Xt5gj8m7ds",
+          "vtitle": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "4:30",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 365,
+      "chrono_n": 632,
+      "canon_score": 10.2,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "לבנות שפיה (2013)",
+      "raw_title": "לבנות שפיה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2013",
+      "rec_year": "2013",
+      "song_year": "",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "mxCqvGI5iu0",
+      "vtitle": "לבנות שפיה 3",
+      "ch": "רפי גורן",
+      "dur": "2:29",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "רפי גורן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: חיים נחמן ביאליק",
+      "co_creators": "מילים: חיים נחמן ביאליק",
+      "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033716550205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363615"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "ביצוע ביתי"
+    },
+    {
+      "n": 366,
       "chrono_n": 308,
       "canon_score": 70.1,
       "acum_v": 2,
@@ -26689,7 +26789,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 365,
+      "n": 367,
       "chrono_n": 679,
       "canon_score": 58.7,
       "acum_v": 2,
@@ -26736,120 +26836,6 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009573"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 366,
-      "chrono_n": 255,
-      "canon_score": 97.5,
-      "acum_v": 4,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "בתכול השמים (1971)",
-      "raw_title": "בתכול השמים",
-      "alt_titles": [
-        "בתכול השמיים",
-        "בתכל השמים"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1970",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "-dNwuLchpWg",
-      "vtitle": "בתכול השמים",
-      "ch": "Cilla Dagan - Topic",
-      "dur": "3:31",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "צילה דגן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: אברהם שלונסקי",
-      "co_creators": "מילים: אברהם שלונסקי",
-      "opening_line": "בתכל השמים בגובה כי רב כבר שטו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043240205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=13699"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007820"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "nFt21HlMYhk",
-          "vtitle": "בתכול השמיים - צילה דגן | מתוך \"צילה דגן - האוסף\" (עיבוד: שמעון כהן)",
-          "ch": "שמעון כהן (מוסיקאי) - Shimon Cohen",
-          "dur": "4:05",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 367,
-      "chrono_n": 413,
-      "canon_score": 20.5,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "היה היתה עיר (1977)",
-      "raw_title": "היה היתה עיר",
-      "alt_titles": [
-        "שכב הירדם",
-        "שכב הרדם",
-        "שלאף מיין קינד"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1977",
-      "rec_year": "1977",
-      "song_year": "1977",
-      "year_src": "topic_album",
-      "decade": "1970s",
-      "vid": "WDQyD0VHt68",
-      "vtitle": "היה היתה עיר",
-      "ch": "YehoramGaonOfficial",
-      "dur": "3:35",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יהורם גאון",
-      "alb": "שמש עולה",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: אהרון לובושיצקי",
-      "co_creators": "מילים: אהרון לובושיצקי",
-      "opening_line": "שכב הרדם בן לי יקיר שמע אדבר שיר",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979063705171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1064291"
         }
       ],
       "alts": []
@@ -26914,6 +26900,180 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 369,
+      "chrono_n": 136,
+      "canon_score": 22.7,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "שלום על הגלים (1965)",
+      "raw_title": "שלום על הגלים",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1965",
+      "rec_year": "1965",
+      "song_year": "1965",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "SOOmGDRVIK8",
+      "vtitle": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "3:07",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "שלישיית גשר הירקון",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: חיים חפר",
+      "co_creators": "מילים: חיים חפר",
+      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "2b-FSKAT8pI",
+          "vtitle": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
+          "ch": "אבי דבש",
+          "dur": "2:56",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 370,
+      "chrono_n": 255,
+      "canon_score": 97.5,
+      "acum_v": 4,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "בתכול השמים (1971)",
+      "raw_title": "בתכול השמים",
+      "alt_titles": [
+        "בתכול השמיים",
+        "בתכל השמים"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1970",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "-dNwuLchpWg",
+      "vtitle": "בתכול השמים",
+      "ch": "Cilla Dagan - Topic",
+      "dur": "3:31",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "צילה דגן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: אברהם שלונסקי",
+      "co_creators": "מילים: אברהם שלונסקי",
+      "opening_line": "בתכל השמים בגובה כי רב כבר שטו",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043240205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=13699"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007820"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "nFt21HlMYhk",
+          "vtitle": "בתכול השמיים - צילה דגן | מתוך \"צילה דגן - האוסף\" (עיבוד: שמעון כהן)",
+          "ch": "שמעון כהן (מוסיקאי) - Shimon Cohen",
+          "dur": "4:05",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 371,
+      "chrono_n": 413,
+      "canon_score": 20.5,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "היה היתה עיר (1977)",
+      "raw_title": "היה היתה עיר",
+      "alt_titles": [
+        "שכב הירדם",
+        "שכב הרדם",
+        "שלאף מיין קינד"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1977",
+      "rec_year": "1977",
+      "song_year": "1977",
+      "year_src": "topic_album",
+      "decade": "1970s",
+      "vid": "WDQyD0VHt68",
+      "vtitle": "היה היתה עיר",
+      "ch": "YehoramGaonOfficial",
+      "dur": "3:35",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יהורם גאון",
+      "alb": "שמש עולה",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: אהרון לובושיצקי",
+      "co_creators": "מילים: אהרון לובושיצקי",
+      "opening_line": "שכב הרדם בן לי יקיר שמע אדבר שיר",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979063705171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1064291"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 372,
       "chrono_n": 225,
       "canon_score": 24.2,
       "acum_v": 2,
@@ -26987,115 +27147,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 370,
-      "chrono_n": 136,
-      "canon_score": 22.7,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "שלום על הגלים (1965)",
-      "raw_title": "שלום על הגלים",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1965",
-      "rec_year": "1965",
-      "song_year": "1965",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "SOOmGDRVIK8",
-      "vtitle": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "3:07",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "שלישיית גשר הירקון",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: חיים חפר",
-      "co_creators": "מילים: חיים חפר",
-      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "2b-FSKAT8pI",
-          "vtitle": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
-          "ch": "אבי דבש",
-          "dur": "2:56",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 371,
-      "chrono_n": 632,
-      "canon_score": 10.2,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "לבנות שפיה (2013)",
-      "raw_title": "לבנות שפיה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2013",
-      "rec_year": "2013",
-      "song_year": "",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "mxCqvGI5iu0",
-      "vtitle": "לבנות שפיה 3",
-      "ch": "רפי גורן",
-      "dur": "2:29",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "רפי גורן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: חיים נחמן ביאליק",
-      "co_creators": "מילים: חיים נחמן ביאליק",
-      "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033716550205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363615"
-        }
-      ],
-      "alts": [],
-      "perf_detail": "ביצוע ביתי"
-    },
-    {
-      "n": 372,
+      "n": 373,
       "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
@@ -27155,7 +27207,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 373,
+      "n": 374,
       "chrono_n": 231,
       "canon_score": 14.3,
       "acum_v": 1,
@@ -27202,58 +27254,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": []
-    },
-    {
-      "n": 374,
-      "chrono_n": 234,
-      "canon_score": 6.3,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "כיתה בארץ (1968)",
-      "raw_title": "כיתה בארץ",
-      "alt_titles": [
-        "כתה בארץ"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "",
-      "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "COoXTOZQYQ4",
-      "vtitle": "כיתה בארץ - צוות הווי נח\"ל",
-      "ch": "ללי שמר",
-      "dur": "4:18",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "צוות הווי נח\"ל",
-      "alb": "צוות הווי נח\"ל (1968)",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: ע. הלל",
-      "co_creators": "מילים: ע. הלל",
-      "opening_line": "הבה אשיר על עשרה רעים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "4Xt5gj8m7ds",
-          "vtitle": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "4:30",
-          "src": "direct_alternative"
-        }
-      ]
     },
     {
       "n": 375,
@@ -59034,7 +59034,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900701",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/686490562",
-      "yt_vid": "WDQyD0VHt68",
+      "yt_vid": "piH6EOOP7cY",
       "arch": false
     },
     {
@@ -59049,7 +59049,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102967",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737762",
-      "yt_vid": "r97YIa4BDnM",
+      "yt_vid": "SOOmGDRVIK8",
       "arch": false
     },
     {
@@ -59064,7 +59064,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900053",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004012",
-      "yt_vid": "mxCqvGI5iu0",
+      "yt_vid": "WDQyD0VHt68",
       "arch": false
     },
     {
@@ -59079,7 +59079,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004042",
-      "yt_vid": "3a8B5imZV8o",
+      "yt_vid": "r97YIa4BDnM",
       "arch": false
     },
     {
@@ -59094,7 +59094,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900057",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004052",
-      "yt_vid": "7t6dTKHZY6U",
+      "yt_vid": "3a8B5imZV8o",
       "arch": false
     },
     {
@@ -59109,7 +59109,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900059",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004072",
-      "yt_vid": "COoXTOZQYQ4",
+      "yt_vid": "7t6dTKHZY6U",
       "arch": false
     },
     {
