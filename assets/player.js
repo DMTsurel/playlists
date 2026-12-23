@@ -1082,6 +1082,15 @@ function onCollectionChange() {
   renderTable();
 }
 
+function openCollectionFromChapter(ev, cid) {
+  if (ev) ev.stopPropagation();
+  const sel = document.getElementById("collectionSelect");
+  if (!sel || !COLLECTIONS_BY_ID.has(cid)) return;
+  sel.value = cid;
+  onCollectionChange();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 function copyCollectionShareUrl() {
   const col = getActiveCollection();
   if (!col) return;
@@ -1842,6 +1851,21 @@ function renderTable(skipSync = false) {
       }
     });
   }
+  const CHAPTER_TO_COLLECTION = {
+    "פרק 1:": "military",
+    "פרק 2:": "musicals",
+    "פרק 3:": "translated",
+    "פרק 5:": "kids",
+    "פרק 6:": "holidays",
+    "פרק 7:": "poets",
+  };
+  const renderChapterCollectionBtn = (cid) => {
+    const col = cid ? COLLECTIONS_BY_ID.get(cid) : null;
+    if (!col) return "";
+    const n = Array.isArray(col.vids) ? col.vids.length : (col.count || "");
+    const nTxt = n ? ` (${n})` : "";
+    return ` <button type="button" class="chapter-col-link" onclick="openCollectionFromChapter(event, '${esc(cid)}')" title="פתח את אוסף המשנה המלא כולל קלאסיקות">לאוסף המלא${nTxt} ↗</button>`;
+  };
   const hasPromotedChapters = Object.keys(chCounts).length > 0;
   let markedFirstP2Header = false;
   const formatChapterTitle = (lbl) => String(lbl || "").replace(/^פרק\s+\d+:\s*/, "").trim();
@@ -1927,9 +1951,11 @@ function renderTable(skipSync = false) {
           lastSubChapter = s.ch_lbl;
           const jumpTag = markedFirstP2Header ? "" : bId;
           markedFirstP2Header = true;
+          const chPrefix = Object.keys(CHAPTER_TO_COLLECTION).find(p => s.ch_lbl.startsWith(p));
+          const chColBtn = chPrefix ? renderChapterCollectionBtn(CHAPTER_TO_COLLECTION[chPrefix]) : "";
           htmlRows.push(buildCollapsibleSectionHeaderRow(
             currentSectionKey,
-            `${esc(formatChapterTitle(s.ch_lbl))} <span class="album-group-count">${chCounts[s.ch_lbl] || 0}</span>`,
+            `${esc(formatChapterTitle(s.ch_lbl))} <span class="album-group-count">${chCounts[s.ch_lbl] || 0}</span>${chColBtn}`,
             isCurrentSectionCollapsed,
             jumpTag
           ));
@@ -1941,9 +1967,10 @@ function renderTable(skipSync = false) {
           lastBlockId = bId;
           lastSubChapter = null;
           const bMeta = BLOCK_META[bId] || { label: bId };
+          const blkColBtn = bId === "tv" ? renderChapterCollectionBtn("tv_sketches") : "";
           htmlRows.push(buildCollapsibleSectionHeaderRow(
             currentSectionKey,
-            `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>`,
+            `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>${blkColBtn}`,
             isCurrentSectionCollapsed,
             bId
           ));

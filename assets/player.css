@@ -916,6 +916,26 @@ tr.sub-chapter-header td {
   margin-right: 6px;
 }
 
+.chapter-col-link {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--accent);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  margin-right: 10px;
+  padding: 2px 9px;
+  vertical-align: middle;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.chapter-col-link:hover {
+  background: var(--hover);
+  border-color: var(--accent);
+}
+
 .row-num {
   font-weight: 500;
   color: var(--muted);
