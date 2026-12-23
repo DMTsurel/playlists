@@ -2227,7 +2227,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 24,
-      "chrono_n": 538,
+      "chrono_n": 537,
       "canon_score": 1038.1,
       "acum_v": 175,
       "layer": 1,
@@ -14363,25 +14363,25 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 174,
-      "chrono_n": 537,
+      "chrono_n": 561,
       "canon_score": 30.3,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 1: להקות צבאיות ואירועים לאומיים",
-      "title": "האילן הזקן (1988)",
+      "title": "האילן הזקן (1991)",
       "raw_title": "האילן הזקן",
       "alt_titles": [
         "אילן הזקן"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1988",
-      "year_src": "canonical_album",
-      "decade": "1980s",
+      "year": "1991",
+      "rec_year": "1991",
+      "song_year": "1987",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
       "vid": "OdbpJIdes4Q",
       "vtitle": "האילן הזקן - הגבעטרון  - הגבעטרון לדורותיו: השירים שלנו",
       "ch": "הגבעטרון | האלבומים הגדולים",
@@ -14389,8 +14389,8 @@ window.PLAYLIST_DATA = {
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
       "perf": "הגבעטרון",
-      "alb": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988)",
-      "alb_group": "אחר קציר – הגבעטרון בשירי נעמי שמר (1988)",
+      "alb": "ארצי מולדתי - שיריה היפים של נעמי שמר (1991)",
+      "alb_group": "ארצי מולדתי - שיריה היפים של נעמי שמר (1991)",
       "alb_trk": 999,
       "role_cat": "words_and_music",
       "role_label": "מילים ולחן: נעמי שמר",
@@ -20587,7 +20587,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 273,
-      "chrono_n": 547,
+      "chrono_n": 546,
       "canon_score": 32.4,
       "acum_v": 1,
       "layer": 2,
@@ -20651,7 +20651,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 274,
-      "chrono_n": 548,
+      "chrono_n": 547,
       "canon_score": 27.9,
       "acum_v": 1,
       "layer": 2,
@@ -20729,7 +20729,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 275,
-      "chrono_n": 549,
+      "chrono_n": 548,
       "canon_score": 19.6,
       "acum_v": 3,
       "layer": 2,
@@ -20797,7 +20797,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 276,
-      "chrono_n": 557,
+      "chrono_n": 556,
       "canon_score": 46.0,
       "acum_v": 46,
       "layer": 2,
@@ -22431,7 +22431,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 302,
-      "chrono_n": 550,
+      "chrono_n": 549,
       "canon_score": 30.2,
       "acum_v": 5,
       "layer": 2,
@@ -25313,7 +25313,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 345,
-      "chrono_n": 554,
+      "chrono_n": 553,
       "canon_score": 53.8,
       "acum_v": 12,
       "layer": 2,
@@ -25391,7 +25391,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 346,
-      "chrono_n": 556,
+      "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
       "layer": 2,
@@ -27262,7 +27262,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 375,
-      "chrono_n": 539,
+      "chrono_n": 538,
       "canon_score": 25.5,
       "acum_v": 3,
       "layer": 2,
@@ -27325,7 +27325,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 376,
-      "chrono_n": 555,
+      "chrono_n": 554,
       "canon_score": 18.8,
       "acum_v": 3,
       "layer": 2,
@@ -27709,7 +27709,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 383,
-      "chrono_n": 542,
+      "chrono_n": 541,
       "canon_score": 137.7,
       "acum_v": 13,
       "layer": 2,
@@ -27790,7 +27790,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 384,
-      "chrono_n": 540,
+      "chrono_n": 539,
       "canon_score": 80.6,
       "acum_v": 6,
       "layer": 2,
@@ -29755,7 +29755,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 414,
-      "chrono_n": 544,
+      "chrono_n": 543,
       "canon_score": 24.0,
       "acum_v": 2,
       "layer": 2,
@@ -29809,7 +29809,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 415,
-      "chrono_n": 545,
+      "chrono_n": 544,
       "canon_score": 20.7,
       "acum_v": 1,
       "layer": 2,
@@ -29861,7 +29861,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 416,
-      "chrono_n": 546,
+      "chrono_n": 545,
       "canon_score": 82.5,
       "acum_v": 3,
       "layer": 2,
@@ -29930,7 +29930,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 417,
-      "chrono_n": 551,
+      "chrono_n": 550,
       "canon_score": 83.9,
       "acum_v": 3,
       "layer": 2,
@@ -29985,7 +29985,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 418,
-      "chrono_n": 558,
+      "chrono_n": 557,
       "canon_score": 28.1,
       "acum_v": 1,
       "layer": 2,
@@ -33856,7 +33856,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 463,
-      "chrono_n": 559,
+      "chrono_n": 558,
       "canon_score": 1130.8,
       "acum_v": 108,
       "layer": 1,
@@ -36119,7 +36119,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 489,
-      "chrono_n": 560,
+      "chrono_n": 559,
       "canon_score": 701.6,
       "acum_v": 132,
       "layer": 1,
@@ -41845,7 +41845,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 554,
-      "chrono_n": 561,
+      "chrono_n": 560,
       "canon_score": 376.2,
       "acum_v": 66,
       "layer": 1,
@@ -44251,7 +44251,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 582,
-      "chrono_n": 552,
+      "chrono_n": 551,
       "canon_score": 268.7,
       "acum_v": 41,
       "layer": 1,
@@ -48221,7 +48221,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 633,
-      "chrono_n": 553,
+      "chrono_n": 552,
       "canon_score": 101.7,
       "acum_v": 6,
       "layer": 2,
@@ -51048,7 +51048,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 672,
-      "chrono_n": 543,
+      "chrono_n": 542,
       "canon_score": 100.7,
       "acum_v": 6,
       "layer": 2,
@@ -51292,7 +51292,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 675,
-      "chrono_n": 541,
+      "chrono_n": 540,
       "canon_score": 80.6,
       "acum_v": 6,
       "layer": 2,
