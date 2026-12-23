@@ -405,12 +405,6 @@ https://www.youtube.com/watch?v=-rGr-thBmjs
 https://www.youtube.com/watch?v=RU68BDHHZJo
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044570205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42122
-https://www.youtube.com/watch?v=ZYTJPE70ifA
-https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043530205171/NLI
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8356
-https://www.youtube.com/watch?v=OdbpJIdes4Q
-https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046200205171/NLI
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=20035
 https://www.youtube.com/watch?v=-p0EvZ_T_AY
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043110205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=9579
@@ -1013,6 +1007,9 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=9971
 https://www.youtube.com/watch?v=nz7sT486EYw
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042550205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4333
+https://www.youtube.com/watch?v=ZYTJPE70ifA
+https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043530205171/NLI
+https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8356
 https://www.youtube.com/watch?v=UfIj78lym1I
 https://www.nli.org.il/he/items/NNL_MUSIC_AL997009138071705171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18792
@@ -1031,6 +1028,9 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27657
 https://www.youtube.com/watch?v=NGtt4OBuh2E
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041810205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5646
+https://www.youtube.com/watch?v=OdbpJIdes4Q
+https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046200205171/NLI
+https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=20035
 https://www.youtube.com/watch?v=0Yn3EvME2ko
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043840205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7885
