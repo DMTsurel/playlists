@@ -271,6 +271,7 @@ def resolve_collections(
         desc = str(col.get("description") or f"{title} — מתוך {cfg.playlist_title_he}").strip()
         export_spotify = bool(col.get("export_spotify", True))
         one_per_song = bool(col.get("one_per_song", False))
+        always_include_composer_primary = bool(col.get("always_include_composer_primary", False))
         limit = int(col["limit"]) if col.get("limit") else 0
 
         picked: list[tuple[dict[str, Any], dict[str, Any]]] = []
@@ -303,13 +304,21 @@ def resolve_collections(
             if vid in seen_vids:
                 continue
             raw_title = (sjs.get("raw_title") or entry.get("title") or "").strip()
+            is_composer_primary = False
             if one_per_song:
-                pref_vid = prefer_vids.get(raw_title)
-                if pref_vid and pref_vid in available_vids_by_title[raw_title] and vid != pref_vid:
-                    continue
-                if raw_title in seen_titles:
-                    continue
-            seen_titles.add(raw_title)
+                is_composer_primary = (
+                    always_include_composer_primary
+                    and (sjs.get("blk") in ("p1", "p2"))
+                    and (cfg.name_he in (sjs.get("perf") or ""))
+                )
+                if not is_composer_primary:
+                    pref_vid = prefer_vids.get(raw_title)
+                    if pref_vid and pref_vid in available_vids_by_title[raw_title] and vid != pref_vid:
+                        continue
+                    if raw_title in seen_titles:
+                        continue
+            if not is_composer_primary:
+                seen_titles.add(raw_title)
             seen_vids.add(vid)
             picked.append((entry, sjs))
 

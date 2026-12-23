@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - שירי ילדים" (45 קטעים, ~1:38 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - שירי ילדים" (64 קטעים, ~2:24 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_kids() {
-  const VIDEO_IDS = ["dZtHel6cUW8", "tz4ISVJyEfI", "06dUzmJF7H0", "SgzeIwaaGMU", "RJd_8iW_4AQ", "V8CR6u84pXU", "yKAUdNGyVpA", "-7qKw4AIGP4", "6EEIW68j5lY", "pCK483hwY-0", "YrJtArqXavk", "85QDrN6FB8Q", "_nDa2esEWJk", "qrvKQtQgb2s", "dDXngW-5jV0", "R-oz2dlpbvY", "UgXcD55HXzc", "49G3RbluTLU", "zZHynZGet5g", "D13BJwfsQu8", "-4bnvgAYqmo", "m58C3mRgm5E", "hw_SJRb1uEk", "G5RVx22SVzs", "BnKrb-46CNI", "Ue8yK2cnLTA", "xam-JFkXggk", "e9lQpiSO6XM", "AxnQ3qrsp64", "SDCkIuEiWWY", "pjCtGobuuSE", "2o1uo7sstSI", "RqHN-so83M4", "zuYjR6RNeIw", "sdlmzqJiT5M", "BBUtEBZLJFQ", "kF_MJiReEn0", "qpbBemLcsUE", "vQjWwS6X7CI", "pDLQ_FrzKL4", "E3V70DpK_EI", "JvQBz3CHrK0", "Luu_LIPtx-M", "WxdVdudBKeE", "OzrUXu1pKkg"];
+  const VIDEO_IDS = ["dZtHel6cUW8", "tz4ISVJyEfI", "Brq81oCuNKc", "06dUzmJF7H0", "SgzeIwaaGMU", "RJd_8iW_4AQ", "V8CR6u84pXU", "T5o_o8lO-1M", "yKAUdNGyVpA", "A6RoASKhCNU", "-7qKw4AIGP4", "6EEIW68j5lY", "Yd3_uDW6i4w", "pCK483hwY-0", "_lds9E6qEQg", "YrJtArqXavk", "vczM9eWy1yw", "85QDrN6FB8Q", "aO1sboxdmno", "_nDa2esEWJk", "qrvKQtQgb2s", "04AcSZS8K3s", "dDXngW-5jV0", "R-oz2dlpbvY", "UgXcD55HXzc", "agChJ2Ho124", "49G3RbluTLU", "zZHynZGet5g", "D13BJwfsQu8", "URL56lbFmr8", "-4bnvgAYqmo", "m58C3mRgm5E", "hw_SJRb1uEk", "G5RVx22SVzs", "BnKrb-46CNI", "kF5Lpl7IL6w", "Ue8yK2cnLTA", "xam-JFkXggk", "e9lQpiSO6XM", "AxnQ3qrsp64", "SDCkIuEiWWY", "pjCtGobuuSE", "2o1uo7sstSI", "RqHN-so83M4", "zuYjR6RNeIw", "sdlmzqJiT5M", "BBUtEBZLJFQ", "OEVLRDRUxyc", "jfy9Pml8UZg", "YS6EfEQu1ik", "XteReGQom40", "i9KzXu-Nhx0", "ycWudyVJdOU", "kF_MJiReEn0", "qpbBemLcsUE", "vQjWwS6X7CI", "6OWfRHNgEtg", "pDLQ_FrzKL4", "E3V70DpK_EI", "mpPxqJrum-M", "JvQBz3CHrK0", "Luu_LIPtx-M", "WxdVdudBKeE", "OzrUXu1pKkg"];
   const PLAYLIST_TITLE = "נעמי שמר - שירי ילדים";
   const PLAYLIST_DESC = "שירי הילדים האהובים של נעמי שמר - מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.";
 

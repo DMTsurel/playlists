@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - שירי משוררים" (51 קטעים, ~2:25 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - שירי משוררים" (58 קטעים, ~2:49 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_poets() {
-  const VIDEO_IDS = ["3iQEC7mO3YY", "vbG5B1wswQc", "Zr-iKRNRzQk", "Im8ze1yI8Aw", "V2eI7l5c3nc", "G5RVx22SVzs", "Xoh_DVe4WcA", "B7oZ2GPHhEU", "dsZYpHVPjv0", "QYW7YCydh3s", "WBfuFYdOQT4", "-nzLbN3sFRQ", "sLvHms2BClA", "pKGFC7qoGBA", "Bujd3-vDfE8", "A1BCQuWuvTE", "aNWtipsXBEc", "JH-1IrNb_P4", "nOl7AAouxVc", "ITgt-B5IdFk", "dGSCRDVe9NE", "wk0pllJl1nU", "MMvUubXAI4Y", "ayGm66VtLMk", "s0923q2OCPM", "418kExn65Ug", "X0EHaEth0TQ", "C-ZXUfY8c4U", "neYlxPR8-WA", "71Pqy6HKns8", "piH6EOOP7cY", "DZCXER0nGaM", "zZHynZGet5g", "COoXTOZQYQ4", "xam-JFkXggk", "0re6w_ZITxg", "JvQBz3CHrK0", "cAOakJcPmGs", "SOOmGDRVIK8", "2QMxLPxD25g", "mxCqvGI5iu0", "-dNwuLchpWg", "WDQyD0VHt68", "XUR6jL3D6N8", "r97YIa4BDnM", "4ZFF3v39RD4", "3a8B5imZV8o", "D13BJwfsQu8", "7t6dTKHZY6U", "wONNxGvP9S4", "BAliJ1ieJrI"];
+  const VIDEO_IDS = ["3iQEC7mO3YY", "vbG5B1wswQc", "Zr-iKRNRzQk", "DEKLsquUP34", "Im8ze1yI8Aw", "V2eI7l5c3nc", "G5RVx22SVzs", "Xoh_DVe4WcA", "B7oZ2GPHhEU", "dsZYpHVPjv0", "QYW7YCydh3s", "WBfuFYdOQT4", "-nzLbN3sFRQ", "sLvHms2BClA", "pKGFC7qoGBA", "Bujd3-vDfE8", "A1BCQuWuvTE", "2GD7HJfapWM", "aNWtipsXBEc", "JH-1IrNb_P4", "nOl7AAouxVc", "ITgt-B5IdFk", "dGSCRDVe9NE", "wk0pllJl1nU", "MMvUubXAI4Y", "ayGm66VtLMk", "3baTH55vISI", "s0923q2OCPM", "418kExn65Ug", "X0EHaEth0TQ", "C-ZXUfY8c4U", "neYlxPR8-WA", "ax7p4AggiqY", "zZHynZGet5g", "URL56lbFmr8", "COoXTOZQYQ4", "xam-JFkXggk", "2QMxLPxD25g", "7uxKafYsUrU", "mxCqvGI5iu0", "71Pqy6HKns8", "piH6EOOP7cY", "DZCXER0nGaM", "0re6w_ZITxg", "JvQBz3CHrK0", "XUR6jL3D6N8", "WFOhRFYM1wM", "cAOakJcPmGs", "SOOmGDRVIK8", "-dNwuLchpWg", "WDQyD0VHt68", "r97YIa4BDnM", "4ZFF3v39RD4", "3a8B5imZV8o", "D13BJwfsQu8", "7t6dTKHZY6U", "wONNxGvP9S4", "BAliJ1ieJrI"];
   const PLAYLIST_TITLE = "נעמי שמר - שירי משוררים";
   const PLAYLIST_DESC = "לחניה של נעמי שמר למיטב המשוררים (אלתרמן, רחל, טשרניחובסקי, לאה גולדברג, ביאליק, ע. הלל ועוד) ולפסוקים מן המקורות - מקובצים לפי משורר.";
 

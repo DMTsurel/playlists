@@ -1062,7 +1062,8 @@
       "youtube_playlist_id": "PLQzyghM6uHGs",
       "exclude_titles": [
         "הכול בגלל מסמר"
-      ]
+      ],
+      "always_include_composer_primary": true
     },
     {
       "id": "poets",
@@ -1082,7 +1083,8 @@
       "youtube_playlist_id": "PLeNh9Vxs97xE",
       "exclude_titles": [
         "צירצורים"
-      ]
+      ],
+      "always_include_composer_primary": true
     },
     {
       "id": "musicals",
@@ -1097,7 +1099,8 @@
       "one_per_song": true,
       "order": "by_production",
       "export_spotify": true,
-      "youtube_playlist_id": "PLXVRSb1D-t84"
+      "youtube_playlist_id": "PLXVRSb1D-t84",
+      "always_include_composer_primary": true
     },
     {
       "id": "kids",
@@ -1173,7 +1176,8 @@
         "הטיול הקטן": "dDXngW-5jV0",
         "שלומית בונה סוכה": "-4bnvgAYqmo",
         "הופה היי": "YrJtArqXavk"
-      }
+      },
+      "always_include_composer_primary": true
     },
     {
       "id": "holidays",
@@ -1217,7 +1221,8 @@
       "prefer_video_ids": {
         "בראש השנה": "kF5Lpl7IL6w",
         "שלומית בונה סוכה": "-4bnvgAYqmo"
-      }
+      },
+      "always_include_composer_primary": true
     },
     {
       "id": "military",

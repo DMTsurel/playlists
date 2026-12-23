@@ -1,12 +1,12 @@
 // ============================================================================
-// יצירת פלייליסט משנה: "נעמי שמר - שירי חגים, שבת ועונות" (24 קטעים, ~1:05 שע')
+// יצירת פלייליסט משנה: "נעמי שמר - שירי חגים, שבת ועונות" (34 קטעים, ~1:36 שע')
 // הוראות הפעלה:
 // 1. פתח את https://www.youtube.com בדפדפן וודא שאתה מחובר לחשבון היוטיוב שלך.
 // 2. לחץ Cmd+Option+J (במק) או F12 כדי לפתוח את ה-Console.
 // 3. הדבק את כל הקוד ולחץ Enter.
 // ============================================================================
 (async function createCollection_holidays() {
-  const VIDEO_IDS = ["85QDrN6FB8Q", "V8CR6u84pXU", "Jl0WahK00lU", "NxoJzDVw4cc", "kF5Lpl7IL6w", "OvN5nJ9bn2Y", "-4bnvgAYqmo", "XUR6jL3D6N8", "06dUzmJF7H0", "sFB_B3wTXLE", "E3V70DpK_EI", "OBkMzEHYA3c", "_NylGW8syfw", "OzrUXu1pKkg", "sdlmzqJiT5M", "9XgKm2xg3iA", "ydCddPTqZmo", "Luu_LIPtx-M", "G5RVx22SVzs", "KXjJoVHJsQw", "dgC-AI1O_a8", "_aoBikUYiBY", "SzfqrHxbpug", "vQjWwS6X7CI"];
+  const VIDEO_IDS = ["85QDrN6FB8Q", "aO1sboxdmno", "V8CR6u84pXU", "Jl0WahK00lU", "NxoJzDVw4cc", "kF5Lpl7IL6w", "OvN5nJ9bn2Y", "losUGtP6fxI", "-4bnvgAYqmo", "XUR6jL3D6N8", "WFOhRFYM1wM", "06dUzmJF7H0", "gkPyKqEFNSE", "sFB_B3wTXLE", "-T6mxux7wKM", "E3V70DpK_EI", "mpPxqJrum-M", "OBkMzEHYA3c", "_NylGW8syfw", "BgpoI6q79Lw", "OzrUXu1pKkg", "sdlmzqJiT5M", "ycWudyVJdOU", "9XgKm2xg3iA", "ydCddPTqZmo", "Luu_LIPtx-M", "G5RVx22SVzs", "KXjJoVHJsQw", "dgC-AI1O_a8", "-rGr-thBmjs", "_aoBikUYiBY", "SzfqrHxbpug", "vQjWwS6X7CI", "6OWfRHNgEtg"];
   const PLAYLIST_TITLE = "נעמי שמר - שירי חגים, שבת ועונות";
   const PLAYLIST_DESC = "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.";
 
