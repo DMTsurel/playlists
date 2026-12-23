@@ -1431,7 +1431,7 @@ function updateNowPlayingCard(s) {
   const ytHref = `https://www.youtube.com/watch?v=${encodeURIComponent(s.vid)}${startQ}`;
   const linksHtml = buildArchivePillsInner(s.links, false);
   const ytLinkHtml = `<a id="openOnYt" class="arch-pill" href="${esc(ytHref)}" target="_blank" rel="noopener noreferrer" title="פתח ביוטיוב">YouTube ↗</a>`;
-  document.getElementById("nowPlayingLinks").innerHTML = `${linksHtml}${ytLinkHtml}`;
+  document.getElementById("nowPlayingLinks").innerHTML = `${ytLinkHtml}${linksHtml}`;
 
   const banner = document.getElementById("failoverBanner");
   if (banner) banner.style.display = "none";
