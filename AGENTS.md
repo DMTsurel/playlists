@@ -8,7 +8,7 @@ This repository powers curated, source-merged Israeli composer catalogs, YouTube
 - `core/` — Shared Python engine:
   - `config.py`: `creators.json` + `<slug>/composer.json` + `<slug>/overrides.json`.
   - `hebrew.py` & `artists.py`: Hebrew normalization (`norm_heb`, `heb_loose`), title similarity, transliteration, ACUM `"שם משפחה שם פרטי"` reversal fixes, and artist alias tables.
-  - `build_site.py`: Normalization, integrity validation (`bad_video_ids`, unique primary `video_id`s, valid tiers), HTML/JS build (`index.html`, `playlist_data.js`), YouTube browser sync scripts (`create_playlist_in_browser.js`, `update_existing_playlist_in_browser.js`), exports (`.csv`, `.md`, `.m3u8`, `wayback_backup_urls.txt`), and root Hub (`index.html`).
+  - `build_site.py`: Normalization, integrity validation (`bad_video_ids`, unique primary `video_id`s, valid tiers), HTML/JS build (`index.html`, `playlist_data.js`), YouTube browser sync scripts (`create_playlist_in_browser.js`, `sync_everything_in_browser.js`), exports (`.csv`, `.md`, `.m3u8`, `wayback_backup_urls.txt`), and root Hub (`index.html`).
   - `catalog_collector.py`, `youtube_finder.py`, `youtube_uploader.py`, `year_verifier.py`, `ranking.py`, `health.py`, `backup.py`, `streaming_matcher.py`, `qa.py`, `scaffold.py`.
 - `scripts/cli.py` — Unified CLI (`list`, `matrix-json`, `init-composer`, `collect`, `find-videos`, `verify-years`, `build`, `hub`, `qa`, `health`, `heal`, `backup`, `wayback`, `rank`, `spotify`, `upload`).
 - `<slug>/` — Composer-specific configs (`composer.json`, `overrides.json`) and generated/curated datasets (`playlist.json`, `catalog.json`, exports). **Do not duplicate shared CSS/JS/Python logic inside `<slug>/`.**
@@ -60,7 +60,7 @@ This repository powers curated, source-merged Israeli composer catalogs, YouTube
   2. `python3 scripts/cli.py qa <slug> --strict` (0 hard QA errors)
   3. `python3 -m py_compile core/*.py scripts/*.py` and `jsc` syntax check on modified JS
   4. Update count badges in `<slug>/README.md` and root `README.md` when track counts change
-  5. Sync YouTube updater to macOS clipboard when playlist changed: `pbcopy < <slug>/update_existing_playlist_in_browser.js`
+  5. Sync YouTube updater to macOS clipboard when playlist changed: `pbcopy < <slug>/sync_everything_in_browser.js`
 - **Never commit** `.github_deploy_key*`, `raw_cache/`, `__pycache__/`, or temporary `/tmp` test outputs.
 
 ## 7. End-to-End Multi-Composer Pipeline (Phase 3 Active)

@@ -162,10 +162,6 @@ class ComposerConfig:
         return self.dir / self.files.get("create_js", "create_playlist_in_browser.js")
 
     @property
-    def update_js(self) -> Path:
-        return self.dir / self.files.get("update_js", "update_existing_playlist_in_browser.js")
-
-    @property
     def public_url(self) -> str:
         return f"{self.base_url.rstrip('/')}/{self.slug}/"
 

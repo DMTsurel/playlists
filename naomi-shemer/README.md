@@ -28,7 +28,7 @@
 
 * `index.html` / `naomi_shemer_playlist_player.html` – הנגן האינטראקטיבי המלא (עצמאי לחלוטין, מוגש ב-GitHub Pages).
 * `create_playlist_in_browser.js` – סקריפט להדבקה ב-Console של YouTube ליצירה אוטומטית של פלייליסט חדש בחשבון האישי.
-* `update_existing_playlist_in_browser.js` – סקריפט סנכרון ועדכון אוטומטי של הפלייליסט הקיים (`PLFHErlX6i22g`) מול סדר הרצועות המעודכן.
+* `sync_everything_in_browser.js` – סקריפט סנכרון ועדכון אוטומטי של הפלייליסט הראשי (`PLFHErlX6i22g`) ושל כל 9 פלייליסטי המשנה בהדבקה אחת.
 * `naomi_shemer_youtube_playlist.json` / `.csv` / `.md` – נתוני הפלייליסט והארכיון המלאים (697 ביצועי יוטיוב + 81 שירי ארכיון).
 * `naomi_shemer_streaming_import.csv` / `naomi_shemer_youtube_stream.m3u8` / `wayback_backup_urls.txt` – קובצי ייצוא לשירותי סטרימינג (Soundiiz / TuneMyMusic), נגני מדיה (`VLC` / `mpv` / `yt-dlp`) וגיבוי.
 * `naomi_shemer_catalog.json` / `naomi_shemer_songs.csv` / `naomi_shemer_albums.csv` – קטלוג 450 השירים והאלבומים המאוחד מ-9 המאגרים.

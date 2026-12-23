@@ -5,9 +5,6 @@
 > **סנכרון מלא בהדבקה אחת (ראשי + כל פלייליסטי המשנה):**
 > [`../sync_everything_in_browser.js`](../sync_everything_in_browser.js)
 
-> **הרצה אחת לכל 9 אוספי המשנה בלבד:**
-> [`sync_all_collections_in_browser.js`](./sync_all_collections_in_browser.js)
-
 | # | אוסף | סרטונים ביוטיוב | משך | ספוטיפיי (ISRC) | סקריפט YouTube | CSV לספוטיפיי |
 |---|---|---|---|---|---|---|
 | 1 | **נעמי שמר - הקלאסיקות הגדולות** | `105` | 5:19 שע' | `81` | [YouTube ↗](https://www.youtube.com/playlist?list=PLSYgp5Op8Ez0) · [`create_classics.js`](./create_classics.js) | [`classics_spotify.csv`](./classics_spotify.csv) |
