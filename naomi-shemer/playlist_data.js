@@ -18255,698 +18255,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 233,
-      "chrono_n": 150,
-      "canon_score": 43.9,
-      "acum_v": 16,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אשרוק לי שיר עליז (1966)",
-      "raw_title": "אשרוק לי שיר עליז",
-      "alt_titles": [
-        "I WHISTLE A HAPPY TUNE",
-        "אשרק לי שיר עליז"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "bnl-cjqYOwk",
-      "vtitle": "רבקה רז - אשרוק לי שיר עליז (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "1:18",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#1)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 1,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "אם פחד בי נוקף אני נושאת כתף",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491410205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31806"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2041351"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "Z333h6W95hI",
-          "vtitle": "המלך ואני-אשרוק לי שיר עליז רבקה רז      עברית  נעמי שמר לחן ריצ'רד רוג'רס 1966",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "1:18",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "ckJDsNIxLwY",
-          "vtitle": "מיקה עינב - אשרוק לי שיר עליז - תרגום: נעמי שמר",
-          "ch": "Mika Einav",
-          "dur": "1:30",
-          "src": "direct_alternative"
-        }
-      ],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "I Whistle a Happy Tune",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 234,
-      "chrono_n": 151,
-      "canon_score": 36.8,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אדון ומלך (1966)",
-      "raw_title": "אדון ומלך",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "E-jZMuDEvLQ",
-      "vtitle": "אדון ומלך",
-      "ch": "Release - Topic",
-      "dur": "1:49",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מיכל פרס",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#2)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 2,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "הוא מביט אלי אדון ומלך והוא אומר יפה היא בעיני",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971413705171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31818"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159487"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "My Lord and Master",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 235,
-      "chrono_n": 152,
-      "canon_score": 37.4,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אקרא שלום (1966)",
-      "raw_title": "אקרא שלום",
-      "alt_titles": [
-        "אקרא לשלום",
-        "בחשבי על תם אזכורה עוד היום רוח קל"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "Vimcno4QbUw",
-      "vtitle": "רבקה רז - אקרא שלום (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "2:50",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#3)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 3,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "בחשבי על תום אזכורה עוד היום רוח קל",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491460205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31819"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159486"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Hello, Young Lovers",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 236,
-      "chrono_n": 153,
-      "canon_score": 36.7,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "חידתיות (1966)",
-      "raw_title": "חידתיות",
-      "alt_titles": [
-        "לפעמים אני בטוח כבר ששום דבר"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "E-G-dnLO99U",
-      "vtitle": "אריק לביא - חידתיות (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "אריק לביא - הערוץ הרשמי",
-      "dur": "3:45",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "אריק לביא",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#4)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 4,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "בנעורי ידעו בעולם כולו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491440205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31823"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159489"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "A Puzzlement",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 237,
-      "chrono_n": 154,
-      "canon_score": 37.4,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "להתוודע (1966)",
-      "raw_title": "להתוודע",
-      "alt_titles": [
-        "להתודע",
-        "פתגם אולי עתיק הוא אך אינו עתיק מדי",
-        "להתודע הוא הדבר שנעים לי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "cCftnvA1iJo",
-      "vtitle": "רבקה רז - להתוודע (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "3:20",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#5)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 5,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "הפתגם אולי עתיק הוא אך אינו עתיק מדי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491430205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31822"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159491"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Getting to Know You",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 238,
-      "chrono_n": 155,
-      "canon_score": 36.6,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "בצל ובאופל (1966)",
-      "raw_title": "בצל ובאופל",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "KEOx2onVNDs",
-      "vtitle": "בצל ובאופל",
-      "ch": "Release - Topic",
-      "dur": "3:04",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מיכל פרס ודני בן ישראל",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#6)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 6,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "בצל הרחק מן האור אותך אנשק חמדת לבבי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971534405171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31821"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159493"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "We Kiss in a Shadow",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 239,
-      "chrono_n": 156,
-      "canon_score": 37.2,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שפחה שפחה (1966)",
-      "raw_title": "שפחה שפחה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "Ur53Ai6WISA",
-      "vtitle": "רבקה רז - שפחה שפחה (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "4:48",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#7)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 7,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "שפחה שפחה אני איני שפחה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971413605171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31820"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159494"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Shall I Tell You What I Think of You?",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 240,
-      "chrono_n": 157,
-      "canon_score": 36.7,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "דבר מה נפלא כל כך (1966)",
-      "raw_title": "דבר מה נפלא כל כך",
-      "alt_titles": [
-        "דבר מה נפלא"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "nOa7P6X2I-8",
-      "vtitle": "דבר מה נפלא כל כך",
-      "ch": "Release - Topic",
-      "dur": "2:35",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "עפרה דירון",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#8)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 8,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "זהו האיש החושב בליבו ליבו לא תמיד יחכם",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971534005171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31830"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159495"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Something Wonderful",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 241,
-      "chrono_n": 158,
-      "canon_score": 30.6,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שלא נהיה ברברים (1966)",
-      "raw_title": "שלא נהיה ברברים",
-      "alt_titles": [
-        "WESTERN PEOPLE FUNN"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "e1c2MjdU9T8",
-      "vtitle": "שלא נהיה ברברים",
-      "ch": "Release - Topic",
-      "dur": "1:25",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "עפרה דירון",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#9)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 9,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736900205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2326683"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Western People Funny",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 242,
-      "chrono_n": 159,
-      "canon_score": 36.7,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "בחלום (1966)",
-      "raw_title": "בחלום",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "zUWmMkqQMQg",
-      "vtitle": "בחלום",
-      "ch": "Release - Topic",
-      "dur": "2:40",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מיכל פרס ודני בן ישראל",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#10)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 10,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "בחלום את קולך שמעתי בחלום לי נגלית כולך",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971535305171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31831"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044947"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "I Have Dreamed",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 243,
-      "chrono_n": 160,
-      "canon_score": 37.0,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "משל סיאמי (1966)",
-      "raw_title": "משל סיאמי",
-      "alt_titles": [
-        "אשה היא הנקבה של הגבר",
-        "שיר סיאמי עתיק"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "t6jXzPCR0NA",
-      "vtitle": "רבקה רז ואריק לביא - משל סיאמי (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "1:13",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז ואריק לביא",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#11)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 11,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "אישה היא הנקבה של הגבר עליה רעיה טובה להיות",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971690005171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31829"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159499"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Song of the King",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 244,
-      "chrono_n": 161,
-      "canon_score": 38.1,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "הנרקוד (1966)",
-      "raw_title": "הנרקוד",
-      "alt_titles": [
-        "הנרקד",
-        "נרקוד על כנפי הנעימות הנפלאות"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "L7_tsGSLGTs",
-      "vtitle": "רבקה רז ואריק לביא - הנרקוד (מתוך המחזמר \"המלך ואני\", 1966)",
-      "ch": "רבקה רז - הערוץ הרשמי",
-      "dur": "2:59",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "רבקה רז ואריק לביא",
-      "alb": "המלך ואני (הפקת גיורא גודיק) (#12)",
-      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
-      "alb_trk": 12,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "הן רק ברגע זה ידעתי מה הוא שמך",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491400205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31828"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1081188"
-        }
-      ],
-      "alts": [],
-      "musical": "המחזמר \"המלך ואני\"",
-      "orig_title": "Shall We Dance?",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 245,
       "chrono_n": 8,
       "canon_score": 6.2,
       "acum_v": 0,
@@ -18990,69 +18298,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 246,
-      "chrono_n": 9,
-      "canon_score": 42.7,
-      "acum_v": 57,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "מה שיהיה יהיה (1956)",
-      "raw_title": "מה שיהיה יהיה",
-      "alt_titles": [
-        "QUE SERA SERA",
-        "יהי כאשר יהי",
-        "קה סרה סרה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1956",
-      "rec_year": "1956",
-      "song_year": "1956",
-      "year_src": "canonical_album",
-      "decade": "1950s",
-      "vid": "cD2GgbFD_Yo",
-      "vtitle": "יהי כאשר יהי- Que Sera Sera ג'ינה ג'וי-מילים ריי אוונס  תרגום-נעמי שמר לחן  ג'יי ליוינגסטון",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "2:36",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "ג'ינה ג'וי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: ריי אוונס · לחן במקור: ג'יי ליוינגסטון",
-      "co_creators": "מילים במקור: ריי אוונס · לחן במקור: ג'יי ליוינגסטון",
-      "opening_line": "את פי אמי שאלתי כך אנא גלי נא סוד מזלי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044280205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2023362"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "La5Iy8nSWbQ",
-          "vtitle": "ג'ינה ג'וי - QUE SERA SERA",
-          "ch": "מקולית",
-          "dur": "2:41",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Que Sera, Sera (Whatever Will Be, Will Be)",
-      "orig_lang": "אנגלית",
-      "perf_detail": "תזמורת משה אושרוביץ"
-    },
-    {
-      "n": 247,
+      "n": 234,
       "chrono_n": 13,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -19098,298 +18344,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 248,
-      "chrono_n": 41,
-      "canon_score": 6.1,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "זאת הארץ (1958)",
-      "raw_title": "זאת הארץ",
-      "alt_titles": [
-        "ארץ זו"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1958",
-      "rec_year": "1958",
-      "song_year": "1958",
-      "year_src": "archive_desc",
-      "decade": "1950s",
-      "vid": "Hv0SuDUsjyc",
-      "vtitle": "זאת הארץ - אולי שוקן. מילים: נעמי שמר | לחן: אנריקו שמרל",
-      "ch": "Noam .Menashe",
-      "dur": "3:25",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "אולי שוקן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: מרגוט לבארי · לחן: אנריקו שמרל",
-      "co_creators": "מילים במקור: מרגוט לבארי · לחן: אנריקו שמרל",
-      "opening_line": "זאת הארץ הן היתה רק שיר בלב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045000205171/NLI"
-        }
-      ],
-      "alts": [],
-      "orig_title": "Israel Anniversary March",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 249,
-      "chrono_n": 44,
-      "canon_score": 21.4,
-      "acum_v": 6,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "רכבת הברית [ביצוע מקורי] (1958)",
-      "raw_title": "רכבת הברית",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1958",
-      "rec_year": "1958",
-      "song_year": "1958",
-      "year_src": "video_title",
-      "decade": "1950s",
-      "vid": "6xpROKMcQus",
-      "vtitle": "שלישיית נעורים (בני ברמן, רבקה קולר ויהודית לנדס) - רכבת הברית (1958)",
-      "ch": "Shir ivri",
-      "dur": "2:01",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "שלישיית נעורים",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אמריקאי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם אמריקאי (נחלת הכלל)",
-      "opening_line": "הו מה זה בא קרב לו הנה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044020205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6500"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1031653"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "c0WSmr4tlLY",
-          "vtitle": "האחים שלם- רכבת הברית 1960 מעלה דודי פטימר",
-          "ch": "דודי פטימר",
-          "dur": "2:01",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Union Train",
-      "orig_lang": "אנגלית",
-      "perf_members": "בני ברמן, רבקה קולר ויהודית לנדס"
-    },
-    {
-      "n": 250,
-      "chrono_n": 70,
-      "canon_score": 26.1,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שלג בצפת [ביצוע מקורי] (1959)",
-      "raw_title": "שלג בצפת",
-      "alt_titles": [
-        "כאן בצפת",
-        "חרף בצפת",
-        "חורף בצפת"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1959",
-      "rec_year": "1959",
-      "song_year": "1959",
-      "year_src": "manual_verified",
-      "decade": "1950s",
-      "vid": "OBkMzEHYA3c",
-      "vtitle": "שלג בצפת- נורה משולם",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "2:37",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "נורה משולם",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: הנס קרסטה",
-      "co_creators": "מילים ולחן במקור: הנס קרסטה",
-      "opening_line": "כבר חרף הגיע כבר שלג ירד כאן בצפת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044240205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042735"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "6rlo1KZ0qok",
-          "vtitle": "שיר עד - כאן בצפת - נעמי שמר | הנס קרסטה | בביצוע חבורת \"שירו שיר\" - Shiru Shir",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "1:36",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "In der Schweiz (In the Alps)",
-      "orig_lang": "גרמנית"
-    },
-    {
-      "n": 251,
-      "chrono_n": 80,
-      "canon_score": 19.6,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אי הא שה (1960)",
-      "raw_title": "אי הא שה",
-      "alt_titles": [
-        "שיר עם אפריקאי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1960",
-      "rec_year": "1960",
-      "song_year": "1960",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "LR_zCS48QV0",
-      "vtitle": "שיר עד - אי הא שה - מילים/תרגום: נעמי שמר | לחן: עממי אפריקאי | ביצוע: מגי ואלה - מלהקת השריון, 1960",
-      "ch": "שיר עד - Shir Ad",
-      "dur": "1:50",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "להקת גייסות השריון",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אפריקאי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם אפריקאי (נחלת הכלל)",
-      "opening_line": "אי-הא-שה, תני ידך, את יפה ואת לבדך",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492490205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1039567"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "YMdqSo7wMUk",
-          "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "4:44",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "שיר עם מסורתי",
-      "orig_lang": "עממי אפריקאי",
-      "perf_detail": "סולניות: מגי גרוס ואלה גדרון"
-    },
-    {
-      "n": 252,
-      "chrono_n": 83,
-      "canon_score": 20.9,
-      "acum_v": 5,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שיר עם סיאמי [ביצוע מקורי] (1960)",
-      "raw_title": "שיר עם סיאמי",
-      "alt_titles": [
-        "באה הדבורה",
-        "באה הדבורה ומזמזמת שירה עד יצא הלב",
-        "שיר אהבה סיאמי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1960",
-      "rec_year": "1960",
-      "song_year": "1960",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "YMdqSo7wMUk",
-      "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "4:44",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "עליזה עזיקרי וחמישיית גלבוע",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
-      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "F-tHf-vPBxQ",
-          "vtitle": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
-          "ch": "Shir Yafe",
-          "dur": "3:28",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "שיר עם מסורתי",
-      "orig_lang": "סיאמית / תאילנדית"
-    },
-    {
-      "n": 253,
+      "n": 235,
       "chrono_n": 104,
       "canon_score": 40.1,
       "acum_v": 2,
@@ -19462,7 +18417,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 254,
+      "n": 236,
       "chrono_n": 465,
       "canon_score": 40.1,
       "acum_v": 2,
@@ -19535,211 +18490,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 255,
-      "chrono_n": 116,
-      "canon_score": 12.9,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שיר פורח [ביצוע מקורי] (1963)",
-      "raw_title": "שיר פורח",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1963",
-      "rec_year": "1963",
-      "song_year": "1963",
-      "year_src": "topic_album",
-      "decade": "1960s",
-      "vid": "R-oz2dlpbvY",
-      "vtitle": "שיר פורח",
-      "ch": "Release - Topic",
-      "dur": "2:15",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מקהלת גברי השריון ומקהלת ילדי צדיקוב",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: ג'ק יילן · לחן במקור: מילטון אייג'ר",
-      "co_creators": "מילים במקור: ג'ק יילן · לחן במקור: מילטון אייג'ר",
-      "opening_line": "שוב פורח החצב וזה סימן שבא הסתיו",
-      "links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1261675"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "ExOobxzS4tc",
-          "vtitle": "Ager / מקהלת ילדי הקונסרבטוריון ירושלים - שיר פורח (שוב פורח החצב) שמר",
-          "ch": "Shir Yafe",
-          "dur": "1:00",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Happy Days Are Here Again",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 256,
-      "chrono_n": 166,
-      "canon_score": 13.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "לרקוד איתך (1966)",
-      "raw_title": "לרקוד איתך",
-      "alt_titles": [
-        "לרקוד אתך"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "Ae_oPwsp_P0",
-      "vtitle": "האחיות שמר -לרקוד איתך- 1966",
-      "ch": "דודי פטימר",
-      "dur": "2:06",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "האחיות שמר",
-      "alb": "רביעיית האחיות שמר (#2)",
-      "alb_group": "רביעיית האחיות שמר",
-      "alb_trk": 2,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "opening_line": "הגידו לנו למה ברחובות אביב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736570205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363424"
-        }
-      ],
-      "alts": [],
-      "orig_title": "I'm Happy Just to Dance with You",
-      "orig_lang": "אנגלית",
-      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
-    },
-    {
-      "n": 257,
-      "chrono_n": 167,
-      "canon_score": 32.8,
-      "acum_v": 18,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "הללויה (1966)",
-      "raw_title": "הללויה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "EikdgimAjd8",
-      "vtitle": "האחיות שמר- הללויה- 1966",
-      "ch": "דודי פטימר",
-      "dur": "2:26",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "האחיות שמר",
-      "alb": "רביעיית האחיות שמר (#3)",
-      "alb_group": "רביעיית האחיות שמר",
-      "alb_trk": 3,
-      "role_cat": "translation",
-      "role_label": "מילים בעברית: נעמי שמר · לחן במקור: מנוס חדג'ידקיס",
-      "co_creators": "לחן במקור: מנוס חדג'ידקיס",
-      "opening_line": "אם בשבת אחים יחד הללויה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492500205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27055"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011507"
-        }
-      ],
-      "alts": [],
-      "orig_title": "לחן של מנוס חדג'ידקיס",
-      "orig_lang": "יוונית",
-      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
-    },
-    {
-      "n": 258,
-      "chrono_n": 168,
-      "canon_score": 6.3,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "לא לא לא (1966)",
-      "raw_title": "לא לא לא",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1966",
-      "rec_year": "1966",
-      "song_year": "1966",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "ZKGMTf5XLCk",
-      "vtitle": "האחיות שמר שרות ביטלס -לא לא לא -1966 -מעלה דודי פטימר",
-      "ch": "דודי פטימר",
-      "dur": "2:31",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "האחיות שמר",
-      "alb": "רביעיית האחיות שמר (#4)",
-      "alb_group": "רביעיית האחיות שמר",
-      "alb_trk": 4,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "opening_line": "",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (איפה הגברים? – האחיות שמר)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990034260840205171/NLI"
-        }
-      ],
-      "alts": [],
-      "orig_title": "I Should Have Known Better",
-      "orig_lang": "אנגלית",
-      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
-    },
-    {
-      "n": 259,
+      "n": 237,
       "chrono_n": 173,
       "canon_score": 19.3,
       "acum_v": 1,
@@ -19793,7 +18544,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 260,
+      "n": 238,
       "chrono_n": 176,
       "canon_score": 47.3,
       "acum_v": 1,
@@ -19869,7 +18620,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 261,
+      "n": 239,
       "chrono_n": 443,
       "canon_score": 47.3,
       "acum_v": 1,
@@ -19945,7 +18696,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 262,
+      "n": 240,
       "chrono_n": 199,
       "canon_score": 98.9,
       "acum_v": 1,
@@ -20014,7 +18765,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 263,
+      "n": 241,
       "chrono_n": 229,
       "canon_score": 31.7,
       "acum_v": 2,
@@ -20083,7 +18834,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 264,
+      "n": 242,
       "chrono_n": 240,
       "canon_score": 19.3,
       "acum_v": 1,
@@ -20134,502 +18885,651 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 265,
-      "chrono_n": 269,
-      "canon_score": 22.6,
+      "n": 243,
+      "chrono_n": 321,
+      "canon_score": 39.0,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "חידות (1971)",
-      "raw_title": "חידות",
+      "title": "אין אהבות שמחות (1974)",
+      "raw_title": "אין אהבות שמחות",
       "alt_titles": [
-        "נתתי דובדבן"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "g_QXbJmWWO0",
-      "vtitle": "חידות - שולה חן",
-      "ch": "שולה חן - הערוץ הרשמי",
-      "dur": "1:45",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שולה חן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: עממי",
-      "co_creators": "לחן: עממי",
-      "opening_line": "נתתי דובדבן לה ללא חרצן",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736010205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8544"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050767"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "u-uUCxxSFhs",
-          "vtitle": "חידות",
-          "ch": "Shula Chen - Topic",
-          "dur": "1:45",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "The Riddle Song (I Gave My Love a Cherry)",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 266,
-      "chrono_n": 264,
-      "canon_score": 12.7,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "יש לי מנגינה בלב (1971)",
-      "raw_title": "יש לי מנגינה בלב",
-      "alt_titles": [
-        "טלפונדו",
-        "דספינדו"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "9o-4qxrv584",
-      "vtitle": "חוה אלברשטיין -יש לי מנגינה בלב- 1971",
-      "ch": "דודי פטימר",
-      "dur": "3:41",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "חוה אלברשטיין",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: ניוטון מנדונסה · לחן במקור: אנטוניו קרלוס ז'ובים",
-      "co_creators": "מילים במקור: ניוטון מנדונסה · לחן במקור: אנטוניו קרלוס ז'ובים",
-      "opening_line": "איך זה שהגעתי לשעה כזו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491500205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1383757"
-        }
-      ],
-      "alts": [],
-      "orig_title": "Desafinado",
-      "orig_lang": "פורטוגזית"
-    },
-    {
-      "n": 267,
-      "chrono_n": 306,
-      "canon_score": 33.9,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אין בגני שקדיה (1973)",
-      "raw_title": "אין בגני שקדיה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1973",
-      "rec_year": "1973",
-      "song_year": "1972",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "S9QL3kDf8gA",
-      "vtitle": "אין בגני שקדיה  צוות הווי פיקוד מרכז",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "2:28",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "צוות הווי פיקוד המרכז",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
-      "opening_line": "אם עוד יש בגני שקדיה אם עוד ישנו איזה דקל עזוב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979066405171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18726"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042473"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "gWOcX1FnxL4",
-          "vtitle": "שיר דנון   אין בגני שקדיה עברית: נעמי שמר",
-          "ch": "רוחלה אגמון - מורה לפיתוח קול",
-          "dur": "2:40",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "qUrgh6j2bQI",
-          "vtitle": "מופע נעמי שמר תשע\"ז- אין בגני שקדיה",
-          "ch": "מרכז לאמנויות יד חריף מטה יהודה",
-          "dur": "3:08",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Here, There and Everywhere",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 268,
-      "chrono_n": 304,
-      "canon_score": 25.2,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "מדוע לי (1973)",
-      "raw_title": "מדוע לי",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1973",
-      "rec_year": "1973",
-      "song_year": "1972",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "O5In5PJnEr8",
-      "vtitle": "יהורם גאון מדוע לי",
-      "ch": "YehoramGaonOfficial",
-      "dur": "3:59",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "יהורם גאון",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: יאקובוס קמבנליס · לחן במקור: מנוס חדג'ידקיס",
-      "co_creators": "מילים במקור: יאקובוס קמבנליס · לחן במקור: מנוס חדג'ידקיס",
-      "opening_line": "הו מה יפית ומה נעמת אהבת עלומי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491550205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8373"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042937"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "gGxK9tqRn3Q",
-          "vtitle": "יהורם גאון מדוע לי- מנוס חדיג'אקיס",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "4:00",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Μανούλα μου (Manoula mou)",
-      "orig_lang": "יוונית"
-    },
-    {
-      "n": 269,
-      "chrono_n": 332,
-      "canon_score": 28.8,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "סוזאן (1974)",
-      "raw_title": "סוזאן",
-      "alt_titles": [
-        "סוזן"
+        "אין אהבה שמחה"
       ],
       "ver_idx": 1,
       "ver_total": 1,
       "year": "1974",
       "rec_year": "1974",
       "song_year": "1974",
-      "year_src": "manual_verified",
+      "year_src": "canonical_album",
       "decade": "1970s",
-      "vid": "Rh-AfNJC1AY",
-      "vtitle": "סוזן",
-      "ch": "Hanan Yovel - Topic",
-      "dur": "4:05",
+      "vid": "O4OhUorCxX8",
+      "vtitle": "אין אהבות שמחות",
+      "ch": "Release - Topic",
+      "dur": "3:35",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "חנן יובל",
-      "alb": "חנן יובל המיטב",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#1)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 1,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ליאונרד כהן",
-      "co_creators": "מילים ולחן במקור: ליאונרד כהן",
-      "opening_line": "סוזן אותך לוקחת אל ביתה שעל הנחל",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: לואי אראגון · לחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים במקור: לואי אראגון · לחן במקור: ז'ורז' ברסנס",
+      "opening_line": "לכל אדם יש צל עימו עליו ללכת אותו עליו לשאת כל עוד כוחו עימו",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033735980205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979055405171/NLI"
         },
         {
           "source": "shironet",
           "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=10105"
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6941"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043823"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1328043"
         }
       ],
       "alts": [
         {
-          "vid": "BfNhlz29GWM",
-          "vtitle": "צוללת צהובה - הדודאים, סוזן ופרן, חנן יובל ועוד",
-          "ch": "Dan Almagor - דן אלמגור (הערוץ הרשמי)",
-          "dur": "3:36",
+          "vid": "MtMirPGPBgQ",
+          "vtitle": "אין אהבות שמחות",
+          "ch": "Yossi Banai - Topic",
+          "dur": "3:21",
           "src": "direct_alternative"
         },
         {
-          "vid": "b6ShvKI4Los",
-          "vtitle": "סוזאן | חנן יובל",
-          "ch": "2121Archive",
-          "dur": "4:01",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "tCAdirCByWM",
-          "vtitle": "סוזאן - חנן יובל",
-          "ch": "lahiton1973",
-          "dur": "4:03",
+          "vid": "Gz4nxaipj5I",
+          "vtitle": "אין אהבות שמחות / יוסי בנאי",
+          "ch": "Tzipi Harel",
+          "dur": "3:29",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Suzanne",
-      "orig_lang": "אנגלית"
+      "orig_title": "Il n'y a pas d'amour heureux",
+      "orig_lang": "צרפתית"
     },
     {
-      "n": 270,
-      "chrono_n": 358,
-      "canon_score": 12.6,
+      "n": 244,
+      "chrono_n": 322,
+      "canon_score": 28.9,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "הנישואין (1975)",
-      "raw_title": "הנישואין",
+      "title": "לא אבקש את ידך (1974)",
+      "raw_title": "לא אבקש את ידך",
       "alt_titles": [
-        "הרי את מקודשת לי"
+        "על כן בשם כל הקדושים",
+        "מצהיר בזאת שלא אבקש את ידך",
+        "לא לבקש נשואין"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1975",
-      "year_src": "topic_album",
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
       "decade": "1970s",
-      "vid": "7ziQJmP02M0",
-      "vtitle": "הנישואין",
-      "ch": "Tiki Dayan - Topic",
-      "dur": "3:02",
+      "vid": "OFBBD-EuEfA",
+      "vtitle": "לא אבקש את ידך",
+      "ch": "Release - Topic",
+      "dur": "3:46",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "תיקי דיין",
-      "alb": "פגישה מחודשת עם שירי גילברט",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#2)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 2,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: גילברט או'סאליבן",
-      "co_creators": "מילים ולחן במקור: גילברט או'סאליבן",
-      "opening_line": "",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "אהובתי בשם עליון אל נא נרצח את קופידון במו ידינו",
       "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760352505171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6937"
+        },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043069"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042607"
         }
       ],
-      "alts": [],
-      "orig_title": "Matrimony",
-      "orig_lang": "אנגלית"
+      "alts": [
+        {
+          "vid": "QP_VvH5mcF4",
+          "vtitle": "לא אבקש את ידך",
+          "ch": "Yossi Banai - Topic",
+          "dur": "3:37",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "fcBUsN6R67I",
+          "vtitle": "לא אבקש את ידך (Live)",
+          "ch": "Yossi Banai - Topic",
+          "dur": "6:04",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "LXRSxOr-W8Y",
+          "vtitle": "יוסי בנאי - לא אבקש את ידך | קליפ",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "2:48",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "La Non-demande en mariage",
+      "orig_lang": "צרפתית"
     },
     {
-      "n": 271,
-      "chrono_n": 451,
-      "canon_score": 15.5,
-      "acum_v": 3,
+      "n": 245,
+      "chrono_n": 323,
+      "canon_score": 34.8,
+      "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "חד גדיא (1981)",
-      "raw_title": "חד גדיא",
+      "title": "הצוואה (1974)",
+      "raw_title": "הצוואה",
+      "alt_titles": [
+        "הצואה",
+        "צואה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "6sR4GRdyZZ8",
+      "vtitle": "הצוואה - שירה",
+      "ch": "Yossi Banai - Topic",
+      "dur": "3:55",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#3)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 3,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "מר אתיפח כמו עץ בגשם בבוא יומי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491380205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=9606"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042329"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "TyKeCfQmX2s",
+          "vtitle": "הצוואה",
+          "ch": "Yossi Banai - Topic",
+          "dur": "4:03",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "hEuagIiG-ok",
+          "vtitle": "ילדות קשה - רבקה מיכאלי ויוסי בנאי - הצוואה",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:07",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "09q8IYwX9Lc",
+          "vtitle": "יוסי בנאי - הצוואה",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:56",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Le Testament",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 246,
+      "chrono_n": 324,
+      "canon_score": 20.4,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "פרח בדמות פרה (1974)",
+      "raw_title": "פרח בדמות פרה",
+      "alt_titles": [
+        "פרה בצורה של פרח"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "Lg-Can0ZrXM",
+      "vtitle": "פרח בדמות פרה",
+      "ch": "Release - Topic",
+      "dur": "3:04",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#4)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 4,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "הן מעולם אלוהים לא ברא עוד מאהב מסונוור כמוני",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760421205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297952"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "FyvN19IZ6Ks",
+          "vtitle": "יוסי בנאי - פרח בדמות פרה",
+          "ch": "Yoav Dolev-Hashiloni",
+          "dur": "3:04",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "KDCdPW4XWsY",
+          "vtitle": "שיר ופרשה: פרח בדמות פרה / ז׳ורז׳ ברסאנס (לפרשת חוקת)",
+          "ch": "Guy Lange",
+          "dur": "4:45",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Une jolie fleur",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 247,
+      "chrono_n": 325,
+      "canon_score": 19.4,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שוב כמו אתמול (1974)",
+      "raw_title": "שוב כמו אתמול",
       "alt_titles": [],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1981",
-      "rec_year": "1981",
-      "song_year": "1979",
-      "year_src": "manual_verified",
-      "decade": "1980s",
-      "vid": "KXjJoVHJsQw",
-      "vtitle": "חד גדיא -גדי אחד - יוסי בנאי",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "4:21",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "g57hoYLobng",
+      "vtitle": "שוב כמו אתמול",
+      "ch": "Release - Topic",
+      "dur": "2:08",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "perf": "יוסי בנאי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#5)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 5,
       "role_cat": "translation",
-      "role_label": "תרגום ועיבוד: נעמי שמר · מילים במקור: מסורת (הגדה של פסח) · לחן במקור: אנג'לו ברנדוארדי",
-      "co_creators": "מילים במקור: מסורת (הגדה של פסח) · לחן במקור: אנג'לו ברנדוארדי",
-      "opening_line": "גדי אחד גדי אחד קנה אבינו בשני זוזים",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "הבי לי את פיך פה בטעם פטל שחר כבר בוער בין שיחי התות",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492220205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979052005171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014936"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042968"
         }
       ],
       "alts": [
         {
-          "vid": "wjFN5MCp7qs",
-          "vtitle": "חד גדיא - יוסי וגברי בנאי (CHAD GADIA)",
-          "ch": "Uri Banai אורי בנאי",
-          "dur": "3:38",
+          "vid": "CQhXzAojv6o",
+          "vtitle": "יוסי בנאי - שוב כמו אתמול",
+          "ch": "Yoav Dolev-Hashiloni",
+          "dur": "2:08",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Alla fiera dell'est",
-      "orig_lang": "איטלקית"
+      "orig_title": "Comme hier",
+      "orig_lang": "צרפתית"
     },
     {
-      "n": 272,
-      "chrono_n": 479,
-      "canon_score": 39.6,
+      "n": 248,
+      "chrono_n": 326,
+      "canon_score": 27.9,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "קולך מן הסופה (1982)",
-      "raw_title": "קולך מן הסופה",
+      "title": "נעשיתי כזה קטן (1974)",
+      "raw_title": "נעשיתי כזה קטן",
       "alt_titles": [
-        "כמה דרכים תעבור בן אדם",
-        "התשובה נשאת ברוח",
-        "תשובה נשאת ברוח",
-        "קולך לי עונה מן הסופה"
+        "איך שנעשיתי כזה קטן",
+        "הבבה",
+        "בבה"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1982",
-      "rec_year": "1982",
-      "song_year": "1982",
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
       "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "sKkBNzdlFvE",
-      "vtitle": "קולך מן הסופה מאת בוב דילן, תרגמה ושרה נעמי שמר",
-      "ch": "ללי שמר",
-      "dur": "2:42",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "אל בורות המים (נעמי שמר) (#8)",
-      "alb_group": "אל בורות המים (נעמי שמר)",
-      "alb_trk": 8,
+      "decade": "1970s",
+      "vid": "tNga0kZsgXY",
+      "vtitle": "נעשיתי כזה קטן",
+      "ch": "Release - Topic",
+      "dur": "3:34",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#6)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 6,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: בוב דילן",
-      "co_creators": "מילים ולחן במקור: בוב דילן",
-      "opening_line": "כמה דרכים על אדם לעבור לפני שיהיה לאדם",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "לא הסרתי עוד בפני שום בריה את המגבעת אבל רבותי לאלף חיה זה היא יודעת",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037735520205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760421405171/NLI"
         },
         {
           "source": "shironet",
           "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27056"
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19376"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043415"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042955"
         }
       ],
       "alts": [
         {
-          "vid": "kd0BjoJemU4",
-          "vtitle": "קולך מן הסופה",
-          "ch": "נעמי שמר - Topic",
-          "dur": "2:41",
+          "vid": "0TqHUYcvLY4",
+          "vtitle": "קולות מודיעין והאלון יבנה-נעשיתי כזה קטן",
+          "ch": "חיים ברליאה",
+          "dur": "3:28",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Blowin' in the Wind",
-      "orig_lang": "אנגלית"
+      "orig_title": "Je me suis fait tout petit",
+      "orig_lang": "צרפתית"
     },
     {
-      "n": 273,
+      "n": 249,
+      "chrono_n": 327,
+      "canon_score": 29.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "מרגו (1974)",
+      "raw_title": "מרגו",
+      "alt_titles": [
+        "מארגו"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "yEG2trB0IxU",
+      "vtitle": "מארגו - שירה",
+      "ch": "Yossi Banai - Topic",
+      "dur": "3:51",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#7)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 7,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "כשמרגו יפת העיניים בשדה מצאה חתולה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008580153305171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=16856"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042962"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "0QP36kkcQnI",
+          "vtitle": "מארגו",
+          "ch": "Yossi Banai - Topic",
+          "dur": "3:48",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "b28K8WFnn0I",
+          "vtitle": "יוסי בנאי - מארגו",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:51",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "AANtdp_Ayjs",
+          "vtitle": "יוסי בנאי - מארגו",
+          "ch": "Guy Alon",
+          "dur": "3:37",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Brave Margot",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 250,
+      "chrono_n": 328,
+      "canon_score": 27.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "נשים נשים (1974)",
+      "raw_title": "נשים נשים",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "-2f28ACy-Gk",
+      "vtitle": "יוסי בנאי - נשים נשים",
+      "ch": "Israphon Music (‫ישראפון‬‎)",
+      "dur": "3:06",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#8)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 8,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ליאו פרה",
+      "co_creators": "מילים ולחן במקור: ליאו פרה",
+      "opening_line": "חצי חיוך על כוס קפה מגבעת קש",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990043895090205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15778"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044354"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "pX_SaUQ28ds",
+          "vtitle": "יוסי בנאי - נשים נשים",
+          "ch": "Guy Alon",
+          "dur": "1:58",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "8IB4UAR_qr4",
+          "vtitle": "יוסי בנאי - נשים נשים",
+          "ch": "Guy Alon",
+          "dur": "2:58",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "gbedrmoGmOw",
+          "vtitle": "יוסי בנאי - נשים נשים",
+          "ch": "Guy Alon",
+          "dur": "4:57",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Les Femmes",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 251,
+      "chrono_n": 329,
+      "canon_score": 79.2,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "לאיש חסדי (1974)",
+      "raw_title": "לאיש חסדי",
+      "alt_titles": [
+        "Chanson Pour L'auvergnat"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "morcvF-aFsg",
+      "vtitle": "יוסי בנאי - לאיש חסדי",
+      "ch": "Release - Topic",
+      "dur": "3:24",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי",
+      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#9)",
+      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
+      "alb_trk": 9,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
+      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
+      "opening_line": "עוד שיר אחד יש עמדי והוא שמור לאיש חסדי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760342205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6524"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042615"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "g1xD_XUpYRk",
+          "vtitle": "לאיש חסדי",
+          "ch": "Yossi Banai - Topic",
+          "dur": "2:57",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "AiZJNlzhpp4",
+          "vtitle": "יוסי בנאי-לאיש חסדי",
+          "ch": "Sabinrene",
+          "dur": "2:56",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Chanson pour l'Auvergnat",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 252,
       "chrono_n": 492,
       "canon_score": 108.0,
       "acum_v": 3,
@@ -20712,18 +19612,1591 @@ window.PLAYLIST_DATA = {
       "orig_lang": "צרפתית"
     },
     {
-      "n": 274,
-      "chrono_n": 546,
-      "canon_score": 32.4,
+      "n": 253,
+      "chrono_n": 587,
+      "canon_score": 20.8,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "מוזיקה (1989)",
-      "raw_title": "מוזיקה",
+      "title": "דולי (1995)",
+      "raw_title": "דולי",
       "alt_titles": [
-        "מוסיקה"
+        "berceuse",
+        "שיר ערש מתוך דולי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1995",
+      "rec_year": "1995",
+      "song_year": "1995",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "WILLlFVs8K4",
+      "vtitle": "נורית גלרון -  עם תזמורת ״סימפונט״ רעננה  - קלאסי - BERCEUSE",
+      "ch": "נורית גלרון - Nurit Galron",
+      "dur": "2:32",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "נורית גלרון וסימפונט רעננה",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: גבריאל פורה (מתוך סוויטת דולי)",
+      "co_creators": "לחן: גבריאל פורה (מתוך סוויטת דולי)",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971573205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1086595"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "eF1EkOL9WOI",
+          "vtitle": "א אוהל ב זה בית (קאבר) - הקרקס של דולי",
+          "ch": "Dollys circus",
+          "dur": "4:10",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Berceuse (מתוך סוויטת דולי, אופ' 56)",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 254,
+      "chrono_n": 620,
+      "canon_score": 25.1,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "עלי שלכת (2007)",
+      "raw_title": "עלי שלכת",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2007",
+      "rec_year": "2007",
+      "song_year": "",
+      "year_src": "archive_desc",
+      "decade": "1990s+",
+      "vid": "ut3moC4G-QI",
+      "vtitle": "עלי שלכת | משה בקר | סולו",
+      "ch": "משה בקר Moshe Beker",
+      "dur": "3:28",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "משה בקר",
+      "alb": "סולו",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
+      "co_creators": "מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
+      "opening_line": "עוד מהלכת הרוח בגן עוד מספר אגדות השושן",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038397030205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19912"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1058418"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "m2Lv1L50zPI",
+          "vtitle": "עלי שלכת משה בקר",
+          "ch": "tishrei24",
+          "dur": "3:24",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "q4mJlne1l-A",
+          "vtitle": "משה בקר - עלי שלכת .",
+          "ch": "חיים ברליאה",
+          "dur": "3:40",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Les Feuilles mortes",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 255,
+      "chrono_n": 693,
+      "canon_score": 19.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "סיפור אהבתי לכם",
+      "raw_title": "סיפור אהבתי לכם",
+      "alt_titles": [
+        "ספור אהבתי לכם"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "6BfneC2-IvA",
+      "vtitle": "Ma Plus Belle Histoire D'Amour  -  Hebrew  Version - Ora Zitner  אורה זיטנר - סיפור אהבתי לכם -",
+      "ch": "gabrsh",
+      "dur": "3:25",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "אורה זיטנר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ברברה (מוניק סרף)",
+      "co_creators": "מילים ולחן במקור: ברברה (מוניק סרף)",
+      "opening_line": "מראשית אותה הדרך כל אשר אני זוכרת",
+      "links": [
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18753"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044570"
+        }
+      ],
+      "alts": [],
+      "orig_title": "Ma plus belle histoire d'amour",
+      "orig_lang": "צרפתית"
+    },
+    {
+      "n": 256,
+      "chrono_n": 9,
+      "canon_score": 42.7,
+      "acum_v": 57,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "מה שיהיה יהיה (1956)",
+      "raw_title": "מה שיהיה יהיה",
+      "alt_titles": [
+        "QUE SERA SERA",
+        "יהי כאשר יהי",
+        "קה סרה סרה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1956",
+      "rec_year": "1956",
+      "song_year": "1956",
+      "year_src": "canonical_album",
+      "decade": "1950s",
+      "vid": "cD2GgbFD_Yo",
+      "vtitle": "יהי כאשר יהי- Que Sera Sera ג'ינה ג'וי-מילים ריי אוונס  תרגום-נעמי שמר לחן  ג'יי ליוינגסטון",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "2:36",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "ג'ינה ג'וי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: ריי אוונס · לחן במקור: ג'יי ליוינגסטון",
+      "co_creators": "מילים במקור: ריי אוונס · לחן במקור: ג'יי ליוינגסטון",
+      "opening_line": "את פי אמי שאלתי כך אנא גלי נא סוד מזלי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044280205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2023362"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "La5Iy8nSWbQ",
+          "vtitle": "ג'ינה ג'וי - QUE SERA SERA",
+          "ch": "מקולית",
+          "dur": "2:41",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Que Sera, Sera (Whatever Will Be, Will Be)",
+      "orig_lang": "אנגלית",
+      "perf_detail": "תזמורת משה אושרוביץ"
+    },
+    {
+      "n": 257,
+      "chrono_n": 14,
+      "canon_score": 18.7,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "הו מה נאה הוא הבוקר (1957)",
+      "raw_title": "הו מה נאה הוא הבוקר",
+      "alt_titles": [
+        "איזה בוקר יפה",
+        "בקר של יום מה יפה הוא",
+        "הו מה נאה הוא הבקר",
+        "מה זהב הדגן שבאחו",
+        "או מה נאה הוא הבוקר"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1957",
+      "rec_year": "1957",
+      "song_year": "1957",
+      "year_src": "archive_desc",
+      "decade": "1950s",
+      "vid": "3H9EF4ZzVy8",
+      "vtitle": "מרדכי בן שחר - או מה נאה הוא הבוקר",
+      "ch": "Ronit Ben Shachar",
+      "dur": "2:45",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "מרדכי בן שחר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "יש דגן של זהב על הדשא",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044430205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1148637"
+        }
+      ],
+      "alts": [],
+      "orig_title": "Oh, What a Beautiful Mornin'",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 258,
+      "chrono_n": 41,
+      "canon_score": 6.1,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "זאת הארץ (1958)",
+      "raw_title": "זאת הארץ",
+      "alt_titles": [
+        "ארץ זו"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1958",
+      "rec_year": "1958",
+      "song_year": "1958",
+      "year_src": "archive_desc",
+      "decade": "1950s",
+      "vid": "Hv0SuDUsjyc",
+      "vtitle": "זאת הארץ - אולי שוקן. מילים: נעמי שמר | לחן: אנריקו שמרל",
+      "ch": "Noam .Menashe",
+      "dur": "3:25",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "אולי שוקן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: מרגוט לבארי · לחן: אנריקו שמרל",
+      "co_creators": "מילים במקור: מרגוט לבארי · לחן: אנריקו שמרל",
+      "opening_line": "זאת הארץ הן היתה רק שיר בלב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045000205171/NLI"
+        }
+      ],
+      "alts": [],
+      "orig_title": "Israel Anniversary March",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 259,
+      "chrono_n": 44,
+      "canon_score": 21.4,
+      "acum_v": 6,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "רכבת הברית [ביצוע מקורי] (1958)",
+      "raw_title": "רכבת הברית",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1958",
+      "rec_year": "1958",
+      "song_year": "1958",
+      "year_src": "video_title",
+      "decade": "1950s",
+      "vid": "6xpROKMcQus",
+      "vtitle": "שלישיית נעורים (בני ברמן, רבקה קולר ויהודית לנדס) - רכבת הברית (1958)",
+      "ch": "Shir ivri",
+      "dur": "2:01",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "שלישיית נעורים",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אמריקאי (נחלת הכלל)",
+      "co_creators": "מילים ולחן במקור: שיר עם אמריקאי (נחלת הכלל)",
+      "opening_line": "הו מה זה בא קרב לו הנה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044020205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6500"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1031653"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "c0WSmr4tlLY",
+          "vtitle": "האחים שלם- רכבת הברית 1960 מעלה דודי פטימר",
+          "ch": "דודי פטימר",
+          "dur": "2:01",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Union Train",
+      "orig_lang": "אנגלית",
+      "perf_members": "בני ברמן, רבקה קולר ויהודית לנדס"
+    },
+    {
+      "n": 260,
+      "chrono_n": 116,
+      "canon_score": 12.9,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שיר פורח [ביצוע מקורי] (1963)",
+      "raw_title": "שיר פורח",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1963",
+      "rec_year": "1963",
+      "song_year": "1963",
+      "year_src": "topic_album",
+      "decade": "1960s",
+      "vid": "R-oz2dlpbvY",
+      "vtitle": "שיר פורח",
+      "ch": "Release - Topic",
+      "dur": "2:15",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מקהלת גברי השריון ומקהלת ילדי צדיקוב",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: ג'ק יילן · לחן במקור: מילטון אייג'ר",
+      "co_creators": "מילים במקור: ג'ק יילן · לחן במקור: מילטון אייג'ר",
+      "opening_line": "שוב פורח החצב וזה סימן שבא הסתיו",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1261675"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "ExOobxzS4tc",
+          "vtitle": "Ager / מקהלת ילדי הקונסרבטוריון ירושלים - שיר פורח (שוב פורח החצב) שמר",
+          "ch": "Shir Yafe",
+          "dur": "1:00",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Happy Days Are Here Again",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 261,
+      "chrono_n": 150,
+      "canon_score": 43.9,
+      "acum_v": 16,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "אשרוק לי שיר עליז (1966)",
+      "raw_title": "אשרוק לי שיר עליז",
+      "alt_titles": [
+        "I WHISTLE A HAPPY TUNE",
+        "אשרק לי שיר עליז"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "bnl-cjqYOwk",
+      "vtitle": "רבקה רז - אשרוק לי שיר עליז (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "1:18",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#1)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 1,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "אם פחד בי נוקף אני נושאת כתף",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491410205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31806"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2041351"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "Z333h6W95hI",
+          "vtitle": "המלך ואני-אשרוק לי שיר עליז רבקה רז      עברית  נעמי שמר לחן ריצ'רד רוג'רס 1966",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "1:18",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "ckJDsNIxLwY",
+          "vtitle": "מיקה עינב - אשרוק לי שיר עליז - תרגום: נעמי שמר",
+          "ch": "Mika Einav",
+          "dur": "1:30",
+          "src": "direct_alternative"
+        }
+      ],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "I Whistle a Happy Tune",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 262,
+      "chrono_n": 151,
+      "canon_score": 36.8,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "אדון ומלך (1966)",
+      "raw_title": "אדון ומלך",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "E-jZMuDEvLQ",
+      "vtitle": "אדון ומלך",
+      "ch": "Release - Topic",
+      "dur": "1:49",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מיכל פרס",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#2)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 2,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "הוא מביט אלי אדון ומלך והוא אומר יפה היא בעיני",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971413705171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31818"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159487"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "My Lord and Master",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 263,
+      "chrono_n": 152,
+      "canon_score": 37.4,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "אקרא שלום (1966)",
+      "raw_title": "אקרא שלום",
+      "alt_titles": [
+        "אקרא לשלום",
+        "בחשבי על תם אזכורה עוד היום רוח קל"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "Vimcno4QbUw",
+      "vtitle": "רבקה רז - אקרא שלום (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "2:50",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#3)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 3,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "בחשבי על תום אזכורה עוד היום רוח קל",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491460205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31819"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159486"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Hello, Young Lovers",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 264,
+      "chrono_n": 153,
+      "canon_score": 36.7,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "חידתיות (1966)",
+      "raw_title": "חידתיות",
+      "alt_titles": [
+        "לפעמים אני בטוח כבר ששום דבר"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "E-G-dnLO99U",
+      "vtitle": "אריק לביא - חידתיות (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "אריק לביא - הערוץ הרשמי",
+      "dur": "3:45",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "אריק לביא",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#4)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 4,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "בנעורי ידעו בעולם כולו",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491440205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31823"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159489"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "A Puzzlement",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 265,
+      "chrono_n": 154,
+      "canon_score": 37.4,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "להתוודע (1966)",
+      "raw_title": "להתוודע",
+      "alt_titles": [
+        "להתודע",
+        "פתגם אולי עתיק הוא אך אינו עתיק מדי",
+        "להתודע הוא הדבר שנעים לי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "cCftnvA1iJo",
+      "vtitle": "רבקה רז - להתוודע (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "3:20",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#5)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 5,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "הפתגם אולי עתיק הוא אך אינו עתיק מדי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491430205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31822"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159491"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Getting to Know You",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 266,
+      "chrono_n": 155,
+      "canon_score": 36.6,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "בצל ובאופל (1966)",
+      "raw_title": "בצל ובאופל",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "KEOx2onVNDs",
+      "vtitle": "בצל ובאופל",
+      "ch": "Release - Topic",
+      "dur": "3:04",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מיכל פרס ודני בן ישראל",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#6)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 6,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "בצל הרחק מן האור אותך אנשק חמדת לבבי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971534405171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31821"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159493"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "We Kiss in a Shadow",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 267,
+      "chrono_n": 156,
+      "canon_score": 37.2,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שפחה שפחה (1966)",
+      "raw_title": "שפחה שפחה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "Ur53Ai6WISA",
+      "vtitle": "רבקה רז - שפחה שפחה (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "4:48",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#7)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 7,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "שפחה שפחה אני איני שפחה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971413605171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31820"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159494"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Shall I Tell You What I Think of You?",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 268,
+      "chrono_n": 157,
+      "canon_score": 36.7,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "דבר מה נפלא כל כך (1966)",
+      "raw_title": "דבר מה נפלא כל כך",
+      "alt_titles": [
+        "דבר מה נפלא"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "nOa7P6X2I-8",
+      "vtitle": "דבר מה נפלא כל כך",
+      "ch": "Release - Topic",
+      "dur": "2:35",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "עפרה דירון",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#8)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 8,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "זהו האיש החושב בליבו ליבו לא תמיד יחכם",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971534005171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31830"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159495"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Something Wonderful",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 269,
+      "chrono_n": 158,
+      "canon_score": 30.6,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שלא נהיה ברברים (1966)",
+      "raw_title": "שלא נהיה ברברים",
+      "alt_titles": [
+        "WESTERN PEOPLE FUNN"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "e1c2MjdU9T8",
+      "vtitle": "שלא נהיה ברברים",
+      "ch": "Release - Topic",
+      "dur": "1:25",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "עפרה דירון",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#9)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 9,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736900205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2326683"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Western People Funny",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 270,
+      "chrono_n": 159,
+      "canon_score": 36.7,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "בחלום (1966)",
+      "raw_title": "בחלום",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "zUWmMkqQMQg",
+      "vtitle": "בחלום",
+      "ch": "Release - Topic",
+      "dur": "2:40",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מיכל פרס ודני בן ישראל",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#10)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 10,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "בחלום את קולך שמעתי בחלום לי נגלית כולך",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971535305171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31831"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044947"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "I Have Dreamed",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 271,
+      "chrono_n": 160,
+      "canon_score": 37.0,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "משל סיאמי (1966)",
+      "raw_title": "משל סיאמי",
+      "alt_titles": [
+        "אשה היא הנקבה של הגבר",
+        "שיר סיאמי עתיק"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "t6jXzPCR0NA",
+      "vtitle": "רבקה רז ואריק לביא - משל סיאמי (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "1:13",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז ואריק לביא",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#11)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 11,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "אישה היא הנקבה של הגבר עליה רעיה טובה להיות",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971690005171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31829"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1159499"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Song of the King",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 272,
+      "chrono_n": 161,
+      "canon_score": 38.1,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "הנרקוד (1966)",
+      "raw_title": "הנרקוד",
+      "alt_titles": [
+        "הנרקד",
+        "נרקוד על כנפי הנעימות הנפלאות"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "L7_tsGSLGTs",
+      "vtitle": "רבקה רז ואריק לביא - הנרקוד (מתוך המחזמר \"המלך ואני\", 1966)",
+      "ch": "רבקה רז - הערוץ הרשמי",
+      "dur": "2:59",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "רבקה רז ואריק לביא",
+      "alb": "המלך ואני (הפקת גיורא גודיק) (#12)",
+      "alb_group": "המלך ואני (הפקת גיורא גודיק)",
+      "alb_trk": 12,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
+      "opening_line": "הן רק ברגע זה ידעתי מה הוא שמך",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491400205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31828"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1081188"
+        }
+      ],
+      "alts": [],
+      "musical": "המחזמר \"המלך ואני\"",
+      "orig_title": "Shall We Dance?",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 273,
+      "chrono_n": 166,
+      "canon_score": 13.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "לרקוד איתך (1966)",
+      "raw_title": "לרקוד איתך",
+      "alt_titles": [
+        "לרקוד אתך"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "Ae_oPwsp_P0",
+      "vtitle": "האחיות שמר -לרקוד איתך- 1966",
+      "ch": "דודי פטימר",
+      "dur": "2:06",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "האחיות שמר",
+      "alb": "רביעיית האחיות שמר (#2)",
+      "alb_group": "רביעיית האחיות שמר",
+      "alb_trk": 2,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "opening_line": "הגידו לנו למה ברחובות אביב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736570205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1363424"
+        }
+      ],
+      "alts": [],
+      "orig_title": "I'm Happy Just to Dance with You",
+      "orig_lang": "אנגלית",
+      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
+    },
+    {
+      "n": 274,
+      "chrono_n": 168,
+      "canon_score": 6.3,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "לא לא לא (1966)",
+      "raw_title": "לא לא לא",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "ZKGMTf5XLCk",
+      "vtitle": "האחיות שמר שרות ביטלס -לא לא לא -1966 -מעלה דודי פטימר",
+      "ch": "דודי פטימר",
+      "dur": "2:31",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "האחיות שמר",
+      "alb": "רביעיית האחיות שמר (#4)",
+      "alb_group": "רביעיית האחיות שמר",
+      "alb_trk": 4,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (איפה הגברים? – האחיות שמר)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990034260840205171/NLI"
+        }
+      ],
+      "alts": [],
+      "orig_title": "I Should Have Known Better",
+      "orig_lang": "אנגלית",
+      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
+    },
+    {
+      "n": 275,
+      "chrono_n": 269,
+      "canon_score": 22.6,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "חידות (1971)",
+      "raw_title": "חידות",
+      "alt_titles": [
+        "נתתי דובדבן"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "g_QXbJmWWO0",
+      "vtitle": "חידות - שולה חן",
+      "ch": "שולה חן - הערוץ הרשמי",
+      "dur": "1:45",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שולה חן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: עממי",
+      "co_creators": "לחן: עממי",
+      "opening_line": "נתתי דובדבן לה ללא חרצן",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033736010205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8544"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050767"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "u-uUCxxSFhs",
+          "vtitle": "חידות",
+          "ch": "Shula Chen - Topic",
+          "dur": "1:45",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "The Riddle Song (I Gave My Love a Cherry)",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 276,
+      "chrono_n": 306,
+      "canon_score": 33.9,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "אין בגני שקדיה (1973)",
+      "raw_title": "אין בגני שקדיה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1973",
+      "rec_year": "1973",
+      "song_year": "1972",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "S9QL3kDf8gA",
+      "vtitle": "אין בגני שקדיה  צוות הווי פיקוד מרכז",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "2:28",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "צוות הווי פיקוד המרכז",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "co_creators": "מילים ולחן במקור: ג'ון לנון ופול מקרטני",
+      "opening_line": "אם עוד יש בגני שקדיה אם עוד ישנו איזה דקל עזוב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979066405171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18726"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042473"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "gWOcX1FnxL4",
+          "vtitle": "שיר דנון   אין בגני שקדיה עברית: נעמי שמר",
+          "ch": "רוחלה אגמון - מורה לפיתוח קול",
+          "dur": "2:40",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "qUrgh6j2bQI",
+          "vtitle": "מופע נעמי שמר תשע\"ז- אין בגני שקדיה",
+          "ch": "מרכז לאמנויות יד חריף מטה יהודה",
+          "dur": "3:08",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Here, There and Everywhere",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 277,
+      "chrono_n": 332,
+      "canon_score": 28.8,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "סוזאן (1974)",
+      "raw_title": "סוזאן",
+      "alt_titles": [
+        "סוזן"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1974",
+      "rec_year": "1974",
+      "song_year": "1974",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "Rh-AfNJC1AY",
+      "vtitle": "סוזן",
+      "ch": "Hanan Yovel - Topic",
+      "dur": "4:05",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "חנן יובל",
+      "alb": "חנן יובל המיטב",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ליאונרד כהן",
+      "co_creators": "מילים ולחן במקור: ליאונרד כהן",
+      "opening_line": "סוזן אותך לוקחת אל ביתה שעל הנחל",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033735980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=10105"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043823"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "BfNhlz29GWM",
+          "vtitle": "צוללת צהובה - הדודאים, סוזן ופרן, חנן יובל ועוד",
+          "ch": "Dan Almagor - דן אלמגור (הערוץ הרשמי)",
+          "dur": "3:36",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "b6ShvKI4Los",
+          "vtitle": "סוזאן | חנן יובל",
+          "ch": "2121Archive",
+          "dur": "4:01",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "tCAdirCByWM",
+          "vtitle": "סוזאן - חנן יובל",
+          "ch": "lahiton1973",
+          "dur": "4:03",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Suzanne",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 278,
+      "chrono_n": 358,
+      "canon_score": 12.6,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "הנישואין (1975)",
+      "raw_title": "הנישואין",
+      "alt_titles": [
+        "הרי את מקודשת לי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1975",
+      "year_src": "topic_album",
+      "decade": "1970s",
+      "vid": "7ziQJmP02M0",
+      "vtitle": "הנישואין",
+      "ch": "Tiki Dayan - Topic",
+      "dur": "3:02",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "תיקי דיין",
+      "alb": "פגישה מחודשת עם שירי גילברט",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: גילברט או'סאליבן",
+      "co_creators": "מילים ולחן במקור: גילברט או'סאליבן",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043069"
+        }
+      ],
+      "alts": [],
+      "orig_title": "Matrimony",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 279,
+      "chrono_n": 479,
+      "canon_score": 39.6,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "קולך מן הסופה (1982)",
+      "raw_title": "קולך מן הסופה",
+      "alt_titles": [
+        "כמה דרכים תעבור בן אדם",
+        "התשובה נשאת ברוח",
+        "תשובה נשאת ברוח",
+        "קולך לי עונה מן הסופה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1982",
+      "rec_year": "1982",
+      "song_year": "1982",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "sKkBNzdlFvE",
+      "vtitle": "קולך מן הסופה מאת בוב דילן, תרגמה ושרה נעמי שמר",
+      "ch": "ללי שמר",
+      "dur": "2:42",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "אל בורות המים (נעמי שמר) (#8)",
+      "alb_group": "אל בורות המים (נעמי שמר)",
+      "alb_trk": 8,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: בוב דילן",
+      "co_creators": "מילים ולחן במקור: בוב דילן",
+      "opening_line": "כמה דרכים על אדם לעבור לפני שיהיה לאדם",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037735520205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27056"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1043415"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "kd0BjoJemU4",
+          "vtitle": "קולך מן הסופה",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:41",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Blowin' in the Wind",
+      "orig_lang": "אנגלית"
+    },
+    {
+      "n": 280,
+      "chrono_n": 548,
+      "canon_score": 19.6,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שיר ערבי נחל (1989)",
+      "raw_title": "שיר ערבי נחל",
+      "alt_titles": [
+        "שירה של דסדמונה",
+        "שיר ערבי הנחל",
+        "ערבי הנחל"
       ],
       "ver_idx": 1,
       "ver_total": 1,
@@ -20732,51 +21205,170 @@ window.PLAYLIST_DATA = {
       "song_year": "1989",
       "year_src": "canonical_album",
       "decade": "1980s",
-      "vid": "oQLUlVqXkpo",
-      "vtitle": "מוזיקה",
+      "vid": "F6syH8W0EGA",
+      "vtitle": "שיר ערבי נחל",
       "ch": "Haparvarim - Topic",
-      "dur": "3:33",
+      "dur": "2:52",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "perf": "הפרברים",
-      "alb": "מוזיקה (הפרברים) (#1)",
+      "alb": "מוזיקה (הפרברים) (#3)",
       "alb_group": "מוזיקה (הפרברים)",
-      "alb_trk": 1,
+      "alb_trk": 3,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: חוסה פדרוני · לחן במקור: דמיאן סנצ'ז (ביצוע/עיבוד: סזאר איסלה)",
-      "co_creators": "מילים במקור: חוסה פדרוני · לחן במקור: דמיאן סנצ'ז",
-      "opening_line": "כשאני עיף אני שומע מוסיקה",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אנגלי (נחלת הכלל)",
+      "co_creators": "מילים ולחן במקור: שיר עם אנגלי (נחלת הכלל)",
+      "opening_line": "בצל ערבי הנחל",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042990205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4203"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997012124959805171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042641"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033851"
         }
       ],
       "alts": [
         {
-          "vid": "mqzEdbS9_ew",
-          "vtitle": "הפרברים - מוזיקה",
-          "ch": "morke mor",
-          "dur": "3:34",
+          "vid": "AbSsnddKUec",
+          "vtitle": "שיר ערבי נחל",
+          "ch": "Release - Topic",
+          "dur": "3:10",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "sQnSTdhYh6E",
+          "vtitle": "שיר ערבי נחל (שירה של דסדמונה) - רוחמה רז ומקהלת מורן (2007)",
+          "ch": "רוחמה רז - הערוץ הרשמי",
+          "dur": "3:09",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Cajita de música (Cuando estoy triste)",
-      "orig_lang": "ספרדית"
+      "orig_title": "The Willow Song",
+      "orig_lang": "אנגלית"
     },
     {
-      "n": 275,
+      "n": 281,
+      "chrono_n": 167,
+      "canon_score": 32.8,
+      "acum_v": 18,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "הללויה (1966)",
+      "raw_title": "הללויה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1966",
+      "rec_year": "1966",
+      "song_year": "1966",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "EikdgimAjd8",
+      "vtitle": "האחיות שמר- הללויה- 1966",
+      "ch": "דודי פטימר",
+      "dur": "2:26",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "האחיות שמר",
+      "alb": "רביעיית האחיות שמר (#3)",
+      "alb_group": "רביעיית האחיות שמר",
+      "alb_trk": 3,
+      "role_cat": "translation",
+      "role_label": "מילים בעברית: נעמי שמר · לחן במקור: מנוס חדג'ידקיס",
+      "co_creators": "לחן במקור: מנוס חדג'ידקיס",
+      "opening_line": "אם בשבת אחים יחד הללויה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492500205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27055"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011507"
+        }
+      ],
+      "alts": [],
+      "orig_title": "לחן של מנוס חדג'ידקיס",
+      "orig_lang": "יוונית",
+      "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
+    },
+    {
+      "n": 282,
+      "chrono_n": 304,
+      "canon_score": 25.2,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "מדוע לי (1973)",
+      "raw_title": "מדוע לי",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1973",
+      "rec_year": "1973",
+      "song_year": "1972",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "O5In5PJnEr8",
+      "vtitle": "יהורם גאון מדוע לי",
+      "ch": "YehoramGaonOfficial",
+      "dur": "3:59",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "יהורם גאון",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: יאקובוס קמבנליס · לחן במקור: מנוס חדג'ידקיס",
+      "co_creators": "מילים במקור: יאקובוס קמבנליס · לחן במקור: מנוס חדג'ידקיס",
+      "opening_line": "הו מה יפית ומה נעמת אהבת עלומי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491550205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8373"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042937"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "gGxK9tqRn3Q",
+          "vtitle": "יהורם גאון מדוע לי- מנוס חדיג'אקיס",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "4:00",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Μανούλα μου (Manoula mou)",
+      "orig_lang": "יוונית"
+    },
+    {
+      "n": 283,
       "chrono_n": 547,
       "canon_score": 27.9,
       "acum_v": 1,
@@ -20854,20 +21446,79 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יוונית"
     },
     {
-      "n": 276,
-      "chrono_n": 548,
-      "canon_score": 19.6,
-      "acum_v": 3,
+      "n": 284,
+      "chrono_n": 70,
+      "canon_score": 26.1,
+      "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שיר ערבי נחל (1989)",
-      "raw_title": "שיר ערבי נחל",
+      "title": "שלג בצפת [ביצוע מקורי] (1959)",
+      "raw_title": "שלג בצפת",
       "alt_titles": [
-        "שירה של דסדמונה",
-        "שיר ערבי הנחל",
-        "ערבי הנחל"
+        "כאן בצפת",
+        "חרף בצפת",
+        "חורף בצפת"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1959",
+      "rec_year": "1959",
+      "song_year": "1959",
+      "year_src": "manual_verified",
+      "decade": "1950s",
+      "vid": "OBkMzEHYA3c",
+      "vtitle": "שלג בצפת- נורה משולם",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "2:37",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "נורה משולם",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: הנס קרסטה",
+      "co_creators": "מילים ולחן במקור: הנס קרסטה",
+      "opening_line": "כבר חרף הגיע כבר שלג ירד כאן בצפת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044240205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042735"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "6rlo1KZ0qok",
+          "vtitle": "שיר עד - כאן בצפת - נעמי שמר | הנס קרסטה | בביצוע חבורת \"שירו שיר\" - Shiru Shir",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "1:36",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "In der Schweiz (In the Alps)",
+      "orig_lang": "גרמנית"
+    },
+    {
+      "n": 285,
+      "chrono_n": 546,
+      "canon_score": 32.4,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "מוזיקה (1989)",
+      "raw_title": "מוזיקה",
+      "alt_titles": [
+        "מוסיקה"
       ],
       "ver_idx": 1,
       "ver_total": 1,
@@ -20876,53 +21527,51 @@ window.PLAYLIST_DATA = {
       "song_year": "1989",
       "year_src": "canonical_album",
       "decade": "1980s",
-      "vid": "F6syH8W0EGA",
-      "vtitle": "שיר ערבי נחל",
+      "vid": "oQLUlVqXkpo",
+      "vtitle": "מוזיקה",
       "ch": "Haparvarim - Topic",
-      "dur": "2:52",
+      "dur": "3:33",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
       "perf": "הפרברים",
-      "alb": "מוזיקה (הפרברים) (#3)",
+      "alb": "מוזיקה (הפרברים) (#1)",
       "alb_group": "מוזיקה (הפרברים)",
-      "alb_trk": 3,
+      "alb_trk": 1,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אנגלי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם אנגלי (נחלת הכלל)",
-      "opening_line": "בצל ערבי הנחל",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: חוסה פדרוני · לחן במקור: דמיאן סנצ'ז (ביצוע/עיבוד: סזאר איסלה)",
+      "co_creators": "מילים במקור: חוסה פדרוני · לחן במקור: דמיאן סנצ'ז",
+      "opening_line": "כשאני עיף אני שומע מוסיקה",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997012124959805171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042990205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4203"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033851"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042641"
         }
       ],
       "alts": [
         {
-          "vid": "AbSsnddKUec",
-          "vtitle": "שיר ערבי נחל",
-          "ch": "Release - Topic",
-          "dur": "3:10",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "sQnSTdhYh6E",
-          "vtitle": "שיר ערבי נחל (שירה של דסדמונה) - רוחמה רז ומקהלת מורן (2007)",
-          "ch": "רוחמה רז - הערוץ הרשמי",
-          "dur": "3:09",
+          "vid": "mqzEdbS9_ew",
+          "vtitle": "הפרברים - מוזיקה",
+          "ch": "morke mor",
+          "dur": "3:34",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "The Willow Song",
-      "orig_lang": "אנגלית"
+      "orig_title": "Cajita de música (Cuando estoy triste)",
+      "orig_lang": "ספרדית"
     },
     {
-      "n": 277,
+      "n": 286,
       "chrono_n": 556,
       "canon_score": 46.0,
       "acum_v": 46,
@@ -20979,883 +21628,234 @@ window.PLAYLIST_DATA = {
       "orig_lang": "ספרדית / פורטוגזית"
     },
     {
-      "n": 278,
-      "chrono_n": 587,
-      "canon_score": 20.8,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "דולי (1995)",
-      "raw_title": "דולי",
-      "alt_titles": [
-        "berceuse",
-        "שיר ערש מתוך דולי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1995",
-      "rec_year": "1995",
-      "song_year": "1995",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "WILLlFVs8K4",
-      "vtitle": "נורית גלרון -  עם תזמורת ״סימפונט״ רעננה  - קלאסי - BERCEUSE",
-      "ch": "נורית גלרון - Nurit Galron",
-      "dur": "2:32",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "נורית גלרון וסימפונט רעננה",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: גבריאל פורה (מתוך סוויטת דולי)",
-      "co_creators": "לחן: גבריאל פורה (מתוך סוויטת דולי)",
-      "opening_line": "",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008971573205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1086595"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "eF1EkOL9WOI",
-          "vtitle": "א אוהל ב זה בית (קאבר) - הקרקס של דולי",
-          "ch": "Dollys circus",
-          "dur": "4:10",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Berceuse (מתוך סוויטת דולי, אופ' 56)",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 279,
-      "chrono_n": 620,
-      "canon_score": 25.1,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "עלי שלכת (2007)",
-      "raw_title": "עלי שלכת",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2007",
-      "rec_year": "2007",
-      "song_year": "",
-      "year_src": "archive_desc",
-      "decade": "1990s+",
-      "vid": "ut3moC4G-QI",
-      "vtitle": "עלי שלכת | משה בקר | סולו",
-      "ch": "משה בקר Moshe Beker",
-      "dur": "3:28",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "משה בקר",
-      "alb": "סולו",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
-      "co_creators": "מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
-      "opening_line": "עוד מהלכת הרוח בגן עוד מספר אגדות השושן",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038397030205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19912"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1058418"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "m2Lv1L50zPI",
-          "vtitle": "עלי שלכת משה בקר",
-          "ch": "tishrei24",
-          "dur": "3:24",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "q4mJlne1l-A",
-          "vtitle": "משה בקר - עלי שלכת .",
-          "ch": "חיים ברליאה",
-          "dur": "3:40",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Les Feuilles mortes",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 280,
-      "chrono_n": 14,
-      "canon_score": 18.7,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "הו מה נאה הוא הבוקר (1957)",
-      "raw_title": "הו מה נאה הוא הבוקר",
-      "alt_titles": [
-        "איזה בוקר יפה",
-        "בקר של יום מה יפה הוא",
-        "הו מה נאה הוא הבקר",
-        "מה זהב הדגן שבאחו",
-        "או מה נאה הוא הבוקר"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1957",
-      "rec_year": "1957",
-      "song_year": "1957",
-      "year_src": "archive_desc",
-      "decade": "1950s",
-      "vid": "3H9EF4ZzVy8",
-      "vtitle": "מרדכי בן שחר - או מה נאה הוא הבוקר",
-      "ch": "Ronit Ben Shachar",
-      "dur": "2:45",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "מרדכי בן שחר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "co_creators": "מילים במקור: אוסקר המרשטיין · לחן במקור: ריצ'רד רוג'רס",
-      "opening_line": "יש דגן של זהב על הדשא",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044430205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1148637"
-        }
-      ],
-      "alts": [],
-      "orig_title": "Oh, What a Beautiful Mornin'",
-      "orig_lang": "אנגלית"
-    },
-    {
-      "n": 281,
-      "chrono_n": 693,
-      "canon_score": 19.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "סיפור אהבתי לכם",
-      "raw_title": "סיפור אהבתי לכם",
-      "alt_titles": [
-        "ספור אהבתי לכם"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "6BfneC2-IvA",
-      "vtitle": "Ma Plus Belle Histoire D'Amour  -  Hebrew  Version - Ora Zitner  אורה זיטנר - סיפור אהבתי לכם -",
-      "ch": "gabrsh",
-      "dur": "3:25",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "אורה זיטנר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ברברה (מוניק סרף)",
-      "co_creators": "מילים ולחן במקור: ברברה (מוניק סרף)",
-      "opening_line": "מראשית אותה הדרך כל אשר אני זוכרת",
-      "links": [
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18753"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044570"
-        }
-      ],
-      "alts": [],
-      "orig_title": "Ma plus belle histoire d'amour",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 282,
-      "chrono_n": 321,
-      "canon_score": 39.0,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "אין אהבות שמחות (1974)",
-      "raw_title": "אין אהבות שמחות",
-      "alt_titles": [
-        "אין אהבה שמחה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "O4OhUorCxX8",
-      "vtitle": "אין אהבות שמחות",
-      "ch": "Release - Topic",
-      "dur": "3:35",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#1)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 1,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים במקור: לואי אראגון · לחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים במקור: לואי אראגון · לחן במקור: ז'ורז' ברסנס",
-      "opening_line": "לכל אדם יש צל עימו עליו ללכת אותו עליו לשאת כל עוד כוחו עימו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979055405171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6941"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1328043"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "MtMirPGPBgQ",
-          "vtitle": "אין אהבות שמחות",
-          "ch": "Yossi Banai - Topic",
-          "dur": "3:21",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "Gz4nxaipj5I",
-          "vtitle": "אין אהבות שמחות / יוסי בנאי",
-          "ch": "Tzipi Harel",
-          "dur": "3:29",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Il n'y a pas d'amour heureux",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 283,
-      "chrono_n": 322,
-      "canon_score": 28.9,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "לא אבקש את ידך (1974)",
-      "raw_title": "לא אבקש את ידך",
-      "alt_titles": [
-        "על כן בשם כל הקדושים",
-        "מצהיר בזאת שלא אבקש את ידך",
-        "לא לבקש נשואין"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "OFBBD-EuEfA",
-      "vtitle": "לא אבקש את ידך",
-      "ch": "Release - Topic",
-      "dur": "3:46",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#2)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 2,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "אהובתי בשם עליון אל נא נרצח את קופידון במו ידינו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760352505171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6937"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042607"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "QP_VvH5mcF4",
-          "vtitle": "לא אבקש את ידך",
-          "ch": "Yossi Banai - Topic",
-          "dur": "3:37",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "fcBUsN6R67I",
-          "vtitle": "לא אבקש את ידך (Live)",
-          "ch": "Yossi Banai - Topic",
-          "dur": "6:04",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "LXRSxOr-W8Y",
-          "vtitle": "יוסי בנאי - לא אבקש את ידך | קליפ",
-          "ch": "משירי ארץ ישראל הישנה והטובה",
-          "dur": "2:48",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "La Non-demande en mariage",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 284,
-      "chrono_n": 323,
-      "canon_score": 34.8,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "הצוואה (1974)",
-      "raw_title": "הצוואה",
-      "alt_titles": [
-        "הצואה",
-        "צואה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "6sR4GRdyZZ8",
-      "vtitle": "הצוואה - שירה",
-      "ch": "Yossi Banai - Topic",
-      "dur": "3:55",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#3)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 3,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "מר אתיפח כמו עץ בגשם בבוא יומי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491380205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=9606"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042329"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "TyKeCfQmX2s",
-          "vtitle": "הצוואה",
-          "ch": "Yossi Banai - Topic",
-          "dur": "4:03",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "hEuagIiG-ok",
-          "vtitle": "ילדות קשה - רבקה מיכאלי ויוסי בנאי - הצוואה",
-          "ch": "Israphon Music (‫ישראפון‬‎)",
-          "dur": "3:07",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "09q8IYwX9Lc",
-          "vtitle": "יוסי בנאי - הצוואה",
-          "ch": "Israphon Music (‫ישראפון‬‎)",
-          "dur": "3:56",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Le Testament",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 285,
-      "chrono_n": 324,
-      "canon_score": 20.4,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "פרח בדמות פרה (1974)",
-      "raw_title": "פרח בדמות פרה",
-      "alt_titles": [
-        "פרה בצורה של פרח"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "Lg-Can0ZrXM",
-      "vtitle": "פרח בדמות פרה",
-      "ch": "Release - Topic",
-      "dur": "3:04",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#4)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 4,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "הן מעולם אלוהים לא ברא עוד מאהב מסונוור כמוני",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760421205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297952"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "FyvN19IZ6Ks",
-          "vtitle": "יוסי בנאי - פרח בדמות פרה",
-          "ch": "Yoav Dolev-Hashiloni",
-          "dur": "3:04",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "KDCdPW4XWsY",
-          "vtitle": "שיר ופרשה: פרח בדמות פרה / ז׳ורז׳ ברסאנס (לפרשת חוקת)",
-          "ch": "Guy Lange",
-          "dur": "4:45",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Une jolie fleur",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 286,
-      "chrono_n": 325,
-      "canon_score": 19.4,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שוב כמו אתמול (1974)",
-      "raw_title": "שוב כמו אתמול",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "g57hoYLobng",
-      "vtitle": "שוב כמו אתמול",
-      "ch": "Release - Topic",
-      "dur": "2:08",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#5)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 5,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "הבי לי את פיך פה בטעם פטל שחר כבר בוער בין שיחי התות",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979052005171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042968"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "CQhXzAojv6o",
-          "vtitle": "יוסי בנאי - שוב כמו אתמול",
-          "ch": "Yoav Dolev-Hashiloni",
-          "dur": "2:08",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Comme hier",
-      "orig_lang": "צרפתית"
-    },
-    {
       "n": 287,
-      "chrono_n": 326,
-      "canon_score": 27.9,
+      "chrono_n": 264,
+      "canon_score": 12.7,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "נעשיתי כזה קטן (1974)",
-      "raw_title": "נעשיתי כזה קטן",
+      "title": "יש לי מנגינה בלב (1971)",
+      "raw_title": "יש לי מנגינה בלב",
       "alt_titles": [
-        "איך שנעשיתי כזה קטן",
-        "הבבה",
-        "בבה"
+        "טלפונדו",
+        "דספינדו"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "video_title",
       "decade": "1970s",
-      "vid": "tNga0kZsgXY",
-      "vtitle": "נעשיתי כזה קטן",
-      "ch": "Release - Topic",
-      "dur": "3:34",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#6)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 6,
+      "vid": "9o-4qxrv584",
+      "vtitle": "חוה אלברשטיין -יש לי מנגינה בלב- 1971",
+      "ch": "דודי פטימר",
+      "dur": "3:41",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "חוה אלברשטיין",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "לא הסרתי עוד בפני שום בריה את המגבעת אבל רבותי לאלף חיה זה היא יודעת",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: ניוטון מנדונסה · לחן במקור: אנטוניו קרלוס ז'ובים",
+      "co_creators": "מילים במקור: ניוטון מנדונסה · לחן במקור: אנטוניו קרלוס ז'ובים",
+      "opening_line": "איך זה שהגעתי לשעה כזו",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760421405171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19376"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491500205171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042955"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1383757"
+        }
+      ],
+      "alts": [],
+      "orig_title": "Desafinado",
+      "orig_lang": "פורטוגזית"
+    },
+    {
+      "n": 288,
+      "chrono_n": 451,
+      "canon_score": 15.5,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "חד גדיא (1981)",
+      "raw_title": "חד גדיא",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1981",
+      "rec_year": "1981",
+      "song_year": "1979",
+      "year_src": "manual_verified",
+      "decade": "1980s",
+      "vid": "KXjJoVHJsQw",
+      "vtitle": "חד גדיא -גדי אחד - יוסי בנאי",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "4:21",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "יוסי בנאי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום ועיבוד: נעמי שמר · מילים במקור: מסורת (הגדה של פסח) · לחן במקור: אנג'לו ברנדוארדי",
+      "co_creators": "מילים במקור: מסורת (הגדה של פסח) · לחן במקור: אנג'לו ברנדוארדי",
+      "opening_line": "גדי אחד גדי אחד קנה אבינו בשני זוזים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492220205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014936"
         }
       ],
       "alts": [
         {
-          "vid": "0TqHUYcvLY4",
-          "vtitle": "קולות מודיעין והאלון יבנה-נעשיתי כזה קטן",
-          "ch": "חיים ברליאה",
+          "vid": "wjFN5MCp7qs",
+          "vtitle": "חד גדיא - יוסי וגברי בנאי (CHAD GADIA)",
+          "ch": "Uri Banai אורי בנאי",
+          "dur": "3:38",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Alla fiera dell'est",
+      "orig_lang": "איטלקית"
+    },
+    {
+      "n": 289,
+      "chrono_n": 83,
+      "canon_score": 20.9,
+      "acum_v": 5,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שיר עם סיאמי [ביצוע מקורי] (1960)",
+      "raw_title": "שיר עם סיאמי",
+      "alt_titles": [
+        "באה הדבורה",
+        "באה הדבורה ומזמזמת שירה עד יצא הלב",
+        "שיר אהבה סיאמי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1960",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "YMdqSo7wMUk",
+      "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "4:44",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "עליזה עזיקרי וחמישיית גלבוע",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
+      "co_creators": "מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
+      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "F-tHf-vPBxQ",
+          "vtitle": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
+          "ch": "Shir Yafe",
           "dur": "3:28",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Je me suis fait tout petit",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 288,
-      "chrono_n": 327,
-      "canon_score": 29.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "מרגו (1974)",
-      "raw_title": "מרגו",
-      "alt_titles": [
-        "מארגו"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "yEG2trB0IxU",
-      "vtitle": "מארגו - שירה",
-      "ch": "Yossi Banai - Topic",
-      "dur": "3:51",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#7)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 7,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "כשמרגו יפת העיניים בשדה מצאה חתולה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008580153305171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=16856"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042962"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "0QP36kkcQnI",
-          "vtitle": "מארגו",
-          "ch": "Yossi Banai - Topic",
-          "dur": "3:48",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "b28K8WFnn0I",
-          "vtitle": "יוסי בנאי - מארגו",
-          "ch": "Israphon Music (‫ישראפון‬‎)",
-          "dur": "3:51",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "AANtdp_Ayjs",
-          "vtitle": "יוסי בנאי - מארגו",
-          "ch": "Guy Alon",
-          "dur": "3:37",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Brave Margot",
-      "orig_lang": "צרפתית"
-    },
-    {
-      "n": 289,
-      "chrono_n": 328,
-      "canon_score": 27.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "נשים נשים (1974)",
-      "raw_title": "נשים נשים",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "-2f28ACy-Gk",
-      "vtitle": "יוסי בנאי - נשים נשים",
-      "ch": "Israphon Music (‫ישראפון‬‎)",
-      "dur": "3:06",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#8)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 8,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ליאו פרה",
-      "co_creators": "מילים ולחן במקור: ליאו פרה",
-      "opening_line": "חצי חיוך על כוס קפה מגבעת קש",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990043895090205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15778"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044354"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "pX_SaUQ28ds",
-          "vtitle": "יוסי בנאי - נשים נשים",
-          "ch": "Guy Alon",
-          "dur": "1:58",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "8IB4UAR_qr4",
-          "vtitle": "יוסי בנאי - נשים נשים",
-          "ch": "Guy Alon",
-          "dur": "2:58",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "gbedrmoGmOw",
-          "vtitle": "יוסי בנאי - נשים נשים",
-          "ch": "Guy Alon",
-          "dur": "4:57",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "Les Femmes",
-      "orig_lang": "צרפתית"
+      "orig_title": "שיר עם מסורתי",
+      "orig_lang": "סיאמית / תאילנדית"
     },
     {
       "n": 290,
-      "chrono_n": 329,
-      "canon_score": 79.2,
-      "acum_v": 1,
+      "chrono_n": 80,
+      "canon_score": 19.6,
+      "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "לאיש חסדי (1974)",
-      "raw_title": "לאיש חסדי",
+      "title": "אי הא שה (1960)",
+      "raw_title": "אי הא שה",
       "alt_titles": [
-        "Chanson Pour L'auvergnat"
+        "שיר עם אפריקאי"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1974",
-      "rec_year": "1974",
-      "song_year": "1974",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "morcvF-aFsg",
-      "vtitle": "יוסי בנאי - לאיש חסדי",
-      "ch": "Release - Topic",
-      "dur": "3:24",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי",
-      "alb": "יוסי בנאי שר ברסאנס (אין אהבות שמחות) (#9)",
-      "alb_group": "יוסי בנאי שר ברסאנס (אין אהבות שמחות)",
-      "alb_trk": 9,
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1960",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "LR_zCS48QV0",
+      "vtitle": "שיר עד - אי הא שה - מילים/תרגום: נעמי שמר | לחן: עממי אפריקאי | ביצוע: מגי ואלה - מלהקת השריון, 1960",
+      "ch": "שיר עד - Shir Ad",
+      "dur": "1:50",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "להקת גייסות השריון",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: ז'ורז' ברסנס",
-      "co_creators": "מילים ולחן במקור: ז'ורז' ברסנס",
-      "opening_line": "עוד שיר אחד יש עמדי והוא שמור לאיש חסדי",
+      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם אפריקאי (נחלת הכלל)",
+      "co_creators": "מילים ולחן במקור: שיר עם אפריקאי (נחלת הכלל)",
+      "opening_line": "אי-הא-שה, תני ידך, את יפה ואת לבדך",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997009760342205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6524"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492490205171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042615"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1039567"
         }
       ],
       "alts": [
         {
-          "vid": "g1xD_XUpYRk",
-          "vtitle": "לאיש חסדי",
-          "ch": "Yossi Banai - Topic",
-          "dur": "2:57",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "AiZJNlzhpp4",
-          "vtitle": "יוסי בנאי-לאיש חסדי",
-          "ch": "Sabinrene",
-          "dur": "2:56",
+          "vid": "YMdqSo7wMUk",
+          "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "4:44",
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Chanson pour l'Auvergnat",
-      "orig_lang": "צרפתית"
+      "orig_title": "שיר עם מסורתי",
+      "orig_lang": "עממי אפריקאי",
+      "perf_detail": "סולניות: מגי גרוס ואלה גדרון"
     },
     {
       "n": 291,
@@ -24409,631 +24409,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 331,
-      "chrono_n": 194,
-      "canon_score": 144.9,
-      "acum_v": 17,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "עקידת יצחק [ביצוע מקורי] (1967)",
-      "raw_title": "עקידת יצחק",
-      "alt_titles": [
-        "עקדת יצחק"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1967",
-      "rec_year": "1967",
-      "song_year": "1967",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "p64TXGU2ipM",
-      "vtitle": "\"עקדת יצחק\" - שרה נעמי שמר, עיבד דויד קריבושי",
-      "ch": "ללי שמר",
-      "dur": "2:16",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "נעמי שמר שרה נעמי שמר (ירושלים של זהב) (#6)",
-      "alb_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
-      "alb_trk": 6,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "קח את בנך את יחידך אשר אהבת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041800205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4877"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1169860"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "2yXv06OahEc",
-          "vtitle": "נעמי שמר - עקדת יצחק",
-          "ch": "נעמי שמר - Topic",
-          "dur": "2:18",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "kurpWet0X78",
-          "vtitle": "עקידת יצחק - דני גרנות וחבורת בימות (1972)",
-          "ch": "דני גרנות - הערוץ הרשמי",
-          "dur": "2:39",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "8f3_aSvSgUM",
-          "vtitle": "עקידת יצחק - נעמי שמר (1968)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "2:18",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "x0IPLHoV9Yc",
-          "vtitle": "עקידת יצחק - דני גרנות וחבורת בימות (קליפ מקורי, 1972)",
-          "ch": "דני גרנות - הערוץ הרשמי",
-          "dur": "2:33",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 332,
-      "chrono_n": 262,
-      "canon_score": 31.7,
-      "acum_v": 6,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "גדי מן ההגדה (1971)",
-      "raw_title": "גדי מן ההגדה",
-      "alt_titles": [
-        "גדי אחד",
-        "הגדי מן הההגדה",
-        "גדי מן הההגדה",
-        "הגדי מן ההגדה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "G5RVx22SVzs",
-      "vtitle": "שיר עד - הגדי מן ההגדה - מילים: נתן אלתרמן | לחן: נעמי שמר | שירה: נעמי שמר, 1971 - Naomi Shemer",
-      "ch": "שיר עד - Shir Ad",
-      "dur": "2:31",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "גדי אחד גדי אחד אבא לי קנה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043230205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18413"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007956"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "rB1MfQi3_Dg",
-          "vtitle": "גדי אחד - נעמי שמר",
-          "ch": "נעמי שמר - יש לי חבר",
-          "dur": "2:12",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 333,
-      "chrono_n": 265,
-      "canon_score": 24.7,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "כיד המלך (1971)",
-      "raw_title": "כיד המלך",
-      "alt_titles": [
-        "למגדול ועד קטן"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "nOl7AAouxVc",
-      "vtitle": "הגשש החיוור - כיד המלך (1971)",
-      "ch": "הגשש החיוור",
-      "dur": "2:42",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הגשש החיוור",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
-      "co_creators": "מילים: מן המקורות (מגילת אסתר)",
-      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "OWAjDG1-d9s",
-          "vtitle": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
-          "ch": " שירים וסיפורים",
-          "dur": "1:12",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 334,
-      "chrono_n": 294,
-      "canon_score": 27.4,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "ארץ רעשה (1972)",
-      "raw_title": "ארץ רעשה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1972",
-      "rec_year": "1972",
-      "song_year": "1972",
-      "year_src": "topic_album",
-      "decade": "1970s",
-      "vid": "ITgt-B5IdFk",
-      "vtitle": "ארץ רעשה",
-      "ch": "Lehakat Pikud Darom - Topic",
-      "dur": "2:25",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "להקת פיקוד הדרום",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: מן המקורות",
-      "co_creators": "מילים: מן המקורות",
-      "opening_line": "בצאתך משעיר בצעדך משדה אדום",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043270205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18806"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004743"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "PD7tRktLJww",
-          "vtitle": "ארץ רעשה - להקת פיקוד דרום",
-          "ch": "אורי קריב - הערוץ הרשמי",
-          "dur": "2:25",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "0ZOjEgmStK8",
-          "vtitle": "ארץ רעשה - להקת פיקוד הדרום (נעמי שמר)",
-          "ch": "ברק פז",
-          "dur": "2:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "Dva5npsSZpY",
-          "vtitle": "Песня «ПЕСНЬ ДЕБОРЫ» 1972 \"ארץ רעשה\" \\ Наоми Шемер נעמי שמר \\ с иврита М.Польский \\ СД-МК",
-          "ch": "Михаил Польский: аудиокниги, творч.встречи, песни",
-          "dur": "3:59",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 335,
-      "chrono_n": 349,
-      "canon_score": 76.5,
-      "acum_v": 16,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "משנכנס אדר [ביצוע מקורי] (1975)",
-      "raw_title": "משנכנס אדר",
-      "alt_titles": [
-        "כשנכנס אדר"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1975",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "sdlmzqJiT5M",
-      "vtitle": "כשנכנס אדר",
-      "ch": "נעמי שמר - Topic",
-      "dur": "1:29",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "כיצד שוברים חמסין (נעמי שמר) (#1)",
-      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
-      "alb_trk": 1,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "בואו ותראו מראה בלתי רגיל כל העיר שוקקת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042200205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=35091"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019426"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "ycWudyVJdOU",
-          "vtitle": "כשנכנס אדר",
-          "ch": "Cilla Dagan - Topic",
-          "dur": "1:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "vqa0CZCPi-M",
-          "vtitle": "כשנכנס אדר מאת נעמי שמר - ליווי בצלילונים",
-          "ch": "Yael Eilat",
-          "dur": "1:39",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 336,
-      "chrono_n": 351,
-      "canon_score": 108.2,
-      "acum_v": 8,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "נצא השדה [ביצוע מקורי] (1975)",
-      "raw_title": "נצא השדה",
-      "alt_titles": [
-        "נצאה השדה",
-        "נצא השדה (מתוך שיר השירים)"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1975",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "BBUtEBZLJFQ",
-      "vtitle": "נצא השדה",
-      "ch": "נעמי שמר - Topic",
-      "dur": "2:29",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "כיצד שוברים חמסין (נעמי שמר) (#3)",
-      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
-      "alb_trk": 3,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם מן המקורות)",
-      "co_creators": "עם מן המקורות",
-      "opening_line": "נצא השדה נלינה בכפרים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043130205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5626"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025585"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "pZrITCQOtag",
-          "vtitle": "נעמי שמר - נצא השדה",
-          "ch": "כאן | מוזיקה",
-          "dur": "1:33",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "vAT50nuKMh8",
-          "vtitle": "נצא השדה - שולי נתן",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "2:05",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "U8_oeeR-iyc",
-          "vtitle": "נצא השדה שולי נתן",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:03",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 337,
-      "chrono_n": 381,
-      "canon_score": 6.1,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "פקדת הארץ (קטע פתיחה) (1976)",
-      "raw_title": "פקדת הארץ (קטע פתיחה)",
-      "alt_titles": [
-        "פקדת הארץ",
-        "פקדת"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1976",
-      "rec_year": "1976",
-      "song_year": "1976",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "dGSCRDVe9NE",
-      "vtitle": "הגשש החיוור - הקדמה לשיר \"פקדת הארץ\" (1976)",
-      "ch": "הגשש החיוור",
-      "dur": "1:57",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הגשש החיוור",
-      "alb": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
-      "alb_group": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: תהילים ס\"ה",
-      "co_creators": "מילים: תהילים ס\"ה",
-      "opening_line": "פקדת פקדת פקדת ארץ",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045650205171/NLI"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 338,
-      "chrono_n": 382,
-      "canon_score": 6.1,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "פקדת הארץ (1976)",
-      "raw_title": "פקדת הארץ",
-      "alt_titles": [
-        "פקדת הארץ",
-        "פקדת"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1976",
-      "rec_year": "1976",
-      "song_year": "1976",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "wk0pllJl1nU",
-      "vtitle": "הגשש החיוור ושוקולד מנטה מסטיק - פקדת הארץ (1976)",
-      "ch": "הגשש החיוור",
-      "dur": "2:28",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הגשש החיוור ושוקולד מנטה מסטיק",
-      "alb": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
-      "alb_group": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: תהילים ס\"ה",
-      "co_creators": "מילים: תהילים ס\"ה",
-      "opening_line": "פקדת פקדת פקדת ארץ",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045650205171/NLI"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 339,
-      "chrono_n": 472,
-      "canon_score": 57.3,
-      "acum_v": 8,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "על נהרות בבל (1982)",
-      "raw_title": "על נהרות בבל",
-      "alt_titles": [
-        "[[על נהרות בבל",
-        "על נהרות בבל שם ישבנו"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1982",
-      "rec_year": "1982",
-      "song_year": "1977",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "24JJpjDS8QY",
-      "vtitle": "על נהרות בבל",
-      "ch": "נעמי שמר - Topic",
-      "dur": "3:55",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "אל בורות המים (נעמי שמר) (#11)",
-      "alb_group": "אל בורות המים (נעמי שמר)",
-      "alb_trk": 11,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם יהודה שרת)",
-      "co_creators": "עם יהודה שרת",
-      "opening_line": "אספר לכם על צביקה שהיה בחור נפלא",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042450205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4953"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027941"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 340,
-      "chrono_n": 454,
-      "canon_score": 18.7,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "ימי הענבים (1981)",
-      "raw_title": "ימי הענבים",
-      "alt_titles": [
-        "ימי ענבים"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1981",
-      "rec_year": "1981",
-      "song_year": "1981",
-      "year_src": "archive_desc",
-      "decade": "1980s",
-      "vid": "SzfqrHxbpug",
-      "vtitle": "10 yemei ha'anavim/ Naomi Shemer, Oshik Levi.ימי הענבים נעמי שמר אושיק לוי",
-      "ch": "Raanan Shefa",
-      "dur": "3:24",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "אושיק לוי ונעמי שמר",
-      "alb": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
-      "alb_group": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "ימי הענבים ימי הענבים לי אין ולא יהיו ימים יותר טובים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491780205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017482"
-        }
-      ],
-      "alts": [],
-      "perf_detail": "עם זמרי ליווי"
-    },
-    {
-      "n": 341,
       "chrono_n": 484,
       "canon_score": 79.0,
       "acum_v": 4,
@@ -25093,7 +24468,74 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 342,
+      "n": 332,
+      "chrono_n": 589,
+      "canon_score": 155.2,
+      "acum_v": 12,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "שנה טובה [ביצוע מקורי] (1996)",
+      "raw_title": "שנה טובה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1996",
+      "rec_year": "1996",
+      "song_year": "1992",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "OvN5nJ9bn2Y",
+      "vtitle": "שנה טובה",
+      "ch": "Yafa Yarkoni - Topic",
+      "dur": "4:25",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יפה ירקוני ונעמי שמר",
+      "alb": "שרים עם יפה ירקוני",
+      "alb_group": "שרים עם יפה ירקוני",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "על הדשא טל וגשם ושנה טובה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041710205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=14820"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035222"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "losUGtP6fxI",
+          "vtitle": "דורית פרקש / נעמי שמר '' שנה טובה''   Naomi Shemer",
+          "ch": "דורית פרקש",
+          "dur": "2:55",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "hmyAGhuKvrE",
+          "vtitle": "שנה טובה נעמי שמר",
+          "ch": "chemyac",
+          "dur": "4:15",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 333,
       "chrono_n": 490,
       "canon_score": 151.9,
       "acum_v": 12,
@@ -25178,7 +24620,798 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
+      "n": 334,
+      "chrono_n": 657,
+      "canon_score": 17.4,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "ט\"ו בשבט שלי (2024)",
+      "raw_title": "ט\"ו בשבט שלי",
+      "alt_titles": [
+        "ט\"ו בשבט",
+        "טו בשבט שלי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2024",
+      "rec_year": "2024",
+      "song_year": "1995",
+      "year_src": "topic_album",
+      "decade": "1990s+",
+      "vid": "OzrUXu1pKkg",
+      "vtitle": "ט\"ו בשבט שלי",
+      "ch": "נעמי שמר - Topic",
+      "dur": "2:16",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "יעל ארנון ורד ובן ורד",
+      "alb": "ט\"ו בשבט שלי",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "עציץ של אמנון ותמר",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042210205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1538154"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "A_JmhJH6tT4",
+          "vtitle": "ט\"ו בשבט שלי (עציץ של אמנון ותמר)",
+          "ch": "נטע נבט",
+          "dur": "4:01",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 335,
+      "chrono_n": 349,
+      "canon_score": 76.5,
+      "acum_v": 16,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "משנכנס אדר [ביצוע מקורי] (1975)",
+      "raw_title": "משנכנס אדר",
+      "alt_titles": [
+        "כשנכנס אדר"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1975",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "sdlmzqJiT5M",
+      "vtitle": "כשנכנס אדר",
+      "ch": "נעמי שמר - Topic",
+      "dur": "1:29",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "כיצד שוברים חמסין (נעמי שמר) (#1)",
+      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
+      "alb_trk": 1,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "בואו ותראו מראה בלתי רגיל כל העיר שוקקת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042200205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=35091"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019426"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "ycWudyVJdOU",
+          "vtitle": "כשנכנס אדר",
+          "ch": "Cilla Dagan - Topic",
+          "dur": "1:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "vqa0CZCPi-M",
+          "vtitle": "כשנכנס אדר מאת נעמי שמר - ליווי בצלילונים",
+          "ch": "Yael Eilat",
+          "dur": "1:39",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 336,
+      "chrono_n": 441,
+      "canon_score": 8.8,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "מחרוזת שירי אביב (1980)",
+      "raw_title": "מחרוזת שירי אביב",
+      "alt_titles": [
+        "אביב",
+        "מחרוזת אביב"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1980",
+      "rec_year": "1980",
+      "song_year": "1980",
+      "year_src": "archive_desc",
+      "decade": "1980s",
+      "vid": "ydCddPTqZmo",
+      "vtitle": "נעמי שמר - מחרוזת אביב, שירי פסח",
+      "ch": "Gila Hassid",
+      "dur": "2:34",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "performance_only",
+      "role_label": "ביצוע: נעמי שמר (מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר)",
+      "co_creators": "מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר",
+      "opening_line": "פנה הגשם, חלף, הלך לו",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (פנה הגשם – מחרוזת שירי אביב)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990036184600205171/NLI"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 337,
+      "chrono_n": 570,
+      "canon_score": 76.4,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "פסח כאן (1992)",
+      "raw_title": "פסח כאן",
+      "alt_titles": [
+        "ריח שיבולים ירוקות ועוגות אגוז מתוקות",
+        "יוצאים בחודש האביב הבן שואל האב מקשיב"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1992",
+      "rec_year": "1992",
+      "song_year": "1992",
+      "year_src": "archive_desc",
+      "decade": "1990s+",
+      "vid": "Luu_LIPtx-M",
+      "vtitle": "פסח כאן (יוצאים בחודש האביב)",
+      "ch": "tvmusiceducation",
+      "dur": "2:30",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "ילדי בית הספר לאומנויות",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "ריח שבלים ירקות ועוגות אגוז מתוקות",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042020205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18409"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1036603"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "G7y84Jk3X5s",
+          "vtitle": "פסח כאן (Песах кан, Песах уже здесь)",
+          "ch": "Gregory Groiser",
+          "dur": "2:15",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 338,
+      "chrono_n": 262,
+      "canon_score": 31.7,
+      "acum_v": 6,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "גדי מן ההגדה (1971)",
+      "raw_title": "גדי מן ההגדה",
+      "alt_titles": [
+        "גדי אחד",
+        "הגדי מן הההגדה",
+        "גדי מן הההגדה",
+        "הגדי מן ההגדה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "G5RVx22SVzs",
+      "vtitle": "שיר עד - הגדי מן ההגדה - מילים: נתן אלתרמן | לחן: נעמי שמר | שירה: נעמי שמר, 1971 - Naomi Shemer",
+      "ch": "שיר עד - Shir Ad",
+      "dur": "2:31",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "גדי אחד גדי אחד אבא לי קנה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043230205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18413"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007956"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "rB1MfQi3_Dg",
+          "vtitle": "גדי אחד - נעמי שמר",
+          "ch": "נעמי שמר - יש לי חבר",
+          "dur": "2:12",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 339,
+      "chrono_n": 454,
+      "canon_score": 18.7,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "ימי הענבים (1981)",
+      "raw_title": "ימי הענבים",
+      "alt_titles": [
+        "ימי ענבים"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1981",
+      "rec_year": "1981",
+      "song_year": "1981",
+      "year_src": "archive_desc",
+      "decade": "1980s",
+      "vid": "SzfqrHxbpug",
+      "vtitle": "10 yemei ha'anavim/ Naomi Shemer, Oshik Levi.ימי הענבים נעמי שמר אושיק לוי",
+      "ch": "Raanan Shefa",
+      "dur": "3:24",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "אושיק לוי ונעמי שמר",
+      "alb": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
+      "alb_group": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "ימי הענבים ימי הענבים לי אין ולא יהיו ימים יותר טובים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491780205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017482"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "עם זמרי ליווי"
+    },
+    {
+      "n": 340,
+      "chrono_n": 194,
+      "canon_score": 144.9,
+      "acum_v": 17,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "עקידת יצחק [ביצוע מקורי] (1967)",
+      "raw_title": "עקידת יצחק",
+      "alt_titles": [
+        "עקדת יצחק"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1967",
+      "rec_year": "1967",
+      "song_year": "1967",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "p64TXGU2ipM",
+      "vtitle": "\"עקדת יצחק\" - שרה נעמי שמר, עיבד דויד קריבושי",
+      "ch": "ללי שמר",
+      "dur": "2:16",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "נעמי שמר שרה נעמי שמר (ירושלים של זהב) (#6)",
+      "alb_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
+      "alb_trk": 6,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "קח את בנך את יחידך אשר אהבת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041800205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4877"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1169860"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "2yXv06OahEc",
+          "vtitle": "נעמי שמר - עקדת יצחק",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:18",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "kurpWet0X78",
+          "vtitle": "עקידת יצחק - דני גרנות וחבורת בימות (1972)",
+          "ch": "דני גרנות - הערוץ הרשמי",
+          "dur": "2:39",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "8f3_aSvSgUM",
+          "vtitle": "עקידת יצחק - נעמי שמר (1968)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "2:18",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "x0IPLHoV9Yc",
+          "vtitle": "עקידת יצחק - דני גרנות וחבורת בימות (קליפ מקורי, 1972)",
+          "ch": "דני גרנות - הערוץ הרשמי",
+          "dur": "2:33",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 341,
+      "chrono_n": 265,
+      "canon_score": 24.7,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "כיד המלך (1971)",
+      "raw_title": "כיד המלך",
+      "alt_titles": [
+        "למגדול ועד קטן"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "nOl7AAouxVc",
+      "vtitle": "הגשש החיוור - כיד המלך (1971)",
+      "ch": "הגשש החיוור",
+      "dur": "2:42",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הגשש החיוור",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
+      "co_creators": "מילים: מן המקורות (מגילת אסתר)",
+      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "OWAjDG1-d9s",
+          "vtitle": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
+          "ch": " שירים וסיפורים",
+          "dur": "1:12",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 342,
+      "chrono_n": 294,
+      "canon_score": 27.4,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "ארץ רעשה (1972)",
+      "raw_title": "ארץ רעשה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1972",
+      "rec_year": "1972",
+      "song_year": "1972",
+      "year_src": "topic_album",
+      "decade": "1970s",
+      "vid": "ITgt-B5IdFk",
+      "vtitle": "ארץ רעשה",
+      "ch": "Lehakat Pikud Darom - Topic",
+      "dur": "2:25",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "להקת פיקוד הדרום",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: מן המקורות",
+      "co_creators": "מילים: מן המקורות",
+      "opening_line": "בצאתך משעיר בצעדך משדה אדום",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043270205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18806"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004743"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "PD7tRktLJww",
+          "vtitle": "ארץ רעשה - להקת פיקוד דרום",
+          "ch": "אורי קריב - הערוץ הרשמי",
+          "dur": "2:25",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "0ZOjEgmStK8",
+          "vtitle": "ארץ רעשה - להקת פיקוד הדרום (נעמי שמר)",
+          "ch": "ברק פז",
+          "dur": "2:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "Dva5npsSZpY",
+          "vtitle": "Песня «ПЕСНЬ ДЕБОРЫ» 1972 \"ארץ רעשה\" \\ Наоми Шемер נעמי שמר \\ с иврита М.Польский \\ СД-МК",
+          "ch": "Михаил Польский: аудиокниги, творч.встречи, песни",
+          "dur": "3:59",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
       "n": 343,
+      "chrono_n": 351,
+      "canon_score": 108.2,
+      "acum_v": 8,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "נצא השדה [ביצוע מקורי] (1975)",
+      "raw_title": "נצא השדה",
+      "alt_titles": [
+        "נצאה השדה",
+        "נצא השדה (מתוך שיר השירים)"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1975",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "BBUtEBZLJFQ",
+      "vtitle": "נצא השדה",
+      "ch": "נעמי שמר - Topic",
+      "dur": "2:29",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "כיצד שוברים חמסין (נעמי שמר) (#3)",
+      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
+      "alb_trk": 3,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר (עם מן המקורות)",
+      "co_creators": "עם מן המקורות",
+      "opening_line": "נצא השדה נלינה בכפרים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043130205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5626"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025585"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "pZrITCQOtag",
+          "vtitle": "נעמי שמר - נצא השדה",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:33",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "vAT50nuKMh8",
+          "vtitle": "נצא השדה - שולי נתן",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "2:05",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "U8_oeeR-iyc",
+          "vtitle": "נצא השדה שולי נתן",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:03",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 344,
+      "chrono_n": 381,
+      "canon_score": 6.1,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "פקדת הארץ (קטע פתיחה) (1976)",
+      "raw_title": "פקדת הארץ (קטע פתיחה)",
+      "alt_titles": [
+        "פקדת הארץ",
+        "פקדת"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1976",
+      "rec_year": "1976",
+      "song_year": "1976",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "dGSCRDVe9NE",
+      "vtitle": "הגשש החיוור - הקדמה לשיר \"פקדת הארץ\" (1976)",
+      "ch": "הגשש החיוור",
+      "dur": "1:57",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הגשש החיוור",
+      "alb": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
+      "alb_group": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: תהילים ס\"ה",
+      "co_creators": "מילים: תהילים ס\"ה",
+      "opening_line": "פקדת פקדת פקדת ארץ",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045650205171/NLI"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 345,
+      "chrono_n": 382,
+      "canon_score": 6.1,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "פקדת הארץ (1976)",
+      "raw_title": "פקדת הארץ",
+      "alt_titles": [
+        "פקדת הארץ",
+        "פקדת"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1976",
+      "rec_year": "1976",
+      "song_year": "1976",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "wk0pllJl1nU",
+      "vtitle": "הגשש החיוור ושוקולד מנטה מסטיק - פקדת הארץ (1976)",
+      "ch": "הגשש החיוור",
+      "dur": "2:28",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הגשש החיוור ושוקולד מנטה מסטיק",
+      "alb": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
+      "alb_group": "פסטיבל הזמר המזרחי למנצח שיר מזמור (1976)",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: תהילים ס\"ה",
+      "co_creators": "מילים: תהילים ס\"ה",
+      "opening_line": "פקדת פקדת פקדת ארץ",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045650205171/NLI"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 346,
+      "chrono_n": 472,
+      "canon_score": 57.3,
+      "acum_v": 8,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "על נהרות בבל (1982)",
+      "raw_title": "על נהרות בבל",
+      "alt_titles": [
+        "[[על נהרות בבל",
+        "על נהרות בבל שם ישבנו"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1982",
+      "rec_year": "1982",
+      "song_year": "1977",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "24JJpjDS8QY",
+      "vtitle": "על נהרות בבל",
+      "ch": "נעמי שמר - Topic",
+      "dur": "3:55",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "אל בורות המים (נעמי שמר) (#11)",
+      "alb_group": "אל בורות המים (נעמי שמר)",
+      "alb_trk": 11,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר (עם יהודה שרת)",
+      "co_creators": "עם יהודה שרת",
+      "opening_line": "אספר לכם על צביקה שהיה בחור נפלא",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042450205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4953"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027941"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 347,
       "chrono_n": 512,
       "canon_score": 22.4,
       "acum_v": 1,
@@ -25254,7 +25487,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 344,
+      "n": 348,
       "chrono_n": 553,
       "canon_score": 53.8,
       "acum_v": 12,
@@ -25332,7 +25565,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 345,
+      "n": 349,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
@@ -25406,7 +25639,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 346,
+      "n": 350,
       "chrono_n": 562,
       "canon_score": 71.3,
       "acum_v": 14,
@@ -25475,413 +25708,350 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 347,
-      "chrono_n": 570,
-      "canon_score": 76.4,
+      "n": 351,
+      "chrono_n": 248,
+      "canon_score": 116.5,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "פסח כאן (1992)",
-      "raw_title": "פסח כאן",
-      "alt_titles": [
-        "ריח שיבולים ירוקות ועוגות אגוז מתוקות",
-        "יוצאים בחודש האביב הבן שואל האב מקשיב"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1992",
-      "rec_year": "1992",
-      "song_year": "1992",
-      "year_src": "archive_desc",
-      "decade": "1990s+",
-      "vid": "Luu_LIPtx-M",
-      "vtitle": "פסח כאן (יוצאים בחודש האביב)",
-      "ch": "tvmusiceducation",
-      "dur": "2:30",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "ילדי בית הספר לאומנויות",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "ריח שבלים ירקות ועוגות אגוז מתוקות",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042020205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18409"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1036603"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "G7y84Jk3X5s",
-          "vtitle": "פסח כאן (Песах кан, Песах уже здесь)",
-          "ch": "Gregory Groiser",
-          "dur": "2:15",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 348,
-      "chrono_n": 589,
-      "canon_score": 155.2,
-      "acum_v": 12,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "שנה טובה [ביצוע מקורי] (1996)",
-      "raw_title": "שנה טובה",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "האם השלישית (1970)",
+      "raw_title": "האם השלישית",
       "alt_titles": [],
       "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1996",
-      "rec_year": "1996",
-      "song_year": "1992",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "OvN5nJ9bn2Y",
-      "vtitle": "שנה טובה",
-      "ch": "Yafa Yarkoni - Topic",
-      "dur": "4:25",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יפה ירקוני ונעמי שמר",
-      "alb": "שרים עם יפה ירקוני",
-      "alb_group": "שרים עם יפה ירקוני",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "על הדשא טל וגשם ושנה טובה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041710205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=14820"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035222"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "losUGtP6fxI",
-          "vtitle": "דורית פרקש / נעמי שמר '' שנה טובה''   Naomi Shemer",
-          "ch": "דורית פרקש",
-          "dur": "2:55",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "hmyAGhuKvrE",
-          "vtitle": "שנה טובה נעמי שמר",
-          "ch": "chemyac",
-          "dur": "4:15",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 349,
-      "chrono_n": 657,
-      "canon_score": 17.4,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "ט\"ו בשבט שלי (2024)",
-      "raw_title": "ט\"ו בשבט שלי",
-      "alt_titles": [
-        "ט\"ו בשבט",
-        "טו בשבט שלי"
-      ],
-      "ver_idx": 1,
       "ver_total": 1,
-      "year": "2024",
-      "rec_year": "2024",
-      "song_year": "1995",
-      "year_src": "topic_album",
-      "decade": "1990s+",
-      "vid": "OzrUXu1pKkg",
-      "vtitle": "ט\"ו בשבט שלי",
-      "ch": "נעמי שמר - Topic",
-      "dur": "2:16",
+      "year": "1970",
+      "rec_year": "1970",
+      "song_year": "1970",
+      "year_src": "streaming_api",
+      "decade": "1970s",
+      "vid": "Im8ze1yI8Aw",
+      "vtitle": "שלמה ארצי - האם השלישית",
+      "ch": "ShlomoArtziOfficial",
+      "dur": "3:06",
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
-      "perf": "יעל ארנון ורד ובן ורד",
-      "alb": "ט\"ו בשבט שלי",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "עציץ של אמנון ותמר",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042210205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1538154"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "A_JmhJH6tT4",
-          "vtitle": "ט\"ו בשבט שלי (עציץ של אמנון ותמר)",
-          "ch": "נטע נבט",
-          "dur": "4:01",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 350,
-      "chrono_n": 441,
-      "canon_score": 8.8,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "מחרוזת שירי אביב (1980)",
-      "raw_title": "מחרוזת שירי אביב",
-      "alt_titles": [
-        "אביב",
-        "מחרוזת אביב"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1980",
-      "rec_year": "1980",
-      "song_year": "1980",
-      "year_src": "archive_desc",
-      "decade": "1980s",
-      "vid": "ydCddPTqZmo",
-      "vtitle": "נעמי שמר - מחרוזת אביב, שירי פסח",
-      "ch": "Gila Hassid",
-      "dur": "2:34",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר",
+      "perf": "שלמה ארצי",
       "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "performance_only",
-      "role_label": "ביצוע: נעמי שמר (מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר)",
-      "co_creators": "מילים: מתתיהו שלם, עמנואל זמיר · לחן: מתתיהו שלם, עמנואל זמיר",
-      "opening_line": "פנה הגשם, חלף, הלך לו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (פנה הגשם – מחרוזת שירי אביב)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990036184600205171/NLI"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 351,
-      "chrono_n": 84,
-      "canon_score": 16.4,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "בשלו הפירות בגני (1960)",
-      "raw_title": "בשלו הפירות בגני",
-      "alt_titles": [
-        "אחותי",
-        "בשלו הפרות בגני"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1960",
-      "rec_year": "1960",
-      "song_year": "1960",
-      "year_src": "archive_desc",
-      "decade": "1960s",
-      "vid": "0re6w_ZITxg",
-      "vtitle": "בשלו הפירות בגני (אחותי) - שרה נחמה הנדל",
-      "ch": "ללי שמר",
-      "dur": "1:40",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "נחמה הנדל",
-      "alb": "נחמה הנדל",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: אהרן זאב",
-      "co_creators": "מילים: אהרן זאב",
-      "opening_line": "בשלו הפרות בגני וירד לו הטל",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "אמהות שרות אמהות שרות אגרוף רעם נתך",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045180205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042960205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=943"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050639"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009555"
         }
       ],
       "alts": [
         {
-          "vid": "WfesepFfvOo",
-          "vtitle": "בשלו הפירות בגני",
-          "ch": "Nechama Hendel - Topic",
-          "dur": "1:54",
+          "vid": "3_36KjCZal8",
+          "vtitle": "שלמה ארצי בהופעה - האם השלישית (בהופעה)",
+          "ch": "ShlomoArtziOfficial",
+          "dur": "3:13",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "6JOIonFxzp0",
+          "vtitle": "שלמה ארצי - האם השלישית",
+          "ch": "Guy Alon",
+          "dur": "3:06",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "1HyH1sB-y_8",
+          "vtitle": "שלמה ארצי שיר מספר 27 - האם השלישית. שלמה ארצי 1970",
+          "ch": "אבי דבש",
+          "dur": "3:35",
           "src": "direct_alternative"
         }
       ]
     },
     {
       "n": 352,
-      "chrono_n": 135,
-      "canon_score": 22.8,
-      "acum_v": 1,
+      "chrono_n": 249,
+      "canon_score": 126.7,
+      "acum_v": 5,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "יומן החדשות (1965)",
-      "raw_title": "יומן החדשות",
+      "title": "עוד חוזר הניגון [ביצוע מקורי] (1970)",
+      "raw_title": "עוד חוזר הניגון",
       "alt_titles": [
-        "יומן השבוע",
-        "יומן חדשות"
+        "עוד חוזר הנגון",
+        "עוד חוזר הניגון שזנחת לשווא"
       ],
       "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1965",
-      "rec_year": "1965",
-      "song_year": "1965",
-      "year_src": "archive_desc",
-      "decade": "1960s",
-      "vid": "wONNxGvP9S4",
-      "vtitle": "יומן החדשות - הגשש החיוור",
-      "ch": "הגשש החיוור - הקלטות נדירות",
-      "dur": "2:20",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הגשש החיוור",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: עמוס קינן",
-      "co_creators": "מילים: עמוס קינן",
-      "opening_line": "בלילה בחצות פצצות מתפוצצות הכוכבים זורחים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042480205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15414"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1016979"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 353,
-      "chrono_n": 136,
-      "canon_score": 22.7,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "שלום על הגלים (1965)",
-      "raw_title": "שלום על הגלים",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1965",
-      "rec_year": "1965",
-      "song_year": "1965",
+      "ver_total": 3,
+      "year": "1970",
+      "rec_year": "1970",
+      "song_year": "1970",
       "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "SOOmGDRVIK8",
-      "vtitle": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "3:07",
+      "decade": "1970s",
+      "vid": "V2eI7l5c3nc",
+      "vtitle": "עוד חוזר הניגון - אילנה רובינא (1970)",
+      "ch": "דוד קריבושי - הערוץ הרשמי",
+      "dur": "2:54",
       "tier": "4_original_performance",
       "tier_label": "4. ביצוע מקורי",
-      "perf": "שלישיית גשר הירקון",
+      "perf": "אילנה רובינא",
       "alb": "",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: חיים חפר",
-      "co_creators": "מילים: חיים חפר",
-      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "עוד חוזר הנגון שזנחת לשוא",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044770205171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027164"
         }
       ],
       "alts": [
         {
-          "vid": "2b-FSKAT8pI",
-          "vtitle": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
-          "ch": "אבי דבש",
-          "dur": "2:56",
+          "vid": "AwA2ynu-DwI",
+          "vtitle": "אילנה רובינא -עוד חוזר הניגון -1970",
+          "ch": "דודי פטימר",
+          "dur": "2:51",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "-xNyTz_yvRU",
+          "vtitle": "חנן יובל - עוד חוזר הניגון (נעמי שמר)",
+          "ch": "Guy Alon",
+          "dur": "2:49",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "gsf0t-VihvE",
+          "vtitle": "עוד חוזר הניגון מאת נתן אלתרמן, לחן: נעמי שמר, שרים משתתפי מופע אלתרמן, 1977",
+          "ch": "ללי שמר",
+          "dur": "3:46",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 353,
+      "chrono_n": 459,
+      "canon_score": 56.8,
+      "acum_v": 5,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "האיר השחר (1981)",
+      "raw_title": "האיר השחר",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1981",
+      "rec_year": "1981",
+      "song_year": "1981",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "dsZYpHVPjv0",
+      "vtitle": "האיר השחר",
+      "ch": "Naomi Shemer - Topic",
+      "dur": "2:36",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "על הדבש ועל העוקץ (נעמי שמר) (#8)",
+      "alb_group": "על הדבש ועל העוקץ (נעמי שמר)",
+      "alb_trk": 8,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "ומבעד לחג חמשים ומבעד לרשעות מגליו של הזמן הקוצר",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044350205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009503"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "JkhRdVtNciw",
+          "vtitle": "האיר השחר - נעמי שמר",
+          "ch": "ברק פז",
+          "dur": "2:37",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "ZLNTLUNac4E",
+          "vtitle": "האיר השחר  - נעמי שמר מהאלבום \"על הדבש ועל העוקץ\"",
+          "ch": "ultimateultra1",
+          "dur": "2:29",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "dtbSIHcMWjY",
+          "vtitle": "האיר השחר - נעמי שמר מתוך הסרט אל בורות המים (1982)",
+          "ch": "ברק פז",
+          "dur": "2:26",
           "src": "direct_alternative"
         }
       ]
     },
     {
       "n": 354,
+      "chrono_n": 478,
+      "canon_score": 27.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "הכל שטיח (1982)",
+      "raw_title": "הכל שטיח",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1982",
+      "rec_year": "1982",
+      "song_year": "1982",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "QYW7YCydh3s",
+      "vtitle": "\"הכל שטיח\" - נעמי שמר עם חבורת הזמר בית-אלפא",
+      "ch": "ללי שמר",
+      "dur": "2:00",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר וחבורת הזמר בית-אלפא",
+      "alb": "אל בורות המים (נעמי שמר) (#7)",
+      "alb_group": "אל בורות המים (נעמי שמר)",
+      "alb_trk": 7,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "כאשר מחשיכים שמים על חוצות של מרכז מסחרי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037542650205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18481"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011281"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "xUe9MRUvOww",
+          "vtitle": "הכל שטיח",
+          "ch": "נעמי שמר - Topic",
+          "dur": "2:04",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 355,
+      "chrono_n": 538,
+      "canon_score": 25.5,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "העלמה (1988)",
+      "raw_title": "העלמה",
+      "alt_titles": [
+        "דם טוותה העלמה בפלך חוט שני כרמון",
+        "דום טוותה העלמה בפלך חוט שני כרמון"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1988",
+      "rec_year": "1988",
+      "song_year": "1988",
+      "year_src": "topic_album",
+      "decade": "1980s",
+      "vid": "WBfuFYdOQT4",
+      "vtitle": "העלמה",
+      "ch": "Shoshana Damari - Topic",
+      "dur": "2:51",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שושנה דמארי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators": "מילים: נתן אלתרמן",
+      "opening_line": "דם טותה העלמה בפלך חוט שני כרמון",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7819"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1012429"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "dYOHKnr-uaI",
+          "vtitle": "העלמה -שושנה דמארי",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:53",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 356,
       "chrono_n": 165,
       "canon_score": 20.6,
       "acum_v": 1,
@@ -25942,259 +26112,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 355,
-      "chrono_n": 234,
-      "canon_score": 6.3,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "כיתה בארץ (1968)",
-      "raw_title": "כיתה בארץ",
-      "alt_titles": [
-        "כתה בארץ"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "",
-      "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "COoXTOZQYQ4",
-      "vtitle": "כיתה בארץ - צוות הווי נח\"ל",
-      "ch": "ללי שמר",
-      "dur": "4:18",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "צוות הווי נח\"ל",
-      "alb": "צוות הווי נח\"ל (1968)",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: ע. הלל",
-      "co_creators": "מילים: ע. הלל",
-      "opening_line": "הבה אשיר על עשרה רעים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "4Xt5gj8m7ds",
-          "vtitle": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "4:30",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 356,
-      "chrono_n": 231,
-      "canon_score": 14.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "תישן חמודי תישן (1968)",
-      "raw_title": "תישן חמודי תישן",
-      "alt_titles": [
-        "תישן חמודי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "1968",
-      "year_src": "topic_album",
-      "decade": "1960s",
-      "vid": "7t6dTKHZY6U",
-      "vtitle": "תישן חמודי",
-      "ch": "Yossi Banai - Topic",
-      "dur": "2:27",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יוסי בנאי ואילי גורליצקי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נסים אלוני",
-      "co_creators": "מילים: נסים אלוני",
-      "opening_line": "תישן חמודי תישן תהיה יפה כמו חבצלת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044480205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035976"
-        }
-      ],
-      "alts": []
-    },
-    {
       "n": 357,
-      "chrono_n": 232,
-      "canon_score": 32.0,
-      "acum_v": 6,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "כפות רגליך לבנות [ביצוע מקורי] (1968)",
-      "raw_title": "כפות רגליך לבנות",
-      "alt_titles": [
-        "שיר כפות רגלייך",
-        "שיר כפות רגליך"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "1968",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "BAliJ1ieJrI",
-      "vtitle": "שיר כפות רגליך",
-      "ch": "Release - Topic",
-      "dur": "1:43",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שולי נתן",
-      "alb": "שולי נתן שרה נעמי שמר (#4)",
-      "alb_group": "שולי נתן שרה נעמי שמר",
-      "alb_trk": 4,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: פנחס שדה",
-      "co_creators": "מילים: פנחס שדה",
-      "opening_line": "כפות רגליך לבנות לבנות כשושנים של מות",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043080205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=14819"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019217"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "BncSM_l0_P8",
-          "vtitle": "כפות רגליך לבנות (שיר כפות רגלייך) - ליאור ייני",
-          "ch": "ליאור ייני - הערוץ הרשמי",
-          "dur": "2:11",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "Eem-g7z_0Sk",
-          "vtitle": "שיר כפות רגליך  מילים פנחס שדה- לחן  נעמי שמר- מעבד- דניאל שליט 1970",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:09",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "8-8666wdWOA",
-          "vtitle": "דורית פרקש / נעמי שמר '' שיר כפות רגלייך''   Naomi Shemer",
-          "ch": "דורית פרקש",
-          "dur": "2:55",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 358,
-      "chrono_n": 225,
-      "canon_score": 24.2,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "כי לא יהיה להם יום (1968)",
-      "raw_title": "כי לא יהיה להם יום",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "1968",
-      "year_src": "canonical_album",
-      "decade": "1960s",
-      "vid": "r97YIa4BDnM",
-      "vtitle": "כי לא יהיה להם יום",
-      "ch": "Release - Topic",
-      "dur": "2:46",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שולי נתן",
-      "alb": "שולי נתן שרה נעמי שמר (#8)",
-      "alb_group": "שולי נתן שרה נעמי שמר",
-      "alb_trk": 8,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: דליה רביקוביץ",
-      "co_creators": "מילים: דליה רביקוביץ",
-      "opening_line": "כמה יפה השלג בחרמון",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044940205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19112"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018541"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "6X1_MHmA6Lg",
-          "vtitle": "כי לא יהיה להם יום - שולי נתן",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "2:51",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "7fnUe01fPmM",
-          "vtitle": "שולי נתן - כי לא יהיה להם יום",
-          "ch": "zemershir",
-          "dur": "2:09",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "L9IhF-LELqs",
-          "vtitle": "דרור בן יעקב - כי לא יהיה להם יום",
-          "ch": "drorbyhome",
-          "dur": "2:30",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 359,
       "chrono_n": 226,
       "canon_score": 86.2,
       "acum_v": 7,
@@ -26277,7 +26195,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 360,
+      "n": 358,
       "chrono_n": 227,
       "canon_score": 86.2,
       "acum_v": 7,
@@ -26360,216 +26278,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 361,
-      "chrono_n": 248,
-      "canon_score": 116.5,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "האם השלישית (1970)",
-      "raw_title": "האם השלישית",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1970",
-      "rec_year": "1970",
-      "song_year": "1970",
-      "year_src": "streaming_api",
-      "decade": "1970s",
-      "vid": "Im8ze1yI8Aw",
-      "vtitle": "שלמה ארצי - האם השלישית",
-      "ch": "ShlomoArtziOfficial",
-      "dur": "3:06",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "שלמה ארצי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "אמהות שרות אמהות שרות אגרוף רעם נתך",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042960205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=943"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009555"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "3_36KjCZal8",
-          "vtitle": "שלמה ארצי בהופעה - האם השלישית (בהופעה)",
-          "ch": "ShlomoArtziOfficial",
-          "dur": "3:13",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "6JOIonFxzp0",
-          "vtitle": "שלמה ארצי - האם השלישית",
-          "ch": "Guy Alon",
-          "dur": "3:06",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "1HyH1sB-y_8",
-          "vtitle": "שלמה ארצי שיר מספר 27 - האם השלישית. שלמה ארצי 1970",
-          "ch": "אבי דבש",
-          "dur": "3:35",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 362,
-      "chrono_n": 249,
-      "canon_score": 126.7,
-      "acum_v": 5,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "עוד חוזר הניגון [ביצוע מקורי] (1970)",
-      "raw_title": "עוד חוזר הניגון",
-      "alt_titles": [
-        "עוד חוזר הנגון",
-        "עוד חוזר הניגון שזנחת לשווא"
-      ],
-      "ver_idx": 1,
-      "ver_total": 3,
-      "year": "1970",
-      "rec_year": "1970",
-      "song_year": "1970",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "V2eI7l5c3nc",
-      "vtitle": "עוד חוזר הניגון - אילנה רובינא (1970)",
-      "ch": "דוד קריבושי - הערוץ הרשמי",
-      "dur": "2:54",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "אילנה רובינא",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "עוד חוזר הנגון שזנחת לשוא",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044770205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027164"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "AwA2ynu-DwI",
-          "vtitle": "אילנה רובינא -עוד חוזר הניגון -1970",
-          "ch": "דודי פטימר",
-          "dur": "2:51",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "-xNyTz_yvRU",
-          "vtitle": "חנן יובל - עוד חוזר הניגון (נעמי שמר)",
-          "ch": "Guy Alon",
-          "dur": "2:49",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "gsf0t-VihvE",
-          "vtitle": "עוד חוזר הניגון מאת נתן אלתרמן, לחן: נעמי שמר, שרים משתתפי מופע אלתרמן, 1977",
-          "ch": "ללי שמר",
-          "dur": "3:46",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 363,
-      "chrono_n": 255,
-      "canon_score": 97.5,
-      "acum_v": 4,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "בתכול השמים (1971)",
-      "raw_title": "בתכול השמים",
-      "alt_titles": [
-        "בתכול השמיים",
-        "בתכל השמים"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1970",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "-dNwuLchpWg",
-      "vtitle": "בתכול השמים",
-      "ch": "Cilla Dagan - Topic",
-      "dur": "3:31",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "צילה דגן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: אברהם שלונסקי",
-      "co_creators": "מילים: אברהם שלונסקי",
-      "opening_line": "בתכל השמים בגובה כי רב כבר שטו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043240205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=13699"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007820"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "nFt21HlMYhk",
-          "vtitle": "בתכול השמיים - צילה דגן | מתוך \"צילה דגן - האוסף\" (עיבוד: שמעון כהן)",
-          "ch": "שמעון כהן (מוסיקאי) - Shimon Cohen",
-          "dur": "4:05",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 364,
+      "n": 359,
       "chrono_n": 296,
       "canon_score": 18.0,
       "acum_v": 0,
@@ -26623,192 +26332,81 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 365,
-      "chrono_n": 308,
-      "canon_score": 70.1,
-      "acum_v": 2,
+      "n": 360,
+      "chrono_n": 554,
+      "canon_score": 18.8,
+      "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "עמוק בטל (1973)",
-      "raw_title": "עמוק בטל",
-      "alt_titles": [
-        "עמוק בטל (טנא מלא כוכבים)",
-        "טנא מלא כוכבים",
-        "לילה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1973",
-      "rec_year": "1973",
-      "song_year": "1973",
-      "year_src": "archive_desc",
-      "decade": "1970s",
-      "vid": "71Pqy6HKns8",
-      "vtitle": "טנא מלא כוכבים - שרה מירי אלוני",
-      "ch": "ללי שמר",
-      "dur": "3:17",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "מירי אלוני",
-      "alb": "מונה ליזה של המאה ה-20 (1973)",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: לאה גולדברג",
-      "co_creators": "מילים: לאה גולדברג",
-      "opening_line": "טנא מלא כוכבים ריח דשאים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044060205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1016204"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "Jwjk2orp29M",
-          "vtitle": "טנא מלא כוכבים - מירי אלוני",
-          "ch": "מירי אלוני - Miri Aloni",
-          "dur": "3:18",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "g5BWGdnGcp4",
-          "vtitle": "עמוק בטל",
-          "ch": "אלירן מזוז",
-          "dur": "2:42",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "RK8TOgEHtpI",
-          "vtitle": "טנא מלא כוכבים - מיכל טל ,משירי המלחין יאיר מילר",
-          "ch": "יאיר מילר מלחין ויוצר",
-          "dur": "3:15",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 366,
-      "chrono_n": 679,
-      "canon_score": 58.7,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "האומנם (שיר מ־1974)",
-      "raw_title": "האומנם",
-      "alt_titles": [
-        "האמנם",
-        "אומנם",
-        "את תלכי בשדה",
-        "אמנם עוד יבואו ימים בסליחה ובחסד"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1974",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "piH6EOOP7cY",
-      "vtitle": "האמנם נעמי שמר",
-      "ch": "נריה אביישר",
-      "dur": "2:38",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "מלי ברונשטיין",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: לאה גולדברג",
-      "co_creators": "מילים: לאה גולדברג",
-      "opening_line": "האמנם עוד יבואו ימים בסליחה ובחסד",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045270205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009573"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 367,
-      "chrono_n": 680,
-      "canon_score": 23.4,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "מותי בא לי פתע [ביצוע: שלומית אהרון] (שיר מ־1974)",
-      "raw_title": "מותי בא לי פתע",
+      "title": "האחרת (1990)",
+      "raw_title": "האחרת",
       "alt_titles": [],
       "ver_idx": 1,
-      "ver_total": 2,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1974",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "3a8B5imZV8o",
-      "vtitle": "Death came to me suddenly                מותי בא לי פתע,  שלומית אהרון",
-      "ch": "ami yarimi",
-      "dur": "3:04",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שלומית אהרון",
+      "ver_total": 1,
+      "year": "1990",
+      "rec_year": "1990",
+      "song_year": "1990",
+      "year_src": "video_title",
+      "decade": "1990s+",
+      "vid": "JH-1IrNb_P4",
+      "vtitle": "האחרת - ורדינה כהן (1990)",
+      "ch": "ורדינה כהן - הערוץ הרשמי",
+      "dur": "4:29",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "ורדינה כהן",
       "alb": "",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: יוסף שריג",
-      "co_creators": "מילים: יוסף שריג",
-      "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
+      "role_label": "לחן: נעמי שמר · מילים: רחל המשוררת",
+      "co_creators": "מילים: רחל המשוררת",
+      "opening_line": "האחרת הזאת, שתשכון אחרי בפינת הסתר בלב",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044860205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990034687520205171/NLI"
         },
         {
           "source": "shironet",
           "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19111"
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31171"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1022403"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009482"
         }
       ],
       "alts": [
         {
-          "vid": "URuGgQXkQpQ",
-          "vtitle": "מותי בא לי פתע, מאת יוסף שריג ונעמי שמר",
+          "vid": "Rw1ecT-YOvU",
+          "vtitle": "שיר עד - האחרת - מילים: רחל | לחן: נעמי שמר | שירה: ורדינה כהן, 1990 - Vardina Cohen",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "4:23",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "pf_E-kgwDWM",
+          "vtitle": "האחרת - ורדינה כהן (1990) | עיבוד והפקה מוסיקלית: נתן כהן",
+          "ch": "נתן כהן - הערוץ הרשמי",
+          "dur": "4:29",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "4a-cIL9tHcA",
+          "vtitle": "האחרת מאת רחל, לחן: נעמי שמר, שרה תמר גלעדי, פסנתר: רמי הראל",
           "ch": "ללי שמר",
-          "dur": "1:17",
-          "src": "same_song_performance"
+          "dur": "2:53",
+          "src": "direct_alternative"
         }
       ]
     },
     {
-      "n": 368,
+      "n": 361,
       "chrono_n": 383,
       "canon_score": 51.0,
       "acum_v": 7,
@@ -26888,7 +26486,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 369,
+      "n": 362,
       "chrono_n": 409,
       "canon_score": 143.6,
       "acum_v": 14,
@@ -26958,58 +26556,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 370,
-      "chrono_n": 413,
-      "canon_score": 20.5,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "היה היתה עיר (1977)",
-      "raw_title": "היה היתה עיר",
-      "alt_titles": [
-        "שכב הירדם",
-        "שכב הרדם",
-        "שלאף מיין קינד"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1977",
-      "rec_year": "1977",
-      "song_year": "1977",
-      "year_src": "topic_album",
-      "decade": "1970s",
-      "vid": "WDQyD0VHt68",
-      "vtitle": "היה היתה עיר",
-      "ch": "YehoramGaonOfficial",
-      "dur": "3:35",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יהורם גאון",
-      "alb": "שמש עולה",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: אהרון לובושיצקי",
-      "co_creators": "מילים: אהרון לובושיצקי",
-      "opening_line": "שכב הרדם בן לי יקיר שמע אדבר שיר",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979063705171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1064291"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 371,
+      "n": 363,
       "chrono_n": 417,
       "canon_score": 79.0,
       "acum_v": 0,
@@ -27069,278 +26616,438 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 372,
-      "chrono_n": 459,
-      "canon_score": 56.8,
-      "acum_v": 5,
+      "n": 364,
+      "chrono_n": 308,
+      "canon_score": 70.1,
+      "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "האיר השחר (1981)",
-      "raw_title": "האיר השחר",
-      "alt_titles": [],
+      "title": "עמוק בטל (1973)",
+      "raw_title": "עמוק בטל",
+      "alt_titles": [
+        "עמוק בטל (טנא מלא כוכבים)",
+        "טנא מלא כוכבים",
+        "לילה"
+      ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1981",
-      "rec_year": "1981",
-      "song_year": "1981",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "dsZYpHVPjv0",
-      "vtitle": "האיר השחר",
-      "ch": "Naomi Shemer - Topic",
-      "dur": "2:36",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "על הדבש ועל העוקץ (נעמי שמר) (#8)",
-      "alb_group": "על הדבש ועל העוקץ (נעמי שמר)",
-      "alb_trk": 8,
+      "year": "1973",
+      "rec_year": "1973",
+      "song_year": "1973",
+      "year_src": "archive_desc",
+      "decade": "1970s",
+      "vid": "71Pqy6HKns8",
+      "vtitle": "טנא מלא כוכבים - שרה מירי אלוני",
+      "ch": "ללי שמר",
+      "dur": "3:17",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "מירי אלוני",
+      "alb": "מונה ליזה של המאה ה-20 (1973)",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "ומבעד לחג חמשים ומבעד לרשעות מגליו של הזמן הקוצר",
+      "role_label": "לחן: נעמי שמר · מילים: לאה גולדברג",
+      "co_creators": "מילים: לאה גולדברג",
+      "opening_line": "טנא מלא כוכבים ריח דשאים",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044350205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18436"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044060205171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009503"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1016204"
         }
       ],
       "alts": [
         {
-          "vid": "JkhRdVtNciw",
-          "vtitle": "האיר השחר - נעמי שמר",
-          "ch": "ברק פז",
-          "dur": "2:37",
+          "vid": "Jwjk2orp29M",
+          "vtitle": "טנא מלא כוכבים - מירי אלוני",
+          "ch": "מירי אלוני - Miri Aloni",
+          "dur": "3:18",
           "src": "direct_alternative"
         },
         {
-          "vid": "ZLNTLUNac4E",
-          "vtitle": "האיר השחר  - נעמי שמר מהאלבום \"על הדבש ועל העוקץ\"",
-          "ch": "ultimateultra1",
-          "dur": "2:29",
+          "vid": "g5BWGdnGcp4",
+          "vtitle": "עמוק בטל",
+          "ch": "אלירן מזוז",
+          "dur": "2:42",
           "src": "direct_alternative"
         },
         {
-          "vid": "dtbSIHcMWjY",
-          "vtitle": "האיר השחר - נעמי שמר מתוך הסרט אל בורות המים (1982)",
-          "ch": "ברק פז",
-          "dur": "2:26",
+          "vid": "RK8TOgEHtpI",
+          "vtitle": "טנא מלא כוכבים - מיכל טל ,משירי המלחין יאיר מילר",
+          "ch": "יאיר מילר מלחין ויוצר",
+          "dur": "3:15",
           "src": "direct_alternative"
         }
       ]
     },
     {
-      "n": 373,
-      "chrono_n": 478,
-      "canon_score": 27.3,
+      "n": 365,
+      "chrono_n": 679,
+      "canon_score": 58.7,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "האומנם (שיר מ־1974)",
+      "raw_title": "האומנם",
+      "alt_titles": [
+        "האמנם",
+        "אומנם",
+        "את תלכי בשדה",
+        "אמנם עוד יבואו ימים בסליחה ובחסד"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1974",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "piH6EOOP7cY",
+      "vtitle": "האמנם נעמי שמר",
+      "ch": "נריה אביישר",
+      "dur": "2:38",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "מלי ברונשטיין",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: לאה גולדברג",
+      "co_creators": "מילים: לאה גולדברג",
+      "opening_line": "האמנם עוד יבואו ימים בסליחה ובחסד",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045270205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009573"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 366,
+      "chrono_n": 255,
+      "canon_score": 97.5,
+      "acum_v": 4,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "בתכול השמים (1971)",
+      "raw_title": "בתכול השמים",
+      "alt_titles": [
+        "בתכול השמיים",
+        "בתכל השמים"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1970",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "-dNwuLchpWg",
+      "vtitle": "בתכול השמים",
+      "ch": "Cilla Dagan - Topic",
+      "dur": "3:31",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "צילה דגן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: אברהם שלונסקי",
+      "co_creators": "מילים: אברהם שלונסקי",
+      "opening_line": "בתכל השמים בגובה כי רב כבר שטו",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043240205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=13699"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007820"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "nFt21HlMYhk",
+          "vtitle": "בתכול השמיים - צילה דגן | מתוך \"צילה דגן - האוסף\" (עיבוד: שמעון כהן)",
+          "ch": "שמעון כהן (מוסיקאי) - Shimon Cohen",
+          "dur": "4:05",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 367,
+      "chrono_n": 413,
+      "canon_score": 20.5,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "הכל שטיח (1982)",
-      "raw_title": "הכל שטיח",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1982",
-      "rec_year": "1982",
-      "song_year": "1982",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "QYW7YCydh3s",
-      "vtitle": "\"הכל שטיח\" - נעמי שמר עם חבורת הזמר בית-אלפא",
-      "ch": "ללי שמר",
-      "dur": "2:00",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר וחבורת הזמר בית-אלפא",
-      "alb": "אל בורות המים (נעמי שמר) (#7)",
-      "alb_group": "אל בורות המים (נעמי שמר)",
-      "alb_trk": 7,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "כאשר מחשיכים שמים על חוצות של מרכז מסחרי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037542650205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18481"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011281"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "xUe9MRUvOww",
-          "vtitle": "הכל שטיח",
-          "ch": "נעמי שמר - Topic",
-          "dur": "2:04",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 374,
-      "chrono_n": 538,
-      "canon_score": 25.5,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': אלבומים ותקופות",
-      "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "העלמה (1988)",
-      "raw_title": "העלמה",
+      "title": "היה היתה עיר (1977)",
+      "raw_title": "היה היתה עיר",
       "alt_titles": [
-        "דם טוותה העלמה בפלך חוט שני כרמון",
-        "דום טוותה העלמה בפלך חוט שני כרמון"
+        "שכב הירדם",
+        "שכב הרדם",
+        "שלאף מיין קינד"
       ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1988",
+      "year": "1977",
+      "rec_year": "1977",
+      "song_year": "1977",
       "year_src": "topic_album",
-      "decade": "1980s",
-      "vid": "WBfuFYdOQT4",
-      "vtitle": "העלמה",
-      "ch": "Shoshana Damari - Topic",
-      "dur": "2:51",
+      "decade": "1970s",
+      "vid": "WDQyD0VHt68",
+      "vtitle": "היה היתה עיר",
+      "ch": "YehoramGaonOfficial",
+      "dur": "3:35",
       "tier": "2_album_original",
       "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שושנה דמארי",
-      "alb": "",
+      "perf": "יהורם גאון",
+      "alb": "שמש עולה",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators": "מילים: נתן אלתרמן",
-      "opening_line": "דם טותה העלמה בפלך חוט שני כרמון",
+      "role_label": "לחן: נעמי שמר · מילים: אהרון לובושיצקי",
+      "co_creators": "מילים: אהרון לובושיצקי",
+      "opening_line": "שכב הרדם בן לי יקיר שמע אדבר שיר",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043980205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7819"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008979063705171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1012429"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1064291"
         }
       ],
-      "alts": [
-        {
-          "vid": "dYOHKnr-uaI",
-          "vtitle": "העלמה -שושנה דמארי",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:53",
-          "src": "direct_alternative"
-        }
-      ]
+      "alts": []
     },
     {
-      "n": 375,
-      "chrono_n": 554,
-      "canon_score": 18.8,
-      "acum_v": 3,
+      "n": 368,
+      "chrono_n": 84,
+      "canon_score": 16.4,
+      "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': אלבומים ותקופות",
       "blk": "p2",
       "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
-      "title": "האחרת (1990)",
-      "raw_title": "האחרת",
-      "alt_titles": [],
+      "title": "בשלו הפירות בגני (1960)",
+      "raw_title": "בשלו הפירות בגני",
+      "alt_titles": [
+        "אחותי",
+        "בשלו הפרות בגני"
+      ],
       "ver_idx": 1,
       "ver_total": 1,
-      "year": "1990",
-      "rec_year": "1990",
-      "song_year": "1990",
-      "year_src": "video_title",
-      "decade": "1990s+",
-      "vid": "JH-1IrNb_P4",
-      "vtitle": "האחרת - ורדינה כהן (1990)",
-      "ch": "ורדינה כהן - הערוץ הרשמי",
-      "dur": "4:29",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "ורדינה כהן",
-      "alb": "",
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1960",
+      "year_src": "archive_desc",
+      "decade": "1960s",
+      "vid": "0re6w_ZITxg",
+      "vtitle": "בשלו הפירות בגני (אחותי) - שרה נחמה הנדל",
+      "ch": "ללי שמר",
+      "dur": "1:40",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "נחמה הנדל",
+      "alb": "נחמה הנדל",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: רחל המשוררת",
-      "co_creators": "מילים: רחל המשוררת",
-      "opening_line": "האחרת הזאת, שתשכון אחרי בפינת הסתר בלב",
+      "role_label": "לחן: נעמי שמר · מילים: אהרן זאב",
+      "co_creators": "מילים: אהרן זאב",
+      "opening_line": "בשלו הפרות בגני וירד לו הטל",
       "links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990034687520205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31171"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045180205171/NLI"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1009482"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1050639"
         }
       ],
       "alts": [
         {
-          "vid": "Rw1ecT-YOvU",
-          "vtitle": "שיר עד - האחרת - מילים: רחל | לחן: נעמי שמר | שירה: ורדינה כהן, 1990 - Vardina Cohen",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "4:23",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "pf_E-kgwDWM",
-          "vtitle": "האחרת - ורדינה כהן (1990) | עיבוד והפקה מוסיקלית: נתן כהן",
-          "ch": "נתן כהן - הערוץ הרשמי",
-          "dur": "4:29",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "4a-cIL9tHcA",
-          "vtitle": "האחרת מאת רחל, לחן: נעמי שמר, שרה תמר גלעדי, פסנתר: רמי הראל",
-          "ch": "ללי שמר",
-          "dur": "2:53",
+          "vid": "WfesepFfvOo",
+          "vtitle": "בשלו הפירות בגני",
+          "ch": "Nechama Hendel - Topic",
+          "dur": "1:54",
           "src": "direct_alternative"
         }
       ]
     },
     {
-      "n": 376,
+      "n": 369,
+      "chrono_n": 225,
+      "canon_score": 24.2,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "כי לא יהיה להם יום (1968)",
+      "raw_title": "כי לא יהיה להם יום",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "1968",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "r97YIa4BDnM",
+      "vtitle": "כי לא יהיה להם יום",
+      "ch": "Release - Topic",
+      "dur": "2:46",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שולי נתן",
+      "alb": "שולי נתן שרה נעמי שמר (#8)",
+      "alb_group": "שולי נתן שרה נעמי שמר",
+      "alb_trk": 8,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: דליה רביקוביץ",
+      "co_creators": "מילים: דליה רביקוביץ",
+      "opening_line": "כמה יפה השלג בחרמון",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044940205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19112"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018541"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "6X1_MHmA6Lg",
+          "vtitle": "כי לא יהיה להם יום - שולי נתן",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "2:51",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "7fnUe01fPmM",
+          "vtitle": "שולי נתן - כי לא יהיה להם יום",
+          "ch": "zemershir",
+          "dur": "2:09",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "L9IhF-LELqs",
+          "vtitle": "דרור בן יעקב - כי לא יהיה להם יום",
+          "ch": "drorbyhome",
+          "dur": "2:30",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 370,
+      "chrono_n": 136,
+      "canon_score": 22.7,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "שלום על הגלים (1965)",
+      "raw_title": "שלום על הגלים",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1965",
+      "rec_year": "1965",
+      "song_year": "1965",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "SOOmGDRVIK8",
+      "vtitle": "שלום על הגלים שלישיית גשר הירקון מילים: חיים חפר לחן: נעמי שמר לכבוד אניית  שלום  1965",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "3:07",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "שלישיית גשר הירקון",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: חיים חפר",
+      "co_creators": "מילים: חיים חפר",
+      "opening_line": "מול כוכב הזהב בצלצול הכבלים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044500205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=33393"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1127517"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "2b-FSKAT8pI",
+          "vtitle": "אריק איינשטיין שיר מספר 91 - שלום על הגלים. עם גשר הירקון 1965",
+          "ch": "אבי דבש",
+          "dur": "2:56",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 371,
       "chrono_n": 632,
       "canon_score": 10.2,
       "acum_v": 2,
@@ -27386,6 +27093,299 @@ window.PLAYLIST_DATA = {
       ],
       "alts": [],
       "perf_detail": "ביצוע ביתי"
+    },
+    {
+      "n": 372,
+      "chrono_n": 680,
+      "canon_score": 23.4,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "מותי בא לי פתע [ביצוע: שלומית אהרון] (שיר מ־1974)",
+      "raw_title": "מותי בא לי פתע",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1974",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "3a8B5imZV8o",
+      "vtitle": "Death came to me suddenly                מותי בא לי פתע,  שלומית אהרון",
+      "ch": "ami yarimi",
+      "dur": "3:04",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שלומית אהרון",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: יוסף שריג",
+      "co_creators": "מילים: יוסף שריג",
+      "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044860205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=19111"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1022403"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "URuGgQXkQpQ",
+          "vtitle": "מותי בא לי פתע, מאת יוסף שריג ונעמי שמר",
+          "ch": "ללי שמר",
+          "dur": "1:17",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 373,
+      "chrono_n": 231,
+      "canon_score": 14.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "תישן חמודי תישן (1968)",
+      "raw_title": "תישן חמודי תישן",
+      "alt_titles": [
+        "תישן חמודי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "1968",
+      "year_src": "topic_album",
+      "decade": "1960s",
+      "vid": "7t6dTKHZY6U",
+      "vtitle": "תישן חמודי",
+      "ch": "Yossi Banai - Topic",
+      "dur": "2:27",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יוסי בנאי ואילי גורליצקי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: נסים אלוני",
+      "co_creators": "מילים: נסים אלוני",
+      "opening_line": "תישן חמודי תישן תהיה יפה כמו חבצלת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044480205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035976"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 374,
+      "chrono_n": 234,
+      "canon_score": 6.3,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "כיתה בארץ (1968)",
+      "raw_title": "כיתה בארץ",
+      "alt_titles": [
+        "כתה בארץ"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "COoXTOZQYQ4",
+      "vtitle": "כיתה בארץ - צוות הווי נח\"ל",
+      "ch": "ללי שמר",
+      "dur": "4:18",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "צוות הווי נח\"ל",
+      "alb": "צוות הווי נח\"ל (1968)",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: ע. הלל",
+      "co_creators": "מילים: ע. הלל",
+      "opening_line": "הבה אשיר על עשרה רעים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043750205171/NLI"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "4Xt5gj8m7ds",
+          "vtitle": "שיר עד  - כיתה בארץ - מילים: ע. הלל (הלל עומר) | לחן: נעמי שמר | בצוע: צוות הווי נח\"ל, 1968",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "4:30",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 375,
+      "chrono_n": 135,
+      "canon_score": 22.8,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "יומן החדשות (1965)",
+      "raw_title": "יומן החדשות",
+      "alt_titles": [
+        "יומן השבוע",
+        "יומן חדשות"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1965",
+      "rec_year": "1965",
+      "song_year": "1965",
+      "year_src": "archive_desc",
+      "decade": "1960s",
+      "vid": "wONNxGvP9S4",
+      "vtitle": "יומן החדשות - הגשש החיוור",
+      "ch": "הגשש החיוור - הקלטות נדירות",
+      "dur": "2:20",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הגשש החיוור",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: עמוס קינן",
+      "co_creators": "מילים: עמוס קינן",
+      "opening_line": "בלילה בחצות פצצות מתפוצצות הכוכבים זורחים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042480205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15414"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1016979"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 376,
+      "chrono_n": 232,
+      "canon_score": 32.0,
+      "acum_v": 6,
+      "layer": 2,
+      "layer_label": "שכבה ב': אלבומים ותקופות",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "title": "כפות רגליך לבנות [ביצוע מקורי] (1968)",
+      "raw_title": "כפות רגליך לבנות",
+      "alt_titles": [
+        "שיר כפות רגלייך",
+        "שיר כפות רגליך"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "1968",
+      "year_src": "canonical_album",
+      "decade": "1960s",
+      "vid": "BAliJ1ieJrI",
+      "vtitle": "שיר כפות רגליך",
+      "ch": "Release - Topic",
+      "dur": "1:43",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שולי נתן",
+      "alb": "שולי נתן שרה נעמי שמר (#4)",
+      "alb_group": "שולי נתן שרה נעמי שמר",
+      "alb_trk": 4,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: פנחס שדה",
+      "co_creators": "מילים: פנחס שדה",
+      "opening_line": "כפות רגליך לבנות לבנות כשושנים של מות",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043080205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=14819"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019217"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "BncSM_l0_P8",
+          "vtitle": "כפות רגליך לבנות (שיר כפות רגלייך) - ליאור ייני",
+          "ch": "ליאור ייני - הערוץ הרשמי",
+          "dur": "2:11",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "Eem-g7z_0Sk",
+          "vtitle": "שיר כפות רגליך  מילים פנחס שדה- לחן  נעמי שמר- מעבד- דניאל שליט 1970",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:09",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "8-8666wdWOA",
+          "vtitle": "דורית פרקש / נעמי שמר '' שיר כפות רגלייך''   Naomi Shemer",
+          "ch": "דורית פרקש",
+          "dur": "2:55",
+          "src": "direct_alternative"
+        }
+      ]
     },
     {
       "n": 377,
@@ -57729,7 +57729,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1002400504",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2990357271",
-      "yt_vid": "bnl-cjqYOwk",
+      "yt_vid": "_LilpxfdvKc",
       "arch": false
     },
     {
@@ -57744,7 +57744,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200400",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78311939",
-      "yt_vid": "E-jZMuDEvLQ",
+      "yt_vid": "HH2wou4FvsA",
       "arch": false
     },
     {
@@ -57759,7 +57759,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1056900012",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/366023651",
-      "yt_vid": "Vimcno4QbUw",
+      "yt_vid": "7e6hGajTOaE",
       "arch": false
     },
     {
@@ -57804,7 +57804,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001458",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959232",
-      "yt_vid": "6xpROKMcQus",
+      "yt_vid": "yEG2trB0IxU",
       "arch": false
     },
     {
@@ -57819,7 +57819,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102461",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959242",
-      "yt_vid": "OBkMzEHYA3c",
+      "yt_vid": "-2f28ACy-Gk",
       "arch": false
     },
     {
@@ -57834,7 +57834,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103394",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959252",
-      "yt_vid": "LR_zCS48QV0",
+      "yt_vid": "morcvF-aFsg",
       "arch": false
     },
     {
@@ -57849,7 +57849,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002635",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959272",
-      "yt_vid": "YMdqSo7wMUk",
+      "yt_vid": "sJFfiL_Y1_E",
       "arch": false
     },
     {
@@ -57864,7 +57864,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103396",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959282",
-      "yt_vid": "7e6hGajTOaE",
+      "yt_vid": "WILLlFVs8K4",
       "arch": false
     },
     {
@@ -57879,7 +57879,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102463",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959292",
-      "yt_vid": "1uRrLed3pZc",
+      "yt_vid": "ut3moC4G-QI",
       "arch": false
     },
     {
@@ -57894,7 +57894,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103397",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959302",
-      "yt_vid": "R-oz2dlpbvY",
+      "yt_vid": "6BfneC2-IvA",
       "arch": false
     },
     {
@@ -57909,7 +57909,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103156",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959312",
-      "yt_vid": "Ae_oPwsp_P0",
+      "yt_vid": "cD2GgbFD_Yo",
       "arch": false
     },
     {
@@ -57924,7 +57924,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010110564",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959322",
-      "yt_vid": "EikdgimAjd8",
+      "yt_vid": "3H9EF4ZzVy8",
       "arch": false
     },
     {
@@ -57939,7 +57939,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800031",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736152122",
-      "yt_vid": "ZKGMTf5XLCk",
+      "yt_vid": "Hv0SuDUsjyc",
       "arch": false
     },
     {
@@ -57954,7 +57954,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010110566",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959342",
-      "yt_vid": "VnReHM2MOuo",
+      "yt_vid": "6xpROKMcQus",
       "arch": false
     },
     {
@@ -57969,7 +57969,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103398",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959352",
-      "yt_vid": "KeyC9tw1VGc",
+      "yt_vid": "R-oz2dlpbvY",
       "arch": false
     },
     {
@@ -57984,7 +57984,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1066600159",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/133837284",
-      "yt_vid": "oNZG3NUzB3U",
+      "yt_vid": "E-jZMuDEvLQ",
       "arch": false
     },
     {
@@ -57999,7 +57999,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001496",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737732",
-      "yt_vid": "O5In5PJnEr8",
+      "yt_vid": "nOa7P6X2I-8",
       "arch": false
     },
     {
@@ -58014,7 +58014,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1066500092",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/130785832",
-      "yt_vid": "Rh-AfNJC1AY",
+      "yt_vid": "e1c2MjdU9T8",
       "arch": false
     },
     {
@@ -58029,7 +58029,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987468",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660682",
-      "yt_vid": "7ziQJmP02M0",
+      "yt_vid": "zUWmMkqQMQg",
       "arch": false
     },
     {
@@ -58044,7 +58044,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987465",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660652",
-      "yt_vid": "KXjJoVHJsQw",
+      "yt_vid": "t6jXzPCR0NA",
       "arch": false
     },
     {
@@ -58059,7 +58059,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987466",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660662",
-      "yt_vid": "sKkBNzdlFvE",
+      "yt_vid": "L7_tsGSLGTs",
       "arch": false
     },
     {
@@ -58074,7 +58074,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1029911516",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/991812822",
-      "yt_vid": "oQLUlVqXkpo",
+      "yt_vid": "ZKGMTf5XLCk",
       "arch": false
     },
     {
@@ -58089,7 +58089,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1000002008",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1405608272",
-      "yt_vid": "F6syH8W0EGA",
+      "yt_vid": "S9QL3kDf8gA",
       "arch": false
     },
     {
@@ -58104,7 +58104,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1056900021",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/366023751",
-      "yt_vid": "wcy425HOqro",
+      "yt_vid": "Rh-AfNJC1AY",
       "arch": false
     },
     {
@@ -58119,7 +58119,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088724",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621697902",
-      "yt_vid": "WILLlFVs8K4",
+      "yt_vid": "7ziQJmP02M0",
       "arch": false
     },
     {
@@ -58134,7 +58134,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088727",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621697932",
-      "yt_vid": "3H9EF4ZzVy8",
+      "yt_vid": "F6syH8W0EGA",
       "arch": false
     },
     {
@@ -58149,7 +58149,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087773",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241112",
-      "yt_vid": "6BfneC2-IvA",
+      "yt_vid": "EikdgimAjd8",
       "arch": false
     },
     {
@@ -58164,7 +58164,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087777",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241152",
-      "yt_vid": "O4OhUorCxX8",
+      "yt_vid": "O5In5PJnEr8",
       "arch": false
     },
     {
@@ -58179,7 +58179,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087780",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241182",
-      "yt_vid": "OFBBD-EuEfA",
+      "yt_vid": "mZxh2vHIBcs",
       "arch": false
     },
     {
@@ -58194,7 +58194,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001086741",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621688362",
-      "yt_vid": "Lg-Can0ZrXM",
+      "yt_vid": "oQLUlVqXkpo",
       "arch": false
     },
     {
@@ -58224,7 +58224,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200538",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78295665",
-      "yt_vid": "tNga0kZsgXY",
+      "yt_vid": "9o-4qxrv584",
       "arch": false
     },
     {
@@ -58239,7 +58239,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001585",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862462",
-      "yt_vid": "yEG2trB0IxU",
+      "yt_vid": "KXjJoVHJsQw",
       "arch": false
     },
     {
@@ -58254,7 +58254,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987507",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833668502",
-      "yt_vid": "-2f28ACy-Gk",
+      "yt_vid": "YMdqSo7wMUk",
       "arch": false
     },
     {
@@ -58689,7 +58689,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102970",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088342",
-      "yt_vid": "p64TXGU2ipM",
+      "yt_vid": "Jl0WahK00lU",
       "arch": false
     },
     {
@@ -58704,7 +58704,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003369",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088292",
-      "yt_vid": "G5RVx22SVzs",
+      "yt_vid": "OvN5nJ9bn2Y",
       "arch": false
     },
     {
@@ -58719,7 +58719,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004136",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088302",
-      "yt_vid": "nOl7AAouxVc",
+      "yt_vid": "E3V70DpK_EI",
       "arch": false
     },
     {
@@ -58734,7 +58734,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004595",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088312",
-      "yt_vid": "ITgt-B5IdFk",
+      "yt_vid": "OzrUXu1pKkg",
       "arch": false
     },
     {
@@ -58764,7 +58764,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005613",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088362",
-      "yt_vid": "BBUtEBZLJFQ",
+      "yt_vid": "ydCddPTqZmo",
       "arch": false
     },
     {
@@ -58779,7 +58779,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900074",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/643850422",
-      "yt_vid": "SzfqrHxbpug",
+      "yt_vid": "p64TXGU2ipM",
       "arch": false
     },
     {
@@ -58794,7 +58794,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%9B%D7%A8%D7%99%D7%A9/1538327753?i=1538327763&uo=4",
-      "yt_vid": "Jl0WahK00lU",
+      "yt_vid": "nOl7AAouxVc",
       "arch": false
     },
     {
@@ -58809,7 +58809,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201905095",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/790636522",
-      "yt_vid": "E3V70DpK_EI",
+      "yt_vid": "ITgt-B5IdFk",
       "arch": false
     },
     {
@@ -58824,7 +58824,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%A4%D7%AA%D7%99%D7%97%D7%94/1455197335?i=1455197488&uo=4",
-      "yt_vid": "ORPN8djCQws",
+      "yt_vid": "BBUtEBZLJFQ",
       "arch": false
     },
     {
@@ -58839,7 +58839,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800381",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469572",
-      "yt_vid": "MMvUubXAI4Y",
+      "yt_vid": "dGSCRDVe9NE",
       "arch": false
     },
     {
@@ -58854,7 +58854,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%94%D7%92%D7%91%D7%99%D7%A8/1455197335?i=1455197491&uo=4",
-      "yt_vid": "sFbghpqy0Lo",
+      "yt_vid": "wk0pllJl1nU",
       "arch": false
     },
     {
@@ -58869,7 +58869,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800384",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469602",
-      "yt_vid": "ayGm66VtLMk",
+      "yt_vid": "24JJpjDS8QY",
       "arch": false
     },
     {
@@ -58884,7 +58884,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%99%D7%A8%D7%99%D7%93/1455197335?i=1455197493&uo=4",
-      "yt_vid": "Luu_LIPtx-M",
+      "yt_vid": "ORPN8djCQws",
       "arch": false
     },
     {
@@ -58899,7 +58899,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800386",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469622",
-      "yt_vid": "OvN5nJ9bn2Y",
+      "yt_vid": "MMvUubXAI4Y",
       "arch": false
     },
     {
@@ -58914,7 +58914,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%A6%D7%9E%D7%97%D7%99-%D7%94%D7%91%D7%99%D7%A6%D7%94/1455197335?i=1455197496&uo=4",
-      "yt_vid": "OzrUXu1pKkg",
+      "yt_vid": "sFbghpqy0Lo",
       "arch": false
     },
     {
@@ -58929,7 +58929,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800388",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469642",
-      "yt_vid": "ydCddPTqZmo",
+      "yt_vid": "ayGm66VtLMk",
       "arch": false
     },
     {
@@ -58944,7 +58944,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800389",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469652",
-      "yt_vid": "0re6w_ZITxg",
+      "yt_vid": "Im8ze1yI8Aw",
       "arch": false
     },
     {
@@ -58959,7 +58959,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800390",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/647469662",
-      "yt_vid": "wONNxGvP9S4",
+      "yt_vid": "V2eI7l5c3nc",
       "arch": false
     },
     {
@@ -58974,7 +58974,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011200030",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/741048372",
-      "yt_vid": "SOOmGDRVIK8",
+      "yt_vid": "dsZYpHVPjv0",
       "arch": false
     },
     {
@@ -58989,7 +58989,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102138",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521922",
-      "yt_vid": "BAliJ1ieJrI",
+      "yt_vid": "A1BCQuWuvTE",
       "arch": false
     },
     {
@@ -59004,7 +59004,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001879",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521932",
-      "yt_vid": "r97YIa4BDnM",
+      "yt_vid": "2GD7HJfapWM",
       "arch": false
     },
     {
@@ -59034,7 +59034,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900701",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/686490562",
-      "yt_vid": "3a8B5imZV8o",
+      "yt_vid": "WDQyD0VHt68",
       "arch": false
     },
     {
@@ -59049,7 +59049,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102967",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737762",
-      "yt_vid": "X0EHaEth0TQ",
+      "yt_vid": "r97YIa4BDnM",
       "arch": false
     },
     {
@@ -59064,7 +59064,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900053",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004012",
-      "yt_vid": "C-ZXUfY8c4U",
+      "yt_vid": "mxCqvGI5iu0",
       "arch": false
     },
     {
@@ -59079,7 +59079,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004042",
-      "yt_vid": "dsZYpHVPjv0",
+      "yt_vid": "3a8B5imZV8o",
       "arch": false
     },
     {
@@ -59094,7 +59094,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900057",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004052",
-      "yt_vid": "QYW7YCydh3s",
+      "yt_vid": "7t6dTKHZY6U",
       "arch": false
     },
     {
@@ -59109,7 +59109,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900059",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004072",
-      "yt_vid": "WBfuFYdOQT4",
+      "yt_vid": "COoXTOZQYQ4",
       "arch": false
     },
     {
@@ -59124,7 +59124,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011121645",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1438291972",
-      "yt_vid": "JH-1IrNb_P4",
+      "yt_vid": "wONNxGvP9S4",
       "arch": false
     },
     {
@@ -59139,7 +59139,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003407",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1895485687",
-      "yt_vid": "mxCqvGI5iu0",
+      "yt_vid": "BAliJ1ieJrI",
       "arch": false
     },
     {
