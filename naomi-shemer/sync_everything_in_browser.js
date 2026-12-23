@@ -711,7 +711,9 @@
       "ZPxXDfuBLKQ",
       "TrELISx_z3w",
       "k_zZebapVsw",
-      "A0Gr0L_E3UQ"
+      "A0Gr0L_E3UQ",
+      "pzcuXadJHQA",
+      "xAMVQ4B0l0M"
     ],
     "protectExisting": true
   },
@@ -1330,7 +1332,9 @@
       "ZPxXDfuBLKQ",
       "TrELISx_z3w",
       "k_zZebapVsw",
-      "A0Gr0L_E3UQ"
+      "A0Gr0L_E3UQ",
+      "pzcuXadJHQA",
+      "xAMVQ4B0l0M"
     ]
   }
 ];
