@@ -1370,7 +1370,7 @@
     "id": "translated_originals_pairs",
     "title": "נעמי שמר - תרגומים מול המקור",
     "description": "60 זוגות של שירים מתורגמים של נעמי שמר: בכל זוג מופיע הביצוע המקורי/הקאנוני בשפת המקור ומיד אחריו התרגום העברי. מסודר לפי שפת מקור.",
-    "playlistId": "",
+    "playlistId": "PLY_LQ2rSoJ-w",
     "videoIds": [
       "O0JJ5oBW1vY",
       "whmUk6hiVE4",
