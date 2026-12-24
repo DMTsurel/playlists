@@ -482,9 +482,22 @@ def _render_sync_all_collections_js(
             "playlistId": col.get("youtube_playlist_id", ""),
             "videoIds": [sjs["vid"] for _, sjs in col["items"]],
         })
+    composer_cfg_path = cfg.dir / "composer.json"
+    if composer_cfg_path.exists():
+        extra_pls = json.loads(composer_cfg_path.read_text(encoding="utf-8")).get("extra_youtube_playlists") or []
+        for ex in extra_pls:
+            if ex.get("id") and ex.get("title") and ex.get("videoIds"):
+                entries.append({
+                    "id": ex["id"],
+                    "title": ex["title"],
+                    "description": ex.get("description", ""),
+                    "playlistId": ex.get("playlistId", "") or ex.get("youtube_playlist_id", ""),
+                    "videoIds": list(ex["videoIds"]),
+                })
     entries_literal = json.dumps(entries, ensure_ascii=False, indent=2)
+    sub_count = len(entries) - (1 if is_combined else 0)
     header_line = (
-        f"// סנכרון מלא בהדבקה אחת: הפלייליסט הראשי + כל {len(resolved)} פלייליסטי המשנה ({cfg.playlist_title_he})"
+        f"// סנכרון מלא בהדבקה אחת: הפלייליסט הראשי + כל {sub_count} פלייליסטי המשנה ({cfg.playlist_title_he})"
         if is_combined
         else f"// יצירה ועדכון אוטומטי של כל {len(entries)} פלייליסטי המשנה ({cfg.playlist_title_he}) בהדבקה אחת!"
     )

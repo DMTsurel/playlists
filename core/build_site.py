@@ -1115,7 +1115,7 @@ def _render_player_html(
       <div class="header-brand">
         {hub_link_html}<h1 class="brand-title">
           {html.escape(cfg.playlist_title_he)}
-          <span class="brand-meta">{total_catalog_songs} שירים</span>
+          <span class="brand-meta">{total_catalog_songs} שירים · {total_videos} ביצועים</span>
         </h1>
       </div>
 
@@ -1340,9 +1340,9 @@ def _render_player_html(
       <div class="modal-body">
         <p class="modal-lead">{html.escape(about_desc_text)}</p>
         <div class="about-stats-grid">
-          <div class="about-stat"><strong>{total_catalog_songs}</strong><span>שירים בקטלוג</span></div>
-          <div class="about-stat"><strong>{total_videos}</strong><span>ביצועים ביוטיוב</span></div>
-          <div class="about-stat"><strong>{unmatched_songs_count}</strong><span>באוסף הארכיון</span></div>
+          <div class="about-stat"><strong>{total_catalog_songs}</strong><span>שירים ייחודיים בקטלוג</span></div>
+          <div class="about-stat"><strong>{total_videos}</strong><span>ביצועים והקלטות ביוטיוב</span></div>
+          <div class="about-stat"><strong>{unmatched_songs_count}</strong><span>שירי ארכיון ללא סרטון</span></div>
         </div>
         <h3 class="modal-section-title">מבנה האוסף ומקורות</h3>
         <ul class="modal-list">
@@ -1457,7 +1457,10 @@ def build_composer(slug: str, standalone: bool = False, rebuild_hub: bool = True
 
     total_videos = len(matched_entries)
     unmatched_songs_count = len(unmatched_entries)
-    total_catalog_songs = len({item["title"] for item in playlist})
+    total_catalog_songs = len({
+        item["title"] for item in playlist
+        if item.get("album_group") != cfg.tv_album_group
+    })
 
     browser_paths = generate_browser_scripts(matched_entries, cfg)
     songs_js, archive_songs_js, counts = _build_songs_and_archive_payloads(matched_entries, unmatched_entries, cfg)
@@ -1780,7 +1783,7 @@ def build_hub() -> Path:
         )
         cards_html.append(
             f"""      <article class="card">
-        <span class="badge">{matched_videos} ביצועים · {total_songs} שירים בקטלוג</span>
+        <span class="badge">{total_songs} שירים ייחודיים · {matched_videos} ביצועים ביוטיוב</span>
         <h2>{html.escape(cfg.name_he)}</h2>
         <p>
           {html.escape(desc)}
@@ -1916,7 +1919,7 @@ def build_hub() -> Path:
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
       gap: 20px;
-      flex: 1 0 auto;
+      align-content: start;
       align-items: stretch;
     }}
     .card {{
@@ -1977,7 +1980,14 @@ def build_hub() -> Path:
       flex-wrap: wrap;
       gap: 10px;
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 8px;
+    }}
+    .actions .btn-gold {{
+      flex: 1 0 100%;
+    }}
+    .actions .btn-youtube,
+    .actions .btn-spotify {{
+      flex: 1 1 140px;
     }}
     .btn {{
       display: inline-flex;

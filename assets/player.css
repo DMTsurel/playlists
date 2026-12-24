@@ -1409,7 +1409,34 @@ tr.song-row.active .playing-ind { display: inline; }
 @media (max-width: 640px) {
   .header-nav-group { width: 100%; justify-content: space-between; }
   .tabs-bar { flex: 1 1 100%; }
-  .header-actions { width: 100%; justify-content: space-between; }
+  .header-actions {
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 6px;
+    justify-content: space-between;
+  }
+  .header-actions .btn {
+    padding: 6px 9px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .header-actions .header-info-btn {
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+  }
+  .back-to-top-btn {
+    left: 10px;
+    width: 34px;
+    height: 34px;
+    opacity: 0;
+  }
+  .back-to-top-btn.visible {
+    opacity: 0.82;
+  }
+  .back-to-top-btn.with-mini {
+    bottom: 66px;
+  }
   .tab-btn {
     flex: 1 1 0;
     min-width: 0;
@@ -1438,6 +1465,15 @@ tr.song-row.active .playing-ind { display: inline; }
   .songs-table td.col-meta {
     width: 96px;
     text-align: left;
+  }
+  .songs-table.sp-table th:nth-child(4),
+  .songs-table.sp-table td:nth-child(4) {
+    width: 80px;
+    text-align: right;
+  }
+  .songs-table.sp-table th:nth-child(5),
+  .songs-table.sp-table td:nth-child(5) {
+    width: 240px;
   }
   .archive-table th:nth-child(1),
   .archive-table td.row-num {

@@ -807,7 +807,13 @@ function syncStickyOffsets() {
   rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + searchH + ctrlH + thH - 6) + "px");
 }
 
+const tabScrollY = { yt: 0, arch: 0, sp: 0 };
+
 function switchTab(tab, skipSync = false) {
+  const prevTab = currentTab;
+  if (!skipSync && prevTab) {
+    tabScrollY[prevTab] = window.scrollY || window.pageYOffset || 0;
+  }
   const hasSpTab = Boolean(document.getElementById("tabSpContent"));
   currentTab = (tab === "arch") ? "arch" : (tab === "sp" && hasSpTab) ? "sp" : "yt";
   const isYt = currentTab === "yt";
@@ -851,7 +857,8 @@ function switchTab(tab, skipSync = false) {
   syncStickyOffsets();
   if (!skipSync) {
     syncUrlAndStorageState();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const targetY = tabScrollY[currentTab] || 0;
+    window.scrollTo({ top: targetY, behavior: "auto" });
   }
 }
 
@@ -2167,6 +2174,7 @@ function renderArchiveTable(skipSync = false) {
       const perfsHtml = s.perfs
         ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
         : "";
+      const showArchCo = Boolean(s.co_creators && (!compactRole || !compactRole.includes(s.co_creators)));
       return `
       <tr>
         <td class="row-num">${idx + 1}</td>
@@ -2184,7 +2192,7 @@ function renderArchiveTable(skipSync = false) {
         <td class="col-arch-perf">
           ${perfsHtml}
           <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
-          ${s.co_creators ? `<div class="perf-album" style="margin-top:3px;">שותפים ליצירה: ${esc(s.co_creators)}</div>` : ""}
+          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">שותפים ליצירה: ${esc(s.co_creators)}</div>` : ""}
         </td>
         <td class="col-arch-links">${renderArchivePills(s.links, false)}</td>
       </tr>`;

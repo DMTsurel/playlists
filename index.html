@@ -113,7 +113,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
       gap: 20px;
-      flex: 1 0 auto;
+      align-content: start;
       align-items: stretch;
     }
     .card {
@@ -174,7 +174,14 @@
       flex-wrap: wrap;
       gap: 10px;
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 8px;
+    }
+    .actions .btn-gold {
+      flex: 1 0 100%;
+    }
+    .actions .btn-youtube,
+    .actions .btn-spotify {
+      flex: 1 1 140px;
     }
     .btn {
       display: inline-flex;
@@ -271,7 +278,7 @@
 
     <main class="grid">
       <article class="card">
-        <span class="badge">697 ביצועים · 450 שירים בקטלוג</span>
+        <span class="badge">450 שירים ייחודיים · 697 ביצועים ביוטיוב</span>
         <h2>נעמי שמר</h2>
         <p>
           האוסף הכרונולוגי והקאנוני המקיף של שירי נעמי שמר מ-9 מאגרים: אלבומי הסולו, הלהקות הצבאיות, ביצועים מקוריים ונדירים, תוכניות טלוויזיה מלאות ו-81 שירי ארכיון משלימים שאינם ביוטיוב.
