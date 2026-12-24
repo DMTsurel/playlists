@@ -61,6 +61,7 @@ This repository powers curated, source-merged Israeli composer catalogs, YouTube
   3. `python3 -m py_compile core/*.py scripts/*.py` and `jsc` syntax check on modified JS
   4. Update count badges in `<slug>/README.md` and root `README.md` when track counts change
   5. Sync YouTube updater to macOS clipboard when playlist changed: `pbcopy < <slug>/sync_everything_in_browser.js`
+  6. After all verification steps above pass, automatically commit and push all intended changes to `origin/main` without waiting for separate push approval (unless the user explicitly asks to hold off or review first).
 - **Never commit** `.github_deploy_key*`, `raw_cache/`, `__pycache__/`, or temporary `/tmp` test outputs.
 
 ## 7. End-to-End Multi-Composer Pipeline (Phase 3 Active)
