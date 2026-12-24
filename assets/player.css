@@ -408,10 +408,24 @@ body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 3px 6px;
+  gap: 6px 8px;
   font-size: 12.5px;
   color: var(--muted);
   margin-bottom: 10px;
+}
+.np-orig-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  width: 100%;
+  margin-top: 2px;
+}
+.orig-meta-wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
 }
 .meta-sep { opacity: 0.45; }
 .meta-tag {

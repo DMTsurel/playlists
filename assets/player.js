@@ -1414,14 +1414,14 @@ function updateNowPlayingCard(s) {
     if (s.orig_title || s.orig_lang) {
       const origPrefix = s.orig_lang ? `מקור (${esc(s.orig_lang)})` : "מקור";
       const origBody = s.orig_title ? `: <bdi dir="auto">${esc(s.orig_title)}</bdi>` : "";
-      creditParts.push(`<span>${origPrefix}${origBody}${npOrigLinkHtml}</span>`);
+      creditParts.push(`<div class="np-orig-row"><span>${origPrefix}${origBody}</span>${npOrigLinkHtml}</div>`);
     } else if (npOrigLinkHtml) {
-      creditParts.push(`<span>${npOrigLinkHtml.trim()}</span>`);
+      creditParts.push(`<div class="np-orig-row">${npOrigLinkHtml.trim()}</div>`);
     }
     if (s.note) {
       creditParts.push(`<span>${esc(s.note)}</span>`);
     }
-    creditsEl.innerHTML = creditParts.join('<span class="meta-sep"> · </span>');
+    creditsEl.innerHTML = creditParts.join("");
   }
 
   const verBox = document.getElementById("nowPlayingVersions");
@@ -2062,6 +2062,9 @@ function renderTable(skipSync = false) {
       ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
       : "";
     const origLinkHtml = buildOrigLangPillHtml(s.links, true, true);
+    const origBlockHtml = (origSub || origLinkHtml)
+      ? `<span class="orig-meta-wrap">${origSub}${origLinkHtml}</span>`
+      : "";
     const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
@@ -2077,7 +2080,7 @@ function renderTable(skipSync = false) {
           ${s.ver_total > 1 ? `<span class="ver-badge ${isVerFiltered ? "active-ver-filter" : ""}" role="button" tabindex="0" onclick="filterByExactSong(event, ${titleAttrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ להצגת כל ${s.ver_total} הביצועים של שיר זה בלבד">${s.ver_idx}/${s.ver_total}</span>` : ""}
           ${roleSub}
           ${musicalSub}
-          ${origSub}${origLinkHtml}
+          ${origBlockHtml}
           ${noteSub}
         </div>
       </td>
@@ -2226,7 +2229,7 @@ function renderArchiveTable(skipSync = false) {
             ${s.year && s.year !== "ללא שנה" ? `<span class="song-year">(${esc(s.year)})</span>` : ""}
             ${s.has_audio ? `<span class="badge audio-avail-badge">${SVG_ICONS.headphones} הקלטה להאזנה</span>` : ""}
             ${archMusicalSub}
-            ${archOrigSub}${archOrigLinkHtml}
+            ${(archOrigSub || archOrigLinkHtml) ? `<span class="orig-meta-wrap">${archOrigSub}${archOrigLinkHtml}</span>` : ""}
           </div>
           ${s.alt_titles && s.alt_titles.length ? `<div class="perf-album">שמות נוספים: ${esc(s.alt_titles.join(", "))}</div>` : ""}
         </td>
