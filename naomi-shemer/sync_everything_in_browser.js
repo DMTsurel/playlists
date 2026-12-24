@@ -1,6 +1,6 @@
 // ============================================================================
 // סנכרון מלא בהדבקה אחת: הפלייליסט הראשי + כל 10 פלייליסטי המשנה (אלף שירים ושיר - שירי נעמי שמר)
-// אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל — אם הוא מעודכן הוא יידלג (0 כתיבות),
+// אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל - אם הוא מעודכן הוא יידלג (0 כתיבות),
 // ואם השתנו שירים או כותרת הוא יעודכן במקום לסדר המדויק ויאומת מול יוטיוב!
 //
 // הוראות הפעלה:
@@ -1110,20 +1110,23 @@
       "kRxN5b9yhKU",
       "GZW3RhiQeyY",
       "q3XGUpCCTJs",
+      "Q5N5gxqjDFc",
       "DATGdPiFqVA",
+      "ZcKAuoZSzWQ",
       "R1tJE7-evoQ",
       "Kc3Z01Zqr24",
+      "vrJcb0mauz8",
       "9XgKm2xg3iA",
       "3iQEC7mO3YY",
       "jYVg9ERVMv0",
-      "eUam8viOqxs",
       "k8u50w4T-1g",
       "L8jFWAH86Hw",
       "jMlzihkguOU",
       "SnARDknXrZQ",
-      "_nDa2esEWJk",
+      "My9HiZIPsak",
       "tWs6g7hg0BI",
       "C-rohkw6OX8",
+      "5Hz8UIWRADU",
       "EEq9IuWDBlM",
       "pUFhGuyD6j4",
       "LYoIOT8VvK0",
@@ -1131,15 +1134,22 @@
       "g-477LqGTr4",
       "0IPY0etp8eE",
       "UwhEUsWVdPg",
+      "VCDKtBt4xb4",
       "SfPOduJnKvk",
+      "xdj8UWyGpFg",
+      "AvJZwh25uZ4",
       "MFrjlagc8rE",
       "NhX0XzGmv9A",
       "XKbvfLzHms4",
+      "tk3zQs8gDTM",
       "cAOakJcPmGs",
       "Y5aCrfJLjIM",
+      "CJ8_MISsRxg",
       "xypLh9F1IXk",
+      "VsVv0OOIARQ",
       "GMvIdyO0Poc",
       "yWVoMYXeBpM",
+      "CLDelMZYKC8",
       "t_qzuM6V2Co",
       "rGRBY2iPjpk",
       "bnl-cjqYOwk",
@@ -1154,16 +1164,18 @@
       "zUWmMkqQMQg",
       "t6jXzPCR0NA",
       "L7_tsGSLGTs",
-      "8UcwA-Zk3JQ",
+      "2aQJz8v_KkU",
       "xam-JFkXggk",
       "hZirnyIx1Tw",
+      "GgYxh_MoCDA",
       "VeeEHBwsyQw",
-      "kA1Gl5w3ydI",
       "Ti6nFst0JaE",
       "P35Ek5tTy4I",
+      "Xe4H1sCCAJo",
       "DLilbBb5C-k",
       "sdqrr4rdUPA",
       "jk6lOLldgT4",
+      "BgpoI6q79Lw",
       "0yT4idCIsSE",
       "qiWE67WQSBY",
       "1D4_GtYfmUE",
@@ -1194,10 +1206,10 @@
       "_lds9E6qEQg",
       "vczM9eWy1yw",
       "85QDrN6FB8Q",
-      "_nDa2esEWJk",
       "qrvKQtQgb2s",
       "04AcSZS8K3s",
       "dDXngW-5jV0",
+      "My9HiZIPsak",
       "R-oz2dlpbvY",
       "UgXcD55HXzc",
       "49G3RbluTLU",
@@ -1826,7 +1838,7 @@
                 const finalSet = new Set(afterIds);
                 const stillMissing = col.videoIds.filter(v => !finalSet.has(v));
                 if (stillMissing.length > 0) {
-                  console.warn(`⚠️ ${label} — סרטונים חסרים:`, stillMissing);
+                  console.warn(`⚠️ ${label} - סרטונים חסרים:`, stillMissing);
                 }
               }
             }
@@ -1849,7 +1861,7 @@
         saveStoredIds(stored);
         await addVideosInBatches(plId, col.videoIds);
         status = `נוצר חדש (${col.videoIds.length})`;
-        console.log(`✅ ${label} — ${status}`);
+        console.log(`✅ ${label} - ${status}`);
       } else {
         stored[col.id] = plId;
         saveStoredIds(stored);

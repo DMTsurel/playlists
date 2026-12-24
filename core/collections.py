@@ -2,7 +2,7 @@
 
 Generates YouTube browser creation scripts, Spotify/Soundiiz CSV files,
 a Markdown overview table, and the compact client-side payload embedded
-in ``playlist_data.js`` — without ever altering the main playlist order.
+in ``playlist_data.js`` - without ever altering the main playlist order.
 """
 
 from __future__ import annotations
@@ -268,7 +268,7 @@ def resolve_collections(
         cid = str(col["id"]).strip()
         title = str(col["title"]).strip()
         short = str(col.get("short") or title).strip()
-        desc = str(col.get("description") or f"{title} — מתוך {cfg.playlist_title_he}").strip()
+        desc = str(col.get("description") or f"{title} - מתוך {cfg.playlist_title_he}").strip()
         export_spotify = bool(col.get("export_spotify", True))
         one_per_song = bool(col.get("one_per_song", False))
         always_include_composer_primary = bool(col.get("always_include_composer_primary", False))
@@ -338,6 +338,8 @@ def resolve_collections(
             "groups": group_by_vid,
             "total_sec": total_sec,
             "total_dur_label": _format_total_dur(total_sec),
+            "chapter_prefix": str(col.get("chapter_prefix") or "").strip(),
+            "main_block": str(col.get("main_block") or "").strip(),
         })
 
     return resolved
@@ -504,12 +506,12 @@ def _render_sync_all_collections_js(
     footer_note = (
         "// הפלייליסט הראשי מוגן (לא ייווצר כפול במקרה של שגיאת רשת). אין רענון דף באמצע הריצה."
         if is_combined
-        else "// 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) — הדבק אותו חזרה בשיחה"
+        else "// 4. בסיום תקבל ב-Console אובייקט JSON עם כל המזהים (PL...) - הדבק אותו חזרה בשיחה"
     )
 
     return f"""// ============================================================================
 {header_line}
-// אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל — אם הוא מעודכן הוא יידלג (0 כתיבות),
+// אידמפוטנטי: פלייליסט שכבר קיים לא ישוכפל - אם הוא מעודכן הוא יידלג (0 כתיבות),
 // ואם השתנו שירים או כותרת הוא יעודכן במקום לסדר המדויק ויאומת מול יוטיוב!
 //
 // הוראות הפעלה:
@@ -851,7 +853,7 @@ def _render_sync_all_collections_js(
                 const finalSet = new Set(afterIds);
                 const stillMissing = col.videoIds.filter(v => !finalSet.has(v));
                 if (stillMissing.length > 0) {{
-                  console.warn(`⚠️ ${{label}} — סרטונים חסרים:`, stillMissing);
+                  console.warn(`⚠️ ${{label}} - סרטונים חסרים:`, stillMissing);
                 }}
               }}
             }}
@@ -874,7 +876,7 @@ def _render_sync_all_collections_js(
         saveStoredIds(stored);
         await addVideosInBatches(plId, col.videoIds);
         status = `נוצר חדש (${{col.videoIds.length}})`;
-        console.log(`✅ ${{label}} — ${{status}}`);
+        console.log(`✅ ${{label}} - ${{status}}`);
       }} else {{
         stored[col.id] = plId;
         saveStoredIds(stored);
@@ -913,7 +915,7 @@ def export_collections(
     generated: list[Path] = []
     client_payload: list[dict[str, Any]] = []
     readme_lines = [
-        f"# פלייליסטי משנה — {cfg.playlist_title_he}",
+        f"# פלייליסטי משנה - {cfg.playlist_title_he}",
         "",
         "קובצי ייצוא אוטומטיים לכל אוסף (יוטיוב + ספוטיפיי/Soundiiz), נוצרים אוטומטית על ידי `python3 -I scripts/cli.py build --all` מתוך ההגדרות ב־`composer.json`.",
         "",
@@ -962,7 +964,7 @@ def export_collections(
             sp_cell = f"`{len(sp_rows)}`"
             csv_cell = f"[`{cid}_spotify.csv`](./{cid}_spotify.csv)"
         else:
-            sp_cell = "—"
+            sp_cell = "-"
             csv_cell = "יוטיוב בלבד"
 
         yt_pl_id = col.get("youtube_playlist_id", "")
@@ -994,6 +996,10 @@ def export_collections(
             payload_item["sp_url"] = sp_pl_url
         if col["groups"]:
             payload_item["groups"] = col["groups"]
+        if col.get("chapter_prefix"):
+            payload_item["ch_prefix"] = col["chapter_prefix"]
+        if col.get("main_block"):
+            payload_item["main_blk"] = col["main_block"]
         client_payload.append(payload_item)
 
     readme_path = out_dir / "README.md"

@@ -403,7 +403,7 @@
       {
         "id": "shimon_bar_rachel_attas_1959",
         "year": 1959,
-        "title": "שמעון בר ורחל אטאס – בשירי נעמי שמר",
+        "title": "שמעון בר ורחל אטאס - בשירי נעמי שמר",
         "keywords": [
           "שמעון בר"
         ],
@@ -682,7 +682,7 @@
       {
         "id": "hatiyul_hakatan_1977",
         "year": 1977,
-        "title": "הטיול הקטן – כל שירי נעמי שמר לילדים",
+        "title": "הטיול הקטן - כל שירי נעמי שמר לילדים",
         "keywords": [
           "הטיול הקטן",
           "כל שירי נעמי שמר לילדים"
@@ -777,7 +777,7 @@
       {
         "id": "haerusim_1983",
         "year": 1983,
-        "title": "האירוסים – זמרי בית אלפא",
+        "title": "האירוסים - זמרי בית אלפא",
         "keywords": [
           "האירוסים"
         ],
@@ -824,7 +824,7 @@
       {
         "id": "achar_katzir_1988",
         "year": 1988,
-        "title": "אחר קציר – הגבעטרון בשירי נעמי שמר",
+        "title": "אחר קציר - הגבעטרון בשירי נעמי שמר",
         "keywords": [
           "אחר קציר"
         ],
@@ -864,7 +864,7 @@
       {
         "id": "dorit_farkash_1998",
         "year": 1998,
-        "title": "חצי מאה עברה – דורית פרקש שרה נעמי שמר",
+        "title": "חצי מאה עברה - דורית פרקש שרה נעמי שמר",
         "keywords": [
           "דורית פרקש"
         ],
@@ -1063,7 +1063,8 @@
       "exclude_titles": [
         "הכול בגלל מסמר"
       ],
-      "always_include_composer_primary": true
+      "always_include_composer_primary": true,
+      "chapter_prefix": "פרק 3:"
     },
     {
       "id": "poets",
@@ -1084,7 +1085,8 @@
       "exclude_titles": [
         "צירצורים"
       ],
-      "always_include_composer_primary": true
+      "always_include_composer_primary": true,
+      "chapter_prefix": "פרק 7:"
     },
     {
       "id": "musicals",
@@ -1100,7 +1102,8 @@
       "order": "by_production",
       "export_spotify": true,
       "youtube_playlist_id": "PLXVRSb1D-t84",
-      "always_include_composer_primary": true
+      "always_include_composer_primary": true,
+      "chapter_prefix": "פרק 2:"
     },
     {
       "id": "kids",
@@ -1112,7 +1115,7 @@
         "tail"
       ],
       "album_contains_any": [
-        "הטיול הקטן – כל שירי נעמי שמר לילדים",
+        "הטיול הקטן - כל שירי נעמי שמר לילדים",
         "שירים מכנרת",
         "נעמי שמר שרה לילדים ועודד תאומי עושה להם הצגות",
         "כיצד שוברים חמסין",
@@ -1177,7 +1180,8 @@
         "שלומית בונה סוכה": "-4bnvgAYqmo",
         "הופה היי": "YrJtArqXavk"
       },
-      "always_include_composer_primary": true
+      "always_include_composer_primary": true,
+      "chapter_prefix": "פרק 5:"
     },
     {
       "id": "holidays",
@@ -1222,7 +1226,8 @@
         "בראש השנה": "kF5Lpl7IL6w",
         "שלומית בונה סוכה": "-4bnvgAYqmo"
       },
-      "always_include_composer_primary": true
+      "always_include_composer_primary": true,
+      "chapter_prefix": "פרק 6:"
     },
     {
       "id": "military",
@@ -1251,7 +1256,8 @@
         "kx96l5hmqUA",
         "7yMw3vG4_kU",
         "URuGgQXkQpQ"
-      ]
+      ],
+      "chapter_prefix": "פרק 1:"
     },
     {
       "id": "tv_sketches",
@@ -1264,7 +1270,8 @@
       ],
       "order": "canonical",
       "export_spotify": false,
-      "youtube_playlist_id": "PLQRVWsgIkmVM"
+      "youtube_playlist_id": "PLQRVWsgIkmVM",
+      "main_block": "tv"
     }
   ],
   "extra_youtube_playlists": [

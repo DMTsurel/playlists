@@ -352,7 +352,7 @@ def sync_all_secondary_exports(data: dict[str, Any], cfg: ComposerConfig) -> lis
     for i, item in enumerate(matched, 1):
         sel = item["selected_video"]
         vid = sel["video_id"]
-        yr = item.get("year") if item.get("year") and str(item.get("year")) != "2099" else "—"
+        yr = item.get("year") if item.get("year") and str(item.get("year")) != "2099" else "-"
         perf = _format_performer_display(sel.get("matched_performer", ""), sel.get("performer_detail", "")) or sel.get("channel", "")
         vtitle = sel.get("video_title", "").replace("|", "·")
         md_lines.append(
@@ -398,7 +398,7 @@ def sync_all_secondary_exports(data: dict[str, Any], cfg: ComposerConfig) -> lis
 
     m3u_lines = [
         "#EXTM3U",
-        f"#PLAYLIST:{cfg.playlist_title_he} – האוסף המקיף ({len(matched)} ביצועים ביוטיוב)",
+        f"#PLAYLIST:{cfg.playlist_title_he} - האוסף המקיף ({len(matched)} ביצועים ביוטיוב)",
     ]
     for item in matched:
         sel = item["selected_video"]
@@ -1008,7 +1008,7 @@ def _render_player_html(
 
     reg = load_registry()
     repo_url = reg.get("repo_url", "https://github.com/DMTsurel/playlists").rstrip("/")
-    site_title_he = reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג")
+    site_title_he = reg.get("site_title_he", "אוספי מלחינים ישראלים - נגן אינטראקטיבי וקטלוג")
     report_issue_url = f"{repo_url}/issues/new"
     collections_summary = [
         {
@@ -1085,11 +1085,11 @@ def _render_player_html(
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים ביוטיוב + {unmatched_songs_count} שירי ארכיון)</title>
+  <title>{html.escape(cfg.playlist_title_he)} - האוסף המקיף ({total_videos} ביצועים ביוטיוב + {unmatched_songs_count} שירי ארכיון)</title>
   <link rel="canonical" href="{html.escape(cfg.public_url)}" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23fbbf24'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
   <meta name="description" content="{html.escape(meta_desc)}" />
-  <meta property="og:title" content="{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
+  <meta property="og:title" content="{html.escape(cfg.playlist_title_he)} - האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
   <meta property="og:description" content="{html.escape(og_desc)}" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="he_IL" />
@@ -1097,7 +1097,7 @@ def _render_player_html(
   <meta property="og:url" content="{html.escape(cfg.public_url)}" />
   <meta property="og:image" content="https://i.ytimg.com/vi/{html.escape(first_vid)}/hqdefault.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{html.escape(cfg.playlist_title_he)} – האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
+  <meta name="twitter:title" content="{html.escape(cfg.playlist_title_he)} - האוסף המקיף ({total_videos} ביצועים + {unmatched_songs_count} שירי ארכיון)" />
   <meta name="twitter:description" content="{html.escape(og_desc)}" />
   <meta name="twitter:image" content="https://i.ytimg.com/vi/{html.escape(first_vid)}/hqdefault.jpg" />
   <script type="application/ld+json">
@@ -1177,6 +1177,7 @@ def _render_player_html(
               </div>
             </div>
             <div id="nowPlayingMeta" class="np-meta"></div>
+            <button type="button" id="npDetailsToggle" class="np-details-toggle" aria-expanded="false" aria-controls="nowPlayingCredits" onclick="toggleNowPlayingDetails(this)">פרטי השיר והביצועים ▾</button>
             <div id="nowPlayingCredits" class="np-credits"></div>
             <div id="nowPlayingVersions" class="np-versions" style="display:none;"></div>
             <div id="nowPlayingLinks" class="archive-pills np-links"><a id="openOnYt" class="arch-pill" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
@@ -1194,8 +1195,8 @@ def _render_player_html(
                 <option value="chrono_desc">כרונולוגי (חדש לישן)</option>
                 <option value="albums">לפי אלבומים</option>
                 <option value="popularity">לפי תפוצה באקו"ם</option>
-                <option value="title_asc">שם השיר (א'–ת')</option>
-                <option value="perf_asc">שם המבצע (א'–ת')</option>
+                <option value="title_asc">שם השיר (א'-ת')</option>
+                <option value="perf_asc">שם המבצע (א'-ת')</option>
               </select>{collection_select_html}
               <button id="onePerSongBtn" class="btn btn-outline btn-sm" type="button" onclick="toggleOnePerSong()" aria-pressed="false" title="סנן לביצוע מוביל אחד לכל שיר (מדלג על גרסאות כפולות בלי למחוק אותן)">
                 ביצוע אחד לשיר
@@ -1393,7 +1394,7 @@ def _render_player_html(
           </label>
           <label class="form-field">
             <span>שיר / ביצוע קשור (אופציונלי)</span>
-            <input type="text" id="reportSongInput" placeholder="למשל: ירושלים של זהב — נעמי שמר" oninput="updateReportPreview()" />
+            <input type="text" id="reportSongInput" placeholder="למשל: ירושלים של זהב - נעמי שמר" oninput="updateReportPreview()" />
           </label>
           <label class="form-field">
             <span>פרטים (מה לתקן, קישור למקור או ל־YouTube)</span>
@@ -1703,7 +1704,7 @@ def sync_root_readme(reg: dict[str, Any]) -> Path | None:
         cfg = load_composer(entry["slug"])
         matched_videos, matched_songs, unmatched_songs, total_songs = _read_composer_counts(cfg)
         lines = [
-            f"* **[{cfg.name_he} (`{cfg.slug}/`)]({cfg.slug}/README.md)** — "
+            f"* **[{cfg.name_he} (`{cfg.slug}/`)]({cfg.slug}/README.md)** - "
             f"`{matched_videos}` ביצועי יוטיוב על פני `{matched_songs}` שירים + "
             f"`{unmatched_songs}` שירי ארכיון משלימים (`{total_songs}` שירים בקטלוג).",
             f"  * 🌐 **הנגן האינטראקטיבי:** {base_url}{cfg.slug}/",
@@ -1798,7 +1799,7 @@ def build_hub() -> Path:
         cards_html.append(
             """      <article class="card card-placeholder">
         <span class="badge badge-muted">בפיתוח</span>
-        <h2>מלחינים נוספים — בקרוב</h2>
+        <h2>מלחינים נוספים - בקרוב</h2>
         <p>
           התשתית בנויה להוספה נקייה של אוספים וקטלוגים דומים למלחינים ויוצרים ישראלים נוספים תחת כתובת זו.
         </p>
@@ -1806,7 +1807,7 @@ def build_hub() -> Path:
         )
 
     cards_joined = "\n\n".join(cards_html)
-    hub_title = reg.get("site_title_he", "אוספי מלחינים ישראלים — נגן אינטראקטיבי וקטלוג")
+    hub_title = reg.get("site_title_he", "אוספי מלחינים ישראלים - נגן אינטראקטיבי וקטלוג")
     hub_desc = "פלייליסטים וקטלוגים מקיפים ומקוטלגים של מלחינים ישראלים ממאגרי אקו\"ם, הספרייה הלאומית, שירונט, זמרשת, ויקיפדיה, Discogs ו-MusicBrainz."
     hub_ld: dict[str, Any] = {
         "@context": "https://schema.org",

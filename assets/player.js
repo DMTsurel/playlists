@@ -66,9 +66,9 @@ const BLOCK_META = Object.assign({
   p1:   { label: "הקלאסיקות הגדולות", short: "קלאסיקות" },
   p2:   { label: "אלבומים, הצגות והרכבים", short: "אלבומים והרכבים" },
   p3:   { label: "פנינים נדירות וארכיון", short: "פנינים נדירות" },
-  e1:   { label: "גרסאות נוספות — הקלאסיקות", short: "ביצועים נוספים" },
-  e2:   { label: "גרסאות נוספות — אלבומים והרכבים", short: "ביצועים נוספים" },
-  e3:   { label: "גרסאות נוספות — פנינים נדירות", short: "ביצועים נוספים" },
+  e1:   { label: "גרסאות נוספות - הקלאסיקות", short: "ביצועים נוספים" },
+  e2:   { label: "גרסאות נוספות - אלבומים והרכבים", short: "ביצועים נוספים" },
+  e3:   { label: "גרסאות נוספות - פנינים נדירות", short: "ביצועים נוספים" },
   posthumous: { label: "לחנים מאוחרים (לאחר מותה)", short: "לחנים מאוחרים" },
   tail: { label: "סקיצות אולפן וראיונות ארכיוניים", short: "סקיצות" },
   tv:   { label: "תוכניות טלוויזיה ומופעים מלאים", short: "תוכניות מלאות" }
@@ -414,7 +414,7 @@ function formatTableYearHtml(s) {
   }
   if (ry) return `<span class="song-year">(${esc(ry)})</span>`;
   if (sy) {
-    return `<span class="song-year song-year-orig-only" title="שנת ההקלטה של ביצוע זה טרם אומתה — מוצגת שנת השיר המקורי">(שיר מ־${esc(sy)})</span>`;
+    return `<span class="song-year song-year-orig-only" title="שנת ההקלטה של ביצוע זה טרם אומתה - מוצגת שנת השיר המקורי">(שיר מ־${esc(sy)})</span>`;
   }
   return "";
 }
@@ -804,7 +804,7 @@ function syncStickyOffsets() {
   rootStyle.setProperty("--th-h", thH + "px");
   if (archCtrlH > 0) rootStyle.setProperty("--arch-ctrl-h", archCtrlH + "px");
   if (archThH > 0) rootStyle.setProperty("--arch-th-h", archThH + "px");
-  rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + searchH + ctrlH + thH - 6) + "px");
+  rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + ctrlH - 6) + "px");
 }
 
 const tabScrollY = { yt: 0, arch: 0, sp: 0 };
@@ -1089,6 +1089,16 @@ function onCollectionChange() {
   renderTable();
 }
 
+function toggleNowPlayingDetails(btn) {
+  const card = document.querySelector(".sticky-player");
+  if (!card) return;
+  const open = card.classList.toggle("np-expanded");
+  if (btn) {
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "הסתר פרטים ▴" : "פרטי השיר והביצועים ▾";
+  }
+}
+
 function openCollectionFromChapter(ev, cid) {
   if (ev) ev.stopPropagation();
   const sel = document.getElementById("collectionSelect");
@@ -1109,7 +1119,7 @@ function copyCollectionShareUrl() {
   const isCoarseTouch = Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
   if (isCoarseTouch && typeof navigator !== "undefined" && typeof navigator.share === "function") {
     navigator.share({
-      title: `${col.title} – ${COLLECTION_PREFIX_HE}`,
+      title: `${col.title} - ${COLLECTION_PREFIX_HE}`,
       url: shareStr
     }).catch(err => {
       if (err && err.name === "AbortError") return;
@@ -1233,7 +1243,7 @@ function copyShareUrl() {
   const shareStr = shareUrlObj.toString();
   const isCoarseTouch = Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
   if (isCoarseTouch && typeof navigator !== "undefined" && typeof navigator.share === "function") {
-    const shareTitle = s ? `${s.raw_title} – ${s.perf || COLLECTION_PREFIX_HE}` : document.title;
+    const shareTitle = s ? `${s.raw_title} - ${s.perf || COLLECTION_PREFIX_HE}` : document.title;
     navigator.share({
       title: shareTitle,
       url: shareStr
@@ -1260,7 +1270,7 @@ function copyFavoritesShareUrl() {
   const isCoarseTouch = Boolean(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
   if (isCoarseTouch && typeof navigator !== "undefined" && typeof navigator.share === "function") {
     navigator.share({
-      title: `מועדפים – ${COLLECTION_PREFIX_HE}`,
+      title: `מועדפים - ${COLLECTION_PREFIX_HE}`,
       url: shareStr
     }).catch(err => {
       if (err && err.name === "AbortError") return;
@@ -1359,7 +1369,7 @@ function updateNowPlayingCard(s) {
     ? ` · <span class="song-year">שיר מ־${esc(syNp)}</span>`
     : "";
   const trimSpan = (Number(s.start) > 0 || Number(s.end) > 0)
-    ? ` · <span class="song-year" title="חיתוך אוטומטי בנגן (דילוג על קטעי פתיחה/סיום שאינם חלק מהשיר)">קטע ${formatSecClock(s.start || 0)}–${Number(s.end) > 0 ? formatSecClock(s.end) : esc(s.dur || "")}</span>`
+    ? ` · <span class="song-year" title="חיתוך אוטומטי בנגן (דילוג על קטעי פתיחה/סיום שאינם חלק מהשיר)">קטע ${formatSecClock(s.start || 0)}-${Number(s.end) > 0 ? formatSecClock(s.end) : esc(s.dur || "")}</span>`
     : "";
   document.getElementById("nowPlayingMeta").innerHTML = `${perfSpan}${albSpan}${songYrSpan}${trimSpan}`;
   syncFavUI();
@@ -1475,7 +1485,8 @@ function setSectionCollapsed(sectionKey, collapsed, persist = true) {
     if (tr.getAttribute("data-section-key") !== sectionKey) return;
     if (tr.classList.contains("album-group-header")) {
       tr.classList.toggle("is-collapsed", collapsed);
-      tr.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      const toggleEl = tr.querySelector(".section-header-inner[role='button']");
+      if (toggleEl) toggleEl.setAttribute("aria-expanded", collapsed ? "false" : "true");
     } else {
       tr.classList.toggle("section-collapsed-row", collapsed);
     }
@@ -1507,14 +1518,17 @@ function onSectionHeaderKeydown(ev, sectionKey) {
   }
 }
 
-function buildCollapsibleSectionHeaderRow(sectionKey, innerHtml, isCollapsed, blockId = "") {
+function buildCollapsibleSectionHeaderRow(sectionKey, innerHtml, isCollapsed, blockId = "", trailingHtml = "") {
   const blkAttr = blockId ? ` data-block-header="${esc(blockId)}"` : "";
+  const keyAttr = esc(sectionKey);
   return `
-          <tr class="album-group-header is-collapsible${isCollapsed ? " is-collapsed" : ""}"${blkAttr} data-section-key="${esc(sectionKey)}" role="button" tabindex="0" aria-expanded="${isCollapsed ? "false" : "true"}" onclick="toggleSectionCollapse(this.getAttribute('data-section-key'))" onkeydown="onSectionHeaderKeydown(event, this.getAttribute('data-section-key'))" title="לחץ לקיפול או פתיחה של חלק זה">
+          <tr class="album-group-header is-collapsible${isCollapsed ? " is-collapsed" : ""}"${blkAttr} data-section-key="${keyAttr}" onclick="toggleSectionCollapse(this.getAttribute('data-section-key'))">
             <td colspan="4">
-              <div class="section-header-inner">
-                <span class="section-chevron" aria-hidden="true">▾</span>
-                <span class="section-header-label">${innerHtml}</span>
+              <div class="section-header-row">
+                <div class="section-header-inner" role="button" tabindex="0" aria-expanded="${isCollapsed ? "false" : "true"}" onkeydown="onSectionHeaderKeydown(event, '${keyAttr}')" title="לחץ לקיפול או פתיחה של חלק זה">
+                  <span class="section-chevron" aria-hidden="true">▾</span>
+                  <span class="section-header-label">${innerHtml}</span>
+                </div>${trailingHtml}
               </div>
             </td>
           </tr>
@@ -1858,20 +1872,18 @@ function renderTable(skipSync = false) {
       }
     });
   }
-  const CHAPTER_TO_COLLECTION = {
-    "פרק 1:": "military",
-    "פרק 2:": "musicals",
-    "פרק 3:": "translated",
-    "פרק 5:": "kids",
-    "פרק 6:": "holidays",
-    "פרק 7:": "poets",
-  };
+  const CHAPTER_TO_COLLECTION = {};
+  const BLOCK_TO_COLLECTION = {};
+  COLLECTIONS.forEach(c => {
+    if (c.ch_prefix) CHAPTER_TO_COLLECTION[c.ch_prefix] = c.id;
+    if (c.main_blk) BLOCK_TO_COLLECTION[c.main_blk] = c.id;
+  });
   const renderChapterCollectionBtn = (cid) => {
     const col = cid ? COLLECTIONS_BY_ID.get(cid) : null;
     if (!col) return "";
     const n = Array.isArray(col.vids) ? col.vids.length : (col.count || "");
     const nTxt = n ? ` (${n})` : "";
-    return ` <button type="button" class="chapter-col-link" onclick="openCollectionFromChapter(event, '${esc(cid)}')" title="פתח את אוסף המשנה המלא כולל קלאסיקות">לאוסף המלא${nTxt} ↗</button>`;
+    return `<button type="button" class="chapter-col-link" onclick="openCollectionFromChapter(event, '${esc(cid)}')" title="פתח את אוסף המשנה המלא כולל קלאסיקות">לאוסף המלא${nTxt} ↗</button>`;
   };
   const hasPromotedChapters = Object.keys(chCounts).length > 0;
   let markedFirstP2Header = false;
@@ -1928,7 +1940,7 @@ function renderTable(skipSync = false) {
   if (filteredSongs.length === 0) {
     const isEmptyFav = (favOnly && favoriteVids.size === 0);
     const emptyMsg = isEmptyFav
-      ? "עדיין לא סימנת ביצועים מועדפים — לחץ על כפתור הלב ליד כל שיר כדי לשמור אותו ברשימה האישית שלך."
+      ? "עדיין לא סימנת ביצועים מועדפים - לחץ על כפתור הלב ליד כל שיר כדי לשמור אותו ברשימה האישית שלך."
       : "לא נמצאו שירים התואמים לחיפוש או לסינון שנבחר.";
     const resetAction = isEmptyFav
       ? `<button type="button" class="btn btn-outline btn-sm" onclick="clearSingleFilter('fav')" style="margin-top:10px;">← חזרה לכל הפלייליסט</button>`
@@ -1962,9 +1974,10 @@ function renderTable(skipSync = false) {
           const chColBtn = chPrefix ? renderChapterCollectionBtn(CHAPTER_TO_COLLECTION[chPrefix]) : "";
           htmlRows.push(buildCollapsibleSectionHeaderRow(
             currentSectionKey,
-            `${esc(formatChapterTitle(s.ch_lbl))} <span class="album-group-count">${chCounts[s.ch_lbl] || 0}</span>${chColBtn}`,
+            `${esc(formatChapterTitle(s.ch_lbl))} <span class="album-group-count">${chCounts[s.ch_lbl] || 0}</span>`,
             isCurrentSectionCollapsed,
-            jumpTag
+            jumpTag,
+            chColBtn
           ));
         }
       } else {
@@ -1974,12 +1987,13 @@ function renderTable(skipSync = false) {
           lastBlockId = bId;
           lastSubChapter = null;
           const bMeta = BLOCK_META[bId] || { label: bId };
-          const blkColBtn = bId === "tv" ? renderChapterCollectionBtn("tv_sketches") : "";
+          const blkColBtn = BLOCK_TO_COLLECTION[bId] ? renderChapterCollectionBtn(BLOCK_TO_COLLECTION[bId]) : "";
           htmlRows.push(buildCollapsibleSectionHeaderRow(
             currentSectionKey,
-            `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>${blkColBtn}`,
+            `${esc(bMeta.label)} <span class="album-group-count">${blockCounts[bId]}</span>`,
             isCurrentSectionCollapsed,
-            bId
+            bId,
+            blkColBtn
           ));
         }
       }
@@ -2023,6 +2037,10 @@ function renderTable(skipSync = false) {
     const origSub = (s.orig_title || s.orig_lang)
       ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
       : "";
+    const origLinkObj = (s.links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
+    const origLinkHtml = origLinkObj
+      ? ` <a class="arch-pill" href="${esc(origLinkObj.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="${esc(origLinkObj.label || "האזנה לביצוע המקורי ביוטיוב")}">ביצוע מקורי ↗</a>`
+      : "";
     const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
@@ -2038,7 +2056,7 @@ function renderTable(skipSync = false) {
           ${s.ver_total > 1 ? `<span class="ver-badge ${isVerFiltered ? "active-ver-filter" : ""}" role="button" tabindex="0" onclick="filterByExactSong(event, ${titleAttrEsc})" onkeydown="handleActivatableKey(event)" title="לחץ להצגת כל ${s.ver_total} הביצועים של שיר זה בלבד">${s.ver_idx}/${s.ver_total}</span>` : ""}
           ${roleSub}
           ${musicalSub}
-          ${origSub}
+          ${origSub}${origLinkHtml}
           ${noteSub}
         </div>
       </td>
@@ -2383,7 +2401,7 @@ function openReportModal(mode, triggerEl) {
   if (songEl) {
     if (mode === "song" && playingSong) {
       const yr = playingSong.year ? ` (${playingSong.year})` : "";
-      const perf = playingSong.perf ? ` — ${playingSong.perf}` : "";
+      const perf = playingSong.perf ? ` - ${playingSong.perf}` : "";
       songEl.value = `#${playingSong.n} ${playingSong.raw_title || playingSong.title}${perf}${yr}`;
     } else if (mode === "general" && !songEl.value && playingSong) {
       songEl.value = "";
