@@ -1312,6 +1312,23 @@ function copyTextWithToast(shareStr, s, customMsg = "") {
   }
 }
 
+function formatOrigLangLabel(rawLabel) {
+  const s = String(rawLabel || "").trim();
+  if (!s) return "ביצוע בשפת המקור";
+  return s
+    .replace(/^ביצוע מקורי ביוטיוב/, "ביצוע בשפת המקור")
+    .replace(/^ביצוע במקור ביוטיוב/, "ביצוע בשפת המקור");
+}
+
+function buildOrigLangPillHtml(links, stopProp = false, compact = false) {
+  const orig = (links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
+  if (!orig) return "";
+  const fullLabel = formatOrigLangLabel(orig.label);
+  const text = compact ? "ביצוע בשפת המקור" : fullLabel;
+  const onclickAttr = stopProp ? 'onclick="event.stopPropagation()"' : "";
+  return ` <a class="arch-pill orig-lang-pill" href="${esc(orig.url)}" target="_blank" rel="noopener noreferrer" ${onclickAttr} title="${esc(fullLabel)}">${esc(text)} ↗</a>`;
+}
+
 function buildArchivePillsInner(links, stopProp = false) {
   if (!links || !links.length) return "";
   const onclickAttr = stopProp ? 'onclick="event.stopPropagation()"' : "";
@@ -1328,6 +1345,9 @@ function buildArchivePillsInner(links, stopProp = false) {
       cls += " audio-listen";
       iconPrefix = `${SVG_ICONS.headphones} `;
       label = label ? label.replace(/^🎧\s*/, "") : "האזנה להקלטה בזמרשת";
+    } else if (src === "youtube_original") {
+      cls += " orig-lang-pill";
+      label = formatOrigLangLabel(label);
     } else if (src.startsWith("nli")) {
       label = "הספרייה הלאומית";
     } else if (src === "acum") {
@@ -1390,10 +1410,13 @@ function updateNowPlayingCard(s) {
     if (s.musical) {
       creditParts.push(renderMusicalBadge(s.musical, "filterBySongTitle", ""));
     }
+    const npOrigLinkHtml = buildOrigLangPillHtml(s.links, false, false);
     if (s.orig_title || s.orig_lang) {
       const origPrefix = s.orig_lang ? `מקור (${esc(s.orig_lang)})` : "מקור";
       const origBody = s.orig_title ? `: <bdi dir="auto">${esc(s.orig_title)}</bdi>` : "";
-      creditParts.push(`<span>${origPrefix}${origBody}</span>`);
+      creditParts.push(`<span>${origPrefix}${origBody}${npOrigLinkHtml}</span>`);
+    } else if (npOrigLinkHtml) {
+      creditParts.push(`<span>${npOrigLinkHtml.trim()}</span>`);
     }
     if (s.note) {
       creditParts.push(`<span>${esc(s.note)}</span>`);
@@ -1455,7 +1478,8 @@ function updateNowPlayingCard(s) {
 
   const startQ = Number(s.start) > 0 ? `&t=${Number(s.start)}s` : "";
   const ytHref = `https://www.youtube.com/watch?v=${encodeURIComponent(s.vid)}${startQ}`;
-  const linksHtml = buildArchivePillsInner(s.links, false);
+  const npOtherLinks = (s.links || []).filter(l => String(l.source || "") !== "youtube_original");
+  const linksHtml = buildArchivePillsInner(npOtherLinks, false);
   const ytLinkHtml = `<a id="openOnYt" class="arch-pill" href="${esc(ytHref)}" target="_blank" rel="noopener noreferrer" title="פתח ביוטיוב">YouTube ↗</a>`;
   document.getElementById("nowPlayingLinks").innerHTML = `${ytLinkHtml}${linksHtml}`;
 
@@ -2037,10 +2061,7 @@ function renderTable(skipSync = false) {
     const origSub = (s.orig_title || s.orig_lang)
       ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
       : "";
-    const origLinkObj = (s.links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
-    const origLinkHtml = origLinkObj
-      ? ` <a class="arch-pill" href="${esc(origLinkObj.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="${esc(origLinkObj.label || "האזנה לביצוע בשפת המקור ביוטיוב")}">ביצוע בשפת המקור ↗</a>`
-      : "";
+    const origLinkHtml = buildOrigLangPillHtml(s.links, true, true);
     const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
@@ -2189,6 +2210,8 @@ function renderArchiveTable(skipSync = false) {
       const archOrigSub = (s.orig_title || s.orig_lang)
         ? `<span class="row-orig-muted">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
         : "";
+      const archOrigLinkHtml = buildOrigLangPillHtml(s.links, false, false);
+      const archOtherLinks = (s.links || []).filter(l => String(l.source || "") !== "youtube_original");
       const perfsHtml = s.perfs
         ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
         : "";
@@ -2203,7 +2226,7 @@ function renderArchiveTable(skipSync = false) {
             ${s.year && s.year !== "ללא שנה" ? `<span class="song-year">(${esc(s.year)})</span>` : ""}
             ${s.has_audio ? `<span class="badge audio-avail-badge">${SVG_ICONS.headphones} הקלטה להאזנה</span>` : ""}
             ${archMusicalSub}
-            ${archOrigSub}
+            ${archOrigSub}${archOrigLinkHtml}
           </div>
           ${s.alt_titles && s.alt_titles.length ? `<div class="perf-album">שמות נוספים: ${esc(s.alt_titles.join(", "))}</div>` : ""}
         </td>
@@ -2212,7 +2235,7 @@ function renderArchiveTable(skipSync = false) {
           <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
           ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">שותפים ליצירה: ${esc(s.co_creators)}</div>` : ""}
         </td>
-        <td class="col-arch-links">${renderArchivePills(s.links, false)}</td>
+        <td class="col-arch-links">${renderArchivePills(archOtherLinks, false)}</td>
       </tr>`;
     }).join("");
   }
