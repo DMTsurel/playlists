@@ -2039,7 +2039,7 @@ function renderTable(skipSync = false) {
       : "";
     const origLinkObj = (s.links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
     const origLinkHtml = origLinkObj
-      ? ` <a class="arch-pill" href="${esc(origLinkObj.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="${esc(origLinkObj.label || "האזנה לביצוע המקורי ביוטיוב")}">ביצוע מקורי ↗</a>`
+      ? ` <a class="arch-pill" href="${esc(origLinkObj.url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" title="${esc(origLinkObj.label || "האזנה לביצוע בשפת המקור ביוטיוב")}">ביצוע בשפת המקור ↗</a>`
       : "";
     const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
