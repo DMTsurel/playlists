@@ -1320,13 +1320,46 @@ function formatOrigLangLabel(rawLabel) {
     .replace(/^ביצוע במקור ביוטיוב/, "ביצוע בשפת המקור");
 }
 
-function buildOrigLangPillHtml(links, stopProp = false, compact = false) {
-  const orig = (links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
-  if (!orig) return "";
-  const fullLabel = formatOrigLangLabel(orig.label);
-  const text = compact ? "ביצוע בשפת המקור" : fullLabel;
-  const onclickAttr = stopProp ? 'onclick="event.stopPropagation()"' : "";
-  return ` <a class="arch-pill orig-lang-pill" href="${esc(orig.url)}" target="_blank" rel="noopener noreferrer" ${onclickAttr} title="${esc(fullLabel)}">${esc(text)} ↗</a>`;
+function injectOrigLangIntoRoleLabel(roleLabel, origLang) {
+  const rl = String(roleLabel || "");
+  const lang = String(origLang || "").trim();
+  if (!rl || !lang) return { text: rl, injected: false };
+  if (rl.includes(`(${lang})`)) return { text: rl, injected: true };
+  for (const marker of ["מילים ולחן במקור:", "מילים במקור:", "לחן במקור:"]) {
+    if (rl.includes(marker)) {
+      const bare = marker.slice(0, -1);
+      return { text: rl.replace(marker, `${bare} (${lang}):`), injected: true };
+    }
+  }
+  return { text: rl, injected: false };
+}
+
+function buildOrigLinkOrTagHtml(s, opts = {}) {
+  const orig = (s.links || []).find(l => String(l.source || "") === "youtube_original" && l.url);
+  const lang = String(s.orig_lang || "").trim();
+  const title = String(s.orig_title || "").trim();
+  const langAlreadyShown = Boolean(opts.langAlreadyShown);
+  const showLang = Boolean(lang && !langAlreadyShown);
+  const hasSearchQ = Boolean(opts.hasSearchQ && opts.rawInput);
+  const titleHtml = title
+    ? `<bdi dir="auto">${hasSearchQ ? highlightText(title, opts.rawInput) : esc(title)}</bdi>`
+    : "";
+  if (orig) {
+    const fullLabel = formatOrigLangLabel(orig.label);
+    const stopAttr = opts.stopProp ? 'onclick="event.stopPropagation()"' : "";
+    let inner = titleHtml || esc(fullLabel);
+    if (showLang && titleHtml) {
+      inner = `${esc(lang)}: ${titleHtml}`;
+    } else if (showLang && !titleHtml) {
+      inner = `${esc(lang)} · ${esc(fullLabel)}`;
+    }
+    return `<a class="arch-pill orig-lang-pill" href="${esc(orig.url)}" target="_blank" rel="noopener noreferrer" ${stopAttr} title="${esc(fullLabel)}">${inner} ↗</a>`;
+  }
+  if (!title && !showLang) return "";
+  const cls = opts.tagClass || "row-tag";
+  const prefix = showLang ? `מקור (${esc(lang)})` : "מקור";
+  const body = titleHtml ? `: ${titleHtml}` : "";
+  return `<span class="${cls}">${prefix}${body}</span>`;
 }
 
 function buildArchivePillsInner(links, stopProp = false) {
@@ -1397,11 +1430,12 @@ function updateNowPlayingCard(s) {
   const creditsEl = document.getElementById("nowPlayingCredits");
   if (creditsEl) {
     const creditParts = [];
-    if (s.role_label) {
+    const npRoleInfo = injectOrigLangIntoRoleLabel(s.role_label, s.orig_lang);
+    if (npRoleInfo.text) {
       creditParts.push(
         s.role_cat !== "words_and_music"
-          ? `<span class="meta-tag">${esc(s.role_label)}</span>`
-          : `<span>${esc(s.role_label)}</span>`
+          ? `<span class="meta-tag">${esc(npRoleInfo.text)}</span>`
+          : `<span>${esc(npRoleInfo.text)}</span>`
       );
     }
     if (s.co_creators && (!s.role_label || !s.role_label.includes(s.co_creators))) {
@@ -1410,13 +1444,13 @@ function updateNowPlayingCard(s) {
     if (s.musical) {
       creditParts.push(renderMusicalBadge(s.musical, "filterBySongTitle", ""));
     }
-    const npOrigLinkHtml = buildOrigLangPillHtml(s.links, false, false);
-    if (s.orig_title || s.orig_lang) {
-      const origPrefix = s.orig_lang ? `מקור (${esc(s.orig_lang)})` : "מקור";
-      const origBody = s.orig_title ? `: <bdi dir="auto">${esc(s.orig_title)}</bdi>` : "";
-      creditParts.push(`<div class="np-orig-row"><span>${origPrefix}${origBody}</span>${npOrigLinkHtml}</div>`);
-    } else if (npOrigLinkHtml) {
-      creditParts.push(`<div class="np-orig-row">${npOrigLinkHtml.trim()}</div>`);
+    const npOrigHtml = buildOrigLinkOrTagHtml(s, {
+      langAlreadyShown: npRoleInfo.injected,
+      stopProp: false,
+      tagClass: "row-tag",
+    });
+    if (npOrigHtml) {
+      creditParts.push(`<div class="np-orig-row">${npOrigHtml}</div>`);
     }
     if (s.note) {
       creditParts.push(`<span>${esc(s.note)}</span>`);
@@ -2037,7 +2071,8 @@ function renderTable(skipSync = false) {
       currentSectionKey = "";
       isCurrentSectionCollapsed = false;
     }
-    const roleSub = s.role_cat !== "words_and_music" ? `<span class="row-tag">${esc(s.role_label)}</span>` : "";
+    const rowRoleInfo = injectOrigLangIntoRoleLabel(s.role_label, s.orig_lang);
+    const roleSub = s.role_cat !== "words_and_music" ? `<span class="row-tag">${esc(rowRoleInfo.text)}</span>` : "";
     const titleAttrEsc = JSON.stringify(s.raw_title).replace(/"/g, "&quot;");
     const perfDisp = s.perf || s.ch || "";
     const perfSub = s.perf_detail || s.perf_members || "";
@@ -2058,13 +2093,13 @@ function renderTable(skipSync = false) {
     const perfSubHtml = perfSub ? (hasSearchQ ? highlightText(perfSub, rawInput) : esc(perfSub)) : "";
     const albHtml = cleanAlbDisp ? (hasSearchQ ? highlightText(cleanAlbDisp, rawInput) : esc(cleanAlbDisp)) : "";
     const musicalSub = renderMusicalBadge(s.musical, "filterBySongTitle", hasSearchQ ? rawInput : "");
-    const origSub = (s.orig_title || s.orig_lang)
-      ? `<span class="row-tag">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
-      : "";
-    const origLinkHtml = buildOrigLangPillHtml(s.links, true, true);
-    const origBlockHtml = (origSub || origLinkHtml)
-      ? `<span class="orig-meta-wrap">${origSub}${origLinkHtml}</span>`
-      : "";
+    const origBlockHtml = buildOrigLinkOrTagHtml(s, {
+      langAlreadyShown: rowRoleInfo.injected,
+      stopProp: true,
+      hasSearchQ,
+      rawInput,
+      tagClass: "row-tag",
+    });
     const noteSub = s.note ? `<span class="row-tag">${esc(s.note)}</span>` : "";
     const secKeyAttr = currentSectionKey ? ` data-section-key="${esc(currentSectionKey)}"` : "";
     htmlRows.push(`
@@ -2210,10 +2245,15 @@ function renderArchiveTable(skipSync = false) {
       }
       const titleHtml = hasSearchQ ? highlightText(s.title, rawInput) : esc(s.title);
       const archMusicalSub = renderMusicalBadge(s.musical, "filterArchiveByText", hasSearchQ ? rawInput : "");
-      const archOrigSub = (s.orig_title || s.orig_lang)
-        ? `<span class="row-orig-muted">מקור${s.orig_lang ? ` (${esc(s.orig_lang)})` : ""}${s.orig_title ? `: <bdi dir="auto">${hasSearchQ ? highlightText(s.orig_title, rawInput) : esc(s.orig_title)}</bdi>` : ""}</span>`
-        : "";
-      const archOrigLinkHtml = buildOrigLangPillHtml(s.links, false, false);
+      const archRoleInfo = injectOrigLangIntoRoleLabel(compactRole, s.orig_lang);
+      compactRole = archRoleInfo.text;
+      const archOrigBlockHtml = buildOrigLinkOrTagHtml(s, {
+        langAlreadyShown: archRoleInfo.injected,
+        stopProp: false,
+        hasSearchQ,
+        rawInput,
+        tagClass: "row-orig-muted",
+      });
       const archOtherLinks = (s.links || []).filter(l => String(l.source || "") !== "youtube_original");
       const perfsHtml = s.perfs
         ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
@@ -2229,7 +2269,7 @@ function renderArchiveTable(skipSync = false) {
             ${s.year && s.year !== "ללא שנה" ? `<span class="song-year">(${esc(s.year)})</span>` : ""}
             ${s.has_audio ? `<span class="badge audio-avail-badge">${SVG_ICONS.headphones} הקלטה להאזנה</span>` : ""}
             ${archMusicalSub}
-            ${(archOrigSub || archOrigLinkHtml) ? `<span class="orig-meta-wrap">${archOrigSub}${archOrigLinkHtml}</span>` : ""}
+            ${archOrigBlockHtml}
           </div>
           ${s.alt_titles && s.alt_titles.length ? `<div class="perf-album">שמות נוספים: ${esc(s.alt_titles.join(", "))}</div>` : ""}
         </td>
