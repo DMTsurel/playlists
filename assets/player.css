@@ -1457,7 +1457,7 @@ tr.song-row.active .playing-ind { display: inline; }
   .np-ver-pill, .np-ver-lbl-btn { min-height: 34px; }
   .np-links .arch-pill { min-height: 34px; display: inline-flex; align-items: center; }
   .chapter-col-link { min-height: 30px; }
-  .np-details-toggle { display: inline-flex; }
+  .sticky-player .np-details-toggle { display: inline-flex; }
   .sticky-player:not(.np-expanded) #nowPlayingCredits,
   .sticky-player:not(.np-expanded) #nowPlayingVersions,
   .sticky-player:not(.np-expanded) #nowPlayingLinks {
