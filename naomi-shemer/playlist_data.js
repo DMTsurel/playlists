@@ -52406,8 +52406,8 @@ window.PLAYLIST_DATA = {
       "year": "1976",
       "song_year": "1976",
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה · לחן: פרנץ שוברט",
-      "co_creators": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן · לחן: פרנץ שוברט",
+      "role_label": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה · לחן: לודוויג ואן בטהובן (Op. 75 No. 3)",
+      "co_creators": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן · לחן: לודוויג ואן בטהובן (Op. 75 No. 3)",
       "perfs": "יהורם גאון",
       "albums": "עוד חוזר הניגון (1976)",
       "opening_line": "היה היה פעם מלך ולו פרעוש גדול",
@@ -52420,6 +52420,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990001815060205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (ניקולאי גדה)",
+          "url": "https://www.youtube.com/watch?v=FPlH7GmqIp4"
         }
       ],
       "orig_title": "Es war einmal ein König (שיר הפרעוש)",
@@ -52541,6 +52546,11 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2026081"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (לוטה לניה)",
+          "url": "https://www.youtube.com/watch?v=4I05FMQi_Qs"
         }
       ],
       "orig_title": "Die Moritat von Mackie Messer",
@@ -52572,6 +52582,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046520205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (The Glass Slipper)",
+          "url": "https://www.youtube.com/watch?v=-_Myj07n2gQ"
         }
       ],
       "orig_title": "Take My Love",
@@ -52834,6 +52849,11 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1255875"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (בנטה קאהן)",
+          "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
         }
       ],
       "orig_title": "שיר מאת מרדכי גבירטיג",
@@ -52941,6 +52961,11 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025252"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (מרי פיינזינגר)",
+          "url": "https://www.youtube.com/watch?v=_j1I0bR9i4Y"
         }
       ],
       "orig_title": "פאפיר איז דאך ווייס",
@@ -53020,6 +53045,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033738640205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (פרוסט)",
+          "url": "https://www.youtube.com/watch?v=vU_jLrZM6E4"
         }
       ],
       "orig_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
@@ -53070,6 +53100,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033737690205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (אודן)",
+          "url": "https://www.youtube.com/watch?v=V92erwrD7yI"
         }
       ],
       "orig_title": "Funeral Blues (Stop All the Clocks)",
@@ -53159,6 +53194,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491610205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (רות רובין)",
+          "url": "https://www.youtube.com/watch?v=mQ2LmH5nzfg"
         }
       ],
       "orig_title": "אוי דארטן, איבער דעם וואסערל",
@@ -53235,6 +53275,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713350205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (איב מונטאן)",
+          "url": "https://www.youtube.com/watch?v=UlD0nBLvrcE"
         }
       ],
       "orig_title": "En sortant de l'école",
@@ -53846,6 +53891,11 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1480980"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (דניאל ליקארי)",
+          "url": "https://www.youtube.com/watch?v=vFnwLYLivLE"
         }
       ],
       "orig_title": "Je ne pourrai jamais vivre sans toi (I Will Wait for You)",
@@ -53992,6 +54042,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713410205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (ריסה בארייה)",
+          "url": "https://www.youtube.com/watch?v=dQ8y64JIgqs"
         }
       ],
       "orig_title": "Stanislas",
@@ -54419,6 +54474,11 @@ window.PLAYLIST_DATA = {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491640205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (האחיות בארי)",
+          "url": "https://www.youtube.com/watch?v=WN2u6GtKJXo"
         }
       ],
       "orig_title": "דער נייער שער",

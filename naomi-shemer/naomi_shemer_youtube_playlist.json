@@ -86914,13 +86914,18 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה · לחן: פרנץ שוברט",
-      "co_creators_heb": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן · לחן: פרנץ שוברט",
+      "role_label_heb": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה · לחן: לודוויג ואן בטהובן (Op. 75 No. 3)",
+      "co_creators_heb": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן · לחן: לודוויג ואן בטהובן (Op. 75 No. 3)",
       "archive_links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990001815060205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (ניקולאי גדה)",
+          "url": "https://www.youtube.com/watch?v=FPlH7GmqIp4"
         }
       ],
       "notes": "",
@@ -87145,9 +87150,14 @@
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2026081"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (לוטה לניה)",
+          "url": "https://www.youtube.com/watch?v=4I05FMQi_Qs"
         }
       ],
-      "notes": "",
+      "notes": "התיעוד לתרגום של נעמי שמר אינו ודאי (מופיע בשדה המתרגמים ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). קיימים תרגומים עבריים קאנוניים מוכרים, בעיקר של אברהם שלונסקי (בביצוע אריק לביא), וכן של שמעון זנדבנק, אהוד מנור, אברהם עוז, דן אלמגור ודורי פרנס.",
       "sources": [
         "nli"
       ],
@@ -87189,6 +87199,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046520205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (The Glass Slipper)",
+          "url": "https://www.youtube.com/watch?v=-_Myj07n2gQ"
         }
       ],
       "notes": "",
@@ -87579,6 +87594,11 @@
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1255875"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (בנטה קאהן)",
+          "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
         }
       ],
       "notes": "",
@@ -87733,6 +87753,11 @@
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025252"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (מרי פיינזינגר)",
+          "url": "https://www.youtube.com/watch?v=_j1I0bR9i4Y"
         }
       ],
       "notes": "",
@@ -87854,6 +87879,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033738640205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (פרוסט)",
+          "url": "https://www.youtube.com/watch?v=vU_jLrZM6E4"
         }
       ],
       "notes": "",
@@ -87926,6 +87956,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033737690205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (אודן)",
+          "url": "https://www.youtube.com/watch?v=V92erwrD7yI"
         }
       ],
       "notes": "",
@@ -88060,6 +88095,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491610205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (רות רובין)",
+          "url": "https://www.youtube.com/watch?v=mQ2LmH5nzfg"
         }
       ],
       "notes": "",
@@ -88169,6 +88209,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713350205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (איב מונטאן)",
+          "url": "https://www.youtube.com/watch?v=UlD0nBLvrcE"
         }
       ],
       "notes": "",
@@ -89124,6 +89169,11 @@
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1480980"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (דניאל ליקארי)",
+          "url": "https://www.youtube.com/watch?v=vFnwLYLivLE"
         }
       ],
       "notes": "",
@@ -89341,6 +89391,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713410205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (ריסה בארייה)",
+          "url": "https://www.youtube.com/watch?v=dQ8y64JIgqs"
         }
       ],
       "notes": "",
@@ -89973,6 +90028,11 @@
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491640205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (האחיות בארי)",
+          "url": "https://www.youtube.com/watch?v=WN2u6GtKJXo"
         }
       ],
       "notes": "",
