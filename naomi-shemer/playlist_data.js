@@ -22599,6 +22599,84 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 298,
+      "chrono_n": 617,
+      "canon_score": 25.5,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
+      "title": "כריש (2005)",
+      "raw_title": "כריש",
+      "alt_titles": [
+        "הכריש",
+        "הכריש והסרדין",
+        "כריש והסרדין"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2005",
+      "rec_year": "2005",
+      "song_year": "1975",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "chw7OpsTH1A",
+      "vtitle": "כריש",
+      "ch": "Ariel Zilber - Topic",
+      "dur": "3:54",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "אריאל זילבר",
+      "alb": "אנבל",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "n-Vx45DQP_I",
+          "vtitle": "אריאל זילבר-סרדין קטן פגש כריש",
+          "ch": "berishor",
+          "dur": "2:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "LXGrF1ZixoU",
+          "vtitle": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
+          "ch": "מתנאל רחמים",
+          "dur": "2:36",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "FlA2dZ4-Gxk",
+          "vtitle": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
+          "ch": "Techiyah Hafakot",
+          "dur": "4:55",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 299,
       "chrono_n": 685,
       "canon_score": 14.5,
       "acum_v": 1,
@@ -22654,7 +22732,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 299,
+      "n": 300,
       "chrono_n": 503,
       "canon_score": 23.6,
       "acum_v": 2,
@@ -22718,7 +22796,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 300,
+      "n": 301,
       "chrono_n": 498,
       "canon_score": 14.3,
       "acum_v": 1,
@@ -22768,7 +22846,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 301,
+      "n": 302,
       "chrono_n": 501,
       "canon_score": 27.9,
       "acum_v": 4,
@@ -22845,7 +22923,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 302,
+      "n": 303,
       "chrono_n": 523,
       "canon_score": 10.1,
       "acum_v": 2,
@@ -22887,7 +22965,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 303,
+      "n": 304,
       "chrono_n": 549,
       "canon_score": 30.2,
       "acum_v": 5,
@@ -22944,7 +23022,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "מתוך \"סיבה למסיבה\""
     },
     {
-      "n": 304,
+      "n": 305,
       "chrono_n": 582,
       "canon_score": 27.4,
       "acum_v": 4,
@@ -23007,7 +23085,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 305,
+      "n": 306,
       "chrono_n": 586,
       "canon_score": 23.8,
       "acum_v": 2,
@@ -23075,7 +23153,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "אצל דן שילון"
     },
     {
-      "n": 306,
+      "n": 307,
       "chrono_n": 601,
       "canon_score": 181.5,
       "acum_v": 14,
@@ -23152,7 +23230,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 307,
+      "n": 308,
       "chrono_n": 3,
       "canon_score": 38.4,
       "acum_v": 3,
@@ -23217,7 +23295,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 308,
+      "n": 309,
       "chrono_n": 314,
       "canon_score": 38.4,
       "acum_v": 3,
@@ -23282,7 +23360,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 309,
+      "n": 310,
       "chrono_n": 4,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -23324,7 +23402,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 310,
+      "n": 311,
       "chrono_n": 19,
       "canon_score": 27.5,
       "acum_v": 0,
@@ -23390,7 +23468,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 311,
+      "n": 312,
       "chrono_n": 316,
       "canon_score": 27.5,
       "acum_v": 0,
@@ -23456,7 +23534,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 312,
+      "n": 313,
       "chrono_n": 299,
       "canon_score": 48.3,
       "acum_v": 4,
@@ -23533,7 +23611,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 313,
+      "n": 314,
       "chrono_n": 317,
       "canon_score": 42.8,
       "acum_v": 5,
@@ -23596,7 +23674,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 314,
+      "n": 315,
       "chrono_n": 386,
       "canon_score": 47.8,
       "acum_v": 3,
@@ -23667,7 +23745,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 315,
+      "n": 316,
       "chrono_n": 65,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -23758,7 +23836,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 316,
+      "n": 317,
       "chrono_n": 300,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -23849,7 +23927,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 317,
+      "n": 318,
       "chrono_n": 339,
       "canon_score": 67.8,
       "acum_v": 11,
@@ -23930,7 +24008,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 318,
+      "n": 319,
       "chrono_n": 171,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -23975,7 +24053,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 319,
+      "n": 320,
       "chrono_n": 257,
       "canon_score": 40.9,
       "acum_v": 1,
@@ -24035,7 +24113,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 320,
+      "n": 321,
       "chrono_n": 267,
       "canon_score": 27.2,
       "acum_v": 1,
@@ -24098,7 +24176,7 @@ window.PLAYLIST_DATA = {
       "start": 246
     },
     {
-      "n": 321,
+      "n": 322,
       "chrono_n": 258,
       "canon_score": 29.0,
       "acum_v": 1,
@@ -24150,7 +24228,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 322,
+      "n": 323,
       "chrono_n": 350,
       "canon_score": 212.9,
       "acum_v": 17,
@@ -24231,7 +24309,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 323,
+      "n": 324,
       "chrono_n": 353,
       "canon_score": 64.3,
       "acum_v": 8,
@@ -24305,7 +24383,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 324,
+      "n": 325,
       "chrono_n": 357,
       "canon_score": 45.0,
       "acum_v": 50,
@@ -24359,7 +24437,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 325,
+      "n": 326,
       "chrono_n": 361,
       "canon_score": 38.5,
       "acum_v": 9,
@@ -24433,84 +24511,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "\"כבר מאוחר יונתן ומיכלי\"- דניאל וייס, מתוך טקס פרסי אקו\"ם 2024/25 מחווה לרבקה מיכאלי זוכת פרס אקו\"ם",
           "ch": "ACUMALLMUSIC",
           "dur": "3:50",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 326,
-      "chrono_n": 617,
-      "canon_score": 25.5,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
-      "title": "כריש (2005)",
-      "raw_title": "כריש",
-      "alt_titles": [
-        "הכריש",
-        "הכריש והסרדין",
-        "כריש והסרדין"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2005",
-      "rec_year": "2005",
-      "song_year": "1975",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "chw7OpsTH1A",
-      "vtitle": "כריש",
-      "ch": "Ariel Zilber - Topic",
-      "dur": "3:54",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "אריאל זילבר",
-      "alb": "אנבל",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "n-Vx45DQP_I",
-          "vtitle": "אריאל זילבר-סרדין קטן פגש כריש",
-          "ch": "berishor",
-          "dur": "2:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "LXGrF1ZixoU",
-          "vtitle": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
-          "ch": "מתנאל רחמים",
-          "dur": "2:36",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "FlA2dZ4-Gxk",
-          "vtitle": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
-          "ch": "Techiyah Hafakot",
-          "dur": "4:55",
           "src": "direct_alternative"
         }
       ]
@@ -59029,7 +59029,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011097604",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1035012602",
-      "yt_vid": "2smvtZlQSEg",
+      "yt_vid": "V_AZsXtgxvY",
       "arch": false
     },
     {
@@ -59074,7 +59074,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5841823467",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/607540702",
-      "yt_vid": "iz3Et-1Ywe8",
+      "yt_vid": "jzNc8KFQ4S4",
       "arch": false
     },
     {
@@ -59089,7 +59089,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271484",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868237",
-      "yt_vid": "dZtHel6cUW8",
+      "yt_vid": "iz3Et-1Ywe8",
       "arch": false
     },
     {
@@ -59104,7 +59104,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1057500073",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/375429841",
-      "yt_vid": "RJd_8iW_4AQ",
+      "yt_vid": "tz4ISVJyEfI",
       "arch": false
     },
     {
@@ -59134,7 +59134,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271496",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868357",
-      "yt_vid": "-7qKw4AIGP4",
+      "yt_vid": "yKAUdNGyVpA",
       "arch": false
     },
     {
@@ -59149,7 +59149,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271494",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868337",
-      "yt_vid": "6EEIW68j5lY",
+      "yt_vid": "-7qKw4AIGP4",
       "arch": false
     },
     {
@@ -59164,7 +59164,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987652",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669122",
-      "yt_vid": "vczM9eWy1yw",
+      "yt_vid": "pCK483hwY-0",
       "arch": false
     },
     {
@@ -59179,7 +59179,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102970",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088342",
-      "yt_vid": "UgXcD55HXzc",
+      "yt_vid": "vczM9eWy1yw",
       "arch": false
     },
     {
@@ -59194,7 +59194,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987648",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669082",
-      "yt_vid": "m58C3mRgm5E",
+      "yt_vid": "OkWKy3URsDg",
       "arch": false
     },
     {
@@ -59209,7 +59209,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987649",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669092",
-      "yt_vid": "ud8TFvfUJ8M",
+      "yt_vid": "m58C3mRgm5E",
       "arch": false
     },
     {
@@ -59224,7 +59224,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987650",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669102",
-      "yt_vid": "hw_SJRb1uEk",
+      "yt_vid": "ud8TFvfUJ8M",
       "arch": false
     },
     {
@@ -59239,7 +59239,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004136",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088302",
-      "yt_vid": "pjCtGobuuSE",
+      "yt_vid": "hw_SJRb1uEk",
       "arch": false
     },
     {
@@ -59254,7 +59254,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004095",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088332",
-      "yt_vid": "2o1uo7sstSI",
+      "yt_vid": "pjCtGobuuSE",
       "arch": false
     },
     {
@@ -59269,7 +59269,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005613",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088362",
-      "yt_vid": "RqHN-so83M4",
+      "yt_vid": "2o1uo7sstSI",
       "arch": false
     },
     {
@@ -59284,7 +59284,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%9B%D7%A8%D7%99%D7%A9/1538327753?i=1538327763&uo=4",
-      "yt_vid": "chw7OpsTH1A",
+      "yt_vid": "zuYjR6RNeIw",
       "arch": false
     },
     {

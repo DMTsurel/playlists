@@ -36967,6 +36967,114 @@
     },
     {
       "index": 298,
+      "title": "כריש",
+      "alt_titles": [
+        "הכריש",
+        "הכריש והסרדין",
+        "כריש והסרדין"
+      ],
+      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
+      "year": "2005",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "אריאל זילבר"
+      ],
+      "catalog_albums": [
+        "אנבל",
+        "פוליטיקלי קורקט",
+        "נעמי שמר - הספר השני"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "chw7OpsTH1A",
+        "url": "https://www.youtube.com/watch?v=chw7OpsTH1A",
+        "video_title": "כריש",
+        "channel": "Ariel Zilber - Topic",
+        "duration": "3:54",
+        "description": "Provided to YouTube · אריאל זילבר · מתוך האלבום: אנבל",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "אריאל זילבר",
+        "matched_album": "אנבל",
+        "score": 4000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "n-Vx45DQP_I",
+          "url": "https://www.youtube.com/watch?v=n-Vx45DQP_I",
+          "video_title": "אריאל זילבר-סרדין קטן פגש כריש",
+          "channel": "berishor",
+          "duration": "2:50",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "LXGrF1ZixoU",
+          "url": "https://www.youtube.com/watch?v=LXGrF1ZixoU",
+          "video_title": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
+          "channel": "מתנאל רחמים",
+          "duration": "2:36",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "FlA2dZ4-Gxk",
+          "url": "https://www.youtube.com/watch?v=FlA2dZ4-Gxk",
+          "video_title": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
+          "channel": "Techiyah Hafakot",
+          "duration": "4:55",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 617,
+      "canonical_score": 25.5,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 3,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "layer2_chapter": "פרק 4: הומור, סאטירה וקברט",
+      "song_year": "1975",
+      "recording_year": "2005",
+      "year_source": "manual_verified"
+    },
+    {
+      "index": 299,
       "title": "יום הולדת מוזר",
       "alt_titles": [
         "יום הולדת שמח",
@@ -37040,7 +37148,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 299,
+      "index": 300,
       "title": "ראש קטן",
       "alt_titles": [
         "איש בבוקר קם",
@@ -37128,7 +37236,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 300,
+      "index": 301,
       "title": "אלף תשע מאות שמונים וארבע",
       "alt_titles": [
         "שמונים וארבע",
@@ -37195,7 +37303,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 301,
+      "index": 302,
       "title": "עולם הפוך",
       "alt_titles": [
         "עולם הפוך פרה כחולה",
@@ -37301,7 +37409,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 302,
+      "index": 303,
       "title": "יש לי מסיבה",
       "alt_titles": [],
       "opening_line": "",
@@ -37359,7 +37467,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 303,
+      "index": 304,
       "title": "סיירת עולם",
       "alt_titles": [
         "סירת עולם",
@@ -37442,7 +37550,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 304,
+      "index": 305,
       "title": "מנגנות ויואלדי",
       "alt_titles": [
         "מנגנות ויולדי",
@@ -37532,7 +37640,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 305,
+      "index": 306,
       "title": "לא ביאליק",
       "alt_titles": [],
       "opening_line": "אני אכניס אותך תחת כנפי",
@@ -37628,7 +37736,7 @@
       "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
     },
     {
-      "index": 306,
+      "index": 307,
       "title": "אקטואליה",
       "alt_titles": [
         "הורה אלפיים",
@@ -37745,7 +37853,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 307,
+      "index": 308,
       "title": "בגינה",
       "alt_titles": [
         "בגנה",
@@ -37844,7 +37952,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 308,
+      "index": 309,
       "title": "בגינה",
       "alt_titles": [
         "בגנה",
@@ -37943,7 +38051,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 309,
+      "index": 310,
       "title": "הינשוף והירח",
       "alt_titles": [],
       "opening_line": "על ענף תלוי ירח הוא צוחק",
@@ -38002,7 +38110,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 310,
+      "index": 311,
       "title": "אחינו הקטן",
       "alt_titles": [
         "בקיץ בקיץ אחינו הקטן",
@@ -38098,7 +38206,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 311,
+      "index": 312,
       "title": "אחינו הקטן",
       "alt_titles": [
         "בקיץ בקיץ אחינו הקטן",
@@ -38194,7 +38302,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 312,
+      "index": 313,
       "title": "גדי קטן",
       "alt_titles": [
         "הגדי",
@@ -38314,7 +38422,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 313,
+      "index": 314,
       "title": "אשכולית",
       "alt_titles": [
         "אשכלית",
@@ -38413,7 +38521,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 314,
+      "index": 315,
       "title": "דוגרת",
       "alt_titles": [
         "הדוגרת",
@@ -38522,7 +38630,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 315,
+      "index": 316,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -38674,7 +38782,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 316,
+      "index": 317,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -38826,7 +38934,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 317,
+      "index": 318,
       "title": "כיצד שוברים חמסין",
       "alt_titles": [],
       "opening_line": "היה היתה גבעת עפר עם שמש וקוצים",
@@ -38953,7 +39061,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 318,
+      "index": 319,
       "title": "אביב בתל אביב (שיר יפני)",
       "alt_titles": [
         "שיר יפני",
@@ -39014,7 +39122,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 319,
+      "index": 320,
       "title": "קלי קלות",
       "alt_titles": [],
       "opening_line": "שלחתי עפיפון על חוטי הטלפון",
@@ -39107,7 +39215,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 320,
+      "index": 321,
       "title": "צירצורים",
       "alt_titles": [],
       "opening_line": "",
@@ -39202,7 +39310,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 321,
+      "index": 322,
       "title": "שיר החצב",
       "alt_titles": [
         "חצב"
@@ -39284,7 +39392,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 322,
+      "index": 323,
       "title": "נגיד",
       "alt_titles": [],
       "opening_line": "נגיד שאני הולכת לטיול",
@@ -39424,7 +39532,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 323,
+      "index": 324,
       "title": "לנוע ולנדוד",
       "alt_titles": [],
       "opening_line": "אנו שובבים רגלינו קלילות",
@@ -39541,7 +39649,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 324,
+      "index": 325,
       "title": "שיר הכזבים",
       "alt_titles": [
         "לא היו דברים מעולם"
@@ -39659,7 +39767,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 325,
+      "index": 326,
       "title": "כבר מאוחר יונתן ומיכלי",
       "alt_titles": [
         "כבר מאוחר יונתן",
@@ -39767,114 +39875,6 @@
       "recording_year": "1975",
       "year_source": "manual_verified",
       "layer2_chapter": "פרק 5: שירי ילדים"
-    },
-    {
-      "index": 326,
-      "title": "כריש",
-      "alt_titles": [
-        "הכריש",
-        "הכריש והסרדין",
-        "כריש והסרדין"
-      ],
-      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
-      "year": "2005",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "אריאל זילבר"
-      ],
-      "catalog_albums": [
-        "אנבל",
-        "פוליטיקלי קורקט",
-        "נעמי שמר - הספר השני"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "chw7OpsTH1A",
-        "url": "https://www.youtube.com/watch?v=chw7OpsTH1A",
-        "video_title": "כריש",
-        "channel": "Ariel Zilber - Topic",
-        "duration": "3:54",
-        "description": "Provided to YouTube · אריאל זילבר · מתוך האלבום: אנבל",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "אריאל זילבר",
-        "matched_album": "אנבל",
-        "score": 4000
-      },
-      "alternative_videos": [
-        {
-          "video_id": "n-Vx45DQP_I",
-          "url": "https://www.youtube.com/watch?v=n-Vx45DQP_I",
-          "video_title": "אריאל זילבר-סרדין קטן פגש כריש",
-          "channel": "berishor",
-          "duration": "2:50",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "LXGrF1ZixoU",
-          "url": "https://www.youtube.com/watch?v=LXGrF1ZixoU",
-          "video_title": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
-          "channel": "מתנאל רחמים",
-          "duration": "2:36",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "FlA2dZ4-Gxk",
-          "url": "https://www.youtube.com/watch?v=FlA2dZ4-Gxk",
-          "video_title": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
-          "channel": "Techiyah Hafakot",
-          "duration": "4:55",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 617,
-      "canonical_score": 25.5,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "layer2_chapter": "פרק 5: שירי ילדים",
-      "song_year": "1975",
-      "recording_year": "2005",
-      "year_source": "manual_verified"
     },
     {
       "index": 327,

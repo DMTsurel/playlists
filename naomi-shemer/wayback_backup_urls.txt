@@ -713,6 +713,9 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43089
 https://www.youtube.com/watch?v=Z-JxFdJcoB4
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043390205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5889
+https://www.youtube.com/watch?v=chw7OpsTH1A
+https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI
+https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202
 https://www.youtube.com/watch?v=V_AZsXtgxvY
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990032559080205171/NLI
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044970205171/NLI
@@ -783,9 +786,6 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5894
 https://www.youtube.com/watch?v=zuYjR6RNeIw
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042670205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5876
-https://www.youtube.com/watch?v=chw7OpsTH1A
-https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202
 https://www.youtube.com/watch?v=JvQBz3CHrK0
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043780205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=23687
