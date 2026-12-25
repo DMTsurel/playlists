@@ -40736,6 +40736,91 @@
     },
     {
       "index": 336,
+      "title": "כיד המלך",
+      "alt_titles": [
+        "למגדול ועד קטן"
+      ],
+      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
+      "year": "1971",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
+      "co_creators_heb": "מילים: מן המקורות (מגילת אסתר)",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "הגשש החיוור",
+        "קשת וענן"
+      ],
+      "catalog_albums": [
+        "ילדים שרים ביחד",
+        "שירונט"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "nOl7AAouxVc",
+        "url": "https://www.youtube.com/watch?v=nOl7AAouxVc",
+        "video_title": "הגשש החיוור - כיד המלך (1971)",
+        "channel": "הגשש החיוור",
+        "duration": "2:42",
+        "description": "כל הזכויות על השיר והתמונה שמורות לשלישיית הגשש החיוור. מילים: מתוך מגילת אסתר לחן: נעמי שמר עיבוד: יצחק גרציאני הוקלט בפברואר 1971 ...",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "הגשש החיוור",
+        "matched_album": "",
+        "score": 1840
+      },
+      "alternative_videos": [
+        {
+          "video_id": "OWAjDG1-d9s",
+          "url": "https://www.youtube.com/watch?v=OWAjDG1-d9s",
+          "video_title": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
+          "channel": " שירים וסיפורים",
+          "duration": "1:12",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 265,
+      "canonical_score": 24.7,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 3,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1971",
+      "recording_year": "1971",
+      "year_source": "video_title",
+      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
+    },
+    {
+      "index": 337,
       "title": "מחרוזת שירי אביב",
       "alt_titles": [
         "אביב",
@@ -40795,7 +40880,7 @@
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
-      "index": 337,
+      "index": 338,
       "title": "פסח כאן",
       "alt_titles": [
         "ריח שיבולים ירוקות ועוגות אגוז מתוקות",
@@ -40883,7 +40968,7 @@
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
-      "index": 338,
+      "index": 339,
       "title": "גדי מן ההגדה",
       "alt_titles": [
         "גדי אחד",
@@ -40975,7 +41060,7 @@
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
-      "index": 339,
+      "index": 340,
       "title": "ימי הענבים",
       "alt_titles": [
         "ימי ענבים"
@@ -41048,7 +41133,7 @@
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
-      "index": 340,
+      "index": 341,
       "title": "הכלייזמרים בצפת",
       "alt_titles": [
         "הכלייזמרים מצפת",
@@ -41145,91 +41230,6 @@
       "song_year": "1990",
       "recording_year": "1990",
       "year_source": "manual_verified",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 341,
-      "title": "כיד המלך",
-      "alt_titles": [
-        "למגדול ועד קטן"
-      ],
-      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
-      "year": "1971",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
-      "co_creators_heb": "מילים: מן המקורות (מגילת אסתר)",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "הגשש החיוור",
-        "קשת וענן"
-      ],
-      "catalog_albums": [
-        "ילדים שרים ביחד",
-        "שירונט"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "nOl7AAouxVc",
-        "url": "https://www.youtube.com/watch?v=nOl7AAouxVc",
-        "video_title": "הגשש החיוור - כיד המלך (1971)",
-        "channel": "הגשש החיוור",
-        "duration": "2:42",
-        "description": "כל הזכויות על השיר והתמונה שמורות לשלישיית הגשש החיוור. מילים: מתוך מגילת אסתר לחן: נעמי שמר עיבוד: יצחק גרציאני הוקלט בפברואר 1971 ...",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "הגשש החיוור",
-        "matched_album": "",
-        "score": 1840
-      },
-      "alternative_videos": [
-        {
-          "video_id": "OWAjDG1-d9s",
-          "url": "https://www.youtube.com/watch?v=OWAjDG1-d9s",
-          "video_title": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
-          "channel": " שירים וסיפורים",
-          "duration": "1:12",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 265,
-      "canonical_score": 24.7,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1971",
-      "recording_year": "1971",
-      "year_source": "video_title",
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {

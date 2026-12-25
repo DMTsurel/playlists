@@ -25079,6 +25079,68 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 336,
+      "chrono_n": 265,
+      "canon_score": 24.7,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "כיד המלך (1971)",
+      "raw_title": "כיד המלך",
+      "alt_titles": [
+        "למגדול ועד קטן"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "nOl7AAouxVc",
+      "vtitle": "הגשש החיוור - כיד המלך (1971)",
+      "ch": "הגשש החיוור",
+      "dur": "2:42",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הגשש החיוור",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "music_only",
+      "role_label": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
+      "co_creators": "מילים: מן המקורות (מגילת אסתר)",
+      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "OWAjDG1-d9s",
+          "vtitle": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
+          "ch": " שירים וסיפורים",
+          "dur": "1:12",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 337,
       "chrono_n": 441,
       "canon_score": 8.8,
       "acum_v": 0,
@@ -25123,7 +25185,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 337,
+      "n": 338,
       "chrono_n": 570,
       "canon_score": 76.4,
       "acum_v": 3,
@@ -25186,7 +25248,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 338,
+      "n": 339,
       "chrono_n": 262,
       "canon_score": 31.7,
       "acum_v": 6,
@@ -25251,7 +25313,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 339,
+      "n": 340,
       "chrono_n": 454,
       "canon_score": 18.7,
       "acum_v": 3,
@@ -25301,7 +25363,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "עם זמרי ליווי"
     },
     {
-      "n": 340,
+      "n": 341,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
@@ -25370,68 +25432,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "הכלייזמרים חוזרים - צמד רעים (קליפ, מילים ולחן: נעמי שמר)",
           "ch": "צמד רעים Duo Reim",
           "dur": "2:46",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 341,
-      "chrono_n": 265,
-      "canon_score": 24.7,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "כיד המלך (1971)",
-      "raw_title": "כיד המלך",
-      "alt_titles": [
-        "למגדול ועד קטן"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "nOl7AAouxVc",
-      "vtitle": "הגשש החיוור - כיד המלך (1971)",
-      "ch": "הגשש החיוור",
-      "dur": "2:42",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הגשש החיוור",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "music_only",
-      "role_label": "לחן: נעמי שמר · מילים: מן המקורות (מגילת אסתר)",
-      "co_creators": "מילים: מן המקורות (מגילת אסתר)",
-      "opening_line": "למגדול ועד קטן משתה שבעת ימים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042650205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7917"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1018607"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "OWAjDG1-d9s",
-          "vtitle": "שירים וסיפורים | קשת וענן - למגדול ועד קטן",
-          "ch": " שירים וסיפורים",
-          "dur": "1:12",
           "src": "direct_alternative"
         }
       ]
@@ -55727,7 +55727,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי חגים, שבת ועונות",
       "short": "חגים ועונות",
       "desc": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-      "dur": "1:24 שע'",
+      "dur": "1:27 שע'",
       "vids": [
         "85QDrN6FB8Q",
         "V8CR6u84pXU",
@@ -55748,6 +55748,7 @@ window.PLAYLIST_DATA = {
         "BgpoI6q79Lw",
         "OzrUXu1pKkg",
         "sdlmzqJiT5M",
+        "nOl7AAouxVc",
         "9XgKm2xg3iA",
         "ydCddPTqZmo",
         "Luu_LIPtx-M",
@@ -59389,7 +59390,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987466",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660662",
-      "yt_vid": "sFbghpqy0Lo",
+      "yt_vid": "SzfqrHxbpug",
       "arch": false
     },
     {
