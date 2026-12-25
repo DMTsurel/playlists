@@ -37854,6 +37854,64 @@
     },
     {
       "index": 308,
+      "title": "התפוזים",
+      "alt_titles": [],
+      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "OxafdSA-QkE",
+        "url": "https://www.youtube.com/watch?v=OxafdSA-QkE",
+        "video_title": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
+        "channel": "יואב גינאי Yoav Ginai",
+        "duration": "2:08",
+        "description": "ברוכים הבאים לערוץ הרשמי של יואב גינאי Welcome to the official channel of Yoav Ginai \"התפוזים התפוזים // טובים באלף אחוזים // מן הזהב מן ...",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "זמרת לא מזוהה",
+        "matched_album": "",
+        "score": 1920,
+        "performer_detail": "זמריר המועצה לשיווק פרי הדר"
+      },
+      "alternative_videos": [],
+      "chrono_index": 692,
+      "canonical_score": 10.7,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 2,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "matched_performer": "זמרת לא מזוהה (זמריר המועצה לשיווק פרי הדר)",
+      "song_year": "",
+      "recording_year": "",
+      "year_source": "",
+      "layer2_chapter": "פרק 4: הומור, סאטירה וקברט"
+    },
+    {
+      "index": 309,
       "title": "בגינה",
       "alt_titles": [
         "בגנה",
@@ -37952,7 +38010,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 309,
+      "index": 310,
       "title": "בגינה",
       "alt_titles": [
         "בגנה",
@@ -38051,7 +38109,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 310,
+      "index": 311,
       "title": "הינשוף והירח",
       "alt_titles": [],
       "opening_line": "על ענף תלוי ירח הוא צוחק",
@@ -38110,7 +38168,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 311,
+      "index": 312,
       "title": "אחינו הקטן",
       "alt_titles": [
         "בקיץ בקיץ אחינו הקטן",
@@ -38206,7 +38264,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 312,
+      "index": 313,
       "title": "אחינו הקטן",
       "alt_titles": [
         "בקיץ בקיץ אחינו הקטן",
@@ -38302,7 +38360,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 313,
+      "index": 314,
       "title": "גדי קטן",
       "alt_titles": [
         "הגדי",
@@ -38422,7 +38480,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 314,
+      "index": 315,
       "title": "אשכולית",
       "alt_titles": [
         "אשכלית",
@@ -38521,7 +38579,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 315,
+      "index": 316,
       "title": "דוגרת",
       "alt_titles": [
         "הדוגרת",
@@ -38630,7 +38688,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 316,
+      "index": 317,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -38782,7 +38840,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 317,
+      "index": 318,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -38934,7 +38992,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 318,
+      "index": 319,
       "title": "כיצד שוברים חמסין",
       "alt_titles": [],
       "opening_line": "היה היתה גבעת עפר עם שמש וקוצים",
@@ -39061,7 +39119,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 319,
+      "index": 320,
       "title": "אביב בתל אביב (שיר יפני)",
       "alt_titles": [
         "שיר יפני",
@@ -39122,7 +39180,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 320,
+      "index": 321,
       "title": "קלי קלות",
       "alt_titles": [],
       "opening_line": "שלחתי עפיפון על חוטי הטלפון",
@@ -39215,7 +39273,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 321,
+      "index": 322,
       "title": "צירצורים",
       "alt_titles": [],
       "opening_line": "",
@@ -39310,7 +39368,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 322,
+      "index": 323,
       "title": "שיר החצב",
       "alt_titles": [
         "חצב"
@@ -39392,7 +39450,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 323,
+      "index": 324,
       "title": "נגיד",
       "alt_titles": [],
       "opening_line": "נגיד שאני הולכת לטיול",
@@ -39532,7 +39590,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 324,
+      "index": 325,
       "title": "לנוע ולנדוד",
       "alt_titles": [],
       "opening_line": "אנו שובבים רגלינו קלילות",
@@ -39649,7 +39707,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 325,
+      "index": 326,
       "title": "שיר הכזבים",
       "alt_titles": [
         "לא היו דברים מעולם"
@@ -39767,7 +39825,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 326,
+      "index": 327,
       "title": "כבר מאוחר יונתן ומיכלי",
       "alt_titles": [
         "כבר מאוחר יונתן",
@@ -39877,7 +39935,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 327,
+      "index": 328,
       "title": "ילדי כל העולם",
       "alt_titles": [
         "ילדי העולם",
@@ -39956,7 +40014,7 @@
       "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
-      "index": 328,
+      "index": 329,
       "title": "פרי חדש",
       "alt_titles": [
         "שיר הפירות"
@@ -40041,64 +40099,6 @@
       "song_year": "1993",
       "recording_year": "1993",
       "year_source": "discogs"
-    },
-    {
-      "index": 329,
-      "title": "התפוזים",
-      "alt_titles": [],
-      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "OxafdSA-QkE",
-        "url": "https://www.youtube.com/watch?v=OxafdSA-QkE",
-        "video_title": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
-        "channel": "יואב גינאי Yoav Ginai",
-        "duration": "2:08",
-        "description": "ברוכים הבאים לערוץ הרשמי של יואב גינאי Welcome to the official channel of Yoav Ginai \"התפוזים התפוזים // טובים באלף אחוזים // מן הזהב מן ...",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "זמרת לא מזוהה",
-        "matched_album": "",
-        "score": 1920,
-        "performer_detail": "זמריר המועצה לשיווק פרי הדר"
-      },
-      "alternative_videos": [],
-      "chrono_index": 692,
-      "canonical_score": 10.7,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 2,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "matched_performer": "זמרת לא מזוהה (זמריר המועצה לשיווק פרי הדר)",
-      "song_year": "",
-      "recording_year": "",
-      "year_source": "",
-      "layer2_chapter": "פרק 5: שירי ילדים"
     },
     {
       "index": 330,

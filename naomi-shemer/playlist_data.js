@@ -23231,6 +23231,49 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 308,
+      "chrono_n": 692,
+      "canon_score": 10.7,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
+      "title": "התפוזים",
+      "raw_title": "התפוזים",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "OxafdSA-QkE",
+      "vtitle": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
+      "ch": "יואב גינאי Yoav Ginai",
+      "dur": "2:08",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "זמרת לא מזוהה",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "זמריר המועצה לשיווק פרי הדר"
+    },
+    {
+      "n": 309,
       "chrono_n": 3,
       "canon_score": 38.4,
       "acum_v": 3,
@@ -23295,7 +23338,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 309,
+      "n": 310,
       "chrono_n": 314,
       "canon_score": 38.4,
       "acum_v": 3,
@@ -23360,7 +23403,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 310,
+      "n": 311,
       "chrono_n": 4,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -23402,7 +23445,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 311,
+      "n": 312,
       "chrono_n": 19,
       "canon_score": 27.5,
       "acum_v": 0,
@@ -23468,7 +23511,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 312,
+      "n": 313,
       "chrono_n": 316,
       "canon_score": 27.5,
       "acum_v": 0,
@@ -23534,7 +23577,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 313,
+      "n": 314,
       "chrono_n": 299,
       "canon_score": 48.3,
       "acum_v": 4,
@@ -23611,7 +23654,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 314,
+      "n": 315,
       "chrono_n": 317,
       "canon_score": 42.8,
       "acum_v": 5,
@@ -23674,7 +23717,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 315,
+      "n": 316,
       "chrono_n": 386,
       "canon_score": 47.8,
       "acum_v": 3,
@@ -23745,7 +23788,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 316,
+      "n": 317,
       "chrono_n": 65,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -23836,7 +23879,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 317,
+      "n": 318,
       "chrono_n": 300,
       "canon_score": 70.9,
       "acum_v": 11,
@@ -23927,7 +23970,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 318,
+      "n": 319,
       "chrono_n": 339,
       "canon_score": 67.8,
       "acum_v": 11,
@@ -24008,7 +24051,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 319,
+      "n": 320,
       "chrono_n": 171,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -24053,7 +24096,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 320,
+      "n": 321,
       "chrono_n": 257,
       "canon_score": 40.9,
       "acum_v": 1,
@@ -24113,7 +24156,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 321,
+      "n": 322,
       "chrono_n": 267,
       "canon_score": 27.2,
       "acum_v": 1,
@@ -24176,7 +24219,7 @@ window.PLAYLIST_DATA = {
       "start": 246
     },
     {
-      "n": 322,
+      "n": 323,
       "chrono_n": 258,
       "canon_score": 29.0,
       "acum_v": 1,
@@ -24228,7 +24271,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 323,
+      "n": 324,
       "chrono_n": 350,
       "canon_score": 212.9,
       "acum_v": 17,
@@ -24309,7 +24352,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 324,
+      "n": 325,
       "chrono_n": 353,
       "canon_score": 64.3,
       "acum_v": 8,
@@ -24383,7 +24426,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 325,
+      "n": 326,
       "chrono_n": 357,
       "canon_score": 45.0,
       "acum_v": 50,
@@ -24437,7 +24480,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 326,
+      "n": 327,
       "chrono_n": 361,
       "canon_score": 38.5,
       "acum_v": 9,
@@ -24516,7 +24559,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 327,
+      "n": 328,
       "chrono_n": 568,
       "canon_score": 26.8,
       "acum_v": 4,
@@ -24572,7 +24615,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 328,
+      "n": 329,
       "chrono_n": 577,
       "canon_score": 57.6,
       "acum_v": 4,
@@ -24624,49 +24667,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": []
-    },
-    {
-      "n": 329,
-      "chrono_n": 692,
-      "canon_score": 10.7,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
-      "title": "התפוזים",
-      "raw_title": "התפוזים",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "OxafdSA-QkE",
-      "vtitle": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
-      "ch": "יואב גינאי Yoav Ginai",
-      "dur": "2:08",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "זמרת לא מזוהה",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
-      "links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
-        }
-      ],
-      "alts": [],
-      "perf_detail": "זמריר המועצה לשיווק פרי הדר"
     },
     {
       "n": 330,
@@ -59104,7 +59104,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1057500073",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/375429841",
-      "yt_vid": "tz4ISVJyEfI",
+      "yt_vid": "Brq81oCuNKc",
       "arch": false
     },
     {
@@ -59134,7 +59134,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271496",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868357",
-      "yt_vid": "yKAUdNGyVpA",
+      "yt_vid": "A6RoASKhCNU",
       "arch": false
     },
     {
@@ -59149,7 +59149,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271494",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868337",
-      "yt_vid": "-7qKw4AIGP4",
+      "yt_vid": "yKAUdNGyVpA",
       "arch": false
     },
     {
@@ -59164,7 +59164,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987652",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669122",
-      "yt_vid": "pCK483hwY-0",
+      "yt_vid": "6EEIW68j5lY",
       "arch": false
     },
     {
@@ -59179,7 +59179,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102970",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088342",
-      "yt_vid": "vczM9eWy1yw",
+      "yt_vid": "pCK483hwY-0",
       "arch": false
     },
     {
@@ -59194,7 +59194,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987648",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669082",
-      "yt_vid": "OkWKy3URsDg",
+      "yt_vid": "UgXcD55HXzc",
       "arch": false
     },
     {
@@ -59209,7 +59209,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987649",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669092",
-      "yt_vid": "m58C3mRgm5E",
+      "yt_vid": "OkWKy3URsDg",
       "arch": false
     },
     {
@@ -59224,7 +59224,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987650",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669102",
-      "yt_vid": "ud8TFvfUJ8M",
+      "yt_vid": "m58C3mRgm5E",
       "arch": false
     },
     {
@@ -59239,7 +59239,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004136",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088302",
-      "yt_vid": "hw_SJRb1uEk",
+      "yt_vid": "ud8TFvfUJ8M",
       "arch": false
     },
     {
@@ -59254,7 +59254,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004095",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088332",
-      "yt_vid": "pjCtGobuuSE",
+      "yt_vid": "hw_SJRb1uEk",
       "arch": false
     },
     {
@@ -59269,7 +59269,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005613",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088362",
-      "yt_vid": "2o1uo7sstSI",
+      "yt_vid": "pjCtGobuuSE",
       "arch": false
     },
     {
@@ -59284,7 +59284,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%9B%D7%A8%D7%99%D7%A9/1538327753?i=1538327763&uo=4",
-      "yt_vid": "zuYjR6RNeIw",
+      "yt_vid": "RqHN-so83M4",
       "arch": false
     },
     {
