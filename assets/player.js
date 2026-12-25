@@ -1902,6 +1902,9 @@ function renderTable(skipSync = false) {
       const colYtHtml = (activeCol && activeCol.yt_id)
         ? `<a class="filter-chip filter-chip-yt" href="https://www.youtube.com/playlist?list=${encodeURIComponent(activeCol.yt_id)}" target="_blank" rel="noopener">YouTube ↗</a>`
         : "";
+      const colExtraYtHtml = (activeCol && activeCol.extra_yt && activeCol.extra_yt.yt_id)
+        ? `<a class="arch-pill orig-lang-pill" href="https://www.youtube.com/playlist?list=${encodeURIComponent(activeCol.extra_yt.yt_id)}" target="_blank" rel="noopener noreferrer">${esc(activeCol.extra_yt.label)}${activeCol.extra_yt.count ? ` (${activeCol.extra_yt.count})` : ""} ↗</a>`
+        : "";
       const colSpHtml = (activeCol && activeCol.sp_url)
         ? `<a class="filter-chip filter-chip-sp" href="${esc(activeCol.sp_url)}" target="_blank" rel="noopener">Spotify ↗</a>`
         : "";
@@ -1911,7 +1914,7 @@ function renderTable(skipSync = false) {
       const colDescHtml = (activeCol && activeCol.desc)
         ? `<div class="collection-desc-line">${esc(activeCol.desc)}</div>`
         : "";
-      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${colYtHtml}${colSpHtml}${shareColHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>${colDescHtml}`;
+      chipsBox.innerHTML = `<span class="chips-lbl">סינון:</span>${pillsHtml}${colYtHtml}${colExtraYtHtml}${colSpHtml}${shareColHtml}${shareFavHtml}<button type="button" class="filter-chip filter-chip-reset" onclick="resetAllFilters()">נקה הכול</button>${colDescHtml}`;
       chipsBox.style.display = "flex";
     } else {
       chipsBox.style.display = "none";
@@ -1941,7 +1944,10 @@ function renderTable(skipSync = false) {
     if (!col) return "";
     const n = Array.isArray(col.vids) ? col.vids.length : (col.count || "");
     const nTxt = n ? ` (${n})` : "";
-    return `<button type="button" class="chapter-col-link" onclick="openCollectionFromChapter(event, '${esc(cid)}')" title="פתח את אוסף המשנה המלא כולל קלאסיקות">לאוסף המלא${nTxt} ↗</button>`;
+    const extraBtn = (col.extra_yt && col.extra_yt.yt_id)
+      ? ` <a class="arch-pill orig-lang-pill" href="https://www.youtube.com/playlist?list=${encodeURIComponent(col.extra_yt.yt_id)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(col.extra_yt.label)}${col.extra_yt.count ? ` (${col.extra_yt.count})` : ""} ↗</a>`
+      : "";
+    return `<button type="button" class="chapter-col-link" onclick="openCollectionFromChapter(event, '${esc(cid)}')" title="פתח את אוסף המשנה המלא כולל קלאסיקות">לאוסף המלא${nTxt} ↗</button>${extraBtn}`;
   };
   const hasPromotedChapters = Object.keys(chCounts).length > 0;
   let markedFirstP2Header = false;

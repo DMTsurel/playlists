@@ -55347,7 +55347,12 @@ window.PLAYLIST_DATA = {
         "YMdqSo7wMUk": "סיאמית / תאילנדית",
         "LR_zCS48QV0": "עממי אפריקאי"
       },
-      "ch_prefix": "פרק 3:"
+      "ch_prefix": "פרק 3:",
+      "extra_yt": {
+        "yt_id": "PLY_LQ2rSoJ-w",
+        "label": "פלייליסט זוגי עם המקור",
+        "count": 120
+      }
     },
     {
       "id": "poets",

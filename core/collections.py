@@ -912,6 +912,21 @@ def export_collections(
     out_dir = cfg.dir / "collections"
     out_dir.mkdir(parents=True, exist_ok=True)
     sp_map = _load_spotify_matches(cfg)
+    composer_cfg_path = cfg.dir / "composer.json"
+    extra_pls: list[dict[str, Any]] = []
+    if composer_cfg_path.exists():
+        extra_pls = list(json.loads(composer_cfg_path.read_text(encoding="utf-8")).get("extra_youtube_playlists") or [])
+    extra_by_col: dict[str, dict[str, Any]] = {}
+    for ex in extra_pls:
+        target_cid = str(ex.get("attach_to_collection") or "").strip()
+        ex_yt = str(ex.get("youtube_playlist_id") or ex.get("playlistId") or "").strip()
+        ex_vids = ex.get("videoIds") or []
+        if target_cid and ex_yt:
+            extra_by_col[target_cid] = {
+                "yt_id": ex_yt,
+                "label": str(ex.get("site_label") or ex.get("title") or "פלייליסט נוסף").strip(),
+                "count": len(ex_vids),
+            }
 
     generated: list[Path] = []
     client_payload: list[dict[str, Any]] = []
@@ -1001,7 +1016,19 @@ def export_collections(
             payload_item["ch_prefix"] = col["chapter_prefix"]
         if col.get("main_block"):
             payload_item["main_blk"] = col["main_block"]
+        if cid in extra_by_col:
+            payload_item["extra_yt"] = extra_by_col[cid]
         client_payload.append(payload_item)
+
+    for extra_idx, ex in enumerate(extra_pls, len(resolved) + 1):
+        ex_yt = str(ex.get("youtube_playlist_id") or ex.get("playlistId") or "").strip()
+        ex_title = str(ex.get("title") or "").strip()
+        ex_vids = ex.get("videoIds") or []
+        if ex_yt and ex_title:
+            readme_lines.append(
+                f"| {extra_idx} | **{ex_title}** | `{len(ex_vids)}` | - | - | "
+                f"[YouTube ↗](https://www.youtube.com/playlist?list={ex_yt}) | יוטיוב בלבד |"
+            )
 
     readme_path = out_dir / "README.md"
     readme_path.write_text("\n".join(readme_lines) + "\n", encoding="utf-8")

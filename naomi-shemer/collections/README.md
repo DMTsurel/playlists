@@ -16,3 +16,4 @@
 | 7 | **נעמי שמר - שירי חגים, שבת ועונות** | `30` | 1:21 שע' | `18` | [YouTube ↗](https://www.youtube.com/playlist?list=PLd7OWfq047X8) · [`create_holidays.js`](./create_holidays.js) | [`holidays_spotify.csv`](./holidays_spotify.csv) |
 | 8 | **נעמי שמר - הלהקות הצבאיות** | `55` | 2:39 שע' | `26` | [YouTube ↗](https://www.youtube.com/playlist?list=PLPll4FoW-B0k) · [`create_military.js`](./create_military.js) | [`military_spotify.csv`](./military_spotify.csv) |
 | 9 | **נעמי שמר - תוכניות טלוויזיה וסקיצות** | `24` | 14:00 שע' | - | [YouTube ↗](https://www.youtube.com/playlist?list=PLQRVWsgIkmVM) · [`create_tv_sketches.js`](./create_tv_sketches.js) | יוטיוב בלבד |
+| 10 | **נעמי שמר - תרגומים מול המקור** | `120` | - | - | [YouTube ↗](https://www.youtube.com/playlist?list=PLY_LQ2rSoJ-w) | יוטיוב בלבד |
