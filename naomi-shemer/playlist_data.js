@@ -21936,7 +21936,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "youtube_original",
           "label": "ביצוע מקורי ביוטיוב (לוס קיארקס)",
-          "url": "https://www.youtube.com/watch?v=BzF07_WwImM"
+          "url": "https://www.youtube.com/watch?v=xKau76yc4HE"
         }
       ],
       "alts": [],
