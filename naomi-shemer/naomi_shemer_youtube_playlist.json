@@ -41049,18 +41049,22 @@
     },
     {
       "index": 340,
-      "title": "עקידת יצחק",
+      "title": "הכלייזמרים בצפת",
       "alt_titles": [
-        "עקדת יצחק"
+        "הכלייזמרים מצפת",
+        "הכליזמרים בצפת",
+        "כלייזמרים בצפת",
+        "הכליזמרים",
+        "כליזמרים",
+        "כליזמרים חוזרים הכליזמרים בצפת"
       ],
-      "opening_line": "קח את בנך את יחידך אשר אהבת",
-      "year": "1967",
-      "album_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
-      "album_track_number": 6,
+      "opening_line": "הכליזמרים חוזרים הכליזמרים בצפת",
+      "year": "1990",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
       "roles": [
         "author",
-        "composer",
-        "performer"
+        "composer"
       ],
       "role_category": "words_and_music",
       "role_label_heb": "מילים ולחן: נעמי שמר",
@@ -41069,118 +41073,78 @@
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041800205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042280205171/NLI"
         },
         {
           "source": "shironet",
           "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4877"
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18402"
         },
         {
           "source": "acum",
           "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1169860"
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011296"
         }
       ],
       "notes": "",
       "sources": [
         "shironet",
         "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
         "nli"
       ],
       "catalog_performers": [
-        "זוהר סדן",
-        "נעמי שמר",
-        "חבורת בימות",
         "צמד רעים",
-        "חוה אלברשטיין",
-        "כרמל אקפלה",
-        "דני ליטני",
-        "מיטל טרבלסי",
-        "מקהלה",
-        "מארג'ה ג'אפינן"
+        "חבורת הזמר צפת"
       ],
       "catalog_albums": [
-        "2 נעמי שמר אסיף",
-        "נעמי שמר - סימני דרך מתורגם לפינית",
-        "נעמי שמר שרה נעמי שמר",
-        "1 שירת התנ\"ך בראשית",
-        "חצי יובל פלוס",
-        "כרמל אקפלה",
-        "לקט מתוך רב חובל",
-        "שירת נעמי",
-        "נעמי שמר - שרה נעמי שמר (ירושלים של זהב) (1967)",
-        "אסיף",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - הספר השני"
+        "מה יביא לי המחר",
+        "נעמי שמר - ספר ארבע"
       ],
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
       "selected_video": {
-        "video_id": "p64TXGU2ipM",
-        "url": "https://www.youtube.com/watch?v=p64TXGU2ipM",
-        "video_title": "\"עקדת יצחק\" - שרה נעמי שמר, עיבד דויד קריבושי",
-        "channel": "ללי שמר",
-        "duration": "2:16",
-        "description": "Provided to YouTube · נעמי שמר · מתוך האלבום: נעמי שמר שרה נעמי שמר",
-        "tier": "1_album_naomi",
-        "tier_label": "1. אלבום של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "נעמי שמר (1967)",
-        "score": 5000
+        "video_id": "sFbghpqy0Lo",
+        "url": "https://www.youtube.com/watch?v=sFbghpqy0Lo",
+        "video_title": "הכלייזמרים בצפת  | צמד רעים | מה יביא לי המחר | עיבוד: ננסי ברנדס",
+        "channel": "ננסי ברנדס הערוץ הרשמי",
+        "duration": "2:33",
+        "description": "ברוכים הבאים לערוץ הרשמי של ננסי ברנדס Welcome to the official channel of Nansi Brandes.",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "צמד רעים",
+        "matched_album": "",
+        "score": 1871
       },
       "alternative_videos": [
         {
-          "video_id": "2yXv06OahEc",
-          "url": "https://www.youtube.com/watch?v=2yXv06OahEc",
-          "video_title": "נעמי שמר - עקדת יצחק",
-          "channel": "נעמי שמר - Topic",
-          "duration": "2:18",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "kurpWet0X78",
-          "url": "https://www.youtube.com/watch?v=kurpWet0X78",
-          "video_title": "עקידת יצחק - דני גרנות וחבורת בימות (1972)",
-          "channel": "דני גרנות - הערוץ הרשמי",
-          "duration": "2:39",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "8f3_aSvSgUM",
-          "url": "https://www.youtube.com/watch?v=8f3_aSvSgUM",
-          "video_title": "עקידת יצחק - נעמי שמר (1968)",
-          "channel": "דוד קריבושי - הערוץ הרשמי",
-          "duration": "2:18",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "x0IPLHoV9Yc",
-          "url": "https://www.youtube.com/watch?v=x0IPLHoV9Yc",
-          "video_title": "עקידת יצחק - דני גרנות וחבורת בימות (קליפ מקורי, 1972)",
-          "channel": "דני גרנות - הערוץ הרשמי",
+          "video_id": "yXrANPI5Z1Q",
+          "url": "https://www.youtube.com/watch?v=yXrANPI5Z1Q",
+          "video_title": "הכלייזמרים בצפת  - צמד רעים (מתוך האלבום \"מה יביא לי המחר?\")",
+          "channel": "צמד רעים Duo Reim",
           "duration": "2:33",
           "views": "",
-          "source": "same_song_performance"
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "111jDVtf-GQ",
+          "url": "https://www.youtube.com/watch?v=111jDVtf-GQ",
+          "video_title": "הכלייזמרים חוזרים - צמד רעים (קליפ, מילים ולחן: נעמי שמר)",
+          "channel": "צמד רעים Duo Reim",
+          "duration": "2:46",
+          "views": "",
+          "source": "direct_alternative"
         }
       ],
-      "chrono_index": 194,
-      "canonical_score": 144.9,
+      "chrono_index": 555,
+      "canonical_score": 24.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 17,
-      "dual_role": "original_performance",
+      "acum_versions_count": 3,
       "ver_idx": 1,
-      "ver_total": 2,
-      "song_year": "1967",
-      "recording_year": "1967",
-      "year_source": "canonical_album",
+      "ver_total": 1,
+      "song_year": "1990",
+      "recording_year": "1990",
+      "year_source": "manual_verified",
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
@@ -41612,201 +41576,6 @@
     },
     {
       "index": 346,
-      "title": "על נהרות בבל",
-      "alt_titles": [
-        "[[על נהרות בבל",
-        "על נהרות בבל שם ישבנו"
-      ],
-      "opening_line": "אספר לכם על צביקה שהיה בחור נפלא",
-      "year": "1982",
-      "album_group": "אל בורות המים (נעמי שמר)",
-      "album_track_number": 11,
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר (עם יהודה שרת)",
-      "co_creators_heb": "עם יהודה שרת",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042450205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4953"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027941"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "pizmonet",
-        "discogs",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "הגשש החיוור",
-        "בני אלבז",
-        "יפה ירקוני",
-        "עידו ביאליק",
-        "אסתרית בלצן"
-      ],
-      "catalog_albums": [
-        "בשירי נעמי שמר",
-        "הגשש החיוור-נעמי שמר",
-        "אל בורות המים",
-        "שירים ישראלים ב",
-        "נעמי שמר - אל בורות המים (1982)",
-        "אל בורות המים = El Borot Hamayim",
-        "נעמי שמר - ספר גימל"
-      ],
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "selected_video": {
-        "video_id": "24JJpjDS8QY",
-        "url": "https://www.youtube.com/watch?v=24JJpjDS8QY",
-        "video_title": "על נהרות בבל",
-        "channel": "נעמי שמר - Topic",
-        "duration": "3:55",
-        "description": "Provided to YouTube · נעמי שמר · מתוך האלבום: אל בורות המים",
-        "tier": "1_album_naomi",
-        "tier_label": "1. אלבום של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "אל בורות המים",
-        "score": 5000
-      },
-      "alternative_videos": [],
-      "chrono_index": 472,
-      "canonical_score": 57.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 8,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1977",
-      "recording_year": "1982",
-      "year_source": "canonical_album",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 347,
-      "title": "מערת עדולם",
-      "alt_titles": [
-        "ואחרי אולי ישירו כל רעי כולם איש מצוק"
-      ],
-      "opening_line": "מן הצעקה ומן המצוקה אני לוקח כח",
-      "year": "1987",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042790205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=41978"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1023969"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "חיים משה"
-      ],
-      "catalog_albums": [
-        "2 חיים משה במיטב שירי החפלות",
-        "כל נדרי",
-        "עוד שנה חלפה",
-        "שמר - מד 150"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "ORPN8djCQws",
-        "url": "https://www.youtube.com/watch?v=ORPN8djCQws",
-        "video_title": "חייים משה - מערת עדולם (\"כל נדריי\") Haim Moshe",
-        "channel": "חיים משה",
-        "duration": "3:42",
-        "description": "חייים משה - מערת עדולם (\"כל נדריי\") Haim Moshe הצטרפו בפייסבוק לעמוד הרשמי של חיים משה: ...",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "חיים משה",
-        "matched_album": "",
-        "score": 1840
-      },
-      "alternative_videos": [
-        {
-          "video_id": "AlOuibwiEOA",
-          "url": "https://www.youtube.com/watch?v=AlOuibwiEOA",
-          "video_title": "חיים משה - מערת עדולם (מתוך התקליט \"כל נדרי\", 1987)",
-          "channel": "Boogie Brother",
-          "duration": "3:46",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "Us7bV-p43ME",
-          "url": "https://www.youtube.com/watch?v=Us7bV-p43ME",
-          "video_title": "חיים משה מערת עדולם",
-          "channel": "li12333",
-          "duration": "3:43",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "E5yHpyoMPvs",
-          "url": "https://www.youtube.com/watch?v=E5yHpyoMPvs",
-          "video_title": "חיים משה מערת עדולם",
-          "channel": "li12333",
-          "duration": "3:44",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 512,
-      "canonical_score": 22.4,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 1,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1986",
-      "recording_year": "1987",
-      "year_source": "manual_verified",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 348,
       "title": "בניך מרחוק",
       "alt_titles": [
         "בנייך מרחוק",
@@ -41925,107 +41694,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 349,
-      "title": "הכלייזמרים בצפת",
-      "alt_titles": [
-        "הכלייזמרים מצפת",
-        "הכליזמרים בצפת",
-        "כלייזמרים בצפת",
-        "הכליזמרים",
-        "כליזמרים",
-        "כליזמרים חוזרים הכליזמרים בצפת"
-      ],
-      "opening_line": "הכליזמרים חוזרים הכליזמרים בצפת",
-      "year": "1990",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042280205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18402"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011296"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "צמד רעים",
-        "חבורת הזמר צפת"
-      ],
-      "catalog_albums": [
-        "מה יביא לי המחר",
-        "נעמי שמר - ספר ארבע"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "sFbghpqy0Lo",
-        "url": "https://www.youtube.com/watch?v=sFbghpqy0Lo",
-        "video_title": "הכלייזמרים בצפת  | צמד רעים | מה יביא לי המחר | עיבוד: ננסי ברנדס",
-        "channel": "ננסי ברנדס הערוץ הרשמי",
-        "duration": "2:33",
-        "description": "ברוכים הבאים לערוץ הרשמי של ננסי ברנדס Welcome to the official channel of Nansi Brandes.",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "צמד רעים",
-        "matched_album": "",
-        "score": 1871
-      },
-      "alternative_videos": [
-        {
-          "video_id": "yXrANPI5Z1Q",
-          "url": "https://www.youtube.com/watch?v=yXrANPI5Z1Q",
-          "video_title": "הכלייזמרים בצפת  - צמד רעים (מתוך האלבום \"מה יביא לי המחר?\")",
-          "channel": "צמד רעים Duo Reim",
-          "duration": "2:33",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "111jDVtf-GQ",
-          "url": "https://www.youtube.com/watch?v=111jDVtf-GQ",
-          "video_title": "הכלייזמרים חוזרים - צמד רעים (קליפ, מילים ולחן: נעמי שמר)",
-          "channel": "צמד רעים Duo Reim",
-          "duration": "2:46",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 555,
-      "canonical_score": 24.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1990",
-      "recording_year": "1990",
-      "year_source": "manual_verified",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 350,
+      "index": 347,
       "title": "והוא יושיעני",
       "alt_titles": [
         "והוא יושיענו",
@@ -42139,7 +41808,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 351,
+      "index": 348,
       "title": "האם השלישית",
       "alt_titles": [],
       "opening_line": "אמהות שרות אמהות שרות אגרוף רעם נתך",
@@ -42249,7 +41918,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 352,
+      "index": 349,
       "title": "עוד חוזר הניגון",
       "alt_titles": [
         "עוד חוזר הנגון",
@@ -42352,7 +42021,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 353,
+      "index": 350,
       "title": "האיר השחר",
       "alt_titles": [],
       "opening_line": "ומבעד לחג חמשים ומבעד לרשעות מגליו של הזמן הקוצר",
@@ -42467,7 +42136,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 354,
+      "index": 351,
       "title": "הכל שטיח",
       "alt_titles": [],
       "opening_line": "כאשר מחשיכים שמים על חוצות של מרכז מסחרי",
@@ -42552,7 +42221,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 355,
+      "index": 352,
       "title": "העלמה",
       "alt_titles": [
         "דם טוותה העלמה בפלך חוט שני כרמון",
@@ -42639,7 +42308,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 356,
+      "index": 353,
       "title": "פרחי אולי",
       "alt_titles": [],
       "opening_line": "על ערוגות הלב בנוף טלול וחם",
@@ -42721,7 +42390,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 357,
+      "index": 354,
       "title": "מתי",
       "alt_titles": [
         "הם בלבד"
@@ -42847,7 +42516,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 358,
+      "index": 355,
       "title": "מתי",
       "alt_titles": [
         "הם בלבד"
@@ -42973,7 +42642,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 359,
+      "index": 356,
       "title": "צבעים",
       "alt_titles": [
         "שיר לצבעים"
@@ -43047,7 +42716,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 360,
+      "index": 357,
       "title": "האחרת",
       "alt_titles": [],
       "opening_line": "האחרת הזאת, שתשכון אחרי בפינת הסתר בלב",
@@ -43144,7 +42813,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 361,
+      "index": 358,
       "title": "בזכותם",
       "alt_titles": [
         "בזכותם קיים",
@@ -43263,7 +42932,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 362,
+      "index": 359,
       "title": "בעלייתי שם יפתי",
       "alt_titles": [
         "יללת הרוח",
@@ -43374,7 +43043,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 363,
+      "index": 360,
       "title": "יום זה יום יולד בו שיר",
       "alt_titles": [
         "יום זה יולד בו שיר",
@@ -43458,7 +43127,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 364,
+      "index": 361,
       "title": "כיתה בארץ",
       "alt_titles": [
         "כתה בארץ"
@@ -43529,7 +43198,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 365,
+      "index": 362,
       "title": "לבנות שפיה",
       "alt_titles": [],
       "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
@@ -43595,7 +43264,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 366,
+      "index": 363,
       "title": "עמוק בטל",
       "alt_titles": [
         "עמוק בטל (טנא מלא כוכבים)",
@@ -43694,7 +43363,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 367,
+      "index": 364,
       "title": "האומנם",
       "alt_titles": [
         "האמנם",
@@ -43765,7 +43434,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 368,
+      "index": 365,
       "title": "בשלו הפירות בגני",
       "alt_titles": [
         "אחותי",
@@ -43843,7 +43512,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 369,
+      "index": 366,
       "title": "שלום על הגלים",
       "alt_titles": [],
       "opening_line": "מול כוכב הזהב בצלצול הכבלים",
@@ -43925,7 +43594,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 370,
+      "index": 367,
       "title": "בתכול השמים",
       "alt_titles": [
         "בתכול השמיים",
@@ -44017,7 +43686,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 371,
+      "index": 368,
       "title": "היה היתה עיר",
       "alt_titles": [
         "שכב הירדם",
@@ -44088,7 +43757,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 372,
+      "index": 369,
       "title": "כי לא יהיה להם יום",
       "alt_titles": [],
       "opening_line": "כמה יפה השלג בחרמון",
@@ -44188,7 +43857,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 373,
+      "index": 370,
       "title": "מותי בא לי פתע",
       "alt_titles": [],
       "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
@@ -44271,7 +43940,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 374,
+      "index": 371,
       "title": "תישן חמודי תישן",
       "alt_titles": [
         "תישן חמודי"
@@ -44338,7 +44007,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 375,
+      "index": 372,
       "title": "יומן החדשות",
       "alt_titles": [
         "יומן השבוע",
@@ -44415,7 +44084,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 376,
+      "index": 373,
       "title": "כפות רגליך לבנות",
       "alt_titles": [
         "שיר כפות רגלייך",
@@ -44524,7 +44193,7 @@
       "layer2_chapter": "פרק 7: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 377,
+      "index": 374,
       "title": "הבו לנו זמר",
       "alt_titles": [],
       "opening_line": "סובה סוב סובה סוב שכח מכאוב",
@@ -44582,7 +44251,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 378,
+      "index": 375,
       "title": "דרכים",
       "alt_titles": [],
       "opening_line": "דרכים, דרכים, תילים של עפר",
@@ -44653,7 +44322,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 379,
+      "index": 376,
       "title": "כמו נערה",
       "alt_titles": [],
       "opening_line": "מול חלוני, מול חלוני עלם צעיר ותמהוני",
@@ -44710,7 +44379,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 380,
+      "index": 377,
       "title": "ט\"ו באב",
       "alt_titles": [
         "טו באב"
@@ -44790,7 +44459,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 381,
+      "index": 378,
       "title": "התחדשות אחרת",
       "alt_titles": [],
       "opening_line": "עיפות בלתי מוסברת פיק ברכיים לא מובן",
@@ -44898,7 +44567,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 382,
+      "index": 379,
       "title": "על ראש שמחתי",
       "alt_titles": [],
       "opening_line": "על ראש שמחתי ענדתי זר",
@@ -45024,7 +44693,7 @@
       "dual_role": "original_performance"
     },
     {
-      "index": 383,
+      "index": 380,
       "title": "שובי השולמית",
       "alt_titles": [],
       "opening_line": "תני לי את ידך ואני אתן",
@@ -45131,7 +44800,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 384,
+      "index": 381,
       "title": "איש מוזר",
       "alt_titles": [],
       "opening_line": "בדרך לכאן פגשתי איש מאד מוזר",
@@ -45205,7 +44874,7 @@
       "layer2_chapter": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים"
     },
     {
-      "index": 385,
+      "index": 382,
       "title": "שיר לגדעון",
       "alt_titles": [
         "זמר לגדעון"
@@ -45326,7 +44995,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 386,
+      "index": 383,
       "title": "לכבודך",
       "alt_titles": [],
       "opening_line": "הוא אמר צבעתי בשלכת את העיר",
@@ -45442,7 +45111,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 387,
+      "index": 384,
       "title": "לכבודך",
       "alt_titles": [],
       "opening_line": "הוא אמר צבעתי בשלכת את העיר",
@@ -45558,7 +45227,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 388,
+      "index": 385,
       "title": "צי הצללים",
       "alt_titles": [
         "צי הצלילים",
@@ -45640,7 +45309,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 389,
+      "index": 386,
       "title": "אל תשאלו אותי",
       "alt_titles": [],
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
@@ -45759,7 +45428,143 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 390,
+      "index": 387,
+      "title": "עקידת יצחק",
+      "alt_titles": [
+        "עקדת יצחק"
+      ],
+      "opening_line": "קח את בנך את יחידך אשר אהבת",
+      "year": "1967",
+      "album_group": "נעמי שמר שרה נעמי שמר (ירושלים של זהב)",
+      "album_track_number": 6,
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041800205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4877"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1169860"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "זוהר סדן",
+        "נעמי שמר",
+        "חבורת בימות",
+        "צמד רעים",
+        "חוה אלברשטיין",
+        "כרמל אקפלה",
+        "דני ליטני",
+        "מיטל טרבלסי",
+        "מקהלה",
+        "מארג'ה ג'אפינן"
+      ],
+      "catalog_albums": [
+        "2 נעמי שמר אסיף",
+        "נעמי שמר - סימני דרך מתורגם לפינית",
+        "נעמי שמר שרה נעמי שמר",
+        "1 שירת התנ\"ך בראשית",
+        "חצי יובל פלוס",
+        "כרמל אקפלה",
+        "לקט מתוך רב חובל",
+        "שירת נעמי",
+        "נעמי שמר - שרה נעמי שמר (ירושלים של זהב) (1967)",
+        "אסיף",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - הספר השני"
+      ],
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "selected_video": {
+        "video_id": "p64TXGU2ipM",
+        "url": "https://www.youtube.com/watch?v=p64TXGU2ipM",
+        "video_title": "\"עקדת יצחק\" - שרה נעמי שמר, עיבד דויד קריבושי",
+        "channel": "ללי שמר",
+        "duration": "2:16",
+        "description": "Provided to YouTube · נעמי שמר · מתוך האלבום: נעמי שמר שרה נעמי שמר",
+        "tier": "1_album_naomi",
+        "tier_label": "1. אלבום של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "נעמי שמר (1967)",
+        "score": 5000
+      },
+      "alternative_videos": [
+        {
+          "video_id": "2yXv06OahEc",
+          "url": "https://www.youtube.com/watch?v=2yXv06OahEc",
+          "video_title": "נעמי שמר - עקדת יצחק",
+          "channel": "נעמי שמר - Topic",
+          "duration": "2:18",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "kurpWet0X78",
+          "url": "https://www.youtube.com/watch?v=kurpWet0X78",
+          "video_title": "עקידת יצחק - דני גרנות וחבורת בימות (1972)",
+          "channel": "דני גרנות - הערוץ הרשמי",
+          "duration": "2:39",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "8f3_aSvSgUM",
+          "url": "https://www.youtube.com/watch?v=8f3_aSvSgUM",
+          "video_title": "עקידת יצחק - נעמי שמר (1968)",
+          "channel": "דוד קריבושי - הערוץ הרשמי",
+          "duration": "2:18",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "x0IPLHoV9Yc",
+          "url": "https://www.youtube.com/watch?v=x0IPLHoV9Yc",
+          "video_title": "עקידת יצחק - דני גרנות וחבורת בימות (קליפ מקורי, 1972)",
+          "channel": "דני גרנות - הערוץ הרשמי",
+          "duration": "2:33",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 194,
+      "canonical_score": 144.9,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 17,
+      "dual_role": "original_performance",
+      "ver_idx": 1,
+      "ver_total": 2,
+      "song_year": "1967",
+      "recording_year": "1967",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 9: שירים אישיים וליריים"
+    },
+    {
+      "index": 388,
       "title": "שיר נולד",
       "alt_titles": [
         "שיר נולד הקשיבו שיר נולד הלילה"
@@ -45883,7 +45688,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 391,
+      "index": 389,
       "title": "אסוני הצעיר",
       "alt_titles": [],
       "opening_line": "אסוני הצעיר הוא עלם דק בשחורים",
@@ -45968,7 +45773,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 392,
+      "index": 390,
       "title": "החטא השביעי",
       "alt_titles": [
         "חטא שלי הוא...אני אוהבת"
@@ -46085,7 +45890,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 393,
+      "index": 391,
       "title": "שיר תודה",
       "alt_titles": [
         "[[שיר תודה"
@@ -46169,7 +45974,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 394,
+      "index": 392,
       "title": "יפעת",
       "alt_titles": [],
       "opening_line": "עיר זרה ורוח בפנים על העיר חופה של עננים",
@@ -46281,7 +46086,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 395,
+      "index": 393,
       "title": "לטוס אל על",
       "alt_titles": [],
       "opening_line": "לטוס אל על ציפור הכסף הגדולה-לה",
@@ -46359,7 +46164,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 396,
+      "index": 394,
       "title": "תן כתף",
       "alt_titles": [
         "תן תן כתף כי בחשך שעוטף ובלב הסערה"
@@ -46487,7 +46292,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 397,
+      "index": 395,
       "title": "תן כתף",
       "alt_titles": [
         "תן תן כתף כי בחשך שעוטף ובלב הסערה"
@@ -46615,7 +46420,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 398,
+      "index": 396,
       "title": "רגע מתוק",
       "alt_titles": [],
       "opening_line": "הרגע מתוק והוא לא במהרה יישכח",
@@ -46690,7 +46495,97 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 399,
+      "index": 397,
+      "title": "על נהרות בבל",
+      "alt_titles": [
+        "[[על נהרות בבל",
+        "על נהרות בבל שם ישבנו"
+      ],
+      "opening_line": "אספר לכם על צביקה שהיה בחור נפלא",
+      "year": "1982",
+      "album_group": "אל בורות המים (נעמי שמר)",
+      "album_track_number": 11,
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר (עם יהודה שרת)",
+      "co_creators_heb": "עם יהודה שרת",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042450205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4953"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027941"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "הגשש החיוור",
+        "בני אלבז",
+        "יפה ירקוני",
+        "עידו ביאליק",
+        "אסתרית בלצן"
+      ],
+      "catalog_albums": [
+        "בשירי נעמי שמר",
+        "הגשש החיוור-נעמי שמר",
+        "אל בורות המים",
+        "שירים ישראלים ב",
+        "נעמי שמר - אל בורות המים (1982)",
+        "אל בורות המים = El Borot Hamayim",
+        "נעמי שמר - ספר גימל"
+      ],
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "selected_video": {
+        "video_id": "24JJpjDS8QY",
+        "url": "https://www.youtube.com/watch?v=24JJpjDS8QY",
+        "video_title": "על נהרות בבל",
+        "channel": "נעמי שמר - Topic",
+        "duration": "3:55",
+        "description": "Provided to YouTube · נעמי שמר · מתוך האלבום: אל בורות המים",
+        "tier": "1_album_naomi",
+        "tier_label": "1. אלבום של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "אל בורות המים",
+        "score": 5000
+      },
+      "alternative_videos": [],
+      "chrono_index": 472,
+      "canonical_score": 57.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 8,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1977",
+      "recording_year": "1982",
+      "year_source": "canonical_album",
+      "layer2_chapter": "פרק 9: שירים אישיים וליריים"
+    },
+    {
+      "index": 398,
       "title": "ליל המלאך",
       "alt_titles": [],
       "opening_line": "כל הלילה נאבקתי עם מלאך בלתי נראה",
@@ -46769,7 +46664,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 400,
+      "index": 399,
       "title": "לאורך הטיילת",
       "alt_titles": [
         "לארך הטילת",
@@ -46859,7 +46754,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 401,
+      "index": 400,
       "title": "הכתר השרביט והגלימה",
       "alt_titles": [],
       "opening_line": "התזמורת בצליליה מרעימה וזהו זה",
@@ -46936,7 +46831,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 402,
+      "index": 401,
       "title": "את הכי הכי",
       "alt_titles": [],
       "opening_line": "את הכי הכי אסור שתברחי",
@@ -47037,7 +46932,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 403,
+      "index": 402,
       "title": "גג",
       "alt_titles": [],
       "opening_line": "גנוב על העיר הזאת נעול עליה",
@@ -47128,7 +47023,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 404,
+      "index": 403,
       "title": "ילדה ברבור",
       "alt_titles": [
         "ילדה-ברבור"
@@ -47236,7 +47131,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 405,
+      "index": 404,
       "title": "פרלוד",
       "alt_titles": [
         "פרילוד"
@@ -47320,7 +47215,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 406,
+      "index": 405,
       "title": "אהבת אשתקד",
       "alt_titles": [],
       "opening_line": "אהבת הקיץ שעבר עם עיני השקד עד עכשיו",
@@ -47414,7 +47309,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 407,
+      "index": 406,
       "title": "זמן",
       "alt_titles": [
         "כמו מתוך באר של חושך"
@@ -47491,7 +47386,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 408,
+      "index": 407,
       "title": "פרח",
       "alt_titles": [],
       "opening_line": "בינו לבינו הוא היה קורא לה פרח",
@@ -47566,7 +47461,7 @@
       "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
-      "index": 409,
+      "index": 408,
       "title": "גיא",
       "alt_titles": [],
       "opening_line": "גיא אתה ואני ודי אני ואתה",
@@ -47678,7 +47573,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 410,
+      "index": 409,
       "title": "חפצים אישיים",
       "alt_titles": [
         "קלידים הלבנים והשחורים את מגע ידה הקל זוכרים"
@@ -47774,7 +47669,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 411,
+      "index": 410,
       "title": "בראשון לספטמבר",
       "alt_titles": [],
       "opening_line": "בראשון לספטמבר אלף תשע מאות ששים",
@@ -47881,6 +47776,111 @@
       "song_year": "1987",
       "recording_year": "1987",
       "year_source": "canonical_album"
+    },
+    {
+      "index": 411,
+      "title": "מערת עדולם",
+      "alt_titles": [
+        "ואחרי אולי ישירו כל רעי כולם איש מצוק"
+      ],
+      "opening_line": "מן הצעקה ומן המצוקה אני לוקח כח",
+      "year": "1987",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042790205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=41978"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1023969"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "חיים משה"
+      ],
+      "catalog_albums": [
+        "2 חיים משה במיטב שירי החפלות",
+        "כל נדרי",
+        "עוד שנה חלפה",
+        "שמר - מד 150"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "ORPN8djCQws",
+        "url": "https://www.youtube.com/watch?v=ORPN8djCQws",
+        "video_title": "חייים משה - מערת עדולם (\"כל נדריי\") Haim Moshe",
+        "channel": "חיים משה",
+        "duration": "3:42",
+        "description": "חייים משה - מערת עדולם (\"כל נדריי\") Haim Moshe הצטרפו בפייסבוק לעמוד הרשמי של חיים משה: ...",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "חיים משה",
+        "matched_album": "",
+        "score": 1840
+      },
+      "alternative_videos": [
+        {
+          "video_id": "AlOuibwiEOA",
+          "url": "https://www.youtube.com/watch?v=AlOuibwiEOA",
+          "video_title": "חיים משה - מערת עדולם (מתוך התקליט \"כל נדרי\", 1987)",
+          "channel": "Boogie Brother",
+          "duration": "3:46",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Us7bV-p43ME",
+          "url": "https://www.youtube.com/watch?v=Us7bV-p43ME",
+          "video_title": "חיים משה מערת עדולם",
+          "channel": "li12333",
+          "duration": "3:43",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "E5yHpyoMPvs",
+          "url": "https://www.youtube.com/watch?v=E5yHpyoMPvs",
+          "video_title": "חיים משה מערת עדולם",
+          "channel": "li12333",
+          "duration": "3:44",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 512,
+      "canonical_score": 22.4,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 1,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1986",
+      "recording_year": "1987",
+      "year_source": "manual_verified",
+      "layer2_chapter": "פרק 9: שירים אישיים וליריים"
     },
     {
       "index": 412,
