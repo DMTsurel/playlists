@@ -22184,8 +22184,8 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "שיר עם מסורתי",
-      "orig_lang": "עממי אפריקאי",
+      "orig_title": "I-Ha-She (Ihashe)",
+      "orig_lang": "זולו",
       "perf_detail": "סולניות: מגי גרוס ואלה גדרון"
     },
     {
@@ -55345,7 +55345,7 @@ window.PLAYLIST_DATA = {
         "9o-4qxrv584": "פורטוגזית",
         "KXjJoVHJsQw": "איטלקית",
         "YMdqSo7wMUk": "סיאמית / תאילנדית",
-        "LR_zCS48QV0": "עממי אפריקאי"
+        "LR_zCS48QV0": "זולו"
       },
       "ch_prefix": "פרק 3:",
       "extra_yt": {
