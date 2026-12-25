@@ -25624,80 +25624,6 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 344,
-      "chrono_n": 539,
-      "canon_score": 80.6,
-      "acum_v": 6,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "שובי השולמית [ביצוע מקורי] (1988)",
-      "raw_title": "שובי השולמית",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1988",
-      "year_src": "topic_album",
-      "decade": "1980s",
-      "vid": "8d9khSRpSkk",
-      "vtitle": "שובי השולמית",
-      "ch": "Matti Caspi - Topic",
-      "dur": "2:26",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מתי כספי",
-      "alb": "אחד לאחד",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: מתי כספי",
-      "co_creators": "לחן: מתי כספי",
-      "opening_line": "תני לי את ידך ואני אתן",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045590205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=2907"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032375"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "e3MTDjnGKRM",
-          "vtitle": "שובי השולמית - נעמי שמר\\מתי כספי",
-          "ch": "Matti Caspi - Official Youtube Channel",
-          "dur": "2:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "KQyqU-m09fo",
-          "vtitle": "מתי כספי ונעמי שמר - שובי השולמית",
-          "ch": "Guy Alon",
-          "dur": "2:21",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "qgyoXwMKJXg",
-          "vtitle": "נעמי שמר ומתי כספי בשיחה עם אהוד מנור והשיר שובי השולמית",
-          "ch": "ללי שמר",
-          "dur": "1:42",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 345,
       "chrono_n": 454,
       "canon_score": 18.7,
       "acum_v": 3,
@@ -25747,7 +25673,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "עם זמרי ליווי"
     },
     {
-      "n": 346,
+      "n": 345,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
@@ -25821,7 +25747,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 347,
+      "n": 346,
       "chrono_n": 669,
       "canon_score": 6.2,
       "acum_v": 0,
@@ -25880,7 +25806,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 348,
+      "n": 347,
       "chrono_n": 294,
       "canon_score": 27.4,
       "acum_v": 1,
@@ -25954,7 +25880,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 349,
+      "n": 348,
       "chrono_n": 381,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -25999,7 +25925,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 350,
+      "n": 349,
       "chrono_n": 382,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -26044,7 +25970,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 351,
+      "n": 350,
       "chrono_n": 553,
       "canon_score": 53.8,
       "acum_v": 12,
@@ -26122,7 +26048,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 352,
+      "n": 351,
       "chrono_n": 562,
       "canon_score": 71.3,
       "acum_v": 14,
@@ -26191,7 +26117,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 353,
+      "n": 352,
       "chrono_n": 248,
       "canon_score": 116.5,
       "acum_v": 3,
@@ -26265,7 +26191,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 354,
+      "n": 353,
       "chrono_n": 249,
       "canon_score": 126.7,
       "acum_v": 5,
@@ -26337,7 +26263,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 355,
+      "n": 354,
       "chrono_n": 459,
       "canon_score": 56.8,
       "acum_v": 5,
@@ -26411,7 +26337,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 356,
+      "n": 355,
       "chrono_n": 478,
       "canon_score": 27.3,
       "acum_v": 1,
@@ -26471,7 +26397,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 357,
+      "n": 356,
       "chrono_n": 538,
       "canon_score": 25.5,
       "acum_v": 3,
@@ -26534,7 +26460,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 358,
+      "n": 357,
       "chrono_n": 165,
       "canon_score": 20.6,
       "acum_v": 1,
@@ -26595,7 +26521,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 359,
+      "n": 358,
       "chrono_n": 296,
       "canon_score": 18.0,
       "acum_v": 0,
@@ -26649,7 +26575,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 360,
+      "n": 359,
       "chrono_n": 554,
       "canon_score": 18.8,
       "acum_v": 3,
@@ -26723,7 +26649,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 361,
+      "n": 360,
       "chrono_n": 383,
       "canon_score": 51.0,
       "acum_v": 7,
@@ -26803,7 +26729,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 362,
+      "n": 361,
       "chrono_n": 409,
       "canon_score": 143.6,
       "acum_v": 14,
@@ -26873,7 +26799,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 363,
+      "n": 362,
       "chrono_n": 417,
       "canon_score": 79.0,
       "acum_v": 0,
@@ -26933,7 +26859,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 364,
+      "n": 363,
       "chrono_n": 234,
       "canon_score": 6.3,
       "acum_v": 0,
@@ -26985,7 +26911,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 365,
+      "n": 364,
       "chrono_n": 632,
       "canon_score": 10.2,
       "acum_v": 2,
@@ -27033,7 +26959,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "ביצוע ביתי"
     },
     {
-      "n": 366,
+      "n": 365,
       "chrono_n": 308,
       "canon_score": 70.1,
       "acum_v": 2,
@@ -27106,7 +27032,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 367,
+      "n": 366,
       "chrono_n": 679,
       "canon_score": 58.7,
       "acum_v": 2,
@@ -27158,7 +27084,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 368,
+      "n": 367,
       "chrono_n": 84,
       "canon_score": 16.4,
       "acum_v": 2,
@@ -27216,7 +27142,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 369,
+      "n": 368,
       "chrono_n": 136,
       "canon_score": 22.7,
       "acum_v": 2,
@@ -27276,7 +27202,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 370,
+      "n": 369,
       "chrono_n": 255,
       "canon_score": 97.5,
       "acum_v": 4,
@@ -27339,7 +27265,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 371,
+      "n": 370,
       "chrono_n": 413,
       "canon_score": 20.5,
       "acum_v": 1,
@@ -27390,7 +27316,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 372,
+      "n": 371,
       "chrono_n": 225,
       "canon_score": 24.2,
       "acum_v": 2,
@@ -27464,7 +27390,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 373,
+      "n": 372,
       "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
@@ -27524,7 +27450,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 374,
+      "n": 373,
       "chrono_n": 231,
       "canon_score": 14.3,
       "acum_v": 1,
@@ -27573,7 +27499,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 375,
+      "n": 374,
       "chrono_n": 135,
       "canon_score": 22.8,
       "acum_v": 1,
@@ -27628,7 +27554,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 376,
+      "n": 375,
       "chrono_n": 232,
       "canon_score": 32.0,
       "acum_v": 6,
@@ -27705,7 +27631,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 377,
+      "n": 376,
       "chrono_n": 12,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -27747,7 +27673,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 378,
+      "n": 377,
       "chrono_n": 81,
       "canon_score": 16.4,
       "acum_v": 2,
@@ -27799,7 +27725,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 379,
+      "n": 378,
       "chrono_n": 91,
       "canon_score": 55.6,
       "acum_v": 6,
@@ -27875,7 +27801,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 380,
+      "n": 379,
       "chrono_n": 123,
       "canon_score": 8.3,
       "acum_v": 1,
@@ -27917,7 +27843,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 381,
+      "n": 380,
       "chrono_n": 146,
       "canon_score": 59.1,
       "acum_v": 7,
@@ -27991,7 +27917,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 382,
+      "n": 381,
       "chrono_n": 184,
       "canon_score": 59.1,
       "acum_v": 7,
@@ -28065,7 +27991,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 383,
+      "n": 382,
       "chrono_n": 178,
       "canon_score": 14.0,
       "acum_v": 1,
@@ -28123,7 +28049,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 384,
+      "n": 383,
       "chrono_n": 192,
       "canon_score": 60.2,
       "acum_v": 6,
@@ -28197,7 +28123,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 385,
+      "n": 384,
       "chrono_n": 194,
       "canon_score": 144.9,
       "acum_v": 17,
@@ -28280,7 +28206,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 386,
+      "n": 385,
       "chrono_n": 320,
       "canon_score": 188.1,
       "acum_v": 33,
@@ -28356,7 +28282,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 387,
+      "n": 386,
       "chrono_n": 261,
       "canon_score": 89.4,
       "acum_v": 3,
@@ -28416,7 +28342,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 388,
+      "n": 387,
       "chrono_n": 307,
       "canon_score": 126.1,
       "acum_v": 12,
@@ -28492,7 +28418,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 389,
+      "n": 388,
       "chrono_n": 362,
       "canon_score": 14.5,
       "acum_v": 1,
@@ -28551,7 +28477,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 390,
+      "n": 389,
       "chrono_n": 433,
       "canon_score": 97.3,
       "acum_v": 6,
@@ -28625,7 +28551,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 391,
+      "n": 390,
       "chrono_n": 458,
       "canon_score": 33.7,
       "acum_v": 3,
@@ -28677,7 +28603,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 392,
+      "n": 391,
       "chrono_n": 460,
       "canon_score": 53.3,
       "acum_v": 12,
@@ -28760,7 +28686,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 393,
+      "n": 392,
       "chrono_n": 461,
       "canon_score": 53.3,
       "acum_v": 12,
@@ -28843,7 +28769,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 394,
+      "n": 393,
       "chrono_n": 477,
       "canon_score": 20.7,
       "acum_v": 1,
@@ -28893,7 +28819,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 395,
+      "n": 394,
       "chrono_n": 472,
       "canon_score": 57.3,
       "acum_v": 8,
@@ -28948,7 +28874,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 396,
+      "n": 395,
       "chrono_n": 485,
       "canon_score": 24.7,
       "acum_v": 2,
@@ -29003,7 +28929,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 397,
+      "n": 396,
       "chrono_n": 497,
       "canon_score": 88.8,
       "acum_v": 4,
@@ -29058,7 +28984,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 398,
+      "n": 397,
       "chrono_n": 505,
       "canon_score": 8.2,
       "acum_v": 1,
@@ -29115,7 +29041,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 399,
+      "n": 398,
       "chrono_n": 508,
       "canon_score": 43.2,
       "acum_v": 4,
@@ -29182,7 +29108,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 400,
+      "n": 399,
       "chrono_n": 513,
       "canon_score": 96.5,
       "acum_v": 4,
@@ -29242,7 +29168,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 401,
+      "n": 400,
       "chrono_n": 514,
       "canon_score": 93.0,
       "acum_v": 5,
@@ -29318,7 +29244,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 402,
+      "n": 401,
       "chrono_n": 515,
       "canon_score": 39.4,
       "acum_v": 4,
@@ -29372,7 +29298,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 403,
+      "n": 402,
       "chrono_n": 516,
       "canon_score": 100.7,
       "acum_v": 6,
@@ -29432,7 +29358,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 404,
+      "n": 403,
       "chrono_n": 518,
       "canon_score": 30.4,
       "acum_v": 3,
@@ -29486,7 +29412,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 405,
+      "n": 404,
       "chrono_n": 519,
       "canon_score": 28.3,
       "acum_v": 2,
@@ -29538,7 +29464,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 406,
+      "n": 405,
       "chrono_n": 520,
       "canon_score": 142.8,
       "acum_v": 6,
@@ -29605,7 +29531,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 407,
+      "n": 406,
       "chrono_n": 521,
       "canon_score": 87.6,
       "acum_v": 2,
@@ -29674,7 +29600,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 408,
+      "n": 407,
       "chrono_n": 522,
       "canon_score": 153.5,
       "acum_v": 6,
@@ -29748,7 +29674,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 409,
+      "n": 408,
       "chrono_n": 512,
       "canon_score": 22.4,
       "acum_v": 1,
@@ -29824,7 +29750,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 410,
+      "n": 409,
       "chrono_n": 536,
       "canon_score": 44.1,
       "acum_v": 3,
@@ -29898,7 +29824,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 411,
+      "n": 410,
       "chrono_n": 541,
       "canon_score": 137.7,
       "acum_v": 13,
@@ -29975,6 +29901,80 @@ window.PLAYLIST_DATA = {
           "ch": "Tamar Giladi - Topic",
           "dur": "3:12",
           "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 411,
+      "chrono_n": 539,
+      "canon_score": 80.6,
+      "acum_v": 6,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 8: שירים אישיים וליריים",
+      "title": "שובי השולמית [ביצוע מקורי] (1988)",
+      "raw_title": "שובי השולמית",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1988",
+      "rec_year": "1988",
+      "song_year": "1988",
+      "year_src": "topic_album",
+      "decade": "1980s",
+      "vid": "8d9khSRpSkk",
+      "vtitle": "שובי השולמית",
+      "ch": "Matti Caspi - Topic",
+      "dur": "2:26",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מתי כספי",
+      "alb": "אחד לאחד",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: מתי כספי",
+      "co_creators": "לחן: מתי כספי",
+      "opening_line": "תני לי את ידך ואני אתן",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045590205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=2907"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032375"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "e3MTDjnGKRM",
+          "vtitle": "שובי השולמית - נעמי שמר\\מתי כספי",
+          "ch": "Matti Caspi - Official Youtube Channel",
+          "dur": "2:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "KQyqU-m09fo",
+          "vtitle": "מתי כספי ונעמי שמר - שובי השולמית",
+          "ch": "Guy Alon",
+          "dur": "2:21",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "qgyoXwMKJXg",
+          "vtitle": "נעמי שמר ומתי כספי בשיחה עם אהוד מנור והשיר שובי השולמית",
+          "ch": "ללי שמר",
+          "dur": "1:42",
+          "src": "direct_alternative"
         }
       ]
     },
@@ -55728,7 +55728,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי חגים, שבת ועונות",
       "short": "חגים ועונות",
       "desc": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-      "dur": "1:34 שע'",
+      "dur": "1:31 שע'",
       "vids": [
         "85QDrN6FB8Q",
         "V8CR6u84pXU",
@@ -55755,7 +55755,6 @@ window.PLAYLIST_DATA = {
         "Luu_LIPtx-M",
         "BBUtEBZLJFQ",
         "G5RVx22SVzs",
-        "8d9khSRpSkk",
         "KXjJoVHJsQw",
         "dgC-AI1O_a8",
         "-rGr-thBmjs",
@@ -59439,7 +59438,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900059",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004072",
-      "yt_vid": "sFbghpqy0Lo",
+      "yt_vid": "QKmscJgKCYs",
       "arch": false
     },
     {
@@ -59454,7 +59453,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987507",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833668502",
-      "yt_vid": "MMvUubXAI4Y",
+      "yt_vid": "ayGm66VtLMk",
       "arch": false
     },
     {
@@ -59469,7 +59468,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102967",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737762",
-      "yt_vid": "Im8ze1yI8Aw",
+      "yt_vid": "V2eI7l5c3nc",
       "arch": false
     },
     {
@@ -59484,7 +59483,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004042",
-      "yt_vid": "V2eI7l5c3nc",
+      "yt_vid": "dsZYpHVPjv0",
       "arch": false
     },
     {
@@ -59499,7 +59498,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088623",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621448752",
-      "yt_vid": "dsZYpHVPjv0",
+      "yt_vid": "QYW7YCydh3s",
       "arch": false
     },
     {
@@ -59514,7 +59513,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087780",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241182",
-      "yt_vid": "WBfuFYdOQT4",
+      "yt_vid": "Bujd3-vDfE8",
       "arch": false
     },
     {
@@ -59529,7 +59528,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011200030",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/741048372",
-      "yt_vid": "s0923q2OCPM",
+      "yt_vid": "X0EHaEth0TQ",
       "arch": false
     },
     {
@@ -59544,7 +59543,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102138",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521922",
-      "yt_vid": "X0EHaEth0TQ",
+      "yt_vid": "C-ZXUfY8c4U",
       "arch": false
     },
     {
@@ -59559,7 +59558,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1002400504",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2990357271",
-      "yt_vid": "0re6w_ZITxg",
+      "yt_vid": "SOOmGDRVIK8",
       "arch": false
     },
     {
@@ -59574,7 +59573,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001585",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862462",
-      "yt_vid": "-dNwuLchpWg",
+      "yt_vid": "WDQyD0VHt68",
       "arch": false
     },
     {
@@ -59589,7 +59588,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001879",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521932",
-      "yt_vid": "WDQyD0VHt68",
+      "yt_vid": "r97YIa4BDnM",
       "arch": false
     },
     {
@@ -59604,7 +59603,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087777",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241152",
-      "yt_vid": "r97YIa4BDnM",
+      "yt_vid": "3a8B5imZV8o",
       "arch": false
     },
     {
@@ -59619,7 +59618,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088727",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621697932",
-      "yt_vid": "7t6dTKHZY6U",
+      "yt_vid": "wONNxGvP9S4",
       "arch": false
     },
     {
@@ -59634,7 +59633,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200400",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78311939",
-      "yt_vid": "wONNxGvP9S4",
+      "yt_vid": "BAliJ1ieJrI",
       "arch": false
     },
     {
@@ -59649,7 +59648,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087773",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241112",
-      "yt_vid": "BAliJ1ieJrI",
+      "yt_vid": "wFYq_Is8wJk",
       "arch": false
     },
     {
@@ -59679,7 +59678,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002462",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621448452",
-      "yt_vid": "3f8E0O3culE",
+      "yt_vid": "eGrPQv3g9ps",
       "arch": false
     },
     {
@@ -59694,7 +59693,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004728",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404169872",
-      "yt_vid": "eGrPQv3g9ps",
+      "yt_vid": "kLf2ybtWLCI",
       "arch": false
     },
     {
@@ -59709,7 +59708,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001086237",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621449532",
-      "yt_vid": "kLf2ybtWLCI",
+      "yt_vid": "AnWiRbrejHg",
       "arch": false
     },
     {
@@ -59724,7 +59723,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1066500092",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/130785832",
-      "yt_vid": "yzSOpEPUXWw",
+      "yt_vid": "gkP9-OqJETY",
       "arch": false
     },
     {
@@ -59739,7 +59738,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987468",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660682",
-      "yt_vid": "gkP9-OqJETY",
+      "yt_vid": "61RF4uejHJE",
       "arch": false
     },
     {
@@ -59754,7 +59753,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1056900012",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/366023651",
-      "yt_vid": "61RF4uejHJE",
+      "yt_vid": "X3GCh50sW8A",
       "arch": false
     },
     {
@@ -59769,7 +59768,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987465",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660652",
-      "yt_vid": "X3GCh50sW8A",
+      "yt_vid": "n2t3bDiJcMk",
       "arch": false
     },
     {
@@ -59784,7 +59783,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005511",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/585270952",
-      "yt_vid": "n2t3bDiJcMk",
+      "yt_vid": "4gYlHwrMV50",
       "arch": false
     },
     {
@@ -59799,7 +59798,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010000739",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736246282",
-      "yt_vid": "4gYlHwrMV50",
+      "yt_vid": "Yd63Irvr-Q0",
       "arch": false
     },
     {
@@ -59814,7 +59813,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001742",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862482",
-      "yt_vid": "Yd63Irvr-Q0",
+      "yt_vid": "mzrn0p-yRSM",
       "arch": false
     },
     {
@@ -59829,7 +59828,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900074",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/643850422",
-      "yt_vid": "mzrn0p-yRSM",
+      "yt_vid": "0XHUVfPJlak",
       "arch": false
     },
     {
@@ -59859,7 +59858,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001900701",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/686490562",
-      "yt_vid": "tnNhOpq6MqI",
+      "yt_vid": "o9ElrJy3fmk",
       "arch": false
     },
     {
@@ -59874,7 +59873,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900053",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004012",
-      "yt_vid": "p3PIKVi8goc",
+      "yt_vid": "tBL2uGdMMZ4",
       "arch": false
     },
     {
@@ -59889,7 +59888,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003407",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1895485687",
-      "yt_vid": "tBL2uGdMMZ4",
+      "yt_vid": "bzLl7TH_VxQ",
       "arch": false
     },
     {
@@ -59904,7 +59903,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011097600",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1035012522",
-      "yt_vid": "sgMLsWRX7SI",
+      "yt_vid": "VaztQIe75Ns",
       "arch": false
     },
     {
@@ -59919,7 +59918,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001358",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911212",
-      "yt_vid": "VaztQIe75Ns",
+      "yt_vid": "JAh-XgpCIEo",
       "arch": false
     },
     {
@@ -59934,7 +59933,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003671",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911182",
-      "yt_vid": "JAh-XgpCIEo",
+      "yt_vid": "X-KSBs_Lsd8",
       "arch": false
     },
     {
@@ -59949,7 +59948,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005780",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911192",
-      "yt_vid": "X-KSBs_Lsd8",
+      "yt_vid": "PXL8ltjFDCk",
       "arch": false
     },
     {
@@ -59964,7 +59963,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001255",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911202",
-      "yt_vid": "PXL8ltjFDCk",
+      "yt_vid": "gpo_GVko6OA",
       "arch": false
     },
     {
@@ -59979,7 +59978,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002531",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911222",
-      "yt_vid": "gpo_GVko6OA",
+      "yt_vid": "nz7sT486EYw",
       "arch": false
     },
     {
@@ -59994,7 +59993,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004860",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911232",
-      "yt_vid": "nz7sT486EYw",
+      "yt_vid": "ORPN8djCQws",
       "arch": false
     },
     {
@@ -60009,7 +60008,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002370",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911252",
-      "yt_vid": "ORPN8djCQws",
+      "yt_vid": "ZYTJPE70ifA",
       "arch": false
     },
     {
@@ -60024,7 +60023,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002767",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911262",
-      "yt_vid": "ZYTJPE70ifA",
+      "yt_vid": "_FhoSjLL61A",
       "arch": false
     },
     {
@@ -60039,7 +60038,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001338",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398911162",
-      "yt_vid": "_FhoSjLL61A",
+      "yt_vid": "8d9khSRpSkk",
       "arch": false
     },
     {
