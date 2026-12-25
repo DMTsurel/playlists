@@ -25391,6 +25391,80 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 341,
+      "chrono_n": 539,
+      "canon_score": 80.6,
+      "acum_v": 6,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "שובי השולמית [ביצוע מקורי] (1988)",
+      "raw_title": "שובי השולמית",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1988",
+      "rec_year": "1988",
+      "song_year": "1988",
+      "year_src": "topic_album",
+      "decade": "1980s",
+      "vid": "8d9khSRpSkk",
+      "vtitle": "שובי השולמית",
+      "ch": "Matti Caspi - Topic",
+      "dur": "2:26",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "מתי כספי",
+      "alb": "אחד לאחד",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: מתי כספי",
+      "co_creators": "לחן: מתי כספי",
+      "opening_line": "תני לי את ידך ואני אתן",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045590205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=2907"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032375"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "e3MTDjnGKRM",
+          "vtitle": "שובי השולמית - נעמי שמר\\מתי כספי",
+          "ch": "Matti Caspi - Official Youtube Channel",
+          "dur": "2:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "KQyqU-m09fo",
+          "vtitle": "מתי כספי ונעמי שמר - שובי השולמית",
+          "ch": "Guy Alon",
+          "dur": "2:21",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "qgyoXwMKJXg",
+          "vtitle": "נעמי שמר ומתי כספי בשיחה עם אהוד מנור והשיר שובי השולמית",
+          "ch": "ללי שמר",
+          "dur": "1:42",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 342,
       "chrono_n": 454,
       "canon_score": 18.7,
       "acum_v": 3,
@@ -25440,7 +25514,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "עם זמרי ליווי"
     },
     {
-      "n": 342,
+      "n": 343,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
@@ -25514,7 +25588,66 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 343,
+      "n": 344,
+      "chrono_n": 669,
+      "canon_score": 6.2,
+      "acum_v": 0,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "ט\"ו באב [ביצוע: חבורת רננים] (שיר מ־1964)",
+      "raw_title": "ט\"ו באב",
+      "alt_titles": [
+        "טו באב"
+      ],
+      "ver_idx": 1,
+      "ver_total": 3,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1964",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "QKmscJgKCYs",
+      "vtitle": "ט\"ו באב - חבורת רננים - מילים-נעמי שמר-לחן- דובי זלצר",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "2:22",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "חבורת רננים",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: דובי זלצר",
+      "co_creators": "לחן: דובי זלצר",
+      "opening_line": "בט\"ו באב אל ההרים הללויה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043810205171/NLI"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "evAV9e6QUlI",
+          "vtitle": "שיר עד - הללויה (ט\"ו באב) - מילים: נעמי שמר | לחן: דובי זלצר | שירה: בני אמדורסקי, 1964",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "2:15",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "uITVQ8JRMg4",
+          "vtitle": "גאולה גיל - ט\"ו באב - שמר / זלצר",
+          "ch": "Shir Yafe",
+          "dur": "3:17",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 345,
       "chrono_n": 294,
       "canon_score": 27.4,
       "acum_v": 1,
@@ -25588,7 +25721,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 344,
+      "n": 346,
       "chrono_n": 381,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -25633,7 +25766,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 345,
+      "n": 347,
       "chrono_n": 382,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -25678,7 +25811,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 346,
+      "n": 348,
       "chrono_n": 553,
       "canon_score": 53.8,
       "acum_v": 12,
@@ -25756,7 +25889,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 347,
+      "n": 349,
       "chrono_n": 562,
       "canon_score": 71.3,
       "acum_v": 14,
@@ -25825,7 +25958,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 348,
+      "n": 350,
       "chrono_n": 248,
       "canon_score": 116.5,
       "acum_v": 3,
@@ -25899,7 +26032,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 349,
+      "n": 351,
       "chrono_n": 249,
       "canon_score": 126.7,
       "acum_v": 5,
@@ -25971,7 +26104,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 350,
+      "n": 352,
       "chrono_n": 459,
       "canon_score": 56.8,
       "acum_v": 5,
@@ -26045,7 +26178,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 351,
+      "n": 353,
       "chrono_n": 478,
       "canon_score": 27.3,
       "acum_v": 1,
@@ -26105,7 +26238,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 352,
+      "n": 354,
       "chrono_n": 538,
       "canon_score": 25.5,
       "acum_v": 3,
@@ -26168,7 +26301,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 353,
+      "n": 355,
       "chrono_n": 165,
       "canon_score": 20.6,
       "acum_v": 1,
@@ -26229,7 +26362,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 354,
+      "n": 356,
       "chrono_n": 226,
       "canon_score": 86.2,
       "acum_v": 7,
@@ -26312,7 +26445,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 355,
+      "n": 357,
       "chrono_n": 227,
       "canon_score": 86.2,
       "acum_v": 7,
@@ -26395,7 +26528,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 356,
+      "n": 358,
       "chrono_n": 296,
       "canon_score": 18.0,
       "acum_v": 0,
@@ -26449,7 +26582,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 357,
+      "n": 359,
       "chrono_n": 554,
       "canon_score": 18.8,
       "acum_v": 3,
@@ -26523,7 +26656,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 358,
+      "n": 360,
       "chrono_n": 383,
       "canon_score": 51.0,
       "acum_v": 7,
@@ -26603,7 +26736,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 359,
+      "n": 361,
       "chrono_n": 409,
       "canon_score": 143.6,
       "acum_v": 14,
@@ -26673,7 +26806,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 360,
+      "n": 362,
       "chrono_n": 417,
       "canon_score": 79.0,
       "acum_v": 0,
@@ -26733,7 +26866,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 361,
+      "n": 363,
       "chrono_n": 234,
       "canon_score": 6.3,
       "acum_v": 0,
@@ -26785,7 +26918,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 362,
+      "n": 364,
       "chrono_n": 632,
       "canon_score": 10.2,
       "acum_v": 2,
@@ -26833,7 +26966,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "ביצוע ביתי"
     },
     {
-      "n": 363,
+      "n": 365,
       "chrono_n": 308,
       "canon_score": 70.1,
       "acum_v": 2,
@@ -26906,7 +27039,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 364,
+      "n": 366,
       "chrono_n": 679,
       "canon_score": 58.7,
       "acum_v": 2,
@@ -26958,7 +27091,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 365,
+      "n": 367,
       "chrono_n": 84,
       "canon_score": 16.4,
       "acum_v": 2,
@@ -27016,7 +27149,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 366,
+      "n": 368,
       "chrono_n": 136,
       "canon_score": 22.7,
       "acum_v": 2,
@@ -27076,7 +27209,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 367,
+      "n": 369,
       "chrono_n": 255,
       "canon_score": 97.5,
       "acum_v": 4,
@@ -27139,7 +27272,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 368,
+      "n": 370,
       "chrono_n": 413,
       "canon_score": 20.5,
       "acum_v": 1,
@@ -27190,7 +27323,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 369,
+      "n": 371,
       "chrono_n": 225,
       "canon_score": 24.2,
       "acum_v": 2,
@@ -27264,7 +27397,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 370,
+      "n": 372,
       "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
@@ -27324,7 +27457,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 371,
+      "n": 373,
       "chrono_n": 231,
       "canon_score": 14.3,
       "acum_v": 1,
@@ -27373,7 +27506,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 372,
+      "n": 374,
       "chrono_n": 135,
       "canon_score": 22.8,
       "acum_v": 1,
@@ -27428,7 +27561,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 373,
+      "n": 375,
       "chrono_n": 232,
       "canon_score": 32.0,
       "acum_v": 6,
@@ -27505,7 +27638,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 374,
+      "n": 376,
       "chrono_n": 12,
       "canon_score": 6.1,
       "acum_v": 0,
@@ -27547,7 +27680,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 375,
+      "n": 377,
       "chrono_n": 81,
       "canon_score": 16.4,
       "acum_v": 2,
@@ -27599,7 +27732,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 376,
+      "n": 378,
       "chrono_n": 123,
       "canon_score": 8.3,
       "acum_v": 1,
@@ -27641,66 +27774,7 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 377,
-      "chrono_n": 669,
-      "canon_score": 6.2,
-      "acum_v": 0,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים",
-      "title": "ט\"ו באב [ביצוע: חבורת רננים] (שיר מ־1964)",
-      "raw_title": "ט\"ו באב",
-      "alt_titles": [
-        "טו באב"
-      ],
-      "ver_idx": 1,
-      "ver_total": 3,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1964",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "QKmscJgKCYs",
-      "vtitle": "ט\"ו באב - חבורת רננים - מילים-נעמי שמר-לחן- דובי זלצר",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "2:22",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "חבורת רננים",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: דובי זלצר",
-      "co_creators": "לחן: דובי זלצר",
-      "opening_line": "בט\"ו באב אל ההרים הללויה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043810205171/NLI"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "evAV9e6QUlI",
-          "vtitle": "שיר עד - הללויה (ט\"ו באב) - מילים: נעמי שמר | לחן: דובי זלצר | שירה: בני אמדורסקי, 1964",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "2:15",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "uITVQ8JRMg4",
-          "vtitle": "גאולה גיל - ט\"ו באב - שמר / זלצר",
-          "ch": "Shir Yafe",
-          "dur": "3:17",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 378,
+      "n": 379,
       "chrono_n": 500,
       "canon_score": 133.8,
       "acum_v": 11,
@@ -27767,7 +27841,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 379,
+      "n": 380,
       "chrono_n": 541,
       "canon_score": 137.7,
       "acum_v": 13,
@@ -27844,80 +27918,6 @@ window.PLAYLIST_DATA = {
           "ch": "Tamar Giladi - Topic",
           "dur": "3:12",
           "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 380,
-      "chrono_n": 539,
-      "canon_score": 80.6,
-      "acum_v": 6,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 8: מילות נעמי שמר ללחני מלחינים אחרים",
-      "title": "שובי השולמית [ביצוע מקורי] (1988)",
-      "raw_title": "שובי השולמית",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1988",
-      "year_src": "topic_album",
-      "decade": "1980s",
-      "vid": "8d9khSRpSkk",
-      "vtitle": "שובי השולמית",
-      "ch": "Matti Caspi - Topic",
-      "dur": "2:26",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "מתי כספי",
-      "alb": "אחד לאחד",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: מתי כספי",
-      "co_creators": "לחן: מתי כספי",
-      "opening_line": "תני לי את ידך ואני אתן",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045590205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=2907"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1032375"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "e3MTDjnGKRM",
-          "vtitle": "שובי השולמית - נעמי שמר\\מתי כספי",
-          "ch": "Matti Caspi - Official Youtube Channel",
-          "dur": "2:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "KQyqU-m09fo",
-          "vtitle": "מתי כספי ונעמי שמר - שובי השולמית",
-          "ch": "Guy Alon",
-          "dur": "2:21",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "qgyoXwMKJXg",
-          "vtitle": "נעמי שמר ומתי כספי בשיחה עם אהוד מנור והשיר שובי השולמית",
-          "ch": "ללי שמר",
-          "dur": "1:42",
-          "src": "direct_alternative"
         }
       ]
     },
@@ -55727,7 +55727,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי חגים, שבת ועונות",
       "short": "חגים ועונות",
       "desc": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-      "dur": "1:29 שע'",
+      "dur": "1:34 שע'",
       "vids": [
         "85QDrN6FB8Q",
         "V8CR6u84pXU",
@@ -55754,12 +55754,14 @@ window.PLAYLIST_DATA = {
         "Luu_LIPtx-M",
         "BBUtEBZLJFQ",
         "G5RVx22SVzs",
+        "8d9khSRpSkk",
         "KXjJoVHJsQw",
         "dgC-AI1O_a8",
         "-rGr-thBmjs",
         "_aoBikUYiBY",
         "SzfqrHxbpug",
         "sFbghpqy0Lo",
+        "QKmscJgKCYs",
         "vQjWwS6X7CI",
         "6OWfRHNgEtg"
       ],
@@ -59406,7 +59408,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%90%D7%A8%D7%A5-%D7%A8%D7%A2%D7%A9%D7%94/1456242649?i=1456242956&uo=4",
-      "yt_vid": "sFbghpqy0Lo",
+      "yt_vid": "SzfqrHxbpug",
       "arch": false
     },
     {
@@ -59421,7 +59423,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004595",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088312",
-      "yt_vid": "ITgt-B5IdFk",
+      "yt_vid": "sFbghpqy0Lo",
       "arch": false
     },
     {
@@ -59436,7 +59438,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900059",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004072",
-      "yt_vid": "MMvUubXAI4Y",
+      "yt_vid": "dGSCRDVe9NE",
       "arch": false
     },
     {
@@ -59451,7 +59453,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987507",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833668502",
-      "yt_vid": "QYW7YCydh3s",
+      "yt_vid": "V2eI7l5c3nc",
       "arch": false
     },
     {
@@ -59466,7 +59468,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102967",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737762",
-      "yt_vid": "Bujd3-vDfE8",
+      "yt_vid": "QYW7YCydh3s",
       "arch": false
     },
     {
@@ -59481,7 +59483,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004042",
-      "yt_vid": "A1BCQuWuvTE",
+      "yt_vid": "WBfuFYdOQT4",
       "arch": false
     },
     {
@@ -59496,7 +59498,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088623",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621448752",
-      "yt_vid": "2GD7HJfapWM",
+      "yt_vid": "Bujd3-vDfE8",
       "arch": false
     },
     {
@@ -59511,7 +59513,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087780",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241182",
-      "yt_vid": "JH-1IrNb_P4",
+      "yt_vid": "2GD7HJfapWM",
       "arch": false
     },
     {
@@ -59526,7 +59528,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011200030",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/741048372",
-      "yt_vid": "COoXTOZQYQ4",
+      "yt_vid": "X0EHaEth0TQ",
       "arch": false
     },
     {
@@ -59541,7 +59543,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102138",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521922",
-      "yt_vid": "mxCqvGI5iu0",
+      "yt_vid": "C-ZXUfY8c4U",
       "arch": false
     },
     {
@@ -59556,7 +59558,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1002400504",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2990357271",
-      "yt_vid": "WDQyD0VHt68",
+      "yt_vid": "SOOmGDRVIK8",
       "arch": false
     },
     {
@@ -59571,7 +59573,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001585",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862462",
-      "yt_vid": "3a8B5imZV8o",
+      "yt_vid": "WDQyD0VHt68",
       "arch": false
     },
     {
@@ -59586,7 +59588,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001879",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521932",
-      "yt_vid": "7t6dTKHZY6U",
+      "yt_vid": "r97YIa4BDnM",
       "arch": false
     },
     {
@@ -59601,7 +59603,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087777",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241152",
-      "yt_vid": "wONNxGvP9S4",
+      "yt_vid": "3a8B5imZV8o",
       "arch": false
     },
     {
@@ -59616,7 +59618,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088727",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621697932",
-      "yt_vid": "wFYq_Is8wJk",
+      "yt_vid": "wONNxGvP9S4",
       "arch": false
     },
     {
@@ -59631,7 +59633,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200400",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78311939",
-      "yt_vid": "1dAeJminXHM",
+      "yt_vid": "BAliJ1ieJrI",
       "arch": false
     },
     {
@@ -59646,7 +59648,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087773",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241112",
-      "yt_vid": "YMrwmCzH330",
+      "yt_vid": "wFYq_Is8wJk",
       "arch": false
     },
     {
