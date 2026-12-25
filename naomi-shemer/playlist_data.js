@@ -21940,8 +21940,8 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "orig_title": "Llorando se fue / Chorando se foi",
-      "orig_lang": "ספרדית / פורטוגזית"
+      "orig_title": "Llorando se fue",
+      "orig_lang": "ספרדית"
     },
     {
       "n": 287,
@@ -55341,7 +55341,7 @@ window.PLAYLIST_DATA = {
         "OBkMzEHYA3c": "גרמנית",
         "CYwiq1Uu5Ng": "יידיש",
         "oQLUlVqXkpo": "ספרדית",
-        "wcy425HOqro": "ספרדית / פורטוגזית",
+        "wcy425HOqro": "ספרדית",
         "9o-4qxrv584": "פורטוגזית",
         "KXjJoVHJsQw": "איטלקית",
         "YMdqSo7wMUk": "סיאמית / תאילנדית",
