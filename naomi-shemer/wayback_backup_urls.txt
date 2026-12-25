@@ -359,6 +359,10 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=277
 https://www.youtube.com/watch?v=g-477LqGTr4
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042080205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4683
+https://www.youtube.com/watch?v=A1BCQuWuvTE
+https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043150205171/NLI
+https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31931
+https://www.youtube.com/watch?v=2GD7HJfapWM
 https://www.youtube.com/watch?v=B7oZ2GPHhEU
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037128270205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=4447
@@ -865,10 +869,6 @@ https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=7819
 https://www.youtube.com/watch?v=Bujd3-vDfE8
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044670205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=20552
-https://www.youtube.com/watch?v=A1BCQuWuvTE
-https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043150205171/NLI
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=31931
-https://www.youtube.com/watch?v=2GD7HJfapWM
 https://www.youtube.com/watch?v=aNWtipsXBEc
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044660205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=8194
@@ -1230,6 +1230,7 @@ https://www.youtube.com/watch?v=DJFWTrj5sO8
 https://www.youtube.com/watch?v=AIvWs1y1jLc
 https://www.youtube.com/watch?v=T9Q-EXevnts
 https://www.youtube.com/watch?v=JAY_uZjqmIA
+https://www.youtube.com/watch?v=XIs2ZIJ2oZw
 https://www.youtube.com/watch?v=U-30oT8Nsww
 https://www.youtube.com/watch?v=4g6cymurqY0
 https://www.youtube.com/watch?v=XOJchlUhps0
@@ -1284,7 +1285,6 @@ https://www.youtube.com/watch?v=mpPxqJrum-M
 https://www.youtube.com/watch?v=3baTH55vISI
 https://www.youtube.com/watch?v=losUGtP6fxI
 https://www.youtube.com/watch?v=BncSM_l0_P8
-https://www.youtube.com/watch?v=XIs2ZIJ2oZw
 https://www.youtube.com/watch?v=gsf0t-VihvE
 https://www.youtube.com/watch?v=-xNyTz_yvRU
 https://www.youtube.com/watch?v=URuGgQXkQpQ
