@@ -25249,6 +25249,83 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 339,
+      "chrono_n": 351,
+      "canon_score": 108.2,
+      "acum_v": 8,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "title": "נצא השדה [ביצוע מקורי] (1975)",
+      "raw_title": "נצא השדה",
+      "alt_titles": [
+        "נצאה השדה",
+        "נצא השדה (מתוך שיר השירים)"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1975",
+      "year_src": "canonical_album",
+      "decade": "1970s",
+      "vid": "BBUtEBZLJFQ",
+      "vtitle": "נצא השדה",
+      "ch": "נעמי שמר - Topic",
+      "dur": "2:29",
+      "tier": "1_album_naomi",
+      "tier_label": "1. אלבום של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "כיצד שוברים חמסין (נעמי שמר) (#3)",
+      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
+      "alb_trk": 3,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר (עם מן המקורות)",
+      "co_creators": "עם מן המקורות",
+      "opening_line": "נצא השדה נלינה בכפרים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043130205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5626"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025585"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "pZrITCQOtag",
+          "vtitle": "נעמי שמר - נצא השדה",
+          "ch": "כאן | מוזיקה",
+          "dur": "1:33",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "vAT50nuKMh8",
+          "vtitle": "נצא השדה - שולי נתן",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "2:05",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "U8_oeeR-iyc",
+          "vtitle": "נצא השדה שולי נתן",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:03",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 340,
       "chrono_n": 262,
       "canon_score": 31.7,
       "acum_v": 6,
@@ -25313,7 +25390,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 340,
+      "n": 341,
       "chrono_n": 454,
       "canon_score": 18.7,
       "acum_v": 3,
@@ -25363,7 +25440,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "עם זמרי ליווי"
     },
     {
-      "n": 341,
+      "n": 342,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
@@ -25437,7 +25514,7 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 342,
+      "n": 343,
       "chrono_n": 294,
       "canon_score": 27.4,
       "acum_v": 1,
@@ -25506,83 +25583,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "Песня «ПЕСНЬ ДЕБОРЫ» 1972 \"ארץ רעשה\" \\ Наоми Шемер נעמי שמר \\ с иврита М.Польский \\ СД-МК",
           "ch": "Михаил Польский: аудиокниги, творч.встречи, песни",
           "dur": "3:59",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 343,
-      "chrono_n": 351,
-      "canon_score": 108.2,
-      "acum_v": 8,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
-      "title": "נצא השדה [ביצוע מקורי] (1975)",
-      "raw_title": "נצא השדה",
-      "alt_titles": [
-        "נצאה השדה",
-        "נצא השדה (מתוך שיר השירים)"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1975",
-      "year_src": "canonical_album",
-      "decade": "1970s",
-      "vid": "BBUtEBZLJFQ",
-      "vtitle": "נצא השדה",
-      "ch": "נעמי שמר - Topic",
-      "dur": "2:29",
-      "tier": "1_album_naomi",
-      "tier_label": "1. אלבום של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "כיצד שוברים חמסין (נעמי שמר) (#3)",
-      "alb_group": "כיצד שוברים חמסין (נעמי שמר)",
-      "alb_trk": 3,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר (עם מן המקורות)",
-      "co_creators": "עם מן המקורות",
-      "opening_line": "נצא השדה נלינה בכפרים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043130205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5626"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1025585"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "pZrITCQOtag",
-          "vtitle": "נעמי שמר - נצא השדה",
-          "ch": "כאן | מוזיקה",
-          "dur": "1:33",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "vAT50nuKMh8",
-          "vtitle": "נצא השדה - שולי נתן",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "2:05",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "U8_oeeR-iyc",
-          "vtitle": "נצא השדה שולי נתן",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:03",
           "src": "direct_alternative"
         }
       ]
@@ -55727,7 +55727,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי חגים, שבת ועונות",
       "short": "חגים ועונות",
       "desc": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-      "dur": "1:27 שע'",
+      "dur": "1:29 שע'",
       "vids": [
         "85QDrN6FB8Q",
         "V8CR6u84pXU",
@@ -55752,6 +55752,7 @@ window.PLAYLIST_DATA = {
         "9XgKm2xg3iA",
         "ydCddPTqZmo",
         "Luu_LIPtx-M",
+        "BBUtEBZLJFQ",
         "G5RVx22SVzs",
         "KXjJoVHJsQw",
         "dgC-AI1O_a8",
@@ -59390,7 +59391,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987466",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660662",
-      "yt_vid": "SzfqrHxbpug",
+      "yt_vid": "G5RVx22SVzs",
       "arch": false
     },
     {
@@ -59405,7 +59406,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%90%D7%A8%D7%A5-%D7%A8%D7%A2%D7%A9%D7%94/1456242649?i=1456242956&uo=4",
-      "yt_vid": "ITgt-B5IdFk",
+      "yt_vid": "sFbghpqy0Lo",
       "arch": false
     },
     {
@@ -59420,7 +59421,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004595",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088312",
-      "yt_vid": "BBUtEBZLJFQ",
+      "yt_vid": "ITgt-B5IdFk",
       "arch": false
     },
     {

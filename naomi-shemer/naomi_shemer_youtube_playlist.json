@@ -40969,372 +40969,6 @@
     },
     {
       "index": 339,
-      "title": "גדי מן ההגדה",
-      "alt_titles": [
-        "גדי אחד",
-        "הגדי מן הההגדה",
-        "גדי מן הההגדה",
-        "הגדי מן ההגדה"
-      ],
-      "opening_line": "גדי אחד גדי אחד אבא לי קנה",
-      "year": "1971",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "performer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators_heb": "מילים: נתן אלתרמן",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043230205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18413"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007956"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "נעמי שמר",
-        "דודו פישר והדודאים",
-        "יוסי בנאי",
-        "יזהר כהן ורביעיית ניסן"
-      ],
-      "catalog_albums": [
-        "יש לי חבר",
-        "נעמי שמר - ספר ארבע",
-        "שירונט"
-      ],
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "selected_video": {
-        "video_id": "G5RVx22SVzs",
-        "url": "https://www.youtube.com/watch?v=G5RVx22SVzs",
-        "video_title": "שיר עד - הגדי מן ההגדה - מילים: נתן אלתרמן | לחן: נעמי שמר | שירה: נעמי שמר, 1971 - Naomi Shemer",
-        "channel": "שיר עד - Shir Ad",
-        "duration": "2:31",
-        "description": "מזהה יוטיוב מתוך מאגרי נעמי שמר (אקו\"ם / סטריאו ומונו / פזמונט)",
-        "tier": "3_naomi_performance",
-        "tier_label": "3. ביצוע של נעמי שמר",
-        "matched_performer": "נעמי שמר",
-        "matched_album": "",
-        "score": 2890
-      },
-      "alternative_videos": [
-        {
-          "video_id": "rB1MfQi3_Dg",
-          "url": "https://www.youtube.com/watch?v=rB1MfQi3_Dg",
-          "video_title": "גדי אחד - נעמי שמר",
-          "channel": "נעמי שמר - יש לי חבר",
-          "duration": "2:12",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 262,
-      "canonical_score": 31.7,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 6,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1971",
-      "recording_year": "1971",
-      "year_source": "video_title",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 340,
-      "title": "ימי הענבים",
-      "alt_titles": [
-        "ימי ענבים"
-      ],
-      "opening_line": "ימי הענבים ימי הענבים לי אין ולא יהיו ימים יותר טובים",
-      "year": "1981",
-      "album_group": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491780205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017482"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "דודו ברק",
-        "נעמי שמר",
-        "אושיק לוי"
-      ],
-      "catalog_albums": [
-        "מועצת פירות",
-        "נעמי שמר - ספר גימל"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "SzfqrHxbpug",
-        "url": "https://www.youtube.com/watch?v=SzfqrHxbpug",
-        "video_title": "10 yemei ha'anavim/ Naomi Shemer, Oshik Levi.ימי הענבים נעמי שמר אושיק לוי",
-        "channel": "Raanan Shefa",
-        "duration": "3:24",
-        "description": "נכתב במיוחד לתכנית הטלוויזיה ימי ימי סיוון ב1981 Written especially for the Yemi Nisan TV show in the spring of 1981 Lyrics & music by ...",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "אושיק לוי ונעמי שמר",
-        "matched_album": "",
-        "score": 1680,
-        "performer_detail": "עם זמרי ליווי"
-      },
-      "alternative_videos": [],
-      "chrono_index": 454,
-      "canonical_score": 18.7,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1981",
-      "recording_year": "1981",
-      "year_source": "archive_desc",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 341,
-      "title": "הכלייזמרים בצפת",
-      "alt_titles": [
-        "הכלייזמרים מצפת",
-        "הכליזמרים בצפת",
-        "כלייזמרים בצפת",
-        "הכליזמרים",
-        "כליזמרים",
-        "כליזמרים חוזרים הכליזמרים בצפת"
-      ],
-      "opening_line": "הכליזמרים חוזרים הכליזמרים בצפת",
-      "year": "1990",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042280205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18402"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011296"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "צמד רעים",
-        "חבורת הזמר צפת"
-      ],
-      "catalog_albums": [
-        "מה יביא לי המחר",
-        "נעמי שמר - ספר ארבע"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "sFbghpqy0Lo",
-        "url": "https://www.youtube.com/watch?v=sFbghpqy0Lo",
-        "video_title": "הכלייזמרים בצפת  | צמד רעים | מה יביא לי המחר | עיבוד: ננסי ברנדס",
-        "channel": "ננסי ברנדס הערוץ הרשמי",
-        "duration": "2:33",
-        "description": "ברוכים הבאים לערוץ הרשמי של ננסי ברנדס Welcome to the official channel of Nansi Brandes.",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "צמד רעים",
-        "matched_album": "",
-        "score": 1871
-      },
-      "alternative_videos": [
-        {
-          "video_id": "yXrANPI5Z1Q",
-          "url": "https://www.youtube.com/watch?v=yXrANPI5Z1Q",
-          "video_title": "הכלייזמרים בצפת  - צמד רעים (מתוך האלבום \"מה יביא לי המחר?\")",
-          "channel": "צמד רעים Duo Reim",
-          "duration": "2:33",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "111jDVtf-GQ",
-          "url": "https://www.youtube.com/watch?v=111jDVtf-GQ",
-          "video_title": "הכלייזמרים חוזרים - צמד רעים (קליפ, מילים ולחן: נעמי שמר)",
-          "channel": "צמד רעים Duo Reim",
-          "duration": "2:46",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 555,
-      "canonical_score": 24.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1990",
-      "recording_year": "1990",
-      "year_source": "manual_verified",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 342,
-      "title": "ארץ רעשה",
-      "alt_titles": [],
-      "opening_line": "בצאתך משעיר בצעדך משדה אדום",
-      "year": "1972",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: מן המקורות",
-      "co_creators_heb": "מילים: מן המקורות",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043270205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18806"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004743"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "pizmonet",
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת פיקוד הדרום"
-      ],
-      "catalog_albums": [
-        "להקת פיקוד דרום - זמר בדרום/מעוז א",
-        "שירונט"
-      ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "selected_video": {
-        "video_id": "ITgt-B5IdFk",
-        "url": "https://www.youtube.com/watch?v=ITgt-B5IdFk",
-        "video_title": "ארץ רעשה",
-        "channel": "Lehakat Pikud Darom - Topic",
-        "duration": "2:25",
-        "description": "Provided to YouTube by mBox ארץ רעשה · Lehakat Pikud Darom מדרום תיפתח הטובה ℗ 1972 Hed Arzi Ltd. Auto-generated by ...",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-        "matched_performer": "להקת פיקוד הדרום",
-        "matched_album": "",
-        "score": 3931
-      },
-      "alternative_videos": [
-        {
-          "video_id": "PD7tRktLJww",
-          "url": "https://www.youtube.com/watch?v=PD7tRktLJww",
-          "video_title": "ארץ רעשה - להקת פיקוד דרום",
-          "channel": "אורי קריב - הערוץ הרשמי",
-          "duration": "2:25",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "0ZOjEgmStK8",
-          "url": "https://www.youtube.com/watch?v=0ZOjEgmStK8",
-          "video_title": "ארץ רעשה - להקת פיקוד הדרום (נעמי שמר)",
-          "channel": "ברק פז",
-          "duration": "2:26",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "Dva5npsSZpY",
-          "url": "https://www.youtube.com/watch?v=Dva5npsSZpY",
-          "video_title": "Песня «ПЕСНЬ ДЕБОРЫ» 1972 \"ארץ רעשה\" \\ Наоми Шемер נעמי שמר \\ с иврита М.Польский \\ СД-МК",
-          "channel": "Михаил Польский: аудиокниги, творч.встречи, песни",
-          "duration": "3:59",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 294,
-      "canonical_score": 27.4,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 1,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1972",
-      "recording_year": "1972",
-      "year_source": "topic_album",
-      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
-    },
-    {
-      "index": 343,
       "title": "נצא השדה",
       "alt_titles": [
         "נצאה השדה",
@@ -41455,6 +41089,372 @@
       "song_year": "1975",
       "recording_year": "1975",
       "year_source": "canonical_album",
+      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
+    },
+    {
+      "index": 340,
+      "title": "גדי מן ההגדה",
+      "alt_titles": [
+        "גדי אחד",
+        "הגדי מן הההגדה",
+        "גדי מן הההגדה",
+        "הגדי מן ההגדה"
+      ],
+      "opening_line": "גדי אחד גדי אחד אבא לי קנה",
+      "year": "1971",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "performer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators_heb": "מילים: נתן אלתרמן",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043230205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18413"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1007956"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "דודו פישר והדודאים",
+        "יוסי בנאי",
+        "יזהר כהן ורביעיית ניסן"
+      ],
+      "catalog_albums": [
+        "יש לי חבר",
+        "נעמי שמר - ספר ארבע",
+        "שירונט"
+      ],
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "selected_video": {
+        "video_id": "G5RVx22SVzs",
+        "url": "https://www.youtube.com/watch?v=G5RVx22SVzs",
+        "video_title": "שיר עד - הגדי מן ההגדה - מילים: נתן אלתרמן | לחן: נעמי שמר | שירה: נעמי שמר, 1971 - Naomi Shemer",
+        "channel": "שיר עד - Shir Ad",
+        "duration": "2:31",
+        "description": "מזהה יוטיוב מתוך מאגרי נעמי שמר (אקו\"ם / סטריאו ומונו / פזמונט)",
+        "tier": "3_naomi_performance",
+        "tier_label": "3. ביצוע של נעמי שמר",
+        "matched_performer": "נעמי שמר",
+        "matched_album": "",
+        "score": 2890
+      },
+      "alternative_videos": [
+        {
+          "video_id": "rB1MfQi3_Dg",
+          "url": "https://www.youtube.com/watch?v=rB1MfQi3_Dg",
+          "video_title": "גדי אחד - נעמי שמר",
+          "channel": "נעמי שמר - יש לי חבר",
+          "duration": "2:12",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 262,
+      "canonical_score": 31.7,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 6,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1971",
+      "recording_year": "1971",
+      "year_source": "video_title",
+      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
+    },
+    {
+      "index": 341,
+      "title": "ימי הענבים",
+      "alt_titles": [
+        "ימי ענבים"
+      ],
+      "opening_line": "ימי הענבים ימי הענבים לי אין ולא יהיו ימים יותר טובים",
+      "year": "1981",
+      "album_group": "תוכנית הטלוויזיה \"ימי סיוון\" (1981)",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491780205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017482"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "דודו ברק",
+        "נעמי שמר",
+        "אושיק לוי"
+      ],
+      "catalog_albums": [
+        "מועצת פירות",
+        "נעמי שמר - ספר גימל"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "SzfqrHxbpug",
+        "url": "https://www.youtube.com/watch?v=SzfqrHxbpug",
+        "video_title": "10 yemei ha'anavim/ Naomi Shemer, Oshik Levi.ימי הענבים נעמי שמר אושיק לוי",
+        "channel": "Raanan Shefa",
+        "duration": "3:24",
+        "description": "נכתב במיוחד לתכנית הטלוויזיה ימי ימי סיוון ב1981 Written especially for the Yemi Nisan TV show in the spring of 1981 Lyrics & music by ...",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "אושיק לוי ונעמי שמר",
+        "matched_album": "",
+        "score": 1680,
+        "performer_detail": "עם זמרי ליווי"
+      },
+      "alternative_videos": [],
+      "chrono_index": 454,
+      "canonical_score": 18.7,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 3,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1981",
+      "recording_year": "1981",
+      "year_source": "archive_desc",
+      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
+    },
+    {
+      "index": 342,
+      "title": "הכלייזמרים בצפת",
+      "alt_titles": [
+        "הכלייזמרים מצפת",
+        "הכליזמרים בצפת",
+        "כלייזמרים בצפת",
+        "הכליזמרים",
+        "כליזמרים",
+        "כליזמרים חוזרים הכליזמרים בצפת"
+      ],
+      "opening_line": "הכליזמרים חוזרים הכליזמרים בצפת",
+      "year": "1990",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042280205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18402"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1011296"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "צמד רעים",
+        "חבורת הזמר צפת"
+      ],
+      "catalog_albums": [
+        "מה יביא לי המחר",
+        "נעמי שמר - ספר ארבע"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "sFbghpqy0Lo",
+        "url": "https://www.youtube.com/watch?v=sFbghpqy0Lo",
+        "video_title": "הכלייזמרים בצפת  | צמד רעים | מה יביא לי המחר | עיבוד: ננסי ברנדס",
+        "channel": "ננסי ברנדס הערוץ הרשמי",
+        "duration": "2:33",
+        "description": "ברוכים הבאים לערוץ הרשמי של ננסי ברנדס Welcome to the official channel of Nansi Brandes.",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "צמד רעים",
+        "matched_album": "",
+        "score": 1871
+      },
+      "alternative_videos": [
+        {
+          "video_id": "yXrANPI5Z1Q",
+          "url": "https://www.youtube.com/watch?v=yXrANPI5Z1Q",
+          "video_title": "הכלייזמרים בצפת  - צמד רעים (מתוך האלבום \"מה יביא לי המחר?\")",
+          "channel": "צמד רעים Duo Reim",
+          "duration": "2:33",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "111jDVtf-GQ",
+          "url": "https://www.youtube.com/watch?v=111jDVtf-GQ",
+          "video_title": "הכלייזמרים חוזרים - צמד רעים (קליפ, מילים ולחן: נעמי שמר)",
+          "channel": "צמד רעים Duo Reim",
+          "duration": "2:46",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 555,
+      "canonical_score": 24.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 3,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1990",
+      "recording_year": "1990",
+      "year_source": "manual_verified",
+      "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
+    },
+    {
+      "index": 343,
+      "title": "ארץ רעשה",
+      "alt_titles": [],
+      "opening_line": "בצאתך משעיר בצעדך משדה אדום",
+      "year": "1972",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: מן המקורות",
+      "co_creators_heb": "מילים: מן המקורות",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043270205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18806"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004743"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "pizmonet",
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת פיקוד הדרום"
+      ],
+      "catalog_albums": [
+        "להקת פיקוד דרום - זמר בדרום/מעוז א",
+        "שירונט"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "ITgt-B5IdFk",
+        "url": "https://www.youtube.com/watch?v=ITgt-B5IdFk",
+        "video_title": "ארץ רעשה",
+        "channel": "Lehakat Pikud Darom - Topic",
+        "duration": "2:25",
+        "description": "Provided to YouTube by mBox ארץ רעשה · Lehakat Pikud Darom מדרום תיפתח הטובה ℗ 1972 Hed Arzi Ltd. Auto-generated by ...",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "להקת פיקוד הדרום",
+        "matched_album": "",
+        "score": 3931
+      },
+      "alternative_videos": [
+        {
+          "video_id": "PD7tRktLJww",
+          "url": "https://www.youtube.com/watch?v=PD7tRktLJww",
+          "video_title": "ארץ רעשה - להקת פיקוד דרום",
+          "channel": "אורי קריב - הערוץ הרשמי",
+          "duration": "2:25",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "0ZOjEgmStK8",
+          "url": "https://www.youtube.com/watch?v=0ZOjEgmStK8",
+          "video_title": "ארץ רעשה - להקת פיקוד הדרום (נעמי שמר)",
+          "channel": "ברק פז",
+          "duration": "2:26",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Dva5npsSZpY",
+          "url": "https://www.youtube.com/watch?v=Dva5npsSZpY",
+          "video_title": "Песня «ПЕСНЬ ДЕБОРЫ» 1972 \"ארץ רעשה\" \\ Наоми Шемер נעמי שמר \\ с иврита М.Польский \\ СД-МК",
+          "channel": "Михаил Польский: аудиокниги, творч.встречи, песни",
+          "duration": "3:59",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 294,
+      "canonical_score": 27.4,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 1,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1972",
+      "recording_year": "1972",
+      "year_source": "topic_album",
       "layer2_chapter": "פרק 6: חגים, שבת ומקורות"
     },
     {
