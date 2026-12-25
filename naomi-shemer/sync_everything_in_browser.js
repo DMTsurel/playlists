@@ -1801,6 +1801,7 @@
                 actions: [
                   { action: "ACTION_SET_PLAYLIST_NAME", playlistName: col.title },
                   { action: "ACTION_SET_PLAYLIST_DESCRIPTION", playlistDescription: col.description },
+                  { action: "ACTION_SET_PLAYLIST_PRIVACY", playlistPrivacy: "PUBLIC" },
                 ]
               });
             } catch (e) {}
@@ -1853,7 +1854,7 @@
         const createRes = await ytPost("/youtubei/v1/playlist/create", {
           title: col.title,
           description: col.description,
-          privacyStatus: "UNLISTED"
+          privacyStatus: "PUBLIC"
         });
         plId = createRes.playlistId;
         if (!plId) throw new Error("לא התקבל playlistId מיוטיוב");

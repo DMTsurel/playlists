@@ -515,7 +515,7 @@ def generate_browser_scripts(matched_entries: list[dict[str, Any]], cfg: Compose
   const createRes = await ytPost("/youtubei/v1/playlist/create", {{
     title: PLAYLIST_TITLE,
     description: PLAYLIST_DESC,
-    privacyStatus: "UNLISTED"
+    privacyStatus: "PUBLIC"
   }});
 
   const playlistId = createRes.playlistId;

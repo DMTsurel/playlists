@@ -41,7 +41,7 @@ def upload_composer_via_cookies(
     slug: str,
     cookies_file: str | Path,
     *,
-    privacy: str = "UNLISTED",
+    privacy: str = "PUBLIC",
     composer_dir: Path | None = None,
 ) -> str:
     """Create and populate a YouTube playlist using InnerTube SAPISIDHASH and Netscape cookies.txt."""
@@ -124,7 +124,7 @@ def upload_composer_via_oauth(
     slug: str,
     *,
     client_secret: Path | None = None,
-    privacy: str = "unlisted",
+    privacy: str = "public",
     composer_dir: Path | None = None,
 ) -> str:
     """Create and resume-upload a YouTube playlist using official YouTube Data API v3 + OAuth 2.0."""

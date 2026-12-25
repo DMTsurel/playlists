@@ -112,7 +112,7 @@ def main() -> int:
     p_up.add_argument("--cookies", help="Path to Netscape/Mozilla cookies.txt")
     p_up.add_argument("--oauth", action="store_true", help="Use official YouTube Data API v3 + OAuth 2.0")
     p_up.add_argument("--client-secret", help="Optional path to client_secret.json (for --oauth)")
-    p_up.add_argument("--privacy", default="unlisted", help="Playlist privacy status (unlisted/public/private)")
+    p_up.add_argument("--privacy", default="public", help="Playlist privacy status (public/unlisted/private)")
 
     p_vy = sub.add_parser("verify-years", help="Cross-verify song_year + recording_year across sources and metadata")
     p_vy.add_argument("slug", help="Composer slug")

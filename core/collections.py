@@ -430,7 +430,7 @@ def _render_collection_create_js(
   const createRes = await ytPost("/youtubei/v1/playlist/create", {{
     title: PLAYLIST_TITLE,
     description: PLAYLIST_DESC,
-    privacyStatus: "UNLISTED"
+    privacyStatus: "PUBLIC"
   }});
 
   const playlistId = createRes.playlistId;
@@ -816,6 +816,7 @@ def _render_sync_all_collections_js(
                 actions: [
                   {{ action: "ACTION_SET_PLAYLIST_NAME", playlistName: col.title }},
                   {{ action: "ACTION_SET_PLAYLIST_DESCRIPTION", playlistDescription: col.description }},
+                  {{ action: "ACTION_SET_PLAYLIST_PRIVACY", playlistPrivacy: "PUBLIC" }},
                 ]
               }});
             }} catch (e) {{}}
@@ -868,7 +869,7 @@ def _render_sync_all_collections_js(
         const createRes = await ytPost("/youtubei/v1/playlist/create", {{
           title: col.title,
           description: col.description,
-          privacyStatus: "UNLISTED"
+          privacyStatus: "PUBLIC"
         }});
         plId = createRes.playlistId;
         if (!plId) throw new Error("לא התקבל playlistId מיוטיוב");
