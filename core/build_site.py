@@ -1348,7 +1348,7 @@ def _render_player_html(
         <h3 class="modal-section-title">מבנה האוסף ומקורות</h3>
         <ul class="modal-list">
           <li>נתוני השירים, הקרדיטים והשנים אומתו מול <strong>אקו&quot;ם</strong>, <strong>הספרייה הלאומית</strong> (בית לזמר העברי), <strong>שירונט</strong>, <strong>זמרשת</strong>, <strong>ויקיפדיה</strong>, <strong>סטריאו ומונו</strong>, <strong>פזמונט</strong>, <strong>Discogs</strong> ו־<strong>MusicBrainz</strong>.</li>
-          <li>הסדר הראשי מחלק בין <strong>קלאסיקות מובילות</strong>, <strong>שאר השירים</strong> (9 פרקים לפי נושא), <strong>ביצועים נוספים</strong> ו<strong>תוכניות טלוויזיה מלאות</strong> - וניתן לעבור גם למיון כרונולוגי, לפי אלבום או תפוצה.</li>
+          <li>הסדר הראשי מחלק בין <strong>קלאסיקות מובילות</strong>, <strong>שאר השירים</strong> (8 פרקים לפי נושא), <strong>ביצועים נוספים</strong> ו<strong>תוכניות טלוויזיה מלאות</strong> - וניתן לעבור גם למיון כרונולוגי, לפי אלבום או תפוצה.</li>
           {about_collections_li}
           <li>בדיקת תקינות אוטומטית עוקבת אחר קישורי YouTube ושומרת גיבויים חלופיים למניעת היעלמות שירים.</li>
         </ul>

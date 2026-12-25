@@ -56,7 +56,7 @@ window.PLAYLIST_DATA = {
           "p2"
         ],
         "short": "שאר השירים",
-        "title": "שאר השירים - 9 פרקים לפי נושא"
+        "title": "שאר השירים - 8 פרקים לפי נושא"
       },
       {
         "id": "extras",
@@ -30925,13 +30925,73 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 427,
+      "chrono_n": 637,
+      "canon_score": 10.2,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 8: שירים אישיים וליריים",
+      "title": "אוניית הכאב (2014)",
+      "raw_title": "אוניית הכאב",
+      "alt_titles": [
+        "אוניית כאב",
+        "אניית כאב"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2014",
+      "rec_year": "2014",
+      "song_year": "",
+      "year_src": "existing_curated",
+      "decade": "1990s+",
+      "vid": "K1DBCpPxqeM",
+      "vtitle": "שלמה גרוניך מבצע לראשונה את השיר אניית כאב",
+      "ch": "מועצה אזורית עמק יזרעאל",
+      "dur": "4:47",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "שלמה גרוניך",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_only",
+      "role_label": "מילים: נעמי שמר · לחן: שלמה גרוניך",
+      "co_creators": "לחן: שלמה גרוניך",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1376250"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "gHzMFPiE8MA",
+          "vtitle": "\\",
+          "ch": "ידיעות אחרונות",
+          "dur": "3:06",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "E3z4DUeGifQ",
+          "vtitle": "אוניית הכאב (מלים: נעמי שמר, לחן: שלמה גרוניך)",
+          "ch": "Talila Eliram",
+          "dur": "2:41",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 428,
       "chrono_n": 650,
       "canon_score": 20.3,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 9: שירים שהולחנו לאחר מותה",
+      "ch_lbl": "פרק 8: שירים אישיים וליריים",
       "title": "פרידה (2020)",
       "raw_title": "פרידה",
       "alt_titles": [],
@@ -30988,66 +31048,6 @@ window.PLAYLIST_DATA = {
           "vtitle": "טל סונדק ומריאן מילר - מילת פרידה (קליפ)",
           "ch": "Tal Sondak",
           "dur": "3:41",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 428,
-      "chrono_n": 637,
-      "canon_score": 10.2,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 9: שירים שהולחנו לאחר מותה",
-      "title": "אוניית הכאב (2014)",
-      "raw_title": "אוניית הכאב",
-      "alt_titles": [
-        "אוניית כאב",
-        "אניית כאב"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2014",
-      "rec_year": "2014",
-      "song_year": "",
-      "year_src": "existing_curated",
-      "decade": "1990s+",
-      "vid": "K1DBCpPxqeM",
-      "vtitle": "שלמה גרוניך מבצע לראשונה את השיר אניית כאב",
-      "ch": "מועצה אזורית עמק יזרעאל",
-      "dur": "4:47",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "שלמה גרוניך",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_only",
-      "role_label": "מילים: נעמי שמר · לחן: שלמה גרוניך",
-      "co_creators": "לחן: שלמה גרוניך",
-      "opening_line": "",
-      "links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1376250"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "gHzMFPiE8MA",
-          "vtitle": "\\",
-          "ch": "ידיעות אחרונות",
-          "dur": "3:06",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "E3z4DUeGifQ",
-          "vtitle": "אוניית הכאב (מלים: נעמי שמר, לחן: שלמה גרוניך)",
-          "ch": "Talila Eliram",
-          "dur": "2:41",
           "src": "direct_alternative"
         }
       ]
