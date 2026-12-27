@@ -55728,7 +55728,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי חגים, שבת ועונות",
       "short": "חגים ועונות",
       "desc": "שירי חגים, שבת ועונות השנה של נעמי שמר - מסודרים לאורך מעגל השנה העברי, מראש השנה ותשרי ועד סוף הקיץ.",
-      "dur": "1:31 שע'",
+      "dur": "1:36 שע'",
       "vids": [
         "85QDrN6FB8Q",
         "V8CR6u84pXU",
@@ -55754,6 +55754,8 @@ window.PLAYLIST_DATA = {
         "ydCddPTqZmo",
         "Luu_LIPtx-M",
         "BBUtEBZLJFQ",
+        "aDZqwcq7eVI",
+        "B0EO7nYCdu0",
         "G5RVx22SVzs",
         "KXjJoVHJsQw",
         "dgC-AI1O_a8",
