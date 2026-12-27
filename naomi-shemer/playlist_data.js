@@ -31060,6 +31060,377 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 429,
+      "chrono_n": 200,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: עדנה גורן] (1967)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 3,
+      "ver_total": 9,
+      "year": "1967",
+      "rec_year": "1967",
+      "song_year": "1967",
+      "year_src": "archive_desc",
+      "decade": "1960s",
+      "vid": "NMoPmpCcjqU",
+      "vtitle": "ירושלים של זהב - עדנה גורן",
+      "ch": "דוד קריבושי - הערוץ הרשמי",
+      "dur": "4:01",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "עדנה גורן",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "XR0qv9Y6QV8",
+          "vtitle": "עדנה גורן ירושלים של זהב",
+          "ch": "Israeli Classics קלאסיקה ישראלית",
+          "dur": "4:01",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "עיבוד: דוד קריבושי"
+    },
+    {
+      "n": 430,
+      "chrono_n": 222,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: אריק איינשטיין] (1968)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 4,
+      "ver_total": 9,
+      "year": "1968",
+      "rec_year": "1968",
+      "song_year": "1967",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "fCi5ISYIy1U",
+      "vtitle": "אריק איינשטיין - ירושלים של זהב",
+      "ch": "אריק איינשטיין | NMC",
+      "dur": "3:49",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "אריק איינשטיין",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "_Xdn0wodpmo",
+          "vtitle": "אריק איינשטיין שיר מספר 159 - ירושלים של זהב. תקליטון אני מרגיש כמו מלך 1967",
+          "ch": "אבי דבש",
+          "dur": "3:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 431,
+      "chrono_n": 528,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: הגבעטרון] (1988)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 5,
+      "ver_total": 9,
+      "year": "1988",
+      "rec_year": "1988",
+      "song_year": "1967",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "qvBk0IVkKRE",
+      "vtitle": "הגבעטרון - ירושלים של זהב",
+      "ch": "הגבעטרון | האלבומים הגדולים",
+      "dur": "4:08",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "הגבעטרון",
+      "alb": "אחר קציר - הגבעטרון בשירי נעמי שמר (1988) (#15)",
+      "alb_group": "אחר קציר - הגבעטרון בשירי נעמי שמר (1988)",
+      "alb_trk": 15,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "novK6BWMPgA",
+          "vtitle": "נעמי שמר - על ירושלים של זהב וארץ ישראל",
+          "ch": "Itamar Rabi",
+          "dur": "4:19",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "730I9ZVPA2U",
+          "vtitle": "ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:53",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "aG2s9Sp7tKg",
+          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+          "ch": "מוזיקה ישראלית",
+          "dur": "5:29",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 432,
+      "chrono_n": 592,
+      "canon_score": 2941.9,
+      "acum_v": 552,
+      "layer": 1,
+      "layer_label": "שכבה א': קלאסיקות",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "ירושלים של זהב [ביצוע: עפרה חזה] (1998)",
+      "raw_title": "ירושלים של זהב",
+      "alt_titles": [
+        "דער קילער ווינט ווי וויין איז",
+        "קילער ווינט ווי וויין איז",
+        "ירושלים די שטאט פון גאלד",
+        "ירושלים שטאט פון גאלד",
+        "ירושלים שלי"
+      ],
+      "ver_idx": 6,
+      "ver_total": 9,
+      "year": "1998",
+      "rec_year": "1998",
+      "song_year": "1967",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "aG2s9Sp7tKg",
+      "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
+      "ch": "מוזיקה ישראלית",
+      "dur": "5:29",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "עפרה חזה",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אויר הרים צלול כיין וריח אורנים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "IUxt7faTExY",
+          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
+          "ch": "שולי נתן - הערוץ הרשמי",
+          "dur": "4:53",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "H8V8yhc2eYI",
+          "vtitle": "נעמי שמר - ירושלים של זהב",
+          "ch": "נעמי שמר - Topic",
+          "dur": "3:42",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "fCi5ISYIy1U",
+          "vtitle": "אריק איינשטיין - ירושלים של זהב",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:49",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "qvBk0IVkKRE",
+          "vtitle": "הגבעטרון - ירושלים של זהב",
+          "ch": "הגבעטרון | האלבומים הגדולים",
+          "dur": "4:08",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "W6i7v9rr12o",
+          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "4:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "ciO3saZTmVs",
+          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "3:58",
+          "src": "same_song_performance"
+        }
+      ],
+      "perf_detail": "פעמוני היובל"
+    },
+    {
+      "n": 433,
       "chrono_n": 197,
       "canon_score": 2941.9,
       "acum_v": 552,
@@ -31076,7 +31447,7 @@ window.PLAYLIST_DATA = {
         "ירושלים שטאט פון גאלד",
         "ירושלים שלי"
       ],
-      "ver_idx": 3,
+      "ver_idx": 7,
       "ver_total": 9,
       "year": "1967",
       "rec_year": "1967",
@@ -31161,175 +31532,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "יידיש"
     },
     {
-      "n": 430,
-      "chrono_n": 200,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: עדנה גורן] (1967)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 4,
-      "ver_total": 9,
-      "year": "1967",
-      "rec_year": "1967",
-      "song_year": "1967",
-      "year_src": "archive_desc",
-      "decade": "1960s",
-      "vid": "NMoPmpCcjqU",
-      "vtitle": "ירושלים של זהב - עדנה גורן",
-      "ch": "דוד קריבושי - הערוץ הרשמי",
-      "dur": "4:01",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "עדנה גורן",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "XR0qv9Y6QV8",
-          "vtitle": "עדנה גורן ירושלים של זהב",
-          "ch": "Israeli Classics קלאסיקה ישראלית",
-          "dur": "4:01",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "עיבוד: דוד קריבושי"
-    },
-    {
-      "n": 431,
-      "chrono_n": 222,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: אריק איינשטיין] (1968)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 5,
-      "ver_total": 9,
-      "year": "1968",
-      "rec_year": "1968",
-      "song_year": "1967",
-      "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "fCi5ISYIy1U",
-      "vtitle": "אריק איינשטיין - ירושלים של זהב",
-      "ch": "אריק איינשטיין | NMC",
-      "dur": "3:49",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "אריק איינשטיין",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "_Xdn0wodpmo",
-          "vtitle": "אריק איינשטיין שיר מספר 159 - ירושלים של זהב. תקליטון אני מרגיש כמו מלך 1967",
-          "ch": "אבי דבש",
-          "dur": "3:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "qvBk0IVkKRE",
-          "vtitle": "הגבעטרון - ירושלים של זהב",
-          "ch": "הגבעטרון | האלבומים הגדולים",
-          "dur": "4:08",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "aG2s9Sp7tKg",
-          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-          "ch": "מוזיקה ישראלית",
-          "dur": "5:29",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "W6i7v9rr12o",
-          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "4:37",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 432,
+      "n": 434,
       "chrono_n": 220,
       "canon_score": 2941.9,
       "acum_v": 552,
@@ -31346,7 +31549,7 @@ window.PLAYLIST_DATA = {
         "ירושלים שטאט פון גאלד",
         "ירושלים שלי"
       ],
-      "ver_idx": 6,
+      "ver_idx": 8,
       "ver_total": 9,
       "year": "1968",
       "rec_year": "1968",
@@ -31431,108 +31634,7 @@ window.PLAYLIST_DATA = {
       "perf_detail": "צרפתית"
     },
     {
-      "n": 433,
-      "chrono_n": 528,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: הגבעטרון] (1988)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 7,
-      "ver_total": 9,
-      "year": "1988",
-      "rec_year": "1988",
-      "song_year": "1967",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "qvBk0IVkKRE",
-      "vtitle": "הגבעטרון - ירושלים של זהב",
-      "ch": "הגבעטרון | האלבומים הגדולים",
-      "dur": "4:08",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "הגבעטרון",
-      "alb": "אחר קציר - הגבעטרון בשירי נעמי שמר (1988) (#15)",
-      "alb_group": "אחר קציר - הגבעטרון בשירי נעמי שמר (1988)",
-      "alb_trk": 15,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "novK6BWMPgA",
-          "vtitle": "נעמי שמר - על ירושלים של זהב וארץ ישראל",
-          "ch": "Itamar Rabi",
-          "dur": "4:19",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "730I9ZVPA2U",
-          "vtitle": "ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:53",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "fCi5ISYIy1U",
-          "vtitle": "אריק איינשטיין - ירושלים של זהב",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:49",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "aG2s9Sp7tKg",
-          "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-          "ch": "מוזיקה ישראלית",
-          "dur": "5:29",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 434,
+      "n": 435,
       "chrono_n": 584,
       "canon_score": 2941.9,
       "acum_v": 552,
@@ -31549,7 +31651,7 @@ window.PLAYLIST_DATA = {
         "ירושלים שטאט פון גאלד",
         "ירושלים שלי"
       ],
-      "ver_idx": 8,
+      "ver_idx": 9,
       "ver_total": 9,
       "year": "1995",
       "rec_year": "1995",
@@ -31632,108 +31734,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "perf_detail": "באנגלית"
-    },
-    {
-      "n": 435,
-      "chrono_n": 592,
-      "canon_score": 2941.9,
-      "acum_v": 552,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "ירושלים של זהב [ביצוע: עפרה חזה] (1998)",
-      "raw_title": "ירושלים של זהב",
-      "alt_titles": [
-        "דער קילער ווינט ווי וויין איז",
-        "קילער ווינט ווי וויין איז",
-        "ירושלים די שטאט פון גאלד",
-        "ירושלים שטאט פון גאלד",
-        "ירושלים שלי"
-      ],
-      "ver_idx": 9,
-      "ver_total": 9,
-      "year": "1998",
-      "rec_year": "1998",
-      "song_year": "1967",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "aG2s9Sp7tKg",
-      "vtitle": "עפרה חזה - ירושלים של זהב | מתוך פעמוני היובל",
-      "ch": "מוזיקה ישראלית",
-      "dur": "5:29",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "עפרה חזה",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אויר הרים צלול כיין וריח אורנים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43436"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017808"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "IUxt7faTExY",
-          "vtitle": "ירושלים של זהב - שולי נתן (1967)",
-          "ch": "שולי נתן - הערוץ הרשמי",
-          "dur": "4:53",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "H8V8yhc2eYI",
-          "vtitle": "נעמי שמר - ירושלים של זהב",
-          "ch": "נעמי שמר - Topic",
-          "dur": "3:42",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "fCi5ISYIy1U",
-          "vtitle": "אריק איינשטיין - ירושלים של זהב",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:49",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "qvBk0IVkKRE",
-          "vtitle": "הגבעטרון - ירושלים של זהב",
-          "ch": "הגבעטרון | האלבומים הגדולים",
-          "dur": "4:08",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "W6i7v9rr12o",
-          "vtitle": "Yerushalaim Shtot Fun Gold - David Eshet / ירושלים של זהב (1967)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "4:37",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "ciO3saZTmVs",
-          "vtitle": "ירושלים של זהב  הקומפניון דה לה שנסון",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "3:58",
-          "src": "same_song_performance"
-        }
-      ],
-      "perf_detail": "פעמוני היובל"
     },
     {
       "n": 436,
@@ -60204,7 +60204,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1000001098",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736151092",
-      "yt_vid": "fCi5ISYIy1U",
+      "yt_vid": "qvBk0IVkKRE",
       "arch": false
     },
     {
@@ -60219,7 +60219,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1058000017",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/145701116",
-      "yt_vid": "qvBk0IVkKRE",
+      "yt_vid": "W6i7v9rr12o",
       "arch": false
     },
     {
@@ -60234,7 +60234,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1000002926",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736722542",
-      "yt_vid": "aG2s9Sp7tKg",
+      "yt_vid": "3-9PdBSxyvg",
       "arch": false
     },
     {
