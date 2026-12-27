@@ -22423,1097 +22423,13 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 294,
-      "chrono_n": 63,
-      "canon_score": 71.0,
-      "acum_v": 12,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "קפה שחור [ביצוע מקורי] (1959)",
-      "raw_title": "קפה שחור",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1959",
-      "rec_year": "1959",
-      "song_year": "1959",
-      "year_src": "canonical_album",
-      "decade": "1950s",
-      "vid": "38jU5bVcNzo",
-      "vtitle": "שמעון בר - קפה שחור",
-      "ch": "Israphon Music (‫ישראפון‬‎)",
-      "dur": "3:04",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "שמעון בר",
-      "alb": "שמעון בר ורחל אטאס בשירי נעמי שמר (1959) (#1)",
-      "alb_group": "שמעון בר ורחל אטאס בשירי נעמי שמר (1959)",
-      "alb_trk": 1,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "כשאספו עצים למדורה החיל הביט בנערה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041780205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3781"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1030703"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "Fd_4Rp8_0JE",
-          "vtitle": "שמעון בר -קפה שחור -1966",
-          "ch": "דודי פטימר",
-          "dur": "2:36",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "EZ-UrC1zPds",
-          "vtitle": "קפה שחור - שמעון בר",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:28",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "_33ng3euFJI",
-          "vtitle": "חבורת שירו שיר  - קפה שחור- 1969",
-          "ch": "דודי פטימר",
-          "dur": "2:41",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 295,
-      "chrono_n": 82,
-      "canon_score": 26.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "הגברת ישראלה (1960)",
-      "raw_title": "הגברת ישראלה",
-      "alt_titles": [
-        "גברת ישראלה חוגגת חג עשור תגידו"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1960",
-      "rec_year": "1960",
-      "song_year": "1960",
-      "year_src": "stereo_ve_mono",
-      "decade": "1960s",
-      "vid": "MhIbjL4Hghc",
-      "vtitle": "הגברת ישראלה - נעמי שמר",
-      "ch": "Noam .Menashe",
-      "dur": "3:11",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "הגברת ישראלה חוגגת חג עשור תגידו",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045470205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042882"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 296,
-      "chrono_n": 241,
-      "canon_score": 29.1,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "תחביב מיוחד במינו [ביצוע מקורי] (1969)",
-      "raw_title": "תחביב מיוחד במינו",
-      "alt_titles": [
-        "אני מגדלת בעל"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1969",
-      "rec_year": "1969",
-      "song_year": "1969",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "41VIMNNssjw",
-      "vtitle": "שיר עד - תחביב מיוחד במינו (אני מגדלת בעל) - מילים ולחן: נעמי שמר | שירה: רבקה מיכאלי, 1969",
-      "ch": "שיר עד - Shir Ad",
-      "dur": "3:38",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "יש אנשים שמגדלים תוכים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043600205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=20181"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035868"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "CjqtHkp-3DQ",
-          "vtitle": "שיר עד - אני מגדלת בעל/תחביב מיוחד במינו - מילים ולחן: נעמי שמר | שירה: פושה דברה וחבורת בימות, 1972",
-          "ch": "שיר עד - Shir Ad",
-          "dur": "2:35",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "mMEXXehlL54",
-          "vtitle": "אני מגדלת בעל",
-          "ch": "Release - Topic",
-          "dur": "2:34",
-          "src": "same_song_performance"
-        }
-      ]
-    },
-    {
-      "n": 297,
-      "chrono_n": 616,
-      "canon_score": 107.6,
-      "acum_v": 22,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "למה צחקה מיכל (2005)",
-      "raw_title": "למה צחקה מיכל",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2005",
-      "rec_year": "2005",
-      "song_year": "1970",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "hdskywcJSMo",
-      "vtitle": "למה צחקה מיכל",
-      "ch": "Gitit Shoval - Topic",
-      "dur": "2:50",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "גיתית שובל",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 11,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "כשהחג היה בארץ והשמש בערה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042640205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5643"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021005"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "lSMMHqqi5CU",
-          "vtitle": "האחים אסנר \"למה צחקה מיכל\" מתוך מופע מחווה לשירי הגששים",
-          "ch": "האחים אסנר - הערוץ הרשמי",
-          "dur": "2:30",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 298,
-      "chrono_n": 263,
-      "canon_score": 14.1,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "המכונית האדומה (1971)",
-      "raw_title": "המכונית האדומה",
-      "alt_titles": [
-        "המכונית האדמה",
-        "מכונית האדומה",
-        "זאת שנוסעת במכונית אדומה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1971",
-      "rec_year": "1971",
-      "song_year": "1971",
-      "year_src": "video_title",
-      "decade": "1970s",
-      "vid": "k0LjOdjBdYU",
-      "vtitle": "המכונית האדומה - רבקה מיכאלי (1971)",
-      "ch": "מרטין מוסקוביץ - הערוץ הרשמי",
-      "dur": "3:13",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "זאת שנוסעת במכונית אדמה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044450205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1203258"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 299,
-      "chrono_n": 676,
-      "canon_score": 25.3,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "העוזרת של זרש (שיר מ־1971)",
-      "raw_title": "העוזרת של זרש",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1971",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "4MJ1vA3znA4",
-      "vtitle": "העוזרת של זרש מאת נעמי שמר שרה רבקה מיכאלי",
-      "ch": "ללי שמר",
-      "dur": "2:16",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "כאשר הגברת זרש מזומנת לקוקטיל אז נשארת",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043300205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43089"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044225"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 300,
-      "chrono_n": 363,
-      "canon_score": 20.9,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "פרנואיד (1975)",
-      "raw_title": "פרנואיד",
-      "alt_titles": [
-        "פראנואיד"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1975",
-      "rec_year": "1975",
-      "song_year": "1975",
-      "year_src": "manual_verified",
-      "decade": "1970s",
-      "vid": "Z-JxFdJcoB4",
-      "vtitle": "רבקה מיכאלי פרנואיד",
-      "ch": "Israeli Classics קלאסיקה ישראלית",
-      "dur": "3:09",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "לפני הרבה שנים היה לנו ידיד",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043390205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5889"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1029372"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 301,
-      "chrono_n": 617,
-      "canon_score": 25.5,
-      "acum_v": 3,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "כריש (2005)",
-      "raw_title": "כריש",
-      "alt_titles": [
-        "הכריש",
-        "הכריש והסרדין",
-        "כריש והסרדין"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "2005",
-      "rec_year": "2005",
-      "song_year": "1975",
-      "year_src": "manual_verified",
-      "decade": "1990s+",
-      "vid": "chw7OpsTH1A",
-      "vtitle": "כריש",
-      "ch": "Ariel Zilber - Topic",
-      "dur": "3:54",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "אריאל זילבר",
-      "alb": "אנבל",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "n-Vx45DQP_I",
-          "vtitle": "אריאל זילבר-סרדין קטן פגש כריש",
-          "ch": "berishor",
-          "dur": "2:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "LXGrF1ZixoU",
-          "vtitle": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
-          "ch": "מתנאל רחמים",
-          "dur": "2:36",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "FlA2dZ4-Gxk",
-          "vtitle": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
-          "ch": "Techiyah Hafakot",
-          "dur": "4:55",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 302,
-      "chrono_n": 685,
-      "canon_score": 14.5,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "יום הולדת מוזר (שיר מ־1981)",
-      "raw_title": "יום הולדת מוזר",
-      "alt_titles": [
-        "יום הולדת שמח",
-        "יום הלדת מוזר",
-        "אי יום הולדת מוזר כל שנה זה אותו הדבר"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "1981",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "V_AZsXtgxvY",
-      "vtitle": "אריק לביא - יום הולדת שמח-  הקלטה גנוזה",
-      "ch": "דודי פטימר",
-      "dur": "2:31",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "אריק לביא",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אי יום הלדת מוזר כל שנה זה אותו הדבר",
-      "links": [
-        {
-          "source": "nli_audio",
-          "label": "🎧 האזנה להקלטה בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990032559080205171/NLI"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044970205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1219551"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 303,
-      "chrono_n": 503,
-      "canon_score": 23.6,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "ראש קטן (1986)",
-      "raw_title": "ראש קטן",
-      "alt_titles": [
-        "איש בבוקר קם",
-        "צא לרחוב בוקר טוב",
-        "איש בבקר קם"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1986",
-      "rec_year": "1986",
-      "song_year": "1984",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "2smvtZlQSEg",
-      "vtitle": "(\"...ראש קטן - יהורם גאון - (מתוך האלבום \"אלף נשיקות... כן כן",
-      "ch": "Release - Topic",
-      "dur": "2:50",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
-      "perf": "יהורם גאון",
-      "alb": "אלף נשיקות (יהורם גאון) (#4)",
-      "alb_group": "אלף נשיקות (יהורם גאון)",
-      "alb_trk": 4,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "איש בבקר קם ורואה שהעולם",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042110205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15769"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1031001"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "Q15C9FWv6_0",
-          "vtitle": "ראש קטן- נעמי שמר",
-          "ch": "Orna Boneh",
-          "dur": "2:46",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 304,
-      "chrono_n": 498,
-      "canon_score": 14.3,
-      "acum_v": 1,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "אלף תשע מאות שמונים וארבע (1984)",
-      "raw_title": "אלף תשע מאות שמונים וארבע",
-      "alt_titles": [
-        "שמונים וארבע",
-        "שמונים וארבע שנה נהדרת חכתי הרבה"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1984",
-      "rec_year": "1984",
-      "song_year": "1984",
-      "year_src": "canonical_album",
-      "decade": "1980s",
-      "vid": "hZwuhnWXkLE",
-      "vtitle": "שמונים וארבע מאת נעמי שמר שרה להקת הכל עובר חביבי לזכר סטף ורטהיימר",
-      "ch": "ללי שמר",
-      "dur": "3:19",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "הכל עובר חביבי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "הנה עוד בית ותקים עוד גדר בנה עוד",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045010205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1003186"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 305,
-      "chrono_n": 501,
-      "canon_score": 27.9,
-      "acum_v": 4,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "עולם הפוך (1985)",
-      "raw_title": "עולם הפוך",
-      "alt_titles": [
-        "עולם הפוך פרה כחולה",
-        "ואין לי כוח להבדיל בין חכם ובין כסיל"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1985",
-      "rec_year": "1985",
-      "song_year": "1985",
-      "year_src": "manual_verified",
-      "decade": "1980s",
-      "vid": "lfB0Y5mJ1qk",
-      "vtitle": "רבקה מיכאלי - עולם הפוך",
-      "ch": "סימה",
-      "dur": "3:44",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "עולם הפוך פרה כחלה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042980205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18408"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027329"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "FU7E6RBq6Po",
-          "vtitle": "עולם הפוך האחים אסנר ורבקה מיכאלי",
-          "ch": "האחים אסנר - הערוץ הרשמי",
-          "dur": "3:50",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "nmyuFw3NILk",
-          "vtitle": "רבקה מיכאלי ודוד קריבושי - עולם הפוך | מתוך מופע המחווה לדוד קריבושי (היכל התרבות ת״א - 08.11.24)",
-          "ch": "shay kedmi",
-          "dur": "3:26",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "6Z46a9WwmDY",
-          "vtitle": "עולם הפוך - רבקה מיכאלי ותזמורת הטיילת בניצוחו ובעיבודו של דוד קריבושי (קליפ, 1986)",
-          "ch": "דוד קריבושי - הערוץ הרשמי",
-          "dur": "5:52",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 306,
-      "chrono_n": 523,
-      "canon_score": 10.1,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "יש לי מסיבה (1987)",
-      "raw_title": "יש לי מסיבה",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1987",
-      "rec_year": "1987",
-      "song_year": "1987",
-      "year_src": "video_title",
-      "decade": "1980s",
-      "vid": "omNa4PW1lU8",
-      "vtitle": "יש לי מסיבה - רבקה מיכאלי (1987)",
-      "ch": "דוד קריבושי - הערוץ הרשמי",
-      "dur": "3:02",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "",
-      "links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017968"
-        }
-      ],
-      "alts": []
-    },
-    {
-      "n": 307,
-      "chrono_n": 549,
-      "canon_score": 30.2,
-      "acum_v": 5,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "סיירת עולם (1989)",
-      "raw_title": "סיירת עולם",
-      "alt_titles": [
-        "סירת עולם",
-        "העולם מקום מסוכן",
-        "עולם מקום מסוכן"
-      ],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "1989",
-      "rec_year": "1989",
-      "song_year": "1989",
-      "year_src": "video_title",
-      "decade": "1980s",
-      "vid": "kO9D3crjEsU",
-      "vtitle": "סיירת עולם מאת נעמי שמר, שרים רבקה מיכאלי, מוני מושונוב ושלמה בראבא בתכנית \"סיבה למסיבה\"",
-      "ch": "ללי שמר",
-      "dur": "3:46",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "רבקה מיכאלי, מוני מושונוב ושלמה בראבא",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "כבר הייתי בטהיטי והייתי במקנז ובג'ונגלים",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042630205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18411"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026228"
-        }
-      ],
-      "alts": [],
-      "perf_detail": "מתוך \"סיבה למסיבה\""
-    },
-    {
-      "n": 308,
-      "chrono_n": 582,
-      "canon_score": 27.4,
-      "acum_v": 4,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "מנגנות ויואלדי [ביצוע מקורי] (1994)",
-      "raw_title": "מנגנות ויואלדי",
-      "alt_titles": [
-        "מנגנות ויולדי",
-        "מנגנות ויואלדי מנגנות גם באך"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1994",
-      "rec_year": "1994",
-      "song_year": "1994",
-      "year_src": "archive_desc",
-      "decade": "1990s+",
-      "vid": "l4y16i5NwwQ",
-      "vtitle": "מנגנות ויואלדי מאת נעמי שמר, שרות נעמי שמר ורבקה מיכאלי",
-      "ch": "ללי שמר",
-      "dur": "3:22",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר ורבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אנחנו מנגנות ברחוב מקום שלנו דוקא טוב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043510205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18412"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1049876"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "weX6vsG96ZY",
-          "vtitle": "מנגנות ויואלדי",
-          "ch": "Gitit Shoval - Topic",
-          "dur": "3:13",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 309,
-      "chrono_n": 586,
-      "canon_score": 23.8,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "לא ביאליק [ביצוע מקורי] (1995)",
-      "raw_title": "לא ביאליק",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1995",
-      "rec_year": "1995",
-      "song_year": "1995",
-      "year_src": "existing_curated",
-      "decade": "1990s+",
-      "vid": "jzNc8KFQ4S4",
-      "vtitle": "לא ביאליק מאת נעמי שמר שרות נעמי שמר ורבקה מיכאלי",
-      "ch": "ללי שמר",
-      "dur": "3:05",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר ורבקה מיכאלי",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "אני אכניס אותך תחת כנפי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043200205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18414"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019564"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "JUiRv74kgHU",
-          "vtitle": "לא ביאליק",
-          "ch": "Gitit Shoval - Topic",
-          "dur": "2:24",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "dZOJilPsiBE",
-          "vtitle": "Broadway in Monart  - לא ביאליק",
-          "ch": "Ostrovsky Music Production",
-          "dur": "2:27",
-          "src": "direct_alternative"
-        }
-      ],
-      "perf_detail": "אצל דן שילון"
-    },
-    {
-      "n": 310,
-      "chrono_n": 601,
-      "canon_score": 181.5,
-      "acum_v": 14,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "אקטואליה [ביצוע מקורי] (2000)",
-      "raw_title": "אקטואליה",
-      "alt_titles": [
-        "הורה אלפיים",
-        "הורה 2000"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "2000",
-      "rec_year": "2000",
-      "song_year": "2000",
-      "year_src": "archive_desc",
-      "decade": "1990s+",
-      "vid": "iz3Et-1Ywe8",
-      "vtitle": "אקטואליה מאת נעמי שמר, שרים נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל",
-      "ch": "ללי שמר",
-      "dur": "3:40",
-      "tier": "3_naomi_performance",
-      "tier_label": "3. ביצוע של נעמי שמר",
-      "perf": "נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל",
-      "alb": "אלף שירים ושיר",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "יחזקאל בן בוזי יושב לו בג'קוזי",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042170205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6989"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1122274"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "bAneNhkf6Jw",
-          "vtitle": "אקטואליה - נעמי שמר",
-          "ch": "דוד אסף",
-          "dur": "2:53",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "Xftqfe7eTPw",
-          "vtitle": "מחווה לנעמי שמר בקאמרי - רבקה מיכאלי - אקטואליה",
-          "ch": "יובל אראל",
-          "dur": "2:30",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "CwORk-NwrQM",
-          "vtitle": "אקטואליה - אריק לביא - הקלטה נדירה",
-          "ch": "אריק לביא Arik Lavie",
-          "dur": "2:46",
-          "src": "direct_alternative"
-        }
-      ]
-    },
-    {
-      "n": 311,
-      "chrono_n": 692,
-      "canon_score": 10.7,
-      "acum_v": 2,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 4: הומור, סאטירה וקברט",
-      "title": "התפוזים",
-      "raw_title": "התפוזים",
-      "alt_titles": [],
-      "ver_idx": 1,
-      "ver_total": 1,
-      "year": "",
-      "rec_year": "",
-      "song_year": "",
-      "year_src": "",
-      "decade": "unknown",
-      "vid": "OxafdSA-QkE",
-      "vtitle": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
-      "ch": "יואב גינאי Yoav Ginai",
-      "dur": "2:08",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "זמרת לא מזוהה",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
-      "links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
-        }
-      ],
-      "alts": [],
-      "perf_detail": "זמריר המועצה לשיווק פרי הדר"
-    },
-    {
-      "n": 312,
       "chrono_n": 3,
       "canon_score": 38.4,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "בגינה [ביצוע מקורי] (1956)",
       "raw_title": "בגינה",
       "alt_titles": [
@@ -23571,14 +22487,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 313,
+      "n": 295,
       "chrono_n": 314,
       "canon_score": 38.4,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "בגינה [ביצוע נעמי שמר] (1974)",
       "raw_title": "בגינה",
       "alt_titles": [
@@ -23636,14 +22552,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 314,
+      "n": 296,
       "chrono_n": 4,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "הינשוף והירח (1956)",
       "raw_title": "הינשוף והירח",
       "alt_titles": [],
@@ -23678,14 +22594,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 315,
+      "n": 297,
       "chrono_n": 19,
       "canon_score": 27.5,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "אחינו הקטן [ביצוע מקורי] (1958)",
       "raw_title": "אחינו הקטן",
       "alt_titles": [
@@ -23744,14 +22660,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 316,
+      "n": 298,
       "chrono_n": 316,
       "canon_score": 27.5,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "אחינו הקטן [ביצוע נעמי שמר] (1974)",
       "raw_title": "אחינו הקטן",
       "alt_titles": [
@@ -23810,14 +22726,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 317,
+      "n": 299,
       "chrono_n": 299,
       "canon_score": 48.3,
       "acum_v": 4,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "גדי קטן [ביצוע מקורי] (1973)",
       "raw_title": "גדי קטן",
       "alt_titles": [
@@ -23887,14 +22803,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 318,
+      "n": 300,
       "chrono_n": 317,
       "canon_score": 42.8,
       "acum_v": 5,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "אשכולית (1974)",
       "raw_title": "אשכולית",
       "alt_titles": [
@@ -23950,14 +22866,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 319,
+      "n": 301,
       "chrono_n": 386,
       "canon_score": 47.8,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "דוגרת (1977)",
       "raw_title": "דוגרת",
       "alt_titles": [
@@ -24021,14 +22937,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 320,
+      "n": 302,
       "chrono_n": 65,
       "canon_score": 70.9,
       "acum_v": 11,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "שיר ערש לצבעים [ביצוע מקורי] (1959)",
       "raw_title": "שיר ערש לצבעים",
       "alt_titles": [
@@ -24112,14 +23028,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 321,
+      "n": 303,
       "chrono_n": 300,
       "canon_score": 70.9,
       "acum_v": 11,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "שיר ערש לצבעים [ביצוע נעמי שמר] (1973)",
       "raw_title": "שיר ערש לצבעים",
       "alt_titles": [
@@ -24203,14 +23119,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 322,
+      "n": 304,
       "chrono_n": 339,
       "canon_score": 67.8,
       "acum_v": 11,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "כיצד שוברים חמסין [ביצוע מקורי] (1975)",
       "raw_title": "כיצד שוברים חמסין",
       "alt_titles": [],
@@ -24284,14 +23200,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 323,
+      "n": 305,
       "chrono_n": 171,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "אביב בתל אביב (שיר יפני) (1966)",
       "raw_title": "אביב בתל אביב (שיר יפני)",
       "alt_titles": [
@@ -24329,14 +23245,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 324,
+      "n": 306,
       "chrono_n": 257,
       "canon_score": 40.9,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "קלי קלות (1971)",
       "raw_title": "קלי קלות",
       "alt_titles": [],
@@ -24389,14 +23305,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 325,
+      "n": 307,
       "chrono_n": 267,
       "canon_score": 27.2,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "צירצורים (1971)",
       "raw_title": "צירצורים",
       "alt_titles": [],
@@ -24452,14 +23368,14 @@ window.PLAYLIST_DATA = {
       "start": 246
     },
     {
-      "n": 326,
+      "n": 308,
       "chrono_n": 258,
       "canon_score": 29.0,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "שיר החצב (1971)",
       "raw_title": "שיר החצב",
       "alt_titles": [
@@ -24504,14 +23420,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 327,
+      "n": 309,
       "chrono_n": 350,
       "canon_score": 212.9,
       "acum_v": 17,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "נגיד [ביצוע מקורי] (1975)",
       "raw_title": "נגיד",
       "alt_titles": [],
@@ -24585,14 +23501,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 328,
+      "n": 310,
       "chrono_n": 353,
       "canon_score": 64.3,
       "acum_v": 8,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "לנוע ולנדוד [ביצוע מקורי] (1975)",
       "raw_title": "לנוע ולנדוד",
       "alt_titles": [],
@@ -24659,14 +23575,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 329,
+      "n": 311,
       "chrono_n": 357,
       "canon_score": 45.0,
       "acum_v": 50,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "שיר הכזבים (1975)",
       "raw_title": "שיר הכזבים",
       "alt_titles": [
@@ -24713,14 +23629,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 330,
+      "n": 312,
       "chrono_n": 361,
       "canon_score": 38.5,
       "acum_v": 9,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "כבר מאוחר יונתן ומיכלי (1975)",
       "raw_title": "כבר מאוחר יונתן ומיכלי",
       "alt_titles": [
@@ -24792,14 +23708,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 331,
+      "n": 313,
       "chrono_n": 568,
       "canon_score": 26.8,
       "acum_v": 4,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "ילדי כל העולם (1992)",
       "raw_title": "ילדי כל העולם",
       "alt_titles": [
@@ -24848,14 +23764,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 332,
+      "n": 314,
       "chrono_n": 577,
       "canon_score": 57.6,
       "acum_v": 4,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 5: שירי ילדים",
+      "ch_lbl": "פרק 4: שירי ילדים",
       "title": "פרי חדש (1993)",
       "raw_title": "פרי חדש",
       "alt_titles": [
@@ -24902,14 +23818,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 333,
+      "n": 315,
       "chrono_n": 30,
       "canon_score": 44.0,
       "acum_v": 6,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "שבת [ביצוע מקורי] (1958)",
       "raw_title": "שבת",
       "alt_titles": [
@@ -24972,14 +23888,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 334,
+      "n": 316,
       "chrono_n": 484,
       "canon_score": 79.0,
       "acum_v": 4,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "פרדס חנה בשבת (1983)",
       "raw_title": "פרדס חנה בשבת",
       "alt_titles": [],
@@ -25032,14 +23948,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 335,
+      "n": 317,
       "chrono_n": 589,
       "canon_score": 155.2,
       "acum_v": 12,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "שנה טובה [ביצוע מקורי] (1996)",
       "raw_title": "שנה טובה",
       "alt_titles": [],
@@ -25099,14 +24015,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 336,
+      "n": 318,
       "chrono_n": 490,
       "canon_score": 151.9,
       "acum_v": 12,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "נר ראשון של חנוכה [ביצוע מקורי] (1984)",
       "raw_title": "נר ראשון של חנוכה",
       "alt_titles": [
@@ -25184,14 +24100,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 337,
+      "n": 319,
       "chrono_n": 657,
       "canon_score": 17.4,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "ט\"ו בשבט שלי (2024)",
       "raw_title": "ט\"ו בשבט שלי",
       "alt_titles": [
@@ -25242,14 +24158,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 338,
+      "n": 320,
       "chrono_n": 349,
       "canon_score": 76.5,
       "acum_v": 16,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "משנכנס אדר [ביצוע מקורי] (1975)",
       "raw_title": "משנכנס אדר",
       "alt_titles": [
@@ -25311,14 +24227,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 339,
+      "n": 321,
       "chrono_n": 265,
       "canon_score": 24.7,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "כיד המלך (1971)",
       "raw_title": "כיד המלך",
       "alt_titles": [
@@ -25373,14 +24289,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 340,
+      "n": 322,
       "chrono_n": 441,
       "canon_score": 8.8,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "מחרוזת שירי אביב (1980)",
       "raw_title": "מחרוזת שירי אביב",
       "alt_titles": [
@@ -25418,14 +24334,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 341,
+      "n": 323,
       "chrono_n": 570,
       "canon_score": 76.4,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "פסח כאן (1992)",
       "raw_title": "פסח כאן",
       "alt_titles": [
@@ -25481,14 +24397,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 342,
+      "n": 324,
       "chrono_n": 351,
       "canon_score": 108.2,
       "acum_v": 8,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "נצא השדה [ביצוע מקורי] (1975)",
       "raw_title": "נצא השדה",
       "alt_titles": [
@@ -25558,14 +24474,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 343,
+      "n": 325,
       "chrono_n": 262,
       "canon_score": 31.7,
       "acum_v": 6,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "גדי מן ההגדה (1971)",
       "raw_title": "גדי מן ההגדה",
       "alt_titles": [
@@ -25623,14 +24539,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 344,
+      "n": 326,
       "chrono_n": 454,
       "canon_score": 18.7,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "ימי הענבים (1981)",
       "raw_title": "ימי הענבים",
       "alt_titles": [
@@ -25673,14 +24589,14 @@ window.PLAYLIST_DATA = {
       "perf_detail": "עם זמרי ליווי"
     },
     {
-      "n": 345,
+      "n": 327,
       "chrono_n": 555,
       "canon_score": 24.3,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "הכלייזמרים בצפת (1990)",
       "raw_title": "הכלייזמרים בצפת",
       "alt_titles": [
@@ -25747,14 +24663,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 346,
+      "n": 328,
       "chrono_n": 669,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "ט\"ו באב [ביצוע: חבורת רננים] (שיר מ־1964)",
       "raw_title": "ט\"ו באב",
       "alt_titles": [
@@ -25806,14 +24722,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 347,
+      "n": 329,
       "chrono_n": 294,
       "canon_score": 27.4,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "ארץ רעשה (1972)",
       "raw_title": "ארץ רעשה",
       "alt_titles": [],
@@ -25880,14 +24796,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 348,
+      "n": 330,
       "chrono_n": 381,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "פקדת הארץ (קטע פתיחה) (1976)",
       "raw_title": "פקדת הארץ (קטע פתיחה)",
       "alt_titles": [
@@ -25925,14 +24841,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 349,
+      "n": 331,
       "chrono_n": 382,
       "canon_score": 6.1,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "פקדת הארץ (1976)",
       "raw_title": "פקדת הארץ",
       "alt_titles": [
@@ -25970,14 +24886,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 350,
+      "n": 332,
       "chrono_n": 553,
       "canon_score": 53.8,
       "acum_v": 12,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "בניך מרחוק (1990)",
       "raw_title": "בניך מרחוק",
       "alt_titles": [
@@ -26048,14 +24964,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 351,
+      "n": 333,
       "chrono_n": 562,
       "canon_score": 71.3,
       "acum_v": 14,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 6: חגים, שבת ומקורות",
+      "ch_lbl": "פרק 5: חגים, שבת ומקורות",
       "title": "והוא יושיעני [ביצוע מקורי] (1991)",
       "raw_title": "והוא יושיעני",
       "alt_titles": [
@@ -26117,14 +25033,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 352,
+      "n": 334,
       "chrono_n": 248,
       "canon_score": 116.5,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "האם השלישית (1970)",
       "raw_title": "האם השלישית",
       "alt_titles": [],
@@ -26191,14 +25107,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 353,
+      "n": 335,
       "chrono_n": 249,
       "canon_score": 126.7,
       "acum_v": 5,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "עוד חוזר הניגון [ביצוע מקורי] (1970)",
       "raw_title": "עוד חוזר הניגון",
       "alt_titles": [
@@ -26263,14 +25179,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 354,
+      "n": 336,
       "chrono_n": 459,
       "canon_score": 56.8,
       "acum_v": 5,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "האיר השחר (1981)",
       "raw_title": "האיר השחר",
       "alt_titles": [],
@@ -26337,14 +25253,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 355,
+      "n": 337,
       "chrono_n": 478,
       "canon_score": 27.3,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "הכל שטיח (1982)",
       "raw_title": "הכל שטיח",
       "alt_titles": [],
@@ -26397,14 +25313,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 356,
+      "n": 338,
       "chrono_n": 538,
       "canon_score": 25.5,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "העלמה (1988)",
       "raw_title": "העלמה",
       "alt_titles": [
@@ -26460,14 +25376,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 357,
+      "n": 339,
       "chrono_n": 165,
       "canon_score": 20.6,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "פרחי אולי (1966)",
       "raw_title": "פרחי אולי",
       "alt_titles": [],
@@ -26521,14 +25437,14 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 358,
+      "n": 340,
       "chrono_n": 296,
       "canon_score": 18.0,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "צבעים (1972)",
       "raw_title": "צבעים",
       "alt_titles": [
@@ -26575,14 +25491,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 359,
+      "n": 341,
       "chrono_n": 554,
       "canon_score": 18.8,
       "acum_v": 3,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "האחרת (1990)",
       "raw_title": "האחרת",
       "alt_titles": [],
@@ -26649,14 +25565,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 360,
+      "n": 342,
       "chrono_n": 383,
       "canon_score": 51.0,
       "acum_v": 7,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "בזכותם (1976)",
       "raw_title": "בזכותם",
       "alt_titles": [
@@ -26729,14 +25645,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 361,
+      "n": 343,
       "chrono_n": 409,
       "canon_score": 143.6,
       "acum_v": 14,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "בעלייתי שם יפתי (1977)",
       "raw_title": "בעלייתי שם יפתי",
       "alt_titles": [
@@ -26799,14 +25715,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 362,
+      "n": 344,
       "chrono_n": 417,
       "canon_score": 79.0,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "יום זה יום יולד בו שיר (1977)",
       "raw_title": "יום זה יום יולד בו שיר",
       "alt_titles": [
@@ -26859,14 +25775,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 363,
+      "n": 345,
       "chrono_n": 234,
       "canon_score": 6.3,
       "acum_v": 0,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "כיתה בארץ (1968)",
       "raw_title": "כיתה בארץ",
       "alt_titles": [
@@ -26911,14 +25827,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 364,
+      "n": 346,
       "chrono_n": 632,
       "canon_score": 10.2,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "לבנות שפיה (2013)",
       "raw_title": "לבנות שפיה",
       "alt_titles": [],
@@ -26959,14 +25875,14 @@ window.PLAYLIST_DATA = {
       "perf_detail": "ביצוע ביתי"
     },
     {
-      "n": 365,
+      "n": 347,
       "chrono_n": 308,
       "canon_score": 70.1,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "עמוק בטל (1973)",
       "raw_title": "עמוק בטל",
       "alt_titles": [
@@ -27032,14 +25948,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 366,
+      "n": 348,
       "chrono_n": 679,
       "canon_score": 58.7,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "האומנם (שיר מ־1974)",
       "raw_title": "האומנם",
       "alt_titles": [
@@ -27084,14 +26000,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 367,
+      "n": 349,
       "chrono_n": 84,
       "canon_score": 16.4,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "בשלו הפירות בגני (1960)",
       "raw_title": "בשלו הפירות בגני",
       "alt_titles": [
@@ -27142,14 +26058,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 368,
+      "n": 350,
       "chrono_n": 136,
       "canon_score": 22.7,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "שלום על הגלים (1965)",
       "raw_title": "שלום על הגלים",
       "alt_titles": [],
@@ -27202,14 +26118,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 369,
+      "n": 351,
       "chrono_n": 255,
       "canon_score": 97.5,
       "acum_v": 4,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "בתכול השמים (1971)",
       "raw_title": "בתכול השמים",
       "alt_titles": [
@@ -27265,14 +26181,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 370,
+      "n": 352,
       "chrono_n": 413,
       "canon_score": 20.5,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "היה היתה עיר (1977)",
       "raw_title": "היה היתה עיר",
       "alt_titles": [
@@ -27316,14 +26232,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 371,
+      "n": 353,
       "chrono_n": 225,
       "canon_score": 24.2,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "כי לא יהיה להם יום (1968)",
       "raw_title": "כי לא יהיה להם יום",
       "alt_titles": [],
@@ -27390,14 +26306,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 372,
+      "n": 354,
       "chrono_n": 680,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "מותי בא לי פתע [ביצוע: שלומית אהרון] (שיר מ־1974)",
       "raw_title": "מותי בא לי פתע",
       "alt_titles": [],
@@ -27450,14 +26366,14 @@ window.PLAYLIST_DATA = {
       ]
     },
     {
-      "n": 373,
+      "n": 355,
       "chrono_n": 231,
       "canon_score": 14.3,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "תישן חמודי תישן (1968)",
       "raw_title": "תישן חמודי תישן",
       "alt_titles": [
@@ -27499,14 +26415,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 374,
+      "n": 356,
       "chrono_n": 135,
       "canon_score": 22.8,
       "acum_v": 1,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "יומן החדשות (1965)",
       "raw_title": "יומן החדשות",
       "alt_titles": [
@@ -27554,14 +26470,14 @@ window.PLAYLIST_DATA = {
       "alts": []
     },
     {
-      "n": 375,
+      "n": 357,
       "chrono_n": 232,
       "canon_score": 32.0,
       "acum_v": 6,
       "layer": 2,
       "layer_label": "שכבה ב': פרקים לפי נושא",
       "blk": "p2",
-      "ch_lbl": "פרק 7: שירי משוררים בלחן נעמי שמר",
+      "ch_lbl": "פרק 6: שירי משוררים בלחן נעמי שמר",
       "title": "כפות רגליך לבנות [ביצוע מקורי] (1968)",
       "raw_title": "כפות רגליך לבנות",
       "alt_titles": [
@@ -27629,6 +26545,1090 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ]
+    },
+    {
+      "n": 358,
+      "chrono_n": 63,
+      "canon_score": 71.0,
+      "acum_v": 12,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "קפה שחור [ביצוע מקורי] (1959)",
+      "raw_title": "קפה שחור",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1959",
+      "rec_year": "1959",
+      "song_year": "1959",
+      "year_src": "canonical_album",
+      "decade": "1950s",
+      "vid": "38jU5bVcNzo",
+      "vtitle": "שמעון בר - קפה שחור",
+      "ch": "Israphon Music (‫ישראפון‬‎)",
+      "dur": "3:04",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "שמעון בר",
+      "alb": "שמעון בר ורחל אטאס בשירי נעמי שמר (1959) (#1)",
+      "alb_group": "שמעון בר ורחל אטאס בשירי נעמי שמר (1959)",
+      "alb_trk": 1,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "כשאספו עצים למדורה החיל הביט בנערה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041780205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3781"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1030703"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "Fd_4Rp8_0JE",
+          "vtitle": "שמעון בר -קפה שחור -1966",
+          "ch": "דודי פטימר",
+          "dur": "2:36",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "EZ-UrC1zPds",
+          "vtitle": "קפה שחור - שמעון בר",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:28",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "_33ng3euFJI",
+          "vtitle": "חבורת שירו שיר  - קפה שחור- 1969",
+          "ch": "דודי פטימר",
+          "dur": "2:41",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 359,
+      "chrono_n": 82,
+      "canon_score": 26.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "הגברת ישראלה (1960)",
+      "raw_title": "הגברת ישראלה",
+      "alt_titles": [
+        "גברת ישראלה חוגגת חג עשור תגידו"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1960",
+      "year_src": "stereo_ve_mono",
+      "decade": "1960s",
+      "vid": "MhIbjL4Hghc",
+      "vtitle": "הגברת ישראלה - נעמי שמר",
+      "ch": "Noam .Menashe",
+      "dur": "3:11",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "הגברת ישראלה חוגגת חג עשור תגידו",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045470205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1042882"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 360,
+      "chrono_n": 241,
+      "canon_score": 29.1,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "תחביב מיוחד במינו [ביצוע מקורי] (1969)",
+      "raw_title": "תחביב מיוחד במינו",
+      "alt_titles": [
+        "אני מגדלת בעל"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1969",
+      "rec_year": "1969",
+      "song_year": "1969",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "41VIMNNssjw",
+      "vtitle": "שיר עד - תחביב מיוחד במינו (אני מגדלת בעל) - מילים ולחן: נעמי שמר | שירה: רבקה מיכאלי, 1969",
+      "ch": "שיר עד - Shir Ad",
+      "dur": "3:38",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "יש אנשים שמגדלים תוכים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043600205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=20181"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1035868"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "CjqtHkp-3DQ",
+          "vtitle": "שיר עד - אני מגדלת בעל/תחביב מיוחד במינו - מילים ולחן: נעמי שמר | שירה: פושה דברה וחבורת בימות, 1972",
+          "ch": "שיר עד - Shir Ad",
+          "dur": "2:35",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "mMEXXehlL54",
+          "vtitle": "אני מגדלת בעל",
+          "ch": "Release - Topic",
+          "dur": "2:34",
+          "src": "same_song_performance"
+        }
+      ]
+    },
+    {
+      "n": 361,
+      "chrono_n": 616,
+      "canon_score": 107.6,
+      "acum_v": 22,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "למה צחקה מיכל (2005)",
+      "raw_title": "למה צחקה מיכל",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2005",
+      "rec_year": "2005",
+      "song_year": "1970",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "hdskywcJSMo",
+      "vtitle": "למה צחקה מיכל",
+      "ch": "Gitit Shoval - Topic",
+      "dur": "2:50",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "perf": "גיתית שובל",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 11,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "כשהחג היה בארץ והשמש בערה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042640205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5643"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021005"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "lSMMHqqi5CU",
+          "vtitle": "האחים אסנר \"למה צחקה מיכל\" מתוך מופע מחווה לשירי הגששים",
+          "ch": "האחים אסנר - הערוץ הרשמי",
+          "dur": "2:30",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 362,
+      "chrono_n": 263,
+      "canon_score": 14.1,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "המכונית האדומה (1971)",
+      "raw_title": "המכונית האדומה",
+      "alt_titles": [
+        "המכונית האדמה",
+        "מכונית האדומה",
+        "זאת שנוסעת במכונית אדומה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1971",
+      "rec_year": "1971",
+      "song_year": "1971",
+      "year_src": "video_title",
+      "decade": "1970s",
+      "vid": "k0LjOdjBdYU",
+      "vtitle": "המכונית האדומה - רבקה מיכאלי (1971)",
+      "ch": "מרטין מוסקוביץ - הערוץ הרשמי",
+      "dur": "3:13",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "זאת שנוסעת במכונית אדמה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044450205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1203258"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 363,
+      "chrono_n": 676,
+      "canon_score": 25.3,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "העוזרת של זרש (שיר מ־1971)",
+      "raw_title": "העוזרת של זרש",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1971",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "4MJ1vA3znA4",
+      "vtitle": "העוזרת של זרש מאת נעמי שמר שרה רבקה מיכאלי",
+      "ch": "ללי שמר",
+      "dur": "2:16",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "כאשר הגברת זרש מזומנת לקוקטיל אז נשארת",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043300205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43089"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044225"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 364,
+      "chrono_n": 363,
+      "canon_score": 20.9,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "פרנואיד (1975)",
+      "raw_title": "פרנואיד",
+      "alt_titles": [
+        "פראנואיד"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1975",
+      "rec_year": "1975",
+      "song_year": "1975",
+      "year_src": "manual_verified",
+      "decade": "1970s",
+      "vid": "Z-JxFdJcoB4",
+      "vtitle": "רבקה מיכאלי פרנואיד",
+      "ch": "Israeli Classics קלאסיקה ישראלית",
+      "dur": "3:09",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "לפני הרבה שנים היה לנו ידיד",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043390205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5889"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1029372"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 365,
+      "chrono_n": 617,
+      "canon_score": 25.5,
+      "acum_v": 3,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "כריש (2005)",
+      "raw_title": "כריש",
+      "alt_titles": [
+        "הכריש",
+        "הכריש והסרדין",
+        "כריש והסרדין"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "2005",
+      "rec_year": "2005",
+      "song_year": "1975",
+      "year_src": "manual_verified",
+      "decade": "1990s+",
+      "vid": "chw7OpsTH1A",
+      "vtitle": "כריש",
+      "ch": "Ariel Zilber - Topic",
+      "dur": "3:54",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "אריאל זילבר",
+      "alb": "אנבל",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "בחוף אילת או אל עריש סרדין קטן פגש כריש",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043320205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=17202"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1215979"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "n-Vx45DQP_I",
+          "vtitle": "אריאל זילבר-סרדין קטן פגש כריש",
+          "ch": "berishor",
+          "dur": "2:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "LXGrF1ZixoU",
+          "vtitle": "שיר הכריש - אריאל זילבר בישיבת 'חברותא'",
+          "ch": "מתנאל רחמים",
+          "dur": "2:36",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "FlA2dZ4-Gxk",
+          "vtitle": "כריש  מילים: נעמי שמר- לחן וביצוע: מרדכי פישר",
+          "ch": "Techiyah Hafakot",
+          "dur": "4:55",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 366,
+      "chrono_n": 685,
+      "canon_score": 14.5,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "יום הולדת מוזר (שיר מ־1981)",
+      "raw_title": "יום הולדת מוזר",
+      "alt_titles": [
+        "יום הולדת שמח",
+        "יום הלדת מוזר",
+        "אי יום הולדת מוזר כל שנה זה אותו הדבר"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "1981",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "V_AZsXtgxvY",
+      "vtitle": "אריק לביא - יום הולדת שמח-  הקלטה גנוזה",
+      "ch": "דודי פטימר",
+      "dur": "2:31",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "אריק לביא",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אי יום הלדת מוזר כל שנה זה אותו הדבר",
+      "links": [
+        {
+          "source": "nli_audio",
+          "label": "🎧 האזנה להקלטה בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990032559080205171/NLI"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044970205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1219551"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 367,
+      "chrono_n": 503,
+      "canon_score": 23.6,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "ראש קטן (1986)",
+      "raw_title": "ראש קטן",
+      "alt_titles": [
+        "איש בבוקר קם",
+        "צא לרחוב בוקר טוב",
+        "איש בבקר קם"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1986",
+      "rec_year": "1986",
+      "song_year": "1984",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "2smvtZlQSEg",
+      "vtitle": "(\"...ראש קטן - יהורם גאון - (מתוך האלבום \"אלף נשיקות... כן כן",
+      "ch": "Release - Topic",
+      "dur": "2:50",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "יהורם גאון",
+      "alb": "אלף נשיקות (יהורם גאון) (#4)",
+      "alb_group": "אלף נשיקות (יהורם גאון)",
+      "alb_trk": 4,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "איש בבקר קם ורואה שהעולם",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042110205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=15769"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1031001"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "Q15C9FWv6_0",
+          "vtitle": "ראש קטן- נעמי שמר",
+          "ch": "Orna Boneh",
+          "dur": "2:46",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 368,
+      "chrono_n": 498,
+      "canon_score": 14.3,
+      "acum_v": 1,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "אלף תשע מאות שמונים וארבע (1984)",
+      "raw_title": "אלף תשע מאות שמונים וארבע",
+      "alt_titles": [
+        "שמונים וארבע",
+        "שמונים וארבע שנה נהדרת חכתי הרבה"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1984",
+      "rec_year": "1984",
+      "song_year": "1984",
+      "year_src": "canonical_album",
+      "decade": "1980s",
+      "vid": "hZwuhnWXkLE",
+      "vtitle": "שמונים וארבע מאת נעמי שמר שרה להקת הכל עובר חביבי לזכר סטף ורטהיימר",
+      "ch": "ללי שמר",
+      "dur": "3:19",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "הכל עובר חביבי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "הנה עוד בית ותקים עוד גדר בנה עוד",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045010205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1003186"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 369,
+      "chrono_n": 501,
+      "canon_score": 27.9,
+      "acum_v": 4,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "עולם הפוך (1985)",
+      "raw_title": "עולם הפוך",
+      "alt_titles": [
+        "עולם הפוך פרה כחולה",
+        "ואין לי כוח להבדיל בין חכם ובין כסיל"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1985",
+      "rec_year": "1985",
+      "song_year": "1985",
+      "year_src": "manual_verified",
+      "decade": "1980s",
+      "vid": "lfB0Y5mJ1qk",
+      "vtitle": "רבקה מיכאלי - עולם הפוך",
+      "ch": "סימה",
+      "dur": "3:44",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "עולם הפוך פרה כחלה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18408"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1027329"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "FU7E6RBq6Po",
+          "vtitle": "עולם הפוך האחים אסנר ורבקה מיכאלי",
+          "ch": "האחים אסנר - הערוץ הרשמי",
+          "dur": "3:50",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "nmyuFw3NILk",
+          "vtitle": "רבקה מיכאלי ודוד קריבושי - עולם הפוך | מתוך מופע המחווה לדוד קריבושי (היכל התרבות ת״א - 08.11.24)",
+          "ch": "shay kedmi",
+          "dur": "3:26",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "6Z46a9WwmDY",
+          "vtitle": "עולם הפוך - רבקה מיכאלי ותזמורת הטיילת בניצוחו ובעיבודו של דוד קריבושי (קליפ, 1986)",
+          "ch": "דוד קריבושי - הערוץ הרשמי",
+          "dur": "5:52",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 370,
+      "chrono_n": 523,
+      "canon_score": 10.1,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "יש לי מסיבה (1987)",
+      "raw_title": "יש לי מסיבה",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1987",
+      "rec_year": "1987",
+      "song_year": "1987",
+      "year_src": "video_title",
+      "decade": "1980s",
+      "vid": "omNa4PW1lU8",
+      "vtitle": "יש לי מסיבה - רבקה מיכאלי (1987)",
+      "ch": "דוד קריבושי - הערוץ הרשמי",
+      "dur": "3:02",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1017968"
+        }
+      ],
+      "alts": []
+    },
+    {
+      "n": 371,
+      "chrono_n": 549,
+      "canon_score": 30.2,
+      "acum_v": 5,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "סיירת עולם (1989)",
+      "raw_title": "סיירת עולם",
+      "alt_titles": [
+        "סירת עולם",
+        "העולם מקום מסוכן",
+        "עולם מקום מסוכן"
+      ],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "1989",
+      "rec_year": "1989",
+      "song_year": "1989",
+      "year_src": "video_title",
+      "decade": "1980s",
+      "vid": "kO9D3crjEsU",
+      "vtitle": "סיירת עולם מאת נעמי שמר, שרים רבקה מיכאלי, מוני מושונוב ושלמה בראבא בתכנית \"סיבה למסיבה\"",
+      "ch": "ללי שמר",
+      "dur": "3:46",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "רבקה מיכאלי, מוני מושונוב ושלמה בראבא",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "כבר הייתי בטהיטי והייתי במקנז ובג'ונגלים",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042630205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18411"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026228"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "מתוך \"סיבה למסיבה\""
+    },
+    {
+      "n": 372,
+      "chrono_n": 582,
+      "canon_score": 27.4,
+      "acum_v": 4,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "מנגנות ויואלדי [ביצוע מקורי] (1994)",
+      "raw_title": "מנגנות ויואלדי",
+      "alt_titles": [
+        "מנגנות ויולדי",
+        "מנגנות ויואלדי מנגנות גם באך"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1994",
+      "rec_year": "1994",
+      "song_year": "1994",
+      "year_src": "archive_desc",
+      "decade": "1990s+",
+      "vid": "l4y16i5NwwQ",
+      "vtitle": "מנגנות ויואלדי מאת נעמי שמר, שרות נעמי שמר ורבקה מיכאלי",
+      "ch": "ללי שמר",
+      "dur": "3:22",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר ורבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אנחנו מנגנות ברחוב מקום שלנו דוקא טוב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043510205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18412"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1049876"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "weX6vsG96ZY",
+          "vtitle": "מנגנות ויואלדי",
+          "ch": "Gitit Shoval - Topic",
+          "dur": "3:13",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 373,
+      "chrono_n": 586,
+      "canon_score": 23.8,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "לא ביאליק [ביצוע מקורי] (1995)",
+      "raw_title": "לא ביאליק",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1995",
+      "rec_year": "1995",
+      "song_year": "1995",
+      "year_src": "existing_curated",
+      "decade": "1990s+",
+      "vid": "jzNc8KFQ4S4",
+      "vtitle": "לא ביאליק מאת נעמי שמר שרות נעמי שמר ורבקה מיכאלי",
+      "ch": "ללי שמר",
+      "dur": "3:05",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר ורבקה מיכאלי",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "אני אכניס אותך תחת כנפי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043200205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=18414"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1019564"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "JUiRv74kgHU",
+          "vtitle": "לא ביאליק",
+          "ch": "Gitit Shoval - Topic",
+          "dur": "2:24",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "dZOJilPsiBE",
+          "vtitle": "Broadway in Monart  - לא ביאליק",
+          "ch": "Ostrovsky Music Production",
+          "dur": "2:27",
+          "src": "direct_alternative"
+        }
+      ],
+      "perf_detail": "אצל דן שילון"
+    },
+    {
+      "n": 374,
+      "chrono_n": 601,
+      "canon_score": 181.5,
+      "acum_v": 14,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "אקטואליה [ביצוע מקורי] (2000)",
+      "raw_title": "אקטואליה",
+      "alt_titles": [
+        "הורה אלפיים",
+        "הורה 2000"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "2000",
+      "rec_year": "2000",
+      "song_year": "2000",
+      "year_src": "archive_desc",
+      "decade": "1990s+",
+      "vid": "iz3Et-1Ywe8",
+      "vtitle": "אקטואליה מאת נעמי שמר, שרים נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל",
+      "ch": "ללי שמר",
+      "dur": "3:40",
+      "tier": "3_naomi_performance",
+      "tier_label": "3. ביצוע של נעמי שמר",
+      "perf": "נעמי שמר, דודו אלהרר, רונית רולנד ורמי הראל",
+      "alb": "אלף שירים ושיר",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "יחזקאל בן בוזי יושב לו בג'קוזי",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042170205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=6989"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1122274"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "bAneNhkf6Jw",
+          "vtitle": "אקטואליה - נעמי שמר",
+          "ch": "דוד אסף",
+          "dur": "2:53",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "Xftqfe7eTPw",
+          "vtitle": "מחווה לנעמי שמר בקאמרי - רבקה מיכאלי - אקטואליה",
+          "ch": "יובל אראל",
+          "dur": "2:30",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "CwORk-NwrQM",
+          "vtitle": "אקטואליה - אריק לביא - הקלטה נדירה",
+          "ch": "אריק לביא Arik Lavie",
+          "dur": "2:46",
+          "src": "direct_alternative"
+        }
+      ]
+    },
+    {
+      "n": 375,
+      "chrono_n": 692,
+      "canon_score": 10.7,
+      "acum_v": 2,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 7: הומור, סאטירה וקברט",
+      "title": "התפוזים",
+      "raw_title": "התפוזים",
+      "alt_titles": [],
+      "ver_idx": 1,
+      "ver_total": 1,
+      "year": "",
+      "rec_year": "",
+      "song_year": "",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "OxafdSA-QkE",
+      "vtitle": "התפוזים התפוזים טובים באלף אחוזים // זמריר מאת נעמי שמר // השיר המלא",
+      "ch": "יואב גינאי Yoav Ginai",
+      "dur": "2:08",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "זמרת לא מזוהה",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "התפוזים התפוזים טובים באלף אחוזים",
+      "links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1297594"
+        }
+      ],
+      "alts": [],
+      "perf_detail": "זמריר המועצה לשיווק פרי הדר"
     },
     {
       "n": 376,
@@ -55480,7 +55480,7 @@ window.PLAYLIST_DATA = {
         "wONNxGvP9S4": "עמוס קינן",
         "BAliJ1ieJrI": "פנחס שדה"
       },
-      "ch_prefix": "פרק 7:"
+      "ch_prefix": "פרק 6:"
     },
     {
       "id": "musicals",
@@ -55721,7 +55721,7 @@ window.PLAYLIST_DATA = {
         "OzrUXu1pKkg"
       ],
       "yt_id": "PLHBJV--xVBNk",
-      "ch_prefix": "פרק 5:"
+      "ch_prefix": "פרק 4:"
     },
     {
       "id": "holidays",
@@ -55770,7 +55770,7 @@ window.PLAYLIST_DATA = {
         "6OWfRHNgEtg"
       ],
       "yt_id": "PLd7OWfq047X8",
-      "ch_prefix": "פרק 6:"
+      "ch_prefix": "פרק 5:"
     },
     {
       "id": "military",
@@ -59007,7 +59007,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200538",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78295665",
-      "yt_vid": "38jU5bVcNzo",
+      "yt_vid": "dZtHel6cUW8",
       "arch": false
     },
     {
@@ -59022,7 +59022,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201905095",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/790636522",
-      "yt_vid": "hdskywcJSMo",
+      "yt_vid": "RJd_8iW_4AQ",
       "arch": false
     },
     {
@@ -59037,7 +59037,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011097604",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1035012602",
-      "yt_vid": "4MJ1vA3znA4",
+      "yt_vid": "yKAUdNGyVpA",
       "arch": false
     },
     {
@@ -59082,7 +59082,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5841823467",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/607540702",
-      "yt_vid": "omNa4PW1lU8",
+      "yt_vid": "m58C3mRgm5E",
       "arch": false
     },
     {
@@ -59097,7 +59097,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271484",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868237",
-      "yt_vid": "kO9D3crjEsU",
+      "yt_vid": "ud8TFvfUJ8M",
       "arch": false
     },
     {
@@ -59112,7 +59112,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1057500073",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/375429841",
-      "yt_vid": "iz3Et-1Ywe8",
+      "yt_vid": "2o1uo7sstSI",
       "arch": false
     },
     {
@@ -59142,7 +59142,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271496",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868357",
-      "yt_vid": "Brq81oCuNKc",
+      "yt_vid": "JvQBz3CHrK0",
       "arch": false
     },
     {
@@ -59157,7 +59157,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271494",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868337",
-      "yt_vid": "tz4ISVJyEfI",
+      "yt_vid": "WxdVdudBKeE",
       "arch": false
     },
     {
@@ -59172,7 +59172,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987652",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669122",
-      "yt_vid": "A6RoASKhCNU",
+      "yt_vid": "Jl0WahK00lU",
       "arch": false
     },
     {
@@ -59187,7 +59187,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102970",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088342",
-      "yt_vid": "yKAUdNGyVpA",
+      "yt_vid": "OvN5nJ9bn2Y",
       "arch": false
     },
     {
@@ -59202,7 +59202,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987648",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669082",
-      "yt_vid": "6EEIW68j5lY",
+      "yt_vid": "OzrUXu1pKkg",
       "arch": false
     },
     {
@@ -59217,7 +59217,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987649",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669092",
-      "yt_vid": "pCK483hwY-0",
+      "yt_vid": "sdlmzqJiT5M",
       "arch": false
     },
     {
@@ -59232,7 +59232,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987650",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833669102",
-      "yt_vid": "vczM9eWy1yw",
+      "yt_vid": "nOl7AAouxVc",
       "arch": false
     },
     {
@@ -59247,7 +59247,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004136",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088302",
-      "yt_vid": "UgXcD55HXzc",
+      "yt_vid": "ydCddPTqZmo",
       "arch": false
     },
     {
@@ -59262,7 +59262,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004095",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088332",
-      "yt_vid": "OkWKy3URsDg",
+      "yt_vid": "Luu_LIPtx-M",
       "arch": false
     },
     {
@@ -59277,7 +59277,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005613",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088362",
-      "yt_vid": "m58C3mRgm5E",
+      "yt_vid": "BBUtEBZLJFQ",
       "arch": false
     },
     {
@@ -59292,7 +59292,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%9B%D7%A8%D7%99%D7%A9/1538327753?i=1538327763&uo=4",
-      "yt_vid": "hw_SJRb1uEk",
+      "yt_vid": "SzfqrHxbpug",
       "arch": false
     },
     {
@@ -59307,7 +59307,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1056500070",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/365986231",
-      "yt_vid": "zuYjR6RNeIw",
+      "yt_vid": "dGSCRDVe9NE",
       "arch": false
     },
     {
@@ -59322,7 +59322,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011121645",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1438291972",
-      "yt_vid": "JvQBz3CHrK0",
+      "yt_vid": "wk0pllJl1nU",
       "arch": false
     },
     {
@@ -59337,7 +59337,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1039602840",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/730238292",
-      "yt_vid": "WxdVdudBKeE",
+      "yt_vid": "MMvUubXAI4Y",
       "arch": false
     },
     {
@@ -59352,7 +59352,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271486",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868257",
-      "yt_vid": "V8CR6u84pXU",
+      "yt_vid": "ayGm66VtLMk",
       "arch": false
     },
     {
@@ -59367,7 +59367,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL6192305589",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2599763622",
-      "yt_vid": "Jl0WahK00lU",
+      "yt_vid": "Im8ze1yI8Aw",
       "arch": false
     },
     {
@@ -59382,7 +59382,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003369",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088292",
-      "yt_vid": "OvN5nJ9bn2Y",
+      "yt_vid": "V2eI7l5c3nc",
       "arch": false
     },
     {
@@ -59397,7 +59397,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987466",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833660662",
-      "yt_vid": "ydCddPTqZmo",
+      "yt_vid": "aNWtipsXBEc",
       "arch": false
     },
     {
@@ -59412,7 +59412,7 @@ window.PLAYLIST_DATA = {
       "isrc": "",
       "prov": "itunes_il",
       "purl": "https://music.apple.com/il/album/%D7%90%D7%A8%D7%A5-%D7%A8%D7%A2%D7%A9%D7%94/1456242649?i=1456242956&uo=4",
-      "yt_vid": "BBUtEBZLJFQ",
+      "yt_vid": "s0923q2OCPM",
       "arch": false
     },
     {
@@ -59427,7 +59427,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010004595",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1404088312",
-      "yt_vid": "G5RVx22SVzs",
+      "yt_vid": "X0EHaEth0TQ",
       "arch": false
     },
     {
@@ -59442,7 +59442,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900059",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004072",
-      "yt_vid": "QKmscJgKCYs",
+      "yt_vid": "mxCqvGI5iu0",
       "arch": false
     },
     {
@@ -59457,7 +59457,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987507",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833668502",
-      "yt_vid": "ayGm66VtLMk",
+      "yt_vid": "-dNwuLchpWg",
       "arch": false
     },
     {
@@ -59472,7 +59472,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102967",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397737762",
-      "yt_vid": "V2eI7l5c3nc",
+      "yt_vid": "r97YIa4BDnM",
       "arch": false
     },
     {
@@ -59487,7 +59487,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004042",
-      "yt_vid": "dsZYpHVPjv0",
+      "yt_vid": "3a8B5imZV8o",
       "arch": false
     },
     {
@@ -59502,7 +59502,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088623",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621448752",
-      "yt_vid": "QYW7YCydh3s",
+      "yt_vid": "7t6dTKHZY6U",
       "arch": false
     },
     {
@@ -59517,7 +59517,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087780",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241182",
-      "yt_vid": "Bujd3-vDfE8",
+      "yt_vid": "BAliJ1ieJrI",
       "arch": false
     },
     {
@@ -59532,7 +59532,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011200030",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/741048372",
-      "yt_vid": "X0EHaEth0TQ",
+      "yt_vid": "hdskywcJSMo",
       "arch": false
     },
     {
@@ -59547,7 +59547,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102138",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521922",
-      "yt_vid": "C-ZXUfY8c4U",
+      "yt_vid": "k0LjOdjBdYU",
       "arch": false
     },
     {
@@ -59562,7 +59562,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1002400504",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/2990357271",
-      "yt_vid": "SOOmGDRVIK8",
+      "yt_vid": "hZwuhnWXkLE",
       "arch": false
     },
     {
@@ -59577,7 +59577,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001585",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1444862462",
-      "yt_vid": "WDQyD0VHt68",
+      "yt_vid": "omNa4PW1lU8",
       "arch": false
     },
     {
@@ -59592,7 +59592,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010001879",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/743521932",
-      "yt_vid": "r97YIa4BDnM",
+      "yt_vid": "kO9D3crjEsU",
       "arch": false
     },
     {
@@ -59607,7 +59607,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001087777",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736241152",
-      "yt_vid": "3a8B5imZV8o",
+      "yt_vid": "l4y16i5NwwQ",
       "arch": false
     },
     {
@@ -59622,7 +59622,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1001088727",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/621697932",
-      "yt_vid": "wONNxGvP9S4",
+      "yt_vid": "iz3Et-1Ywe8",
       "arch": false
     },
     {
@@ -59637,7 +59637,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL5849200400",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/78311939",
-      "yt_vid": "BAliJ1ieJrI",
+      "yt_vid": "OxafdSA-QkE",
       "arch": false
     },
     {
