@@ -20438,6 +20438,73 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 263,
+      "chrono_n": 83,
+      "canon_score": 20.9,
+      "acum_v": 5,
+      "layer": 2,
+      "layer_label": "שכבה ב': פרקים לפי נושא",
+      "blk": "p2",
+      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "title": "שיר עם סיאמי [ביצוע מקורי] (1960)",
+      "raw_title": "שיר עם סיאמי",
+      "alt_titles": [
+        "באה הדבורה",
+        "באה הדבורה ומזמזמת שירה עד יצא הלב",
+        "שיר אהבה סיאמי"
+      ],
+      "ver_idx": 1,
+      "ver_total": 2,
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1960",
+      "year_src": "video_title",
+      "decade": "1960s",
+      "vid": "YMdqSo7wMUk",
+      "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
+      "ch": "רחל פרומן קומלוש",
+      "dur": "4:44",
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "perf": "עליזה עזיקרי וחמישיית גלבוע",
+      "alb": "",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "translation",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
+      "co_creators": "מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
+      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
+        },
+        {
+          "source": "botsford",
+          "label": "Botsford 1929, עמ' 175-176 (מילים ותווים)",
+          "url": "https://archive.org/details/botsfordcollecti01unse/page/n186/mode/2up"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "F-tHf-vPBxQ",
+          "vtitle": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
+          "ch": "Shir Yafe",
+          "dur": "3:28",
+          "src": "direct_alternative"
+        }
+      ],
+      "orig_title": "Amina's Song (Song of a Burmese girl)",
+      "orig_lang": "אנגלית",
+      "note": "במקור שיר של נערה בורמזית (לא סיאמי): Amina's Song מאת רבינדרנת טאגור, מתוך Botsford Collection of Folk-Songs (1929). בית ב' נוסף בעברית"
+    },
+    {
+      "n": 264,
       "chrono_n": 116,
       "canon_score": 12.9,
       "acum_v": 1,
@@ -20494,7 +20561,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 264,
+      "n": 265,
       "chrono_n": 150,
       "canon_score": 43.9,
       "acum_v": 16,
@@ -20572,7 +20639,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 265,
+      "n": 266,
       "chrono_n": 151,
       "canon_score": 36.8,
       "acum_v": 1,
@@ -20632,7 +20699,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 266,
+      "n": 267,
       "chrono_n": 152,
       "canon_score": 37.4,
       "acum_v": 1,
@@ -20695,7 +20762,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 267,
+      "n": 268,
       "chrono_n": 153,
       "canon_score": 36.7,
       "acum_v": 1,
@@ -20757,7 +20824,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 268,
+      "n": 269,
       "chrono_n": 154,
       "canon_score": 37.4,
       "acum_v": 1,
@@ -20821,7 +20888,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 269,
+      "n": 270,
       "chrono_n": 155,
       "canon_score": 36.6,
       "acum_v": 1,
@@ -20881,7 +20948,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 270,
+      "n": 271,
       "chrono_n": 156,
       "canon_score": 37.2,
       "acum_v": 1,
@@ -20941,7 +21008,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 271,
+      "n": 272,
       "chrono_n": 157,
       "canon_score": 36.7,
       "acum_v": 1,
@@ -21003,7 +21070,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 272,
+      "n": 273,
       "chrono_n": 158,
       "canon_score": 30.6,
       "acum_v": 1,
@@ -21060,7 +21127,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 273,
+      "n": 274,
       "chrono_n": 159,
       "canon_score": 36.7,
       "acum_v": 1,
@@ -21120,7 +21187,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 274,
+      "n": 275,
       "chrono_n": 160,
       "canon_score": 37.0,
       "acum_v": 1,
@@ -21183,7 +21250,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 275,
+      "n": 276,
       "chrono_n": 161,
       "canon_score": 38.1,
       "acum_v": 1,
@@ -21246,7 +21313,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 276,
+      "n": 277,
       "chrono_n": 166,
       "canon_score": 13.3,
       "acum_v": 1,
@@ -21303,7 +21370,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 277,
+      "n": 278,
       "chrono_n": 168,
       "canon_score": 6.3,
       "acum_v": 0,
@@ -21353,7 +21420,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 278,
+      "n": 279,
       "chrono_n": 269,
       "canon_score": 22.6,
       "acum_v": 2,
@@ -21422,7 +21489,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 279,
+      "n": 280,
       "chrono_n": 306,
       "canon_score": 33.9,
       "acum_v": 1,
@@ -21496,7 +21563,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 280,
+      "n": 281,
       "chrono_n": 332,
       "canon_score": 28.8,
       "acum_v": 1,
@@ -21579,7 +21646,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 281,
+      "n": 282,
       "chrono_n": 358,
       "canon_score": 12.6,
       "acum_v": 1,
@@ -21630,7 +21697,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 282,
+      "n": 283,
       "chrono_n": 479,
       "canon_score": 39.6,
       "acum_v": 1,
@@ -21702,7 +21769,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 283,
+      "n": 284,
       "chrono_n": 548,
       "canon_score": 19.6,
       "acum_v": 3,
@@ -21775,7 +21842,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "אנגלית"
     },
     {
-      "n": 284,
+      "n": 285,
       "chrono_n": 167,
       "canon_score": 32.8,
       "acum_v": 18,
@@ -21830,7 +21897,7 @@ window.PLAYLIST_DATA = {
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
-      "n": 285,
+      "n": 286,
       "chrono_n": 304,
       "canon_score": 25.2,
       "acum_v": 1,
@@ -21897,7 +21964,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יוונית"
     },
     {
-      "n": 286,
+      "n": 287,
       "chrono_n": 547,
       "canon_score": 27.9,
       "acum_v": 1,
@@ -21980,7 +22047,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "יוונית"
     },
     {
-      "n": 287,
+      "n": 288,
       "chrono_n": 70,
       "canon_score": 26.1,
       "acum_v": 1,
@@ -22046,7 +22113,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "גרמנית"
     },
     {
-      "n": 288,
+      "n": 289,
       "chrono_n": 546,
       "canon_score": 32.4,
       "acum_v": 1,
@@ -22115,7 +22182,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "ספרדית"
     },
     {
-      "n": 289,
+      "n": 290,
       "chrono_n": 556,
       "canon_score": 46.0,
       "acum_v": 46,
@@ -22177,7 +22244,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "ספרדית"
     },
     {
-      "n": 290,
+      "n": 291,
       "chrono_n": 264,
       "canon_score": 12.7,
       "acum_v": 1,
@@ -22234,7 +22301,7 @@ window.PLAYLIST_DATA = {
       "orig_lang": "פורטוגזית"
     },
     {
-      "n": 291,
+      "n": 292,
       "chrono_n": 451,
       "canon_score": 15.5,
       "acum_v": 3,
@@ -22294,67 +22361,6 @@ window.PLAYLIST_DATA = {
       ],
       "orig_title": "Alla fiera dell'est",
       "orig_lang": "איטלקית"
-    },
-    {
-      "n": 292,
-      "chrono_n": 83,
-      "canon_score": 20.9,
-      "acum_v": 5,
-      "layer": 2,
-      "layer_label": "שכבה ב': פרקים לפי נושא",
-      "blk": "p2",
-      "ch_lbl": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "title": "שיר עם סיאמי [ביצוע מקורי] (1960)",
-      "raw_title": "שיר עם סיאמי",
-      "alt_titles": [
-        "באה הדבורה",
-        "באה הדבורה ומזמזמת שירה עד יצא הלב",
-        "שיר אהבה סיאמי"
-      ],
-      "ver_idx": 1,
-      "ver_total": 2,
-      "year": "1960",
-      "rec_year": "1960",
-      "song_year": "1960",
-      "year_src": "video_title",
-      "decade": "1960s",
-      "vid": "YMdqSo7wMUk",
-      "vtitle": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
-      "ch": "רחל פרומן קומלוש",
-      "dur": "4:44",
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "perf": "עליזה עזיקרי וחמישיית גלבוע",
-      "alb": "",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
-      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "F-tHf-vPBxQ",
-          "vtitle": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
-          "ch": "Shir Yafe",
-          "dur": "3:28",
-          "src": "direct_alternative"
-        }
-      ],
-      "orig_title": "שיר עם מסורתי",
-      "orig_lang": "סיאמית / תאילנדית"
     },
     {
       "n": 293,
@@ -49040,8 +49046,8 @@ window.PLAYLIST_DATA = {
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "translation",
-      "role_label": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
-      "co_creators": "מילים ולחן במקור: שיר עם תאילנדי (נחלת הכלל)",
+      "role_label": "תרגום: נעמי שמר · מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
+      "co_creators": "מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
       "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
       "links": [
         {
@@ -49053,6 +49059,11 @@ window.PLAYLIST_DATA = {
           "source": "acum",
           "label": "אקו\"ם",
           "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
+        },
+        {
+          "source": "botsford",
+          "label": "Botsford 1929, עמ' 175-176 (מילים ותווים)",
+          "url": "https://archive.org/details/botsfordcollecti01unse/page/n186/mode/2up"
         }
       ],
       "alts": [
@@ -49064,8 +49075,9 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "orig_title": "שיר עם מסורתי",
-      "orig_lang": "סיאמית / תאילנדית"
+      "orig_title": "Amina's Song (Song of a Burmese girl)",
+      "orig_lang": "אנגלית",
+      "note": "במקור שיר של נערה בורמזית (לא סיאמי): Amina's Song מאת רבינדרנת טאגור, מתוך Botsford Collection of Folk-Songs (1929). בית ב' נוסף בעברית"
     },
     {
       "n": 639,
@@ -55243,6 +55255,7 @@ window.PLAYLIST_DATA = {
         "3H9EF4ZzVy8",
         "Hv0SuDUsjyc",
         "6xpROKMcQus",
+        "YMdqSo7wMUk",
         "R-oz2dlpbvY",
         "bnl-cjqYOwk",
         "E-jZMuDEvLQ",
@@ -55276,7 +55289,6 @@ window.PLAYLIST_DATA = {
         "wcy425HOqro",
         "9o-4qxrv584",
         "KXjJoVHJsQw",
-        "YMdqSo7wMUk",
         "LR_zCS48QV0"
       ],
       "yt_id": "PLQzyghM6uHGs",
@@ -55312,6 +55324,7 @@ window.PLAYLIST_DATA = {
         "3H9EF4ZzVy8": "אנגלית",
         "Hv0SuDUsjyc": "אנגלית",
         "6xpROKMcQus": "אנגלית",
+        "YMdqSo7wMUk": "אנגלית",
         "R-oz2dlpbvY": "אנגלית",
         "bnl-cjqYOwk": "אנגלית",
         "E-jZMuDEvLQ": "אנגלית",
@@ -55345,7 +55358,6 @@ window.PLAYLIST_DATA = {
         "wcy425HOqro": "ספרדית",
         "9o-4qxrv584": "פורטוגזית",
         "KXjJoVHJsQw": "איטלקית",
-        "YMdqSo7wMUk": "סיאמית / תאילנדית",
         "LR_zCS48QV0": "זולו"
       },
       "ch_prefix": "פרק 3:",
@@ -58707,7 +58719,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103394",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959252",
-      "yt_vid": "R-oz2dlpbvY",
+      "yt_vid": "YMdqSo7wMUk",
       "arch": false
     },
     {
@@ -58722,7 +58734,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002635",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959272",
-      "yt_vid": "bnl-cjqYOwk",
+      "yt_vid": "R-oz2dlpbvY",
       "arch": false
     },
     {
@@ -58737,7 +58749,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103396",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959282",
-      "yt_vid": "E-jZMuDEvLQ",
+      "yt_vid": "bnl-cjqYOwk",
       "arch": false
     },
     {
@@ -58752,7 +58764,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010102463",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959292",
-      "yt_vid": "Vimcno4QbUw",
+      "yt_vid": "E-jZMuDEvLQ",
       "arch": false
     },
     {
@@ -58767,7 +58779,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103397",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959302",
-      "yt_vid": "E-G-dnLO99U",
+      "yt_vid": "Vimcno4QbUw",
       "arch": false
     },
     {
@@ -58782,7 +58794,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103156",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959312",
-      "yt_vid": "cCftnvA1iJo",
+      "yt_vid": "E-G-dnLO99U",
       "arch": false
     },
     {
@@ -58797,7 +58809,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010110564",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959322",
-      "yt_vid": "KEOx2onVNDs",
+      "yt_vid": "cCftnvA1iJo",
       "arch": false
     },
     {
@@ -58812,7 +58824,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011800031",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/736152122",
-      "yt_vid": "Ur53Ai6WISA",
+      "yt_vid": "KEOx2onVNDs",
       "arch": false
     },
     {
@@ -58827,7 +58839,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010110566",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959342",
-      "yt_vid": "nOa7P6X2I-8",
+      "yt_vid": "Ur53Ai6WISA",
       "arch": false
     },
     {
@@ -58842,7 +58854,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010103398",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398959352",
-      "yt_vid": "e1c2MjdU9T8",
+      "yt_vid": "nOa7P6X2I-8",
       "arch": false
     },
     {
@@ -58857,7 +58869,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003018",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668125782",
-      "yt_vid": "L7_tsGSLGTs",
+      "yt_vid": "t6jXzPCR0NA",
       "arch": false
     },
     {
@@ -58872,7 +58884,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1317400598",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/973780082",
-      "yt_vid": "ZKGMTf5XLCk",
+      "yt_vid": "Ae_oPwsp_P0",
       "arch": false
     },
     {
@@ -58887,7 +58899,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1011900057",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/668004052",
-      "yt_vid": "S9QL3kDf8gA",
+      "yt_vid": "g_QXbJmWWO0",
       "arch": false
     },
     {
@@ -58902,7 +58914,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010005532",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1405623222",
-      "yt_vid": "Rh-AfNJC1AY",
+      "yt_vid": "S9QL3kDf8gA",
       "arch": false
     },
     {
@@ -58917,7 +58929,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003602",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/742514812",
-      "yt_vid": "sKkBNzdlFvE",
+      "yt_vid": "7ziQJmP02M0",
       "arch": false
     },
     {
@@ -58932,7 +58944,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010000813",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1397745852",
-      "yt_vid": "F6syH8W0EGA",
+      "yt_vid": "sKkBNzdlFvE",
       "arch": false
     },
     {
@@ -58947,7 +58959,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010003734",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1405645092",
-      "yt_vid": "O5In5PJnEr8",
+      "yt_vid": "EikdgimAjd8",
       "arch": false
     },
     {
@@ -58962,7 +58974,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1000002056",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/741156162",
-      "yt_vid": "mZxh2vHIBcs",
+      "yt_vid": "O5In5PJnEr8",
       "arch": false
     },
     {
@@ -58977,7 +58989,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1060100435",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/131608218",
-      "yt_vid": "KXjJoVHJsQw",
+      "yt_vid": "9o-4qxrv584",
       "arch": false
     },
     {
