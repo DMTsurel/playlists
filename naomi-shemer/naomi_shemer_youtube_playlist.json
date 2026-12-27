@@ -3,26 +3,26 @@
     "total_songs": 450,
     "matched_songs": 369,
     "dual_performance_songs": 157,
-    "total_playlist_videos": 700,
+    "total_playlist_videos": 702,
     "unmatched_songs": 81,
     "by_tier": {
       "4. ביצוע מקורי": 195,
       "1. אלבום של נעמי שמר": 62,
       "2. אלבום של המבצע המקורי / אוסף רשמי": 230,
       "3. ביצוע של נעמי שמר": 68,
-      "5. ביצוע מחודש / קאבר": 145,
+      "5. ביצוע מחודש / קאבר": 147,
       "6. לא נמצא סרטון תואם": 81
     },
-    "total_videos": 700,
-    "total_playlist_entries": 781,
-    "matched_videos": 700,
+    "total_videos": 702,
+    "total_playlist_entries": 783,
+    "matched_videos": 702,
     "total_catalog_songs": 450,
     "tier_breakdown": {
       "4_original_performance": 195,
       "1_album_naomi": 62,
       "2_album_original": 230,
       "3_naomi_performance": 68,
-      "5_cover": 145,
+      "5_cover": 147,
       "6_not_found": 81
     }
   },
@@ -1426,7 +1426,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 680,
+      "chrono_index": 682,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -2259,7 +2259,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 117,
       "ver_idx": 1,
-      "ver_total": 5,
+      "ver_total": 6,
       "song_year": "1970",
       "recording_year": "1970",
       "year_source": "video_title"
@@ -2430,7 +2430,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 117,
       "ver_idx": 2,
-      "ver_total": 5,
+      "ver_total": 6,
       "song_year": "1970",
       "recording_year": "1981",
       "year_source": "canonical_album"
@@ -3085,7 +3085,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 689,
+      "chrono_index": 691,
       "canonical_score": 1272.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -4198,7 +4198,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 175,
       "ver_idx": 1,
-      "ver_total": 3,
+      "ver_total": 4,
       "dual_role": "original_performance",
       "song_year": "1988",
       "recording_year": "1988",
@@ -7970,7 +7970,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 674,
+      "chrono_index": 676,
       "canonical_score": 622.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -10329,7 +10329,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 687,
+      "chrono_index": 689,
       "canonical_score": 513.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -12825,7 +12825,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 664,
+      "chrono_index": 666,
       "canonical_score": 418.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -14196,7 +14196,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 668,
+      "chrono_index": 670,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -21002,7 +21002,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 683,
+      "chrono_index": 685,
       "canonical_score": 200.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -23758,7 +23758,7 @@
         "score": 840
       },
       "alternative_videos": [],
-      "chrono_index": 654,
+      "chrono_index": 656,
       "canonical_score": 12.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -25130,7 +25130,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 666,
+      "chrono_index": 668,
       "canonical_score": 75.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -25686,7 +25686,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 667,
+      "chrono_index": 669,
       "canonical_score": 46.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -28983,7 +28983,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 669,
+      "chrono_index": 671,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -33485,7 +33485,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 696,
+      "chrono_index": 698,
       "canonical_score": 19.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -39375,7 +39375,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 658,
+      "chrono_index": 660,
       "canonical_score": 17.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -40196,7 +40196,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 670,
+      "chrono_index": 672,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -42023,7 +42023,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 681,
+      "chrono_index": 683,
       "canonical_score": 58.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -42528,7 +42528,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 682,
+      "chrono_index": 684,
       "canonical_score": 23.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -43310,7 +43310,7 @@
         "tier_label": "4. ביצוע מקורי"
       },
       "alternative_videos": [],
-      "chrono_index": 678,
+      "chrono_index": 680,
       "canonical_score": 25.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -43567,7 +43567,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 688,
+      "chrono_index": 690,
       "canonical_score": 14.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44329,7 +44329,7 @@
         "performer_detail": "זמריר המועצה לשיווק פרי הדר"
       },
       "alternative_videos": [],
-      "chrono_index": 695,
+      "chrono_index": 697,
       "canonical_score": 10.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -48910,7 +48910,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 691,
+      "chrono_index": 693,
       "canonical_score": 104.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49431,7 +49431,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 651,
+      "chrono_index": 652,
       "canonical_score": 20.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -51485,7 +51485,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 653,
+      "chrono_index": 654,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -52593,7 +52593,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 662,
+      "chrono_index": 664,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -53662,7 +53662,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 117,
       "ver_idx": 3,
-      "ver_total": 5,
+      "ver_total": 6,
       "song_year": "1970",
       "recording_year": "1975",
       "year_source": "existing_curated"
@@ -53833,7 +53833,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 117,
       "ver_idx": 4,
-      "ver_total": 5,
+      "ver_total": 6,
       "song_year": "1970",
       "recording_year": "1976",
       "year_source": "existing_curated"
@@ -53986,13 +53986,166 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 117,
       "ver_idx": 5,
-      "ver_total": 5,
+      "ver_total": 6,
       "song_year": "1970",
       "recording_year": "2019",
       "year_source": "topic_album"
     },
     {
       "index": 455,
+      "title": "פגישה לאין קץ",
+      "alt_titles": [
+        "שקדים וצימוקים",
+        "כי סערת עליי",
+        "כי סערת עלי"
+      ],
+      "opening_line": "כי סערת עליי לנצח אנגנך",
+      "year": "2020",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "dual_role": "additional_performance",
+      "roles": [
+        "composer",
+        "performer",
+        "arranger"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators_heb": "מילים: נתן אלתרמן",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041350205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=39495"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1028673"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "נעמי שמר",
+        "אריק איינשטיין",
+        "רונית רולנד",
+        "חוה אלברשטיין",
+        "בני אמדורסקי",
+        "דני גולן",
+        "אורה זיטנר",
+        "השלושרים"
+      ],
+      "catalog_albums": [
+        "על הדבש ועל העוקץ, 1981",
+        "1 נעמי שמר - אסיף",
+        "13 ביולי 1930 נעמי שמר",
+        "משירי נעמי שמר",
+        "נעמי שמר חורשת האקליפטוס",
+        "(האוסף חוה אלברשטיין(את חרותי",
+        "1 כמו צמח בר",
+        "1 מותר לומר מבחר משיריו נתן אלתרמן",
+        "1 שירת נעמי דיסק",
+        "1968-1978 אריק איינשטיין אני ואתה",
+        "2 סיפור חיים דיסק",
+        "על הדבש ועל העוקץ (1981)",
+        "על הדבש ועל העוקץ (Naomi Shemer Sings Her Own Works)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "סימני דרך = Road Signs",
+        "על הדבש ועל העוקץ",
+        "לחם האוהבים: משיריה היפים של נעמי שמר",
+        "נעמי שמר - אסיף",
+        "הספרייה הלאומית"
+      ],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "OF3m2vE5ehI",
+        "url": "https://www.youtube.com/watch?v=OF3m2vE5ehI",
+        "video_title": "פגישה לאין קץ - נתן אלתרמן נעמי שמר",
+        "channel": "Merav Tanami",
+        "duration": "3:54",
+        "description": "מירב תנעמי (2020)",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "מירב תנעמי",
+        "matched_album": "",
+        "score": 2500
+      },
+      "alternative_videos": [
+        {
+          "video_id": "MwRe9l-mWFw",
+          "url": "https://www.youtube.com/watch?v=MwRe9l-mWFw",
+          "video_title": "עמיר בניון - פגישה לאין קץ",
+          "channel": "",
+          "duration": "4:26",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "Zr-iKRNRzQk",
+          "url": "https://www.youtube.com/watch?v=Zr-iKRNRzQk",
+          "video_title": "פגישה לאין קץ - השלושרים (1970, הביצוע המקורי הראשון)",
+          "channel": "רחל פרומן קומלוש",
+          "duration": "4:08",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "DEKLsquUP34",
+          "url": "https://www.youtube.com/watch?v=DEKLsquUP34",
+          "video_title": "פגישה לאן קץ",
+          "channel": "נעמי שמר - Topic",
+          "duration": "3:26",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "7T8wbdYlAbQ",
+          "url": "https://www.youtube.com/watch?v=7T8wbdYlAbQ",
+          "video_title": "חוה אלברשטיין - פגישה לאין קץ (1975)",
+          "channel": "Chava Alberstein - חוה אלברשטיין",
+          "duration": "3:44",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "XHdb6YDvHII",
+          "url": "https://www.youtube.com/watch?v=XHdb6YDvHII",
+          "video_title": "אריק איינשטיין פגישה לאין קץ Arik Einstein",
+          "channel": "אריק איינשטיין I פונוקול",
+          "duration": "4:18",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 651,
+      "canonical_score": 1455.1,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
+      "acum_versions_count": 117,
+      "ver_idx": 6,
+      "ver_total": 6,
+      "song_year": "1970",
+      "recording_year": "2020",
+      "year_source": "video_desc"
+    },
+    {
+      "index": 456,
       "title": "חורשת האקליפטוס",
       "alt_titles": [
         "חורשת האיקליפטוס",
@@ -54185,7 +54338,7 @@
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 456,
+      "index": 457,
       "title": "חורשת האקליפטוס",
       "alt_titles": [
         "חורשת האיקליפטוס",
@@ -54377,7 +54530,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 457,
+      "index": 458,
       "title": "חורשת האקליפטוס",
       "alt_titles": [
         "חורשת האיקליפטוס",
@@ -54551,7 +54704,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 458,
+      "index": 459,
       "title": "חורשת האקליפטוס",
       "alt_titles": [
         "חורשת האיקליפטוס",
@@ -54725,7 +54878,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 459,
+      "index": 460,
       "title": "לא תנצחו אותי",
       "alt_titles": [
         "פתאום זה בא ומתבהר ולעצמי אני אומר"
@@ -54838,7 +54991,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 656,
+      "chrono_index": 658,
       "canonical_score": 1272.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -54851,7 +55004,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 460,
+      "index": 461,
       "title": "אנשים טובים",
       "alt_titles": [],
       "opening_line": "תפקחו את העינים תסתכלו סביב",
@@ -55002,7 +55155,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 461,
+      "index": 462,
       "title": "שנים עשר ירחים",
       "alt_titles": [
         "שניים עשר ירחים",
@@ -55184,7 +55337,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 462,
+      "index": 463,
       "title": "שנים עשר ירחים",
       "alt_titles": [
         "שניים עשר ירחים",
@@ -55367,7 +55520,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 463,
+      "index": 464,
       "title": "שנים עשר ירחים",
       "alt_titles": [
         "שניים עשר ירחים",
@@ -55531,7 +55684,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 464,
+      "index": 465,
       "title": "שנים עשר ירחים",
       "alt_titles": [
         "שניים עשר ירחים",
@@ -55695,7 +55848,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 465,
+      "index": 466,
       "title": "תלבשי לבן",
       "alt_titles": [],
       "opening_line": "בקיץ הזה תלבשי לבן תחשבי מחשבות",
@@ -55833,7 +55986,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 466,
+      "index": 467,
       "title": "הכל פתוח",
       "alt_titles": [
         "הכול פתוח",
@@ -55987,7 +56140,7 @@
       "year_source": "discogs"
     },
     {
-      "index": 467,
+      "index": 468,
       "title": "שבחי מעוז",
       "alt_titles": [
         "מעוז צור",
@@ -56129,7 +56282,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 655,
+      "chrono_index": 657,
       "canonical_score": 1042.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -56141,7 +56294,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 468,
+      "index": 469,
       "title": "אור",
       "alt_titles": [
         "אור עולה בבוקר על אגם רחוק זוכרת",
@@ -56280,20 +56433,20 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 690,
+      "chrono_index": 692,
       "canonical_score": 1038.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 175,
       "ver_idx": 2,
-      "ver_total": 3,
+      "ver_total": 4,
       "dual_role": "additional_performance",
       "song_year": "1988",
       "recording_year": "",
       "year_source": ""
     },
     {
-      "index": 469,
+      "index": 470,
       "title": "אור",
       "alt_titles": [
         "אור עולה בבוקר על אגם רחוק זוכרת",
@@ -56438,14 +56591,166 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 175,
       "ver_idx": 3,
-      "ver_total": 3,
+      "ver_total": 4,
       "dual_role": "additional_performance",
       "song_year": "1988",
       "recording_year": "2011",
       "year_source": "topic_album"
     },
     {
-      "index": 470,
+      "index": 471,
+      "title": "אור",
+      "alt_titles": [
+        "אור עולה בבוקר על אגם רחוק זוכרת",
+        "אור עולה בבוקר"
+      ],
+      "opening_line": "אור עולה בבקר על אגם רחוק זוכרת",
+      "year": "2021",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041980205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=42478"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001289"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "pizmonet",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "שושנה דמארי",
+        "דנדן ויאן",
+        "תזמורת שפיה",
+        "שרה'לה שרון",
+        "צליל שלם",
+        "שושנה דמארי ותזמורת סימפונית",
+        "ורדה זמיר ויונתן בר גיורא",
+        "חבורת זמר מפרדס חנה",
+        "חבורת הזמר תלמה"
+      ],
+      "catalog_albums": [
+        "2 נעמי שמר - אסיף",
+        "דנדן ויאן-נעמי שמר והביטלס",
+        "משירי נעמי שמר",
+        "נעמי שמר על כל אלה",
+        "שירי נעמי שמר",
+        "1 אני אוהבת את ישראל/ נכס צאן ברזל",
+        "1 שירת נעמי דיסק",
+        "113 א",
+        "16/9/95 השתלמות",
+        "19 אוסף",
+        "2 ביה\"ס הרוקד אשקלון תשע\"ז",
+        "2 לשיר איתה",
+        "2 ממיטב שירי ישראל",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
+        "האוסף השלם: 100 שירים נבחרים",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - סימני דרך"
+      ],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "Tcbt187iAcQ",
+        "url": "https://www.youtube.com/watch?v=Tcbt187iAcQ",
+        "video_title": "אור עולה בבוקר שושנה דמארי",
+        "channel": "Merav Tanami",
+        "duration": "2:40",
+        "description": "מירב תנעמי (2021)",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "מירב תנעמי",
+        "matched_album": "",
+        "score": 2500
+      },
+      "alternative_videos": [
+        {
+          "video_id": "4_Laz5PQV-Y",
+          "url": "https://www.youtube.com/watch?v=4_Laz5PQV-Y",
+          "video_title": "אור",
+          "channel": "Shoshana Damari - Topic",
+          "duration": "1:55",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "MYFsfG4j7v4",
+          "url": "https://www.youtube.com/watch?v=MYFsfG4j7v4",
+          "video_title": "שושנה דמארי - אור",
+          "channel": "Guy Alon",
+          "duration": "1:49",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "7KxpbrQNJFc",
+          "url": "https://www.youtube.com/watch?v=7KxpbrQNJFc",
+          "video_title": "שושנה דמארי - אור",
+          "channel": "Eyatn",
+          "duration": "1:50",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "-GIcUpr0d60",
+          "url": "https://www.youtube.com/watch?v=-GIcUpr0d60",
+          "video_title": "Shoshana Damari - Or | שושנה דמארי - אור",
+          "channel": "Bograshov",
+          "duration": "1:52",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "L-qU-BInVno",
+          "url": "https://www.youtube.com/watch?v=L-qU-BInVno",
+          "video_title": "החמישיה הקאמרית - אור",
+          "channel": "Hamishiya Kamerit",
+          "duration": "2:08",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 655,
+      "canonical_score": 1038.1,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
+      "acum_versions_count": 175,
+      "ver_idx": 4,
+      "ver_total": 4,
+      "dual_role": "additional_performance",
+      "song_year": "1988",
+      "recording_year": "2021",
+      "year_source": "video_desc"
+    },
+    {
+      "index": 472,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -56629,7 +56934,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 471,
+      "index": 473,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -56796,7 +57101,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 472,
+      "index": 474,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -56953,7 +57258,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 473,
+      "index": 475,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -57110,7 +57415,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 474,
+      "index": 476,
       "title": "החגיגה נגמרת",
       "alt_titles": [
         "להתחיל מבראשית",
@@ -57282,7 +57587,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 475,
+      "index": 477,
       "title": "החגיגה נגמרת",
       "alt_titles": [
         "להתחיל מבראשית",
@@ -57454,7 +57759,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 476,
+      "index": 478,
       "title": "החגיגה נגמרת",
       "alt_titles": [
         "להתחיל מבראשית",
@@ -57595,7 +57900,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 657,
+      "chrono_index": 659,
       "canonical_score": 832.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -57608,7 +57913,7 @@
       "year_source": "publish_date_contemporary"
     },
     {
-      "index": 477,
+      "index": 479,
       "title": "אל בורות המים",
       "alt_titles": [],
       "opening_line": "מאהבתי הלכתי אל בורות המים",
@@ -57751,7 +58056,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 478,
+      "index": 480,
       "title": "אל בורות המים",
       "alt_titles": [],
       "opening_line": "מאהבתי הלכתי אל בורות המים",
@@ -57885,7 +58190,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 479,
+      "index": 481,
       "title": "אל בורות המים",
       "alt_titles": [],
       "opening_line": "מאהבתי הלכתי אל בורות המים",
@@ -58028,7 +58333,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 480,
+      "index": 482,
       "title": "יש לי חג",
       "alt_titles": [
         "יום יום חג"
@@ -58172,7 +58477,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 481,
+      "index": 483,
       "title": "שלומית בונה סוכה",
       "alt_titles": [
         "שלומית בונה סוכת שלום",
@@ -58327,7 +58632,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 482,
+      "index": 484,
       "title": "שלומית בונה סוכה",
       "alt_titles": [
         "שלומית בונה סוכת שלום",
@@ -58473,7 +58778,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 483,
+      "index": 485,
       "title": "לילה בחוף אכזיב",
       "alt_titles": [
         "רוח והחשך והמים זוכרים מליל אתמול את צעדך",
@@ -58625,7 +58930,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 484,
+      "index": 486,
       "title": "שירו של אבא",
       "alt_titles": [
         "שירו של אבא יבנה המקדש",
@@ -58795,7 +59100,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 485,
+      "index": 487,
       "title": "שירו של אבא",
       "alt_titles": [
         "שירו של אבא יבנה המקדש",
@@ -58956,7 +59261,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 486,
+      "index": 488,
       "title": "שירו של אבא",
       "alt_titles": [
         "שירו של אבא יבנה המקדש",
@@ -59126,7 +59431,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 487,
+      "index": 489,
       "title": "שירו של אבא",
       "alt_titles": [
         "שירו של אבא יבנה המקדש",
@@ -59242,7 +59547,7 @@
       "matched_performer": "מקהלת הרבנות הצבאית הראשית"
     },
     {
-      "index": 488,
+      "index": 490,
       "title": "שירו של אבא",
       "alt_titles": [
         "שירו של אבא יבנה המקדש",
@@ -59403,7 +59708,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 489,
+      "index": 491,
       "title": "הוי, ארצי! מולדתי!",
       "alt_titles": [
         "הוי ארצי מולדתי"
@@ -59535,7 +59840,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 490,
+      "index": 492,
       "title": "אהבת פועלי הבניין",
       "alt_titles": [
         "אהבת פועלי בנין",
@@ -59688,7 +59993,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 491,
+      "index": 493,
       "title": "אהבת פועלי הבניין",
       "alt_titles": [
         "אהבת פועלי בנין",
@@ -59832,7 +60137,7 @@
       "year_source": "streaming_api"
     },
     {
-      "index": 492,
+      "index": 494,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60014,7 +60319,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 493,
+      "index": 495,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60197,7 +60502,7 @@
       "musical": "הסרט \"העיר הלבנה\" (1958)"
     },
     {
-      "index": 494,
+      "index": 496,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60379,7 +60684,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 495,
+      "index": 497,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60509,7 +60814,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 496,
+      "index": 498,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60652,7 +60957,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 660,
+      "chrono_index": 662,
       "canonical_score": 635.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -60666,7 +60971,7 @@
       "year_source": "streaming_api"
     },
     {
-      "index": 497,
+      "index": 499,
       "title": "הטיול הקטן",
       "alt_titles": [
         "לטיול יצאנו"
@@ -60815,7 +61120,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 498,
+      "index": 500,
       "title": "הטיול הקטן",
       "alt_titles": [
         "לטיול יצאנו"
@@ -60955,7 +61260,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 499,
+      "index": 501,
       "title": "אנחנו שנינו מאותו הכפר",
       "alt_titles": [
         "אנחנו מאותו הכפר",
@@ -61131,7 +61436,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 500,
+      "index": 502,
       "title": "אנחנו שנינו מאותו הכפר",
       "alt_titles": [
         "אנחנו מאותו הכפר",
@@ -61308,7 +61613,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 501,
+      "index": 503,
       "title": "אנחנו שנינו מאותו הכפר",
       "alt_titles": [
         "אנחנו מאותו הכפר",
@@ -61484,7 +61789,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 502,
+      "index": 504,
       "title": "אנחנו שנינו מאותו הכפר",
       "alt_titles": [
         "אנחנו מאותו הכפר",
@@ -61617,7 +61922,7 @@
       "matched_performer": "דודו זכאי"
     },
     {
-      "index": 503,
+      "index": 505,
       "title": "אנחנו שנינו מאותו הכפר",
       "alt_titles": [
         "אנחנו מאותו הכפר",
@@ -61793,7 +62098,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 504,
+      "index": 506,
       "title": "כנרת",
       "alt_titles": [
         "כנרת (שם הרי גולן)",
@@ -61933,7 +62238,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 505,
+      "index": 507,
       "title": "כנרת",
       "alt_titles": [
         "כנרת (שם הרי גולן)",
@@ -62057,7 +62362,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 506,
+      "index": 508,
       "title": "כנרת",
       "alt_titles": [
         "כנרת (שם הרי גולן)",
@@ -62198,7 +62503,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 507,
+      "index": 509,
       "title": "העיר באפור",
       "alt_titles": [
         "עיר באפור",
@@ -62334,7 +62639,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 508,
+      "index": 510,
       "title": "העיר באפור",
       "alt_titles": [
         "עיר באפור",
@@ -62498,7 +62803,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 509,
+      "index": 511,
       "title": "בראש השנה",
       "alt_titles": [
         "בראש  השנה",
@@ -62648,7 +62953,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 510,
+      "index": 512,
       "title": "החופש הגדול",
       "alt_titles": [
         "החפש הגדול",
@@ -62787,7 +63092,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 511,
+      "index": 513,
       "title": "קומי צאי",
       "alt_titles": [],
       "opening_line": "קומי צאי אחותי כלה",
@@ -62936,7 +63241,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 512,
+      "index": 514,
       "title": "קומי צאי",
       "alt_titles": [],
       "opening_line": "קומי צאי אחותי כלה",
@@ -63085,7 +63390,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 513,
+      "index": 515,
       "title": "פירות חמישה עשר (שלג על עירי)",
       "alt_titles": [
         "שלג על עירי",
@@ -63241,7 +63546,7 @@
       "musical": "המחזמר \"מסעות בנימין השלישי\""
     },
     {
-      "index": 514,
+      "index": 516,
       "title": "פירות חמישה עשר (שלג על עירי)",
       "alt_titles": [
         "שלג על עירי",
@@ -63397,7 +63702,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 515,
+      "index": 517,
       "title": "מטרייה בשניים",
       "alt_titles": [
         "מטריה בשניים",
@@ -63538,7 +63843,7 @@
       "year_source": "discogs"
     },
     {
-      "index": 516,
+      "index": 518,
       "title": "מטרייה בשניים",
       "alt_titles": [
         "מטריה בשניים",
@@ -63679,7 +63984,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 517,
+      "index": 519,
       "title": "מטרייה בשניים",
       "alt_titles": [
         "מטריה בשניים",
@@ -63820,7 +64125,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 518,
+      "index": 520,
       "title": "אלף בית",
       "alt_titles": [
         "אלף - אוהל",
@@ -63988,7 +64293,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 519,
+      "index": 521,
       "title": "אלף בית",
       "alt_titles": [
         "אלף - אוהל",
@@ -64155,7 +64460,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 520,
+      "index": 522,
       "title": "חבלי משיח",
       "alt_titles": [],
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
@@ -64301,7 +64606,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 521,
+      "index": 523,
       "title": "חבלי משיח",
       "alt_titles": [],
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
@@ -64429,7 +64734,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 522,
+      "index": 524,
       "title": "שיר השוק",
       "alt_titles": [
         "על הסכין",
@@ -64576,7 +64881,7 @@
       "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
     },
     {
-      "index": 523,
+      "index": 525,
       "title": "שיר השוק",
       "alt_titles": [
         "על הסכין",
@@ -64704,7 +65009,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 524,
+      "index": 526,
       "title": "בשדות בית לחם",
       "alt_titles": [
         "לילה בשדות בית לחם",
@@ -64861,7 +65166,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 525,
+      "index": 527,
       "title": "בשדות בית לחם",
       "alt_titles": [
         "לילה בשדות בית לחם",
@@ -65005,7 +65310,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 677,
+      "chrono_index": 679,
       "canonical_score": 504.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -65018,7 +65323,7 @@
       "year_source": ""
     },
     {
-      "index": 526,
+      "index": 528,
       "title": "סימני דרך",
       "alt_titles": [],
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
@@ -65185,7 +65490,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 527,
+      "index": 529,
       "title": "סימני דרך",
       "alt_titles": [],
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
@@ -65316,7 +65621,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 528,
+      "index": 530,
       "title": "סימני דרך",
       "alt_titles": [],
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
@@ -65460,7 +65765,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 659,
+      "chrono_index": 661,
       "canonical_score": 504.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -65474,7 +65779,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 529,
+      "index": 531,
       "title": "לשיר זה כמו להיות ירדן",
       "alt_titles": [
         "כמו להיות ירדן",
@@ -65637,7 +65942,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 530,
+      "index": 532,
       "title": "לשיר זה כמו להיות ירדן",
       "alt_titles": [
         "כמו להיות ירדן",
@@ -65801,7 +66106,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 531,
+      "index": 533,
       "title": "אומרים ישנה ארץ",
       "alt_titles": [],
       "opening_line": "אומרים ישנה ארץ ארץ שכורת שמש",
@@ -65954,7 +66259,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 532,
+      "index": 534,
       "title": "אומרים ישנה ארץ",
       "alt_titles": [],
       "opening_line": "אומרים ישנה ארץ ארץ שכורת שמש",
@@ -66098,7 +66403,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 533,
+      "index": 535,
       "title": "כיבוי אורות",
       "alt_titles": [
         "כבוי אורות",
@@ -66275,7 +66580,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 534,
+      "index": 536,
       "title": "כיבוי אורות",
       "alt_titles": [
         "כבוי אורות",
@@ -66434,7 +66739,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 535,
+      "index": 537,
       "title": "כיבוי אורות",
       "alt_titles": [
         "כבוי אורות",
@@ -66611,7 +66916,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 536,
+      "index": 538,
       "title": "הו רב חובל",
       "alt_titles": [
         "הו רב-חובל",
@@ -66738,7 +67043,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 537,
+      "index": 539,
       "title": "הו רב חובל",
       "alt_titles": [
         "הו רב-חובל",
@@ -66867,7 +67172,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 652,
+      "chrono_index": 653,
       "canonical_score": 466.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66883,7 +67188,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 538,
+      "index": 540,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67069,7 +67374,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 539,
+      "index": 541,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67255,7 +67560,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 540,
+      "index": 542,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67441,7 +67746,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 541,
+      "index": 543,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67627,7 +67932,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 542,
+      "index": 544,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67814,7 +68119,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 543,
+      "index": 545,
       "title": "נועה",
       "alt_titles": [
         "נעה",
@@ -67987,7 +68292,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 663,
+      "chrono_index": 665,
       "canonical_score": 450.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -68000,7 +68305,7 @@
       "year_source": ""
     },
     {
-      "index": 544,
+      "index": 546,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -68182,7 +68487,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 545,
+      "index": 547,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -68382,7 +68687,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 546,
+      "index": 548,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -68582,7 +68887,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 547,
+      "index": 549,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -68765,7 +69070,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 548,
+      "index": 550,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -68965,7 +69270,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 549,
+      "index": 551,
       "title": "זמר נודד",
       "alt_titles": [
         "שיר הנודד",
@@ -69148,7 +69453,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 550,
+      "index": 552,
       "title": "אהבה בת עשרים",
       "alt_titles": [
         "הזקנים",
@@ -69434,7 +69739,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 551,
+      "index": 553,
       "title": "אהבה בת עשרים",
       "alt_titles": [
         "הזקנים",
@@ -69702,7 +70007,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 552,
+      "index": 554,
       "title": "אהבה בת עשרים",
       "alt_titles": [
         "הזקנים",
@@ -69971,7 +70276,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 553,
+      "index": 555,
       "title": "אילו ציפורים",
       "alt_titles": [
         "אלו ציפורים",
@@ -70175,7 +70480,7 @@
       "musical": "הסרט \"הלהקה\" (1978)"
     },
     {
-      "index": 554,
+      "index": 556,
       "title": "אילו ציפורים",
       "alt_titles": [
         "אלו ציפורים",
@@ -70378,7 +70683,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 555,
+      "index": 557,
       "title": "אסיף",
       "alt_titles": [],
       "opening_line": "אסוף את המעשים את המלים והאותות",
@@ -70513,7 +70818,7 @@
       "year_source": "desc_album"
     },
     {
-      "index": 556,
+      "index": 558,
       "title": "אסיף",
       "alt_titles": [],
       "opening_line": "אסוף את המעשים את המלים והאותות",
@@ -70648,7 +70953,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 557,
+      "index": 559,
       "title": "כמו חצב",
       "alt_titles": [],
       "opening_line": "כמו חצב להתבצר במעבה האדמה",
@@ -70767,7 +71072,7 @@
       "year_source": "desc_album"
     },
     {
-      "index": 558,
+      "index": 560,
       "title": "רכב אש",
       "alt_titles": [],
       "opening_line": "מראשי המכתשים ומעבר לחומת החולות",
@@ -70930,7 +71235,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 559,
+      "index": 561,
       "title": "רכב אש",
       "alt_titles": [],
       "opening_line": "מראשי המכתשים ומעבר לחומת החולות",
@@ -71084,7 +71389,7 @@
       "year_source": "streaming_api"
     },
     {
-      "index": 560,
+      "index": 562,
       "title": "רכב אש",
       "alt_titles": [],
       "opening_line": "מראשי המכתשים ומעבר לחומת החולות",
@@ -71247,7 +71552,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 561,
+      "index": 563,
       "title": "שיירת הרוכבים",
       "alt_titles": [
         "שיירת רוכבים",
@@ -71382,7 +71687,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 562,
+      "index": 564,
       "title": "מחבואים",
       "alt_titles": [
         "חפש אותי",
@@ -71544,7 +71849,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 563,
+      "index": 565,
       "title": "מחבואים",
       "alt_titles": [
         "חפש אותי",
@@ -71697,7 +72002,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 564,
+      "index": 566,
       "title": "על ליל אמש",
       "alt_titles": [
         "ליל אמש"
@@ -71858,7 +72163,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 565,
+      "index": 567,
       "title": "על ליל אמש",
       "alt_titles": [
         "ליל אמש"
@@ -72019,7 +72324,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 566,
+      "index": 568,
       "title": "בשדה תלתן",
       "alt_titles": [
         "פגשתיך בשדה תלתן"
@@ -72174,7 +72479,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 567,
+      "index": 569,
       "title": "בשדה תלתן",
       "alt_titles": [
         "פגשתיך בשדה תלתן"
@@ -72329,7 +72634,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 568,
+      "index": 570,
       "title": "בשדה תלתן",
       "alt_titles": [
         "פגשתיך בשדה תלתן"
@@ -72484,7 +72789,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 569,
+      "index": 571,
       "title": "אין דבר",
       "alt_titles": [],
       "opening_line": "ליל אביב מלא ירח עוד מעט ויגמר",
@@ -72622,7 +72927,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 570,
+      "index": 572,
       "title": "חמסינים במשלט",
       "alt_titles": [
         "חמסינים בכתה הזמן זוחל לאט כל שעור",
@@ -72764,7 +73069,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 571,
+      "index": 573,
       "title": "חמסינים במשלט",
       "alt_titles": [
         "חמסינים בכתה הזמן זוחל לאט כל שעור",
@@ -72942,7 +73247,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 572,
+      "index": 574,
       "title": "חמסינים במשלט",
       "alt_titles": [
         "חמסינים בכתה הזמן זוחל לאט כל שעור",
@@ -73084,7 +73389,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 573,
+      "index": 575,
       "title": "על כנפי הכסף",
       "alt_titles": [],
       "opening_line": "על כנפי הכסף רכובים",
@@ -73199,7 +73504,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 574,
+      "index": 576,
       "title": "על כנפי הכסף",
       "alt_titles": [],
       "opening_line": "על כנפי הכסף רכובים",
@@ -73310,7 +73615,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 675,
+      "chrono_index": 677,
       "canonical_score": 312.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -73322,7 +73627,7 @@
       "year_source": ""
     },
     {
-      "index": 575,
+      "index": 577,
       "title": "בית חלומותיי",
       "alt_titles": [
         "בית חלומותי",
@@ -73448,7 +73753,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 576,
+      "index": 578,
       "title": "בית חלומותיי",
       "alt_titles": [
         "בית חלומותי",
@@ -73561,7 +73866,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 673,
+      "chrono_index": 675,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -73574,7 +73879,7 @@
       "year_source": ""
     },
     {
-      "index": 577,
+      "index": 579,
       "title": "בית חלומותיי",
       "alt_titles": [
         "בית חלומותי",
@@ -73687,7 +73992,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 661,
+      "chrono_index": 663,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -73700,7 +74005,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 578,
+      "index": 580,
       "title": "סימן שעוד לא הגענו",
       "alt_titles": [
         "סימן שעוד לא הגענו והאפק עוד רחוק",
@@ -73852,7 +74157,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 579,
+      "index": 581,
       "title": "סימן שעוד לא הגענו",
       "alt_titles": [
         "סימן שעוד לא הגענו והאפק עוד רחוק",
@@ -73992,7 +74297,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 685,
+      "chrono_index": 687,
       "canonical_score": 292.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -74004,7 +74309,7 @@
       "year_source": ""
     },
     {
-      "index": 580,
+      "index": 582,
       "title": "בכל שנה בסתיו גיורא",
       "alt_titles": [
         "בכל שנה בסתיו, גיורא",
@@ -74155,7 +74460,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 581,
+      "index": 583,
       "title": "בכל שנה בסתיו גיורא",
       "alt_titles": [
         "בכל שנה בסתיו, גיורא",
@@ -74306,7 +74611,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 582,
+      "index": 584,
       "title": "בכל שנה בסתיו גיורא",
       "alt_titles": [
         "בכל שנה בסתיו, גיורא",
@@ -74445,7 +74750,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 686,
+      "chrono_index": 688,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -74457,7 +74762,7 @@
       "year_source": ""
     },
     {
-      "index": 583,
+      "index": 585,
       "title": "איילת אהבים",
       "alt_titles": [
         "אילת אהבים"
@@ -74663,7 +74968,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 584,
+      "index": 586,
       "title": "איילת אהבים",
       "alt_titles": [
         "אילת אהבים"
@@ -74878,7 +75183,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 585,
+      "index": 587,
       "title": "איילת אהבים",
       "alt_titles": [
         "אילת אהבים"
@@ -75101,7 +75406,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 586,
+      "index": 588,
       "title": "זמר (לך ועליך)",
       "alt_titles": [
         "זמר",
@@ -75228,7 +75533,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 587,
+      "index": 589,
       "title": "זמר (לך ועליך)",
       "alt_titles": [
         "זמר",
@@ -75355,7 +75660,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 588,
+      "index": 590,
       "title": "מה שלומך אחות",
       "alt_titles": [
         "מה שלומך אחות הבוקר מה שלומך אחות"
@@ -75484,7 +75789,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 589,
+      "index": 591,
       "title": "הלילה הולך בשדרות",
       "alt_titles": [
         "הלילה הלך בשדרות"
@@ -75643,7 +75948,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 590,
+      "index": 592,
       "title": "הלילה הולך בשדרות",
       "alt_titles": [
         "הלילה הלך בשדרות"
@@ -75771,7 +76076,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 665,
+      "chrono_index": 667,
       "canonical_score": 254.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -75784,7 +76089,7 @@
       "year_source": ""
     },
     {
-      "index": 591,
+      "index": 593,
       "title": "בגני נטעתיך",
       "alt_titles": [
         "בגני"
@@ -75935,7 +76240,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 592,
+      "index": 594,
       "title": "בגני נטעתיך",
       "alt_titles": [
         "בגני"
@@ -76086,7 +76391,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 593,
+      "index": 595,
       "title": "בגני נטעתיך",
       "alt_titles": [
         "בגני"
@@ -76237,7 +76542,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 594,
+      "index": 596,
       "title": "בגני נטעתיך",
       "alt_titles": [
         "בגני"
@@ -76388,7 +76693,7 @@
       "year_source": "streaming_api"
     },
     {
-      "index": 595,
+      "index": 597,
       "title": "מיכאל",
       "alt_titles": [],
       "opening_line": "חכיתי חכיתי בכיתי בכיתי ומי לא בא מיכאל",
@@ -76512,7 +76817,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 596,
+      "index": 598,
       "title": "בדמייך חיי",
       "alt_titles": [
         "מלים העתיקות נותנות בי כח",
@@ -76618,7 +76923,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 597,
+      "index": 599,
       "title": "החייל שלי חזר",
       "alt_titles": [
         "החיל שלי חזר",
@@ -76762,7 +77067,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 598,
+      "index": 600,
       "title": "הופה היי",
       "alt_titles": [
         "הופה הי",
@@ -76913,7 +77218,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 599,
+      "index": 601,
       "title": "הופה היי",
       "alt_titles": [
         "הופה הי",
@@ -77063,7 +77368,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 600,
+      "index": 602,
       "title": "הופה היי",
       "alt_titles": [
         "הופה הי",
@@ -77213,7 +77518,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 601,
+      "index": 603,
       "title": "שלום כיתה א'",
       "alt_titles": [
         "שלום כיתה א",
@@ -77330,7 +77635,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 602,
+      "index": 604,
       "title": "יש לי חבר",
       "alt_titles": [
         "אצא לי לטייל על כל ארץ ישראל",
@@ -77456,7 +77761,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 603,
+      "index": 605,
       "title": "הכול בגלל מסמר",
       "alt_titles": [
         "Alla fiera dell'est",
@@ -77596,7 +77901,7 @@
       "display_note": "מבוסס על הפתגם האנגלי For Want of a Nail (לחן ומילים מקוריים של נעמי שמר)"
     },
     {
-      "index": 604,
+      "index": 606,
       "title": "מר נרקיס",
       "alt_titles": [],
       "opening_line": "יום ששי בצהרים דוקא בשעה טובה",
@@ -77734,7 +78039,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 605,
+      "index": 607,
       "title": "קרן יער",
       "alt_titles": [
         "קרן סהר",
@@ -77870,7 +78175,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 606,
+      "index": 608,
       "title": "קרן יער",
       "alt_titles": [
         "קרן סהר",
@@ -78006,7 +78311,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 607,
+      "index": 609,
       "title": "אחותי רוחמה",
       "alt_titles": [
         "אחותי רחמה",
@@ -78128,7 +78433,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 608,
+      "index": 610,
       "title": "על הדרך עץ עומד",
       "alt_titles": [
         "OIFEN WEG SHTEIT A BOYM",
@@ -78296,7 +78601,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 609,
+      "index": 611,
       "title": "מסעות בנימין מטודלה",
       "alt_titles": [],
       "opening_line": "עם אור שחר ביום לא עבות מעירו אשר",
@@ -78385,7 +78690,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 672,
+      "chrono_index": 674,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -78398,7 +78703,7 @@
       "year_source": ""
     },
     {
-      "index": 610,
+      "index": 612,
       "title": "חליל מקנה-סוף",
       "alt_titles": [
         "חליל מקנה סוף",
@@ -78552,7 +78857,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 611,
+      "index": 613,
       "title": "מתי",
       "alt_titles": [
         "הם בלבד"
@@ -78677,7 +78982,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 612,
+      "index": 614,
       "title": "בקיץ",
       "alt_titles": [],
       "opening_line": "בקיץ הוא אותה אהב בחרף עזבה",
@@ -78788,7 +79093,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 613,
+      "index": 615,
       "title": "בקיץ",
       "alt_titles": [],
       "opening_line": "בקיץ הוא אותה אהב בחרף עזבה",
@@ -78899,7 +79204,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 614,
+      "index": 616,
       "title": "קרנבל",
       "alt_titles": [],
       "opening_line": "שוב נתבים זקוקים לשמים כבר הרקיע הפך",
@@ -78981,7 +79286,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 615,
+      "index": 617,
       "title": "זהירות בונים כאן",
       "alt_titles": [
         "זהירות, בונים!",
@@ -79096,7 +79401,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 616,
+      "index": 618,
       "title": "יובל",
       "alt_titles": [],
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
@@ -79215,7 +79520,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 617,
+      "index": 619,
       "title": "יובל",
       "alt_titles": [],
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
@@ -79334,7 +79639,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 618,
+      "index": 620,
       "title": "רב האור והתכלת",
       "alt_titles": [],
       "opening_line": "רב האור והתכלת וכלי בהם טובלת היום",
@@ -79474,7 +79779,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 619,
+      "index": 621,
       "title": "רב האור והתכלת",
       "alt_titles": [],
       "opening_line": "רב האור והתכלת וכלי בהם טובלת היום",
@@ -79613,7 +79918,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 620,
+      "index": 622,
       "title": "בא הגדוד",
       "alt_titles": [
         "הגיע גדוד אל המושב באנו אל המושב"
@@ -79691,7 +79996,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 621,
+      "index": 623,
       "title": "רומנס בכפר",
       "alt_titles": [
         "ערב טוב"
@@ -79769,7 +80074,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 622,
+      "index": 624,
       "title": "שיר הבר",
       "alt_titles": [
         "טנגו",
@@ -79888,7 +80193,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 623,
+      "index": 625,
       "title": "סמוך על התרנגול",
       "alt_titles": [
         "תרנגול בן גבר",
@@ -80021,7 +80326,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 624,
+      "index": 626,
       "title": "סמוך על התרנגול",
       "alt_titles": [
         "תרנגול בן גבר",
@@ -80154,7 +80459,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 625,
+      "index": 627,
       "title": "סמוך על התרנגול",
       "alt_titles": [
         "תרנגול בן גבר",
@@ -80297,7 +80602,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 626,
+      "index": 628,
       "title": "חפש את האישה",
       "alt_titles": [
         "חפש את האשה"
@@ -80383,7 +80688,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 627,
+      "index": 629,
       "title": "מגדל בודד",
       "alt_titles": [],
       "opening_line": "מגדל בודד בלילה אורו נודד בלילה",
@@ -80474,7 +80779,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 628,
+      "index": 630,
       "title": "קיצור החדשות",
       "alt_titles": [
         "קצור החדשות",
@@ -80556,7 +80861,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 629,
+      "index": 631,
       "title": "מצעד האביב",
       "alt_titles": [],
       "opening_line": "אם יבשו שלוליות ואם פרחו הפרדסים",
@@ -80689,7 +80994,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 630,
+      "index": 632,
       "title": "אוכל אדם",
       "alt_titles": [
         "אוכל-אדם"
@@ -80782,7 +81087,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 631,
+      "index": 633,
       "title": "סוף העולם",
       "alt_titles": [
         "סוף העולם אמצע המדבר שם הכל שעמום"
@@ -80869,7 +81174,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 632,
+      "index": 634,
       "title": "אופליה",
       "alt_titles": [
         "לא כדאי, אופליה",
@@ -80997,7 +81302,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 633,
+      "index": 635,
       "title": "אופליה",
       "alt_titles": [
         "לא כדאי, אופליה",
@@ -81125,7 +81430,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 634,
+      "index": 636,
       "title": "בלילה שכזה",
       "alt_titles": [
         "לילה שכזה"
@@ -81246,7 +81551,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 635,
+      "index": 637,
       "title": "אותלו (ג'ורג'יה, אלבמה, מיסיסיפי)",
       "alt_titles": [
         "אותלו",
@@ -81357,7 +81662,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 636,
+      "index": 638,
       "title": "המכשפות",
       "alt_titles": [
         "מחשיכה ועד קריאת הגבר"
@@ -81466,7 +81771,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 637,
+      "index": 639,
       "title": "שיר הליצן",
       "alt_titles": [
         "הליצן"
@@ -81553,7 +81858,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 638,
+      "index": 640,
       "title": "בארץ להד\"ם",
       "alt_titles": [
         "ארץ להד\"ם",
@@ -81691,7 +81996,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 639,
+      "index": 641,
       "title": "אנשים יפים",
       "alt_titles": [],
       "opening_line": "ליל שבת אחרי עשר",
@@ -81775,7 +82080,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 679,
+      "chrono_index": 681,
       "canonical_score": 42.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -81788,7 +82093,7 @@
       "year_source": ""
     },
     {
-      "index": 640,
+      "index": 642,
       "title": "שיר ערש למקרים מיוחדים",
       "alt_titles": [
         "נומי בת",
@@ -81889,7 +82194,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 641,
+      "index": 643,
       "title": "רכבת הברית",
       "alt_titles": [],
       "opening_line": "הו מה זה בא קרב לו הנה",
@@ -81983,7 +82288,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 642,
+      "index": 644,
       "title": "שלג בצפת",
       "alt_titles": [
         "כאן בצפת",
@@ -82078,7 +82383,7 @@
       "original_language": "גרמנית"
     },
     {
-      "index": 643,
+      "index": 645,
       "title": "שיר עם סיאמי",
       "alt_titles": [
         "באה הדבורה",
@@ -82175,7 +82480,7 @@
       "display_note": "במקור שיר של נערה בורמזית (לא סיאמי): Amina's Song מאת רבינדרנת טאגור, מתוך Botsford Collection of Folk-Songs (1929). בית ב' נוסף בעברית"
     },
     {
-      "index": 644,
+      "index": 646,
       "title": "שיר פורח",
       "alt_titles": [],
       "opening_line": "שוב פורח החצב וזה סימן שבא הסתיו",
@@ -82252,7 +82557,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 645,
+      "index": 647,
       "title": "קפה שחור",
       "alt_titles": [],
       "opening_line": "כשאספו עצים למדורה החיל הביט בנערה",
@@ -82373,7 +82678,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 646,
+      "index": 648,
       "title": "תחביב מיוחד במינו",
       "alt_titles": [
         "אני מגדלת בעל"
@@ -82470,7 +82775,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 647,
+      "index": 649,
       "title": "מנגנות ויואלדי",
       "alt_titles": [
         "מנגנות ויולדי",
@@ -82559,7 +82864,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 648,
+      "index": 650,
       "title": "לא ביאליק",
       "alt_titles": [],
       "opening_line": "אני אכניס אותך תחת כנפי",
@@ -82653,7 +82958,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 649,
+      "index": 651,
       "title": "אקטואליה",
       "alt_titles": [
         "הורה אלפיים",
@@ -82756,7 +83061,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 692,
+      "chrono_index": 694,
       "canonical_score": 181.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -82769,7 +83074,7 @@
       "year_source": ""
     },
     {
-      "index": 650,
+      "index": 652,
       "title": "אחינו הקטן",
       "alt_titles": [
         "בקיץ בקיץ אחינו הקטן",
@@ -82864,7 +83169,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 651,
+      "index": 653,
       "title": "גדי קטן",
       "alt_titles": [
         "הגדי",
@@ -82983,7 +83288,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 652,
+      "index": 654,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -83116,7 +83421,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 653,
+      "index": 655,
       "title": "שיר ערש לצבעים",
       "alt_titles": [
         "ירוק הוא הברוש",
@@ -83267,7 +83572,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 654,
+      "index": 656,
       "title": "כיצד שוברים חמסין",
       "alt_titles": [],
       "opening_line": "היה היתה גבעת עפר עם שמש וקוצים",
@@ -83393,7 +83698,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 655,
+      "index": 657,
       "title": "נגיד",
       "alt_titles": [],
       "opening_line": "נגיד שאני הולכת לטיול",
@@ -83532,7 +83837,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 656,
+      "index": 658,
       "title": "נגיד",
       "alt_titles": [],
       "opening_line": "נגיד שאני הולכת לטיול",
@@ -83671,7 +83976,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 657,
+      "index": 659,
       "title": "לנוע ולנדוד",
       "alt_titles": [],
       "opening_line": "אנו שובבים רגלינו קלילות",
@@ -83787,7 +84092,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 658,
+      "index": 660,
       "title": "שבת",
       "alt_titles": [
         "שמש שקעה",
@@ -83893,7 +84198,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 659,
+      "index": 661,
       "title": "עקידת יצחק",
       "alt_titles": [
         "עקדת יצחק"
@@ -84019,7 +84324,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 660,
+      "index": 662,
       "title": "משנכנס אדר",
       "alt_titles": [
         "כשנכנס אדר"
@@ -84126,7 +84431,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 684,
+      "chrono_index": 686,
       "canonical_score": 76.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -84140,7 +84445,7 @@
       "year_source": ""
     },
     {
-      "index": 661,
+      "index": 663,
       "title": "נצא השדה",
       "alt_titles": [
         "נצאה השדה",
@@ -84263,7 +84568,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 662,
+      "index": 664,
       "title": "נר ראשון של חנוכה",
       "alt_titles": [
         "נר ראשון של חנכה",
@@ -84403,7 +84708,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 663,
+      "index": 665,
       "title": "והוא יושיעני",
       "alt_titles": [
         "והוא יושיענו",
@@ -84517,7 +84822,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 664,
+      "index": 666,
       "title": "שנה טובה",
       "alt_titles": [],
       "opening_line": "על הדשא טל וגשם ושנה טובה",
@@ -84623,7 +84928,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 665,
+      "index": 667,
       "title": "כפות רגליך לבנות",
       "alt_titles": [
         "שיר כפות רגלייך",
@@ -84730,7 +85035,7 @@
       "year_source": "desc_album"
     },
     {
-      "index": 666,
+      "index": 668,
       "title": "עוד חוזר הניגון",
       "alt_titles": [
         "עוד חוזר הנגון",
@@ -84832,7 +85137,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 667,
+      "index": 669,
       "title": "עוד חוזר הניגון",
       "alt_titles": [
         "עוד חוזר הנגון",
@@ -84921,7 +85226,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 676,
+      "chrono_index": 678,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -84934,7 +85239,7 @@
       "year_source": ""
     },
     {
-      "index": 668,
+      "index": 670,
       "title": "מותי בא לי פתע",
       "alt_titles": [],
       "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
@@ -85018,7 +85323,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 669,
+      "index": 671,
       "title": "ט\"ו באב",
       "alt_titles": [
         "טו באב"
@@ -85095,7 +85400,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 670,
+      "index": 672,
       "title": "ט\"ו באב",
       "alt_titles": [
         "טו באב"
@@ -85160,7 +85465,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 671,
+      "chrono_index": 673,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -85173,7 +85478,7 @@
       "year_source": ""
     },
     {
-      "index": 671,
+      "index": 673,
       "title": "על ראש שמחתי",
       "alt_titles": [],
       "opening_line": "על ראש שמחתי ענדתי זר",
@@ -85298,7 +85603,7 @@
       "dual_role": "additional_performance"
     },
     {
-      "index": 672,
+      "index": 674,
       "title": "אל תשאלו אותי",
       "alt_titles": [],
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
@@ -85416,7 +85721,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 673,
+      "index": 675,
       "title": "אל תשאלו אותי",
       "alt_titles": [],
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
@@ -85534,7 +85839,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 674,
+      "index": 676,
       "title": "שיר נולד",
       "alt_titles": [
         "שיר נולד הקשיבו שיר נולד הלילה"
@@ -85657,7 +85962,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 675,
+      "index": 677,
       "title": "יפעת",
       "alt_titles": [],
       "opening_line": "עיר זרה ורוח בפנים על העיר חופה של עננים",
@@ -85768,7 +86073,7 @@
       "year_source": "streaming_api"
     },
     {
-      "index": 676,
+      "index": 678,
       "title": "את הכי הכי",
       "alt_titles": [],
       "opening_line": "את הכי הכי אסור שתברחי",
@@ -85867,7 +86172,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 677,
+      "index": 679,
       "title": "אהבת אשתקד",
       "alt_titles": [],
       "opening_line": "אהבת הקיץ שעבר עם עיני השקד עד עכשיו",
@@ -85960,7 +86265,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 678,
+      "index": 680,
       "title": "מי ידליק",
       "alt_titles": [
         "הולכים בחשך אור גדול יראו",
@@ -86084,7 +86389,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 679,
+      "index": 681,
       "title": "וולס להגנת הצומח",
       "alt_titles": [
         "ואלס להגנת הצומח",
@@ -86269,7 +86574,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 680,
+      "index": 682,
       "title": "שובי השולמית",
       "alt_titles": [],
       "opening_line": "תני לי את ידך ואני אתן",
@@ -86376,7 +86681,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 681,
+      "index": 683,
       "title": "הטיול הקטן",
       "alt_titles": [
         "לטיול יצאנו"
@@ -86526,7 +86831,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 682,
+      "index": 684,
       "title": "אילן",
       "alt_titles": [],
       "opening_line": "",
@@ -86598,7 +86903,7 @@
       "year_source": "archive_desc"
     },
     {
-      "index": 683,
+      "index": 685,
       "title": "פשיטה בכפר - לקט שירי המחזמר",
       "alt_titles": [
         "פשיטה בכפר",
@@ -86653,7 +86958,7 @@
       "chrono_index": 10
     },
     {
-      "index": 684,
+      "index": 686,
       "title": "שירים ב\"צוותא\" עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86710,7 +87015,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 685,
+      "index": 687,
       "title": "ימי כסלו עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86767,7 +87072,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 686,
+      "index": 688,
       "title": "מועדון החתול שמיל עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86824,7 +87129,7 @@
       "year_source": "existing_curated"
     },
     {
-      "index": 687,
+      "index": 689,
       "title": "מועדון החתול שמיל - חנוכה עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86867,7 +87172,7 @@
         "performer_detail": "החתול שמיל"
       },
       "alternative_videos": [],
-      "chrono_index": 694,
+      "chrono_index": 696,
       "canonical_score": 151.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86879,7 +87184,7 @@
       "year_source": ""
     },
     {
-      "index": 688,
+      "index": 690,
       "title": "על כל אלה - הדרן לנעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86937,7 +87242,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 689,
+      "index": 691,
       "title": "לספר ביציאת מצרים עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -86986,7 +87291,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 690,
+      "index": 692,
       "title": "לכל שירייך עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -87044,7 +87349,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 691,
+      "index": 693,
       "title": "כמו חצב עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -87100,7 +87405,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 692,
+      "index": 694,
       "title": "אסיף עם נעמי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -87180,7 +87485,7 @@
       "canonical_score": 178.2,
       "acum_versions_count": 8,
       "song_year": "",
-      "index": 693,
+      "index": 695,
       "title": "אלף שירים ושיר - פסטיבל עין גב (קטע)",
       "year": "2002",
       "recording_year": "2002",
@@ -87238,7 +87543,7 @@
       "canonical_score": 450.5,
       "acum_versions_count": 57,
       "song_year": "",
-      "index": 694,
+      "index": 696,
       "title": "אלף שירים ושיר - נעמי שמר ודודו אלהרר",
       "year": "",
       "recording_year": "",
@@ -87267,7 +87572,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 693
+      "chrono_index": 695
     },
     {
       "alt_titles": [],
@@ -87296,7 +87601,7 @@
       "canonical_score": 497.8,
       "acum_versions_count": 73,
       "song_year": "",
-      "index": 695,
+      "index": 697,
       "title": "לשיר זה כמו להיות ירדן - פסטיבל עין גב",
       "year": "2002",
       "recording_year": "2002",
@@ -87352,7 +87657,7 @@
       "canonical_score": 622.0,
       "acum_versions_count": 87,
       "song_year": "",
-      "index": 696,
+      "index": 698,
       "title": "פרידה והלווייתה של נעמי שמר בכנרת",
       "year": "2004",
       "recording_year": "2004",
@@ -87384,7 +87689,7 @@
       "chrono_index": 616
     },
     {
-      "index": 697,
+      "index": 699,
       "title": "עוד חוזר הניגון - נעמי שמר: הקלטות נדירות",
       "alt_titles": [],
       "opening_line": "",
@@ -87430,10 +87735,10 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 697
+      "chrono_index": 699
     },
     {
-      "index": 698,
+      "index": 700,
       "title": "עוד חוזר הניגון עם ללי שמר",
       "alt_titles": [],
       "opening_line": "",
@@ -87479,10 +87784,10 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 698
+      "chrono_index": 700
     },
     {
-      "index": 699,
+      "index": 701,
       "title": "נעמי שמר - בין דשא לאבן - חלק א'",
       "alt_titles": [
         "בין דשא לאבן",
@@ -87530,10 +87835,10 @@
       "song_year": "",
       "recording_year": "",
       "year_source": "",
-      "chrono_index": 699
+      "chrono_index": 701
     },
     {
-      "index": 700,
+      "index": 702,
       "title": "נעמי שמר - בין דשא לאבן - חלק ב'",
       "alt_titles": [
         "בין דשא לאבן",
@@ -87581,10 +87886,10 @@
       "song_year": "",
       "recording_year": "",
       "year_source": "",
-      "chrono_index": 700
+      "chrono_index": 702
     },
     {
-      "index": 701,
+      "index": 703,
       "title": "הבית הקטן",
       "alt_titles": [],
       "opening_line": "",
@@ -87628,7 +87933,7 @@
       "tier_label": "6. לא נמצא סרטון תואם"
     },
     {
-      "index": 702,
+      "index": 704,
       "title": "פרולוג",
       "alt_titles": [],
       "opening_line": "",
@@ -87672,7 +87977,7 @@
       "tier_label": "6. לא נמצא סרטון תואם"
     },
     {
-      "index": 703,
+      "index": 705,
       "title": "היה היה פעם מלך",
       "alt_titles": [
         "הנה היה פעם מלך",
@@ -87727,7 +88032,7 @@
       "tier_label": "6. לא נמצא סרטון תואם"
     },
     {
-      "index": 704,
+      "index": 706,
       "title": "סביבון סב סב",
       "alt_titles": [
         "באנו חושך לגרש",
@@ -87808,7 +88113,7 @@
       "recording_year": ""
     },
     {
-      "index": 705,
+      "index": 707,
       "title": "כחול ים המים, ימך אילת כפליים",
       "alt_titles": [],
       "opening_line": "כחול ים המים ימך אילת כפליים",
@@ -87844,7 +88149,7 @@
       "recording_year": ""
     },
     {
-      "index": 706,
+      "index": 708,
       "title": "אנחנו נוער האיחוד",
       "alt_titles": [],
       "opening_line": "אנחנו נוער האיחוד כולם ביחד וגם לחוד",
@@ -87892,7 +88197,7 @@
       "recording_year": ""
     },
     {
-      "index": 707,
+      "index": 709,
       "title": "מקי הסכינאי",
       "alt_titles": [
         "מקי סכינאי",
@@ -87949,7 +88254,7 @@
       "original_language": "גרמנית"
     },
     {
-      "index": 708,
+      "index": 710,
       "title": "בואה נא",
       "alt_titles": [],
       "opening_line": "שוב נצעד יד ביד לא תלך דודי",
@@ -88001,7 +88306,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 709,
+      "index": 711,
       "title": "עת דודים",
       "alt_titles": [
         "כף עת דודים וחן באה סוף סוף"
@@ -88048,7 +88353,7 @@
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "index": 710,
+      "index": 712,
       "title": "שיר על כפר בדרום",
       "alt_titles": [
         "שממה וחוחים ושמים שממה ומישור"
@@ -88086,7 +88391,7 @@
       "recording_year": ""
     },
     {
-      "index": 711,
+      "index": 713,
       "title": "מדינת נדמה לי",
       "alt_titles": [
         "וכששרו איזה פלא על המון במות בידור"
@@ -88127,7 +88432,7 @@
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 712,
+      "index": 714,
       "title": "כל דבר פריו נותן",
       "alt_titles": [
         "כל דבר נותן פריו",
@@ -88177,7 +88482,7 @@
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 713,
+      "index": 715,
       "title": "שיר הפעמון",
       "alt_titles": [
         "כבר שש כבר בוקר כבר אור אפור"
@@ -88218,7 +88523,7 @@
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 714,
+      "index": 716,
       "title": "רביעייה",
       "alt_titles": [
         "קוארטט",
@@ -88260,7 +88565,7 @@
       "recording_year": ""
     },
     {
-      "index": 715,
+      "index": 717,
       "title": "מקהלת ילדי החייל",
       "alt_titles": [
         "מקהלת ילדי החיל"
@@ -88305,7 +88610,7 @@
       "recording_year": ""
     },
     {
-      "index": 716,
+      "index": 718,
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "opening_line": "",
@@ -88349,7 +88654,7 @@
       "original_language": "בוכרית"
     },
     {
-      "index": 717,
+      "index": 719,
       "title": "מרק של שום",
       "alt_titles": [],
       "opening_line": "",
@@ -88393,7 +88698,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 718,
+      "index": 720,
       "title": "הילדה איילת",
       "alt_titles": [
         "הילדה אילת",
@@ -88436,7 +88741,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 719,
+      "index": 721,
       "title": "שם חם ויפת",
       "alt_titles": [],
       "opening_line": "נעים מאוד שמי שם ושמי הוא חם",
@@ -88498,7 +88803,7 @@
       "recording_year": ""
     },
     {
-      "index": 720,
+      "index": 722,
       "title": "ניר מה לבן",
       "alt_titles": [
         "ניר מה לבן הוא ודיו מה שחורה",
@@ -88555,7 +88860,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 721,
+      "index": 723,
       "title": "שיר חוק חינוך חובה",
       "alt_titles": [
         "וביום הראשון בבוקר כשהשמש תצחק טובה"
@@ -88594,7 +88899,7 @@
       "recording_year": ""
     },
     {
-      "index": 722,
+      "index": 724,
       "title": "לא פעם בקיץ",
       "alt_titles": [],
       "opening_line": "",
@@ -88632,7 +88937,7 @@
       "recording_year": ""
     },
     {
-      "index": 723,
+      "index": 725,
       "title": "שמות המקומות",
       "alt_titles": [
         "שמותיהם של מקומות"
@@ -88676,7 +88981,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 724,
+      "index": 726,
       "title": "שיר חדש",
       "alt_titles": [],
       "opening_line": "שירו להשם שיר חדש",
@@ -88711,7 +89016,7 @@
       "recording_year": ""
     },
     {
-      "index": 725,
+      "index": 727,
       "title": "בלוז ללויה",
       "alt_titles": [],
       "opening_line": "עצר את על השעונים ואת הטלפון נתק",
@@ -88753,7 +89058,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 726,
+      "index": 728,
       "title": "פלוגת יסמין",
       "alt_titles": [],
       "opening_line": "פלוגת יסמין עוטפת חקי",
@@ -88811,7 +89116,7 @@
       "recording_year": ""
     },
     {
-      "index": 727,
+      "index": 729,
       "title": "א\"ב של הבריאות",
       "alt_titles": [],
       "opening_line": "",
@@ -88848,7 +89153,7 @@
       "recording_year": ""
     },
     {
-      "index": 728,
+      "index": 730,
       "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
       "alt_titles": [
         "אוי דארטן... איבער דעם וואסערל"
@@ -88892,7 +89197,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 729,
+      "index": 731,
       "title": "אופרטה",
       "alt_titles": [
         "אותלו ודסדמונה"
@@ -88929,7 +89234,7 @@
       "recording_year": ""
     },
     {
-      "index": 730,
+      "index": 732,
       "title": "אחד אפס",
       "alt_titles": [],
       "opening_line": "",
@@ -88964,7 +89269,7 @@
       "recording_year": ""
     },
     {
-      "index": 731,
+      "index": 733,
       "title": "אחרי השיעורים",
       "alt_titles": [],
       "opening_line": "אחרי השיעורים רכבת ארכה",
@@ -89006,7 +89311,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 732,
+      "index": 734,
       "title": "אל הכפר",
       "alt_titles": [],
       "opening_line": "",
@@ -89042,7 +89347,7 @@
       "recording_year": ""
     },
     {
-      "index": 733,
+      "index": 735,
       "title": "אשכבה",
       "alt_titles": [],
       "opening_line": "",
@@ -89079,7 +89384,7 @@
       "recording_year": ""
     },
     {
-      "index": 734,
+      "index": 736,
       "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
       "alt_titles": [],
       "opening_line": "",
@@ -89114,7 +89419,7 @@
       "recording_year": ""
     },
     {
-      "index": 735,
+      "index": 737,
       "title": "בוקר בגן",
       "alt_titles": [],
       "opening_line": "",
@@ -89149,7 +89454,7 @@
       "recording_year": ""
     },
     {
-      "index": 736,
+      "index": 738,
       "title": "בים בם בום",
       "alt_titles": [],
       "opening_line": "",
@@ -89205,7 +89510,7 @@
       "recording_year": ""
     },
     {
-      "index": 737,
+      "index": 739,
       "title": "בירח שבט",
       "alt_titles": [],
       "opening_line": "בירח שבט שמזלו הוא דלי",
@@ -89243,7 +89548,7 @@
       "recording_year": ""
     },
     {
-      "index": 738,
+      "index": 740,
       "title": "בכל דור ודור",
       "alt_titles": [],
       "opening_line": "",
@@ -89280,7 +89585,7 @@
       "recording_year": ""
     },
     {
-      "index": 739,
+      "index": 741,
       "title": "בקול הזה",
       "alt_titles": [],
       "opening_line": "",
@@ -89318,7 +89623,7 @@
       "recording_year": ""
     },
     {
-      "index": 740,
+      "index": 742,
       "title": "ברחוב בתל-אביב",
       "alt_titles": [],
       "opening_line": "",
@@ -89353,7 +89658,7 @@
       "recording_year": ""
     },
     {
-      "index": 741,
+      "index": 743,
       "title": "ברכת הפרדה לנחל עז",
       "alt_titles": [],
       "opening_line": "שירה של חג עודה פועמת",
@@ -89390,7 +89695,7 @@
       "recording_year": ""
     },
     {
-      "index": 742,
+      "index": 744,
       "title": "דבורת הדבש",
       "alt_titles": [],
       "opening_line": "דבורת הדבש היא גם מלכה וגם פועלת",
@@ -89427,7 +89732,7 @@
       "recording_year": ""
     },
     {
-      "index": 743,
+      "index": 745,
       "title": "האדון אופה",
       "alt_titles": [
         "אדון אופה"
@@ -89467,7 +89772,7 @@
       "recording_year": ""
     },
     {
-      "index": 744,
+      "index": 746,
       "title": "הבובה הצטננה",
       "alt_titles": [],
       "opening_line": "",
@@ -89507,7 +89812,7 @@
       "recording_year": ""
     },
     {
-      "index": 745,
+      "index": 747,
       "title": "הד",
       "alt_titles": [
         "זכר אזכר מעברים נצבו הרים כנד"
@@ -89546,7 +89851,7 @@
       "recording_year": ""
     },
     {
-      "index": 746,
+      "index": 748,
       "title": "הולדת השיר",
       "alt_titles": [],
       "opening_line": "",
@@ -89581,7 +89886,7 @@
       "recording_year": ""
     },
     {
-      "index": 747,
+      "index": 749,
       "title": "הלילה השנים עשר",
       "alt_titles": [],
       "opening_line": "",
@@ -89619,7 +89924,7 @@
       "recording_year": ""
     },
     {
-      "index": 748,
+      "index": 750,
       "title": "הנחל זורם",
       "alt_titles": [],
       "opening_line": "",
@@ -89654,7 +89959,7 @@
       "recording_year": ""
     },
     {
-      "index": 749,
+      "index": 751,
       "title": "העולם העגול",
       "alt_titles": [
         "העולם עגול",
@@ -89692,7 +89997,7 @@
       "recording_year": ""
     },
     {
-      "index": 750,
+      "index": 752,
       "title": "העסקן",
       "alt_titles": [],
       "opening_line": "הוא אמר לי בואי נערוך חוג בית יחד",
@@ -89729,7 +90034,7 @@
       "recording_year": ""
     },
     {
-      "index": 751,
+      "index": 753,
       "title": "וריאציות על קורל",
       "alt_titles": [],
       "opening_line": "",
@@ -89767,7 +90072,7 @@
       "recording_year": ""
     },
     {
-      "index": 752,
+      "index": 754,
       "title": "זמר עם",
       "alt_titles": [],
       "opening_line": "",
@@ -89802,7 +90107,7 @@
       "recording_year": ""
     },
     {
-      "index": 753,
+      "index": 755,
       "title": "זמרת האש",
       "alt_titles": [],
       "opening_line": "",
@@ -89839,7 +90144,7 @@
       "recording_year": ""
     },
     {
-      "index": 754,
+      "index": 756,
       "title": "חופש",
       "alt_titles": [],
       "opening_line": "",
@@ -89877,7 +90182,7 @@
       "recording_year": ""
     },
     {
-      "index": 755,
+      "index": 757,
       "title": "לשנה הבאה בירושלים",
       "alt_titles": [],
       "opening_line": "",
@@ -89924,7 +90229,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 756,
+      "index": 758,
       "title": "מטריות שרבורג",
       "alt_titles": [],
       "opening_line": "",
@@ -89967,7 +90272,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 757,
+      "index": 759,
       "title": "מכתב אל איש צבא המצולם מגבו",
       "alt_titles": [],
       "opening_line": "שלום גב אמרתי אל לבי",
@@ -90002,7 +90307,7 @@
       "recording_year": ""
     },
     {
-      "index": 758,
+      "index": 760,
       "title": "מרבה רגלים",
       "alt_titles": [],
       "opening_line": "",
@@ -90039,7 +90344,7 @@
       "recording_year": ""
     },
     {
-      "index": 759,
+      "index": 761,
       "title": "משחק",
       "alt_titles": [],
       "opening_line": "",
@@ -90074,7 +90379,7 @@
       "recording_year": ""
     },
     {
-      "index": 760,
+      "index": 762,
       "title": "סוסון קטן",
       "alt_titles": [],
       "opening_line": "ידע ידעתי סוסון קטן",
@@ -90109,7 +90414,7 @@
       "recording_year": ""
     },
     {
-      "index": 761,
+      "index": 763,
       "title": "סופת ליל חורף",
       "alt_titles": [],
       "opening_line": "",
@@ -90146,7 +90451,7 @@
       "recording_year": ""
     },
     {
-      "index": 762,
+      "index": 764,
       "title": "סטניסלא",
       "alt_titles": [],
       "opening_line": "אין מקום לשחוק ואין מקום גם לבני",
@@ -90188,7 +90493,7 @@
       "original_language": "צרפתית"
     },
     {
-      "index": 763,
+      "index": 765,
       "title": "על החכה",
       "alt_titles": [],
       "opening_line": "ענן שחור שט בשמים",
@@ -90225,7 +90530,7 @@
       "recording_year": ""
     },
     {
-      "index": 764,
+      "index": 766,
       "title": "פורה ומעכה",
       "alt_titles": [],
       "opening_line": "תאנה חנטה פגיה והפתי משתגע",
@@ -90261,7 +90566,7 @@
       "recording_year": ""
     },
     {
-      "index": 765,
+      "index": 767,
       "title": "פלאי פלאים",
       "alt_titles": [
         "פלאי פלאים נבקע ענן טיפות טיפות"
@@ -90300,7 +90605,7 @@
       "recording_year": ""
     },
     {
-      "index": 766,
+      "index": 768,
       "title": "פרשת וינשל",
       "alt_titles": [],
       "opening_line": "",
@@ -90336,7 +90641,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 767,
+      "index": 769,
       "title": "ציפורים נודדות",
       "alt_titles": [],
       "opening_line": "",
@@ -90374,7 +90679,7 @@
       "recording_year": ""
     },
     {
-      "index": 768,
+      "index": 770,
       "title": "צפון",
       "alt_titles": [],
       "opening_line": "",
@@ -90410,7 +90715,7 @@
       "recording_year": ""
     },
     {
-      "index": 769,
+      "index": 771,
       "title": "צרות נהדרות",
       "alt_titles": [
         "אוי איך שאני בצרות"
@@ -90456,7 +90761,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 770,
+      "index": 772,
       "title": "קומה אחא סבה סב",
       "alt_titles": [],
       "opening_line": "",
@@ -90491,7 +90796,7 @@
       "recording_year": ""
     },
     {
-      "index": 771,
+      "index": 773,
       "title": "שבעים שנה לדבר",
       "alt_titles": [],
       "opening_line": "",
@@ -90526,7 +90831,7 @@
       "recording_year": ""
     },
     {
-      "index": 772,
+      "index": 774,
       "title": "שיח נקבות",
       "alt_titles": [],
       "opening_line": "שלי איננו מציאה גדולה אולי להיפך",
@@ -90561,7 +90866,7 @@
       "recording_year": ""
     },
     {
-      "index": 773,
+      "index": 775,
       "title": "שיר אקטואלי",
       "alt_titles": [],
       "opening_line": "",
@@ -90598,7 +90903,7 @@
       "recording_year": ""
     },
     {
-      "index": 774,
+      "index": 776,
       "title": "שיר הכלולות",
       "alt_titles": [],
       "opening_line": "קול דודים וקול כלות קול כנור ומקהלות",
@@ -90633,7 +90938,7 @@
       "recording_year": ""
     },
     {
-      "index": 775,
+      "index": 777,
       "title": "שיר הרועה",
       "alt_titles": [],
       "opening_line": "היה היה רועה ואפילו עז לא היתה לו",
@@ -90670,7 +90975,7 @@
       "recording_year": ""
     },
     {
-      "index": 776,
+      "index": 778,
       "title": "שיר לא רציני יצאתי לדרכי",
       "alt_titles": [
         "שיר לא רציני",
@@ -90709,7 +91014,7 @@
       "recording_year": ""
     },
     {
-      "index": 777,
+      "index": 779,
       "title": "שיר לגפן",
       "alt_titles": [],
       "opening_line": "",
@@ -90745,7 +91050,7 @@
       "recording_year": ""
     },
     {
-      "index": 778,
+      "index": 780,
       "title": "שיר לנטשה",
       "alt_titles": [],
       "opening_line": "דו דה זאת נטשה חמודה רה רה ילדתי התעוררה",
@@ -90780,7 +91085,7 @@
       "recording_year": ""
     },
     {
-      "index": 779,
+      "index": 781,
       "title": "שירו לי שירו לי הוי כלי זמר ולי נגון",
       "alt_titles": [
         "דער נייער שער",
@@ -90827,7 +91132,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 780,
+      "index": 782,
       "title": "שלום אידה נודל",
       "alt_titles": [],
       "opening_line": "נולדנו באותה שנה ולאותו העם",
@@ -90872,7 +91177,7 @@
       "recording_year": ""
     },
     {
-      "index": 781,
+      "index": 783,
       "title": "שלוש פעמים איל",
       "alt_titles": [],
       "opening_line": "",
