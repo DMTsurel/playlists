@@ -6692,7 +6692,7 @@
         "העיר הלבנה"
       ],
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
-      "year": "1960",
+      "year": "1984",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
@@ -6775,48 +6775,30 @@
         "נעמי שמר - אסיף",
         "נעמי שמר - כל השירים, סימני דרך"
       ],
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
       "selected_video": {
-        "video_id": "vrJcb0mauz8",
-        "url": "https://www.youtube.com/watch?v=vrJcb0mauz8",
-        "video_title": "עיר לבנה (Remastered)",
-        "channel": "אריק איינשטיין I פונוקול",
-        "duration": "2:37",
-        "description": "Provided to YouTube by NMC United Entertainment Ltd עיר לבנה (Remastered) · Arik Einstein ישן וגם חדש ℗ 2023 Hed Arzi Ltd.",
-        "tier": "2_album_original",
-        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "video_id": "Hn3qURvHgUE",
+        "url": "https://www.youtube.com/watch?v=Hn3qURvHgUE",
+        "video_title": "אריק איינשטיין - העיר הלבנה",
+        "channel": "אריק איינשטיין | NMC",
+        "duration": "3:30",
+        "description": "אריק איינשטיין שר את \"העיר הלבנה\" מתוך אלבומו \"ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה\" שיצא בשנת 1984",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
         "matched_performer": "אריק איינשטיין",
-        "matched_album": "תקליטון הבכורה (1960)",
-        "score": 3900
+        "matched_album": "ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה",
+        "score": 4200
       },
       "alternative_videos": [
         {
-          "video_id": "-vWfGW7Hf2E",
-          "url": "https://www.youtube.com/watch?v=-vWfGW7Hf2E",
-          "video_title": "אריק איינשטיין - העיר הלבנה",
-          "channel": "משירי ארץ ישראל הישנה והטובה",
-          "duration": "3:31",
+          "video_id": "vrJcb0mauz8",
+          "url": "https://www.youtube.com/watch?v=vrJcb0mauz8",
+          "video_title": "עיר לבנה (Remastered)",
+          "channel": "אריק איינשטיין I פונוקול",
+          "duration": "2:37",
           "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "tq5VkfDQeO4",
-          "url": "https://www.youtube.com/watch?v=tq5VkfDQeO4",
-          "video_title": "אריק איינשטיין - העיר הלבנה",
-          "channel": "אריק איינשטיין | NMC",
-          "duration": "3:31",
-          "views": "",
-          "source": "direct_alternative"
-        },
-        {
-          "video_id": "0Z8pY67rhqI",
-          "url": "https://www.youtube.com/watch?v=0Z8pY67rhqI",
-          "video_title": "אריק איינשטיין - עיר לבנה",
-          "channel": "אריק איינשטיין | NMC",
-          "duration": "2:38",
-          "views": "",
-          "source": "direct_alternative"
+          "source": "same_song_performance"
         },
         {
           "video_id": "eUam8viOqxs",
@@ -6837,15 +6819,6 @@
           "source": "same_song_performance"
         },
         {
-          "video_id": "Hn3qURvHgUE",
-          "url": "https://www.youtube.com/watch?v=Hn3qURvHgUE",
-          "video_title": "אריק איינשטיין - העיר הלבנה",
-          "channel": "אריק איינשטיין | NMC",
-          "duration": "3:30",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
           "video_id": "ZGxfJ1ba5IQ",
           "url": "https://www.youtube.com/watch?v=ZGxfJ1ba5IQ",
           "video_title": "העיר הלבנה",
@@ -6855,18 +6828,18 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 74,
+      "chrono_index": 486,
       "canonical_score": 635.5,
       "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות",
+      "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
       "acum_versions_count": 58,
       "dual_role": "additional_performance",
       "ver_idx": 1,
       "ver_total": 6,
+      "matched_performer": "אריק איינשטיין (גרסת 1984)",
       "song_year": "1959",
-      "recording_year": "1960",
-      "year_source": "manual_verified",
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      "recording_year": "1984",
+      "year_source": "manual_verified"
     },
     {
       "index": 42,
@@ -60044,6 +60017,189 @@
         "העיר הלבנה"
       ],
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
+      "year": "1960",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "shironet",
+        "acum",
+        "stereo_ve_mono",
+        "discogs",
+        "musicbrainz",
+        "nli"
+      ],
+      "catalog_performers": [
+        "אריק איינשטיין",
+        "שלמה ארצי",
+        "שמעון בר",
+        "עירית דותן",
+        "צילה דגן",
+        "אופירה גלוסקא",
+        "סנדרה ג'ונסון",
+        "גרי אקשטיין",
+        "לוליק",
+        "סנדרה ג’ונסון"
+      ],
+      "catalog_albums": [
+        "כל השירים (ספר), 1967",
+        "1 נעמי שמר אסיף",
+        "חורשת האקליפטוס משירי נעמי שמר",
+        "כולם שרים נעמי שמר",
+        "משירי נעמי שמר",
+        "נעמי שמר ירושלים של זהב",
+        "על כנף המנגינה - נעמי שמר",
+        "שנה טובה שם שירי נעמי שמר",
+        "1 צילה דגן האוסף",
+        "1 שעור מולדת",
+        "1994 ארץ ישראל-אריק איינשטיין",
+        "2 אריק איינשטיין המיטב",
+        "3 הזמרים המפורסמים",
+        "אומרים ישנה ארץ",
+        "אוסף רעות גן השקמים",
+        "ארבע אחרי הצהריים שיעור מולדת",
+        "שמעון בר, רחל אטאס - בשירי נעמי שמר (1959)",
+        "נעמי שמר - שירי זמר נודד (1973)",
+        "כולם שרים את נעמי שמר (1975)",
+        "לקום מחר בבוקר עם שיר חדש בלב, משירי נעמי שמר (1977)",
+        "האוסף השלם, 100 שירים נבחרים (2002)",
+        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
+        "הקלטות נדירות",
+        "אסיף",
+        "האוסף השלם: 100 שירים נבחרים",
+        "שנה טובה עם שירי נעמי שמר",
+        "סימני דרך = Road Signs",
+        "כולם שרים את נעמי שמר",
+        "לחם האוהבים: משיריה היפים של נעמי שמר",
+        "נעמי שמר - אסיף",
+        "נעמי שמר - כל השירים, סימני דרך"
+      ],
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "selected_video": {
+        "video_id": "vrJcb0mauz8",
+        "url": "https://www.youtube.com/watch?v=vrJcb0mauz8",
+        "video_title": "עיר לבנה (Remastered)",
+        "channel": "אריק איינשטיין I פונוקול",
+        "duration": "2:37",
+        "description": "Provided to YouTube by NMC United Entertainment Ltd עיר לבנה (Remastered) · Arik Einstein ישן וגם חדש ℗ 2023 Hed Arzi Ltd.",
+        "tier": "2_album_original",
+        "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+        "matched_performer": "אריק איינשטיין",
+        "matched_album": "תקליטון הבכורה (1960)",
+        "score": 3900
+      },
+      "alternative_videos": [
+        {
+          "video_id": "-vWfGW7Hf2E",
+          "url": "https://www.youtube.com/watch?v=-vWfGW7Hf2E",
+          "video_title": "אריק איינשטיין - העיר הלבנה",
+          "channel": "משירי ארץ ישראל הישנה והטובה",
+          "duration": "3:31",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "tq5VkfDQeO4",
+          "url": "https://www.youtube.com/watch?v=tq5VkfDQeO4",
+          "video_title": "אריק איינשטיין - העיר הלבנה",
+          "channel": "אריק איינשטיין | NMC",
+          "duration": "3:31",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "0Z8pY67rhqI",
+          "url": "https://www.youtube.com/watch?v=0Z8pY67rhqI",
+          "video_title": "אריק איינשטיין - עיר לבנה",
+          "channel": "אריק איינשטיין | NMC",
+          "duration": "2:38",
+          "views": "",
+          "source": "direct_alternative"
+        },
+        {
+          "video_id": "eUam8viOqxs",
+          "url": "https://www.youtube.com/watch?v=eUam8viOqxs",
+          "video_title": "העיר הלבנה לוליק",
+          "channel": "רחל פרומן קומלוש",
+          "duration": "2:37",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "jAnSY8gxLRg",
+          "url": "https://www.youtube.com/watch?v=jAnSY8gxLRg",
+          "video_title": "שמעון בר - עיר לבנה",
+          "channel": "Israphon Music (‫ישראפון‬‎)",
+          "duration": "3:05",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "Hn3qURvHgUE",
+          "url": "https://www.youtube.com/watch?v=Hn3qURvHgUE",
+          "video_title": "אריק איינשטיין - העיר הלבנה",
+          "channel": "אריק איינשטיין | NMC",
+          "duration": "3:30",
+          "views": "",
+          "source": "same_song_performance"
+        },
+        {
+          "video_id": "ZGxfJ1ba5IQ",
+          "url": "https://www.youtube.com/watch?v=ZGxfJ1ba5IQ",
+          "video_title": "העיר הלבנה",
+          "channel": "Ariel Horowitz - Topic",
+          "duration": "3:50",
+          "views": "",
+          "source": "same_song_performance"
+        }
+      ],
+      "chrono_index": 74,
+      "canonical_score": 635.5,
+      "canonical_layer": 1,
+      "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
+      "acum_versions_count": 58,
+      "dual_role": "additional_performance",
+      "ver_idx": 2,
+      "ver_total": 6,
+      "song_year": "1959",
+      "recording_year": "1960",
+      "year_source": "manual_verified",
+      "musical": "הסרט \"העיר הלבנה\" (1958)"
+    },
+    {
+      "index": 494,
+      "title": "עיר לבנה",
+      "alt_titles": [
+        "העיר הלבנה"
+      ],
+      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "year": "1959",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
@@ -60213,7 +60369,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 58,
       "dual_role": "original_performance",
-      "ver_idx": 2,
+      "ver_idx": 3,
       "ver_total": 6,
       "song_year": "1959",
       "recording_year": "1959",
@@ -60221,7 +60377,7 @@
       "musical": "הסרט \"העיר הלבנה\" (1958)"
     },
     {
-      "index": 494,
+      "index": 495,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60396,7 +60552,7 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 58,
       "dual_role": "additional_performance",
-      "ver_idx": 3,
+      "ver_idx": 4,
       "ver_total": 6,
       "song_year": "1959",
       "recording_year": "1959",
@@ -60404,7 +60560,7 @@
       "musical": "הסרט \"העיר הלבנה\" (1958)"
     },
     {
-      "index": 495,
+      "index": 496,
       "title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
@@ -60526,168 +60682,12 @@
       "canonical_layer_label": "שכבה א': קלאסיקות",
       "acum_versions_count": 58,
       "dual_role": "additional_performance",
-      "ver_idx": 4,
+      "ver_idx": 5,
       "ver_total": 6,
       "matched_performer": "שלמה ארצי",
       "song_year": "1959",
       "recording_year": "1975",
       "year_source": "canonical_album"
-    },
-    {
-      "index": 496,
-      "title": "עיר לבנה",
-      "alt_titles": [
-        "העיר הלבנה"
-      ],
-      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
-      "year": "1984",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "shironet",
-        "acum",
-        "stereo_ve_mono",
-        "discogs",
-        "musicbrainz",
-        "nli"
-      ],
-      "catalog_performers": [
-        "אריק איינשטיין",
-        "שלמה ארצי",
-        "שמעון בר",
-        "עירית דותן",
-        "צילה דגן",
-        "אופירה גלוסקא",
-        "סנדרה ג'ונסון",
-        "גרי אקשטיין",
-        "לוליק",
-        "סנדרה ג’ונסון"
-      ],
-      "catalog_albums": [
-        "כל השירים (ספר), 1967",
-        "1 נעמי שמר אסיף",
-        "חורשת האקליפטוס משירי נעמי שמר",
-        "כולם שרים נעמי שמר",
-        "משירי נעמי שמר",
-        "נעמי שמר ירושלים של זהב",
-        "על כנף המנגינה - נעמי שמר",
-        "שנה טובה שם שירי נעמי שמר",
-        "1 צילה דגן האוסף",
-        "1 שעור מולדת",
-        "1994 ארץ ישראל-אריק איינשטיין",
-        "2 אריק איינשטיין המיטב",
-        "3 הזמרים המפורסמים",
-        "אומרים ישנה ארץ",
-        "אוסף רעות גן השקמים",
-        "ארבע אחרי הצהריים שיעור מולדת",
-        "שמעון בר, רחל אטאס - בשירי נעמי שמר (1959)",
-        "נעמי שמר - שירי זמר נודד (1973)",
-        "כולם שרים את נעמי שמר (1975)",
-        "לקום מחר בבוקר עם שיר חדש בלב, משירי נעמי שמר (1977)",
-        "האוסף השלם, 100 שירים נבחרים (2002)",
-        "בלוז לנעמי, תמר גלעדי שרה נעמי שמר (2011)",
-        "הקלטות נדירות",
-        "אסיף",
-        "האוסף השלם: 100 שירים נבחרים",
-        "שנה טובה עם שירי נעמי שמר",
-        "סימני דרך = Road Signs",
-        "כולם שרים את נעמי שמר",
-        "לחם האוהבים: משיריה היפים של נעמי שמר",
-        "נעמי שמר - אסיף",
-        "נעמי שמר - כל השירים, סימני דרך"
-      ],
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "selected_video": {
-        "video_id": "Hn3qURvHgUE",
-        "url": "https://www.youtube.com/watch?v=Hn3qURvHgUE",
-        "video_title": "אריק איינשטיין - העיר הלבנה",
-        "channel": "אריק איינשטיין | NMC",
-        "duration": "3:30",
-        "description": "אריק איינשטיין שר את \"העיר הלבנה\" מתוך אלבומו \"ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה\" שיצא בשנת 1984",
-        "tier": "5_cover",
-        "tier_label": "5. ביצוע מחודש / קאבר",
-        "matched_performer": "אריק איינשטיין",
-        "matched_album": "ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה",
-        "score": 4200
-      },
-      "alternative_videos": [
-        {
-          "video_id": "vrJcb0mauz8",
-          "url": "https://www.youtube.com/watch?v=vrJcb0mauz8",
-          "video_title": "עיר לבנה (Remastered)",
-          "channel": "אריק איינשטיין I פונוקול",
-          "duration": "2:37",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "eUam8viOqxs",
-          "url": "https://www.youtube.com/watch?v=eUam8viOqxs",
-          "video_title": "העיר הלבנה לוליק",
-          "channel": "רחל פרומן קומלוש",
-          "duration": "2:37",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "jAnSY8gxLRg",
-          "url": "https://www.youtube.com/watch?v=jAnSY8gxLRg",
-          "video_title": "שמעון בר - עיר לבנה",
-          "channel": "Israphon Music (‫ישראפון‬‎)",
-          "duration": "3:05",
-          "views": "",
-          "source": "same_song_performance"
-        },
-        {
-          "video_id": "ZGxfJ1ba5IQ",
-          "url": "https://www.youtube.com/watch?v=ZGxfJ1ba5IQ",
-          "video_title": "העיר הלבנה",
-          "channel": "Ariel Horowitz - Topic",
-          "duration": "3:50",
-          "views": "",
-          "source": "same_song_performance"
-        }
-      ],
-      "chrono_index": 486,
-      "canonical_score": 635.5,
-      "canonical_layer": 1,
-      "canonical_layer_label": "שכבה א': קלאסיקות",
-      "acum_versions_count": 58,
-      "dual_role": "additional_performance",
-      "ver_idx": 5,
-      "ver_total": 6,
-      "matched_performer": "אריק איינשטיין (גרסת 1984)",
-      "song_year": "1959",
-      "recording_year": "1984",
-      "year_source": "manual_verified"
     },
     {
       "index": 497,

@@ -3709,33 +3709,33 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 41,
-      "chrono_n": 74,
+      "chrono_n": 486,
       "canon_score": 635.5,
       "acum_v": 58,
       "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
+      "layer_label": "שכבה א': הקלאסיקות הגדולות",
       "blk": "p1",
       "ch_lbl": "",
-      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1960)",
+      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1984)",
       "raw_title": "עיר לבנה",
       "alt_titles": [
         "העיר הלבנה"
       ],
       "ver_idx": 1,
       "ver_total": 6,
-      "year": "1960",
-      "rec_year": "1960",
+      "year": "1984",
+      "rec_year": "1984",
       "song_year": "1959",
       "year_src": "manual_verified",
-      "decade": "1960s",
-      "vid": "vrJcb0mauz8",
-      "vtitle": "עיר לבנה (Remastered)",
-      "ch": "אריק איינשטיין I פונוקול",
-      "dur": "2:37",
-      "tier": "2_album_original",
-      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "decade": "1980s",
+      "vid": "Hn3qURvHgUE",
+      "vtitle": "אריק איינשטיין - העיר הלבנה",
+      "ch": "אריק איינשטיין | NMC",
+      "dur": "3:30",
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "אריק איינשטיין",
-      "alb": "תקליטון הבכורה (1960)",
+      "alb": "ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה",
       "alb_group": "סינגל / ביצוע בודד",
       "alb_trk": 999,
       "role_cat": "words_and_music",
@@ -3761,25 +3761,11 @@ window.PLAYLIST_DATA = {
       ],
       "alts": [
         {
-          "vid": "-vWfGW7Hf2E",
-          "vtitle": "אריק איינשטיין - העיר הלבנה",
-          "ch": "משירי ארץ ישראל הישנה והטובה",
-          "dur": "3:31",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "tq5VkfDQeO4",
-          "vtitle": "אריק איינשטיין - העיר הלבנה",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:31",
-          "src": "direct_alternative"
-        },
-        {
-          "vid": "0Z8pY67rhqI",
-          "vtitle": "אריק איינשטיין - עיר לבנה",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "2:38",
-          "src": "direct_alternative"
+          "vid": "vrJcb0mauz8",
+          "vtitle": "עיר לבנה (Remastered)",
+          "ch": "אריק איינשטיין I פונוקול",
+          "dur": "2:37",
+          "src": "same_song_performance"
         },
         {
           "vid": "eUam8viOqxs",
@@ -3796,14 +3782,13 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         },
         {
-          "vid": "Hn3qURvHgUE",
-          "vtitle": "אריק איינשטיין - העיר הלבנה",
-          "ch": "אריק איינשטיין | NMC",
-          "dur": "3:30",
+          "vid": "ZGxfJ1ba5IQ",
+          "vtitle": "העיר הלבנה",
+          "ch": "Ariel Horowitz - Topic",
+          "dur": "3:50",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      ]
     },
     {
       "n": 42,
@@ -36784,6 +36769,104 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 493,
+      "chrono_n": 74,
+      "canon_score": 635.5,
+      "acum_v": 58,
+      "layer": 1,
+      "layer_label": "שכבה א': הקלאסיקות הגדולות",
+      "blk": "e1",
+      "ch_lbl": "",
+      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1960)",
+      "raw_title": "עיר לבנה",
+      "alt_titles": [
+        "העיר הלבנה"
+      ],
+      "ver_idx": 2,
+      "ver_total": 6,
+      "year": "1960",
+      "rec_year": "1960",
+      "song_year": "1959",
+      "year_src": "manual_verified",
+      "decade": "1960s",
+      "vid": "vrJcb0mauz8",
+      "vtitle": "עיר לבנה (Remastered)",
+      "ch": "אריק איינשטיין I פונוקול",
+      "dur": "2:37",
+      "tier": "2_album_original",
+      "tier_label": "2. אלבום של המבצע המקורי / אוסף רשמי",
+      "perf": "אריק איינשטיין",
+      "alb": "תקליטון הבכורה (1960)",
+      "alb_group": "סינגל / ביצוע בודד",
+      "alb_trk": 999,
+      "role_cat": "words_and_music",
+      "role_label": "מילים ולחן: נעמי שמר",
+      "co_creators": "",
+      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
+      "links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
+        }
+      ],
+      "alts": [
+        {
+          "vid": "-vWfGW7Hf2E",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "משירי ארץ ישראל הישנה והטובה",
+          "dur": "3:31",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "tq5VkfDQeO4",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:31",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "0Z8pY67rhqI",
+          "vtitle": "אריק איינשטיין - עיר לבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "2:38",
+          "src": "direct_alternative"
+        },
+        {
+          "vid": "eUam8viOqxs",
+          "vtitle": "העיר הלבנה לוליק",
+          "ch": "רחל פרומן קומלוש",
+          "dur": "2:37",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "jAnSY8gxLRg",
+          "vtitle": "שמעון בר - עיר לבנה",
+          "ch": "Israphon Music (‫ישראפון‬‎)",
+          "dur": "3:05",
+          "src": "same_song_performance"
+        },
+        {
+          "vid": "Hn3qURvHgUE",
+          "vtitle": "אריק איינשטיין - העיר הלבנה",
+          "ch": "אריק איינשטיין | NMC",
+          "dur": "3:30",
+          "src": "same_song_performance"
+        }
+      ],
+      "musical": "הסרט \"העיר הלבנה\" (1958)"
+    },
+    {
+      "n": 494,
       "chrono_n": 68,
       "canon_score": 635.5,
       "acum_v": 58,
@@ -36796,7 +36879,7 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "העיר הלבנה"
       ],
-      "ver_idx": 2,
+      "ver_idx": 3,
       "ver_total": 6,
       "year": "1959",
       "rec_year": "1959",
@@ -36881,7 +36964,7 @@ window.PLAYLIST_DATA = {
       "musical": "הסרט \"העיר הלבנה\" (1958)"
     },
     {
-      "n": 494,
+      "n": 495,
       "chrono_n": 69,
       "canon_score": 635.5,
       "acum_v": 58,
@@ -36894,7 +36977,7 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "העיר הלבנה"
       ],
-      "ver_idx": 3,
+      "ver_idx": 4,
       "ver_total": 6,
       "year": "1959",
       "rec_year": "1959",
@@ -36979,7 +37062,7 @@ window.PLAYLIST_DATA = {
       "musical": "הסרט \"העיר הלבנה\" (1958)"
     },
     {
-      "n": 495,
+      "n": 496,
       "chrono_n": 336,
       "canon_score": 635.5,
       "acum_v": 58,
@@ -36992,7 +37075,7 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "העיר הלבנה"
       ],
-      "ver_idx": 4,
+      "ver_idx": 5,
       "ver_total": 6,
       "year": "1975",
       "rec_year": "1975",
@@ -37040,89 +37123,6 @@ window.PLAYLIST_DATA = {
         }
       ],
       "perf_detail": "עיבוד: ד. שליט"
-    },
-    {
-      "n": 496,
-      "chrono_n": 486,
-      "canon_score": 635.5,
-      "acum_v": 58,
-      "layer": 1,
-      "layer_label": "שכבה א': קלאסיקות",
-      "blk": "e1",
-      "ch_lbl": "",
-      "title": "עיר לבנה [ביצוע: אריק איינשטיין] (1984)",
-      "raw_title": "עיר לבנה",
-      "alt_titles": [
-        "העיר הלבנה"
-      ],
-      "ver_idx": 5,
-      "ver_total": 6,
-      "year": "1984",
-      "rec_year": "1984",
-      "song_year": "1959",
-      "year_src": "manual_verified",
-      "decade": "1980s",
-      "vid": "Hn3qURvHgUE",
-      "vtitle": "אריק איינשטיין - העיר הלבנה",
-      "ch": "אריק איינשטיין | NMC",
-      "dur": "3:30",
-      "tier": "5_cover",
-      "tier_label": "5. ביצוע מחודש / קאבר",
-      "perf": "אריק איינשטיין",
-      "alb": "ארץ ישראל הישנה והטובה חלק ה': נוסטלגיה",
-      "alb_group": "סינגל / ביצוע בודד",
-      "alb_trk": 999,
-      "role_cat": "words_and_music",
-      "role_label": "מילים ולחן: נעמי שמר",
-      "co_creators": "",
-      "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
-      "links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=3780"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1457537"
-        }
-      ],
-      "alts": [
-        {
-          "vid": "vrJcb0mauz8",
-          "vtitle": "עיר לבנה (Remastered)",
-          "ch": "אריק איינשטיין I פונוקול",
-          "dur": "2:37",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "eUam8viOqxs",
-          "vtitle": "העיר הלבנה לוליק",
-          "ch": "רחל פרומן קומלוש",
-          "dur": "2:37",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "jAnSY8gxLRg",
-          "vtitle": "שמעון בר - עיר לבנה",
-          "ch": "Israphon Music (‫ישראפון‬‎)",
-          "dur": "3:05",
-          "src": "same_song_performance"
-        },
-        {
-          "vid": "ZGxfJ1ba5IQ",
-          "vtitle": "העיר הלבנה",
-          "ch": "Ariel Horowitz - Topic",
-          "dur": "3:50",
-          "src": "same_song_performance"
-        }
-      ]
     },
     {
       "n": 497,
@@ -54971,7 +54971,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - הקלאסיקות הגדולות",
       "short": "קלאסיקות",
       "desc": "כל הקלאסיקות הגדולות של נעמי שמר - ביצוע אחד נבחר לכל שיר, ללא חזרות.",
-      "dur": "5:38 שע'",
+      "dur": "5:39 שע'",
       "vids": [
         "IUxt7faTExY",
         "9xETAic8buQ",
@@ -54999,7 +54999,7 @@ window.PLAYLIST_DATA = {
         "418kExn65Ug",
         "ei2FcAMuRAw",
         "oNmwW4s3AuI",
-        "vrJcb0mauz8",
+        "Hn3qURvHgUE",
         "dDXngW-5jV0",
         "6OWfRHNgEtg",
         "2iljNf6XqsA",
@@ -55510,10 +55510,10 @@ window.PLAYLIST_DATA = {
         "ZcKAuoZSzWQ",
         "R1tJE7-evoQ",
         "Kc3Z01Zqr24",
-        "vrJcb0mauz8",
         "9XgKm2xg3iA",
         "3iQEC7mO3YY",
         "jYVg9ERVMv0",
+        "vrJcb0mauz8",
         "k8u50w4T-1g",
         "L8jFWAH86Hw",
         "jMlzihkguOU",
@@ -55595,10 +55595,10 @@ window.PLAYLIST_DATA = {
         "ZcKAuoZSzWQ": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
         "R1tJE7-evoQ": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
         "Kc3Z01Zqr24": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
-        "vrJcb0mauz8": "הסרט \"העיר הלבנה\" (1958)",
         "9XgKm2xg3iA": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
         "3iQEC7mO3YY": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
         "jYVg9ERVMv0": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
+        "vrJcb0mauz8": "הסרט \"העיר הלבנה\" (1958)",
         "k8u50w4T-1g": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
         "L8jFWAH86Hw": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
         "jMlzihkguOU": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
@@ -56401,7 +56401,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1000001082",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1405866082",
-      "yt_vid": "vrJcb0mauz8",
+      "yt_vid": "Hn3qURvHgUE",
       "arch": false
     },
     {
@@ -60646,7 +60646,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201987499",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/833668422",
-      "yt_vid": "eUam8viOqxs",
+      "yt_vid": "vrJcb0mauz8",
       "arch": false
     },
     {
@@ -60661,7 +60661,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL1010002106",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1398967852",
-      "yt_vid": "jAnSY8gxLRg",
+      "yt_vid": "eUam8viOqxs",
       "arch": false
     },
     {
@@ -60676,7 +60676,7 @@ window.PLAYLIST_DATA = {
       "isrc": "IL7532613041",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/3763410952",
-      "yt_vid": "9l5mx2VVa2E",
+      "yt_vid": "jAnSY8gxLRg",
       "arch": false
     },
     {
@@ -60691,7 +60691,7 @@ window.PLAYLIST_DATA = {
       "isrc": "DGA052271482",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/1983868217",
-      "yt_vid": "Hn3qURvHgUE",
+      "yt_vid": "9l5mx2VVa2E",
       "arch": false
     },
     {
