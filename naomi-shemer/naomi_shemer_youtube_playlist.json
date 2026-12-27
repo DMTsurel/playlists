@@ -2090,8 +2090,7 @@
       "ver_total": 5,
       "song_year": "1976",
       "recording_year": "1981",
-      "year_source": "canonical_album",
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      "year_source": "canonical_album"
     },
     {
       "index": 12,
@@ -2827,8 +2826,7 @@
       "ver_total": 6,
       "song_year": "1962",
       "recording_year": "1988",
-      "year_source": "video_title",
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      "year_source": "video_title"
     },
     {
       "index": 16,
@@ -4496,8 +4494,7 @@
       "ver_total": 2,
       "song_year": "1963",
       "recording_year": "1967",
-      "year_source": "canonical_album",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "year_source": "canonical_album"
     },
     {
       "index": 27,
@@ -5939,8 +5936,7 @@
       "ver_total": 3,
       "song_year": "1965",
       "recording_year": "1982",
-      "year_source": "canonical_album",
-      "musical": "הסרט \"דליה והמלחים\" (1964)"
+      "year_source": "canonical_album"
     },
     {
       "index": 36,
@@ -9599,8 +9595,7 @@
       "ver_total": 4,
       "song_year": "1976",
       "recording_year": "1982",
-      "year_source": "canonical_album",
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      "year_source": "canonical_album"
     },
     {
       "index": 60,
@@ -12266,8 +12261,7 @@
       "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1977",
-      "year_source": "existing_curated",
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      "year_source": "existing_curated"
     },
     {
       "index": 77,
@@ -13348,8 +13342,7 @@
       "recording_year": "1967",
       "year_source": "streaming_api",
       "original_title": "Si tous les oiseaux",
-      "original_language": "צרפתית",
-      "musical": "הסרט \"הלהקה\" (1978)"
+      "original_language": "צרפתית"
     },
     {
       "index": 82,
@@ -14213,8 +14206,7 @@
       "ver_total": 5,
       "song_year": "1964",
       "recording_year": "",
-      "year_source": "",
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      "year_source": ""
     },
     {
       "index": 88,
@@ -14789,8 +14781,7 @@
       "ver_total": 4,
       "song_year": "1963",
       "recording_year": "1967",
-      "year_source": "canonical_album",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "year_source": "canonical_album"
     },
     {
       "index": 92,
@@ -16438,8 +16429,7 @@
       "ver_total": 3,
       "song_year": "1976",
       "recording_year": "1982",
-      "year_source": "canonical_album",
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      "year_source": "canonical_album"
     },
     {
       "index": 103,
@@ -18030,8 +18020,7 @@
       "ver_total": 4,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "stereo_ve_mono",
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      "year_source": "stereo_ve_mono"
     },
     {
       "index": 114,
@@ -25707,8 +25696,7 @@
       "song_year": "1963",
       "recording_year": "",
       "year_source": "",
-      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "layer2_chapter": "פרק 1: להקות צבאיות ואירועים לאומיים"
     },
     {
       "index": 180,
@@ -28759,8 +28747,7 @@
       "song_year": "1964",
       "recording_year": "1966",
       "year_source": "video_title",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
       "index": 210,
@@ -29006,8 +28993,7 @@
       "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
       "song_year": "1964",
       "recording_year": "",
-      "year_source": "",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": ""
     },
     {
       "index": 212,
@@ -29350,8 +29336,7 @@
       "song_year": "1964",
       "recording_year": "1972",
       "year_source": "existing_curated",
-      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "layer2_chapter": "פרק 2: מחזות זמר, הצגות, מופעי במה וקולנוע"
     },
     {
       "index": 215,
@@ -54389,8 +54374,7 @@
       "ver_total": 6,
       "song_year": "1962",
       "recording_year": "1966",
-      "year_source": "video_title",
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      "year_source": "video_title"
     },
     {
       "index": 457,
@@ -60027,8 +60011,7 @@
       "ver_total": 6,
       "song_year": "1959",
       "recording_year": "1960",
-      "year_source": "manual_verified",
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      "year_source": "manual_verified"
     },
     {
       "index": 493,
@@ -60393,8 +60376,7 @@
       "ver_total": 6,
       "song_year": "1959",
       "recording_year": "1959",
-      "year_source": "canonical_album",
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      "year_source": "canonical_album"
     },
     {
       "index": 495,
@@ -67084,8 +67066,7 @@
       "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1958",
-      "year_source": "video_title",
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      "year_source": "video_title"
     },
     {
       "index": 539,
@@ -67271,8 +67252,7 @@
       "ver_total": 8,
       "song_year": "1957",
       "recording_year": "1968",
-      "year_source": "topic_album",
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      "year_source": "topic_album"
     },
     {
       "index": 540,
@@ -68017,8 +67997,7 @@
       "ver_total": 8,
       "song_year": "1957",
       "recording_year": "",
-      "year_source": "",
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      "year_source": ""
     },
     {
       "index": 544,
@@ -70948,8 +70927,7 @@
       "ver_total": 5,
       "song_year": "1964",
       "recording_year": "1967",
-      "year_source": "archive_desc",
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      "year_source": "archive_desc"
     },
     {
       "index": 559,
@@ -71563,8 +71541,7 @@
       "ver_total": 4,
       "song_year": "1963",
       "recording_year": "1972",
-      "year_source": "video_title",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "year_source": "video_title"
     },
     {
       "index": 563,
@@ -71717,8 +71694,7 @@
       "ver_total": 4,
       "song_year": "1963",
       "recording_year": "1977",
-      "year_source": "manual_verified",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "year_source": "manual_verified"
     },
     {
       "index": 564,
@@ -71879,8 +71855,7 @@
       "ver_total": 3,
       "song_year": "1960",
       "recording_year": "1968",
-      "year_source": "canonical_album",
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      "year_source": "canonical_album"
     },
     {
       "index": 565,
@@ -73622,8 +73597,7 @@
       "ver_total": 3,
       "song_year": "1976",
       "recording_year": "1984",
-      "year_source": "manual_verified",
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      "year_source": "manual_verified"
     },
     {
       "index": 577,
@@ -79093,8 +79067,7 @@
       "ver_total": 3,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "video_title",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "video_title"
     },
     {
       "index": 616,
@@ -79233,8 +79206,7 @@
       "ver_total": 3,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "manual_verified",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "manual_verified"
     },
     {
       "index": 617,
@@ -79312,8 +79284,7 @@
       "ver_total": 2,
       "song_year": "1956",
       "recording_year": "1956",
-      "year_source": "video_title",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "video_title"
     },
     {
       "index": 618,
@@ -79391,8 +79362,7 @@
       "ver_total": 2,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "video_title",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "video_title"
     },
     {
       "index": 619,
@@ -79511,8 +79481,7 @@
       "ver_total": 2,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "manual_verified",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "manual_verified"
     },
     {
       "index": 620,
@@ -79645,8 +79614,7 @@
       "ver_total": 4,
       "song_year": "1956",
       "recording_year": "1956",
-      "year_source": "archive_desc",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "archive_desc"
     },
     {
       "index": 621,
@@ -79779,8 +79747,7 @@
       "ver_total": 4,
       "song_year": "1956",
       "recording_year": "1959",
-      "year_source": "topic_album",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "topic_album"
     },
     {
       "index": 622,
@@ -80009,8 +79976,7 @@
       "ver_total": 2,
       "song_year": "1956",
       "recording_year": "1956",
-      "year_source": "video_title",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "video_title"
     },
     {
       "index": 624,
@@ -80101,8 +80067,7 @@
       "ver_total": 2,
       "song_year": "1955",
       "recording_year": "1957",
-      "year_source": "video_title",
-      "musical": "המחזמר \"חמש חמש\""
+      "year_source": "video_title"
     },
     {
       "index": 625,
@@ -80184,8 +80149,7 @@
       "ver_total": 2,
       "song_year": "1958",
       "recording_year": "1959",
-      "year_source": "canonical_album",
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      "year_source": "canonical_album"
     },
     {
       "index": 626,
@@ -80411,8 +80375,7 @@
       "ver_total": 2,
       "song_year": "1960",
       "recording_year": "1962",
-      "year_source": "video_title",
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      "year_source": "video_title"
     },
     {
       "index": 628,
@@ -80499,8 +80462,7 @@
       "ver_total": 2,
       "song_year": "1963",
       "recording_year": "1966",
-      "year_source": "video_title",
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      "year_source": "video_title"
     },
     {
       "index": 629,
@@ -80628,8 +80590,7 @@
       "ver_total": 4,
       "song_year": "1964",
       "recording_year": "1968",
-      "year_source": "video_title",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "video_title"
     },
     {
       "index": 630,
@@ -80757,8 +80718,7 @@
       "ver_total": 4,
       "song_year": "1964",
       "recording_year": "1973",
-      "year_source": "manual_verified",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "manual_verified"
     },
     {
       "index": 631,
@@ -80879,8 +80839,7 @@
       "ver_total": 3,
       "song_year": "1964",
       "recording_year": "1968",
-      "year_source": "video_title",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "video_title"
     },
     {
       "index": 632,
@@ -80991,8 +80950,7 @@
       "ver_total": 2,
       "song_year": "1964",
       "recording_year": "1966",
-      "year_source": "existing_curated",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "existing_curated"
     },
     {
       "index": 633,
@@ -81101,8 +81059,7 @@
       "ver_total": 3,
       "song_year": "1964",
       "recording_year": "1972",
-      "year_source": "canonical_album",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "canonical_album"
     },
     {
       "index": 634,
@@ -81189,8 +81146,7 @@
       "ver_total": 2,
       "song_year": "1964",
       "recording_year": "1971",
-      "year_source": "video_title",
-      "musical": "ההצגה \"שייקספיר איננו\""
+      "year_source": "video_title"
     },
     {
       "index": 635,

@@ -1138,8 +1138,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:58",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 12,
@@ -1536,8 +1535,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:29",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
+      ]
     },
     {
       "n": 16,
@@ -2464,8 +2462,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 27,
@@ -3283,8 +3280,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:20",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "הסרט \"דליה והמלחים\" (1964)"
+      ]
     },
     {
       "n": 36,
@@ -5339,8 +5335,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:04",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 60,
@@ -6868,8 +6863,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:44",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      ]
     },
     {
       "n": 77,
@@ -7345,7 +7339,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "הסרט \"הלהקה\" (1978)",
       "orig_title": "Si tous les oiseaux",
       "orig_lang": "צרפתית"
     },
@@ -7867,8 +7860,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 88,
@@ -8216,8 +8208,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 92,
@@ -9166,8 +9157,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:30",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 103,
@@ -10071,8 +10061,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:34",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 114,
@@ -14853,8 +14842,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:34",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 180,
@@ -16916,8 +16904,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 210,
@@ -17086,8 +17073,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:43",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 212,
@@ -17330,8 +17316,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 215,
@@ -33625,7 +33610,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"כיצד שוברים חמסין\"",
       "perf_members": "דינה גולן, רותי ביקל, אמנה כהן ודליה אורן"
     },
     {
@@ -36795,8 +36779,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:30",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      ]
     },
     {
       "n": 493,
@@ -36991,8 +36974,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:30",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"העיר הלבנה\" (1958)"
+      ]
     },
     {
       "n": 495,
@@ -40759,8 +40741,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:22",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      ]
     },
     {
       "n": 539,
@@ -40858,8 +40839,7 @@ window.PLAYLIST_DATA = {
           "dur": "4:44",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      ]
     },
     {
       "n": 540,
@@ -41252,8 +41232,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:22",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"כביסת הרש\" (בצל ירוק)"
+      ]
     },
     {
       "n": 544,
@@ -42641,8 +42620,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסרט \"מורדי האור\" (1964)"
+      ]
     },
     {
       "n": 559,
@@ -43007,8 +42985,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:03",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 563,
@@ -43099,8 +43076,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:05",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 564,
@@ -43190,8 +43166,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:39",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)"
+      ]
     },
     {
       "n": 565,
@@ -44194,8 +44169,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:49",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"מסעות בנימין השלישי\""
+      ]
     },
     {
       "n": 577,
@@ -47403,7 +47377,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "המחזמר \"חמש חמש\"",
       "perf_detail": "סולנית: מזל שמור"
     },
     {
@@ -47492,8 +47465,7 @@ window.PLAYLIST_DATA = {
           "dur": "1:49",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 617,
@@ -47550,8 +47522,7 @@ window.PLAYLIST_DATA = {
           "dur": "1:44",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 618,
@@ -47608,8 +47579,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:44",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 619,
@@ -47689,8 +47659,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:38",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 620,
@@ -47776,8 +47745,7 @@ window.PLAYLIST_DATA = {
           "dur": "5:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 621,
@@ -47863,8 +47831,7 @@ window.PLAYLIST_DATA = {
           "dur": "5:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 622,
@@ -48022,8 +47989,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:44",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 624,
@@ -48090,8 +48056,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:51",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "המחזמר \"חמש חמש\""
+      ]
     },
     {
       "n": 625,
@@ -48149,8 +48114,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:14",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+      ]
     },
     {
       "n": 626,
@@ -48296,7 +48260,6 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "musical": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
       "perf_members": "אריק איינשטיין ואילנה רובינא"
     },
     {
@@ -48361,8 +48324,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:09",
           "src": "direct_alternative"
         }
-      ],
-      "musical": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)"
+      ]
     },
     {
       "n": 629,
@@ -48447,8 +48409,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 630,
@@ -48533,8 +48494,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:55",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 631,
@@ -48617,8 +48577,7 @@ window.PLAYLIST_DATA = {
           "dur": "3:43",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 632,
@@ -48698,8 +48657,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:45",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 633,
@@ -48775,8 +48733,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 634,
@@ -48838,8 +48795,7 @@ window.PLAYLIST_DATA = {
           "dur": "2:59",
           "src": "same_song_performance"
         }
-      ],
-      "musical": "ההצגה \"שייקספיר איננו\""
+      ]
     },
     {
       "n": 635,
@@ -55507,7 +55463,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - הצגות, מחזות זמר וקולנוע",
       "short": "מחזות זמר וקולנוע",
       "desc": "שירים שנכתבו או תורגמו להפקות במה, מחזות זמר וסרטים (חמש חמש, המלך ואני, שייקספיר איננו, מסעות בנימין השלישי, דליה והמלחים ועוד) - מסודרים לפי הפקה.",
-      "dur": "3:29 שע'",
+      "dur": "3:01 שע'",
       "vids": [
         "4ApYhj2Mqeo",
         "XeD27Barwbk",
@@ -55519,23 +55475,20 @@ window.PLAYLIST_DATA = {
         "kRxN5b9yhKU",
         "GZW3RhiQeyY",
         "q3XGUpCCTJs",
-        "Q5N5gxqjDFc",
         "DATGdPiFqVA",
-        "ZcKAuoZSzWQ",
         "R1tJE7-evoQ",
         "Kc3Z01Zqr24",
         "9XgKm2xg3iA",
         "3iQEC7mO3YY",
         "jYVg9ERVMv0",
-        "vrJcb0mauz8",
+        "eUam8viOqxs",
         "k8u50w4T-1g",
         "L8jFWAH86Hw",
         "jMlzihkguOU",
         "SnARDknXrZQ",
-        "My9HiZIPsak",
+        "_nDa2esEWJk",
         "tWs6g7hg0BI",
         "C-rohkw6OX8",
-        "5Hz8UIWRADU",
         "EEq9IuWDBlM",
         "pUFhGuyD6j4",
         "LYoIOT8VvK0",
@@ -55543,22 +55496,15 @@ window.PLAYLIST_DATA = {
         "g-477LqGTr4",
         "0IPY0etp8eE",
         "UwhEUsWVdPg",
-        "VCDKtBt4xb4",
         "SfPOduJnKvk",
-        "xdj8UWyGpFg",
-        "AvJZwh25uZ4",
         "MFrjlagc8rE",
         "NhX0XzGmv9A",
         "XKbvfLzHms4",
-        "tk3zQs8gDTM",
         "cAOakJcPmGs",
         "Y5aCrfJLjIM",
-        "CJ8_MISsRxg",
         "xypLh9F1IXk",
-        "VsVv0OOIARQ",
         "GMvIdyO0Poc",
         "yWVoMYXeBpM",
-        "CLDelMZYKC8",
         "t_qzuM6V2Co",
         "rGRBY2iPjpk",
         "bnl-cjqYOwk",
@@ -55573,18 +55519,16 @@ window.PLAYLIST_DATA = {
         "zUWmMkqQMQg",
         "t6jXzPCR0NA",
         "L7_tsGSLGTs",
-        "2aQJz8v_KkU",
+        "8UcwA-Zk3JQ",
         "xam-JFkXggk",
         "hZirnyIx1Tw",
-        "GgYxh_MoCDA",
         "VeeEHBwsyQw",
+        "kA1Gl5w3ydI",
         "Ti6nFst0JaE",
         "P35Ek5tTy4I",
-        "Xe4H1sCCAJo",
         "DLilbBb5C-k",
         "sdqrr4rdUPA",
         "jk6lOLldgT4",
-        "BgpoI6q79Lw",
         "0yT4idCIsSE",
         "qiWE67WQSBY",
         "1D4_GtYfmUE",
@@ -55604,23 +55548,20 @@ window.PLAYLIST_DATA = {
         "kRxN5b9yhKU": "המחזמר \"חמש חמש\"",
         "GZW3RhiQeyY": "המחזמר \"חמש חמש\"",
         "q3XGUpCCTJs": "התוכנית \"כביסת הרש\" (בצל ירוק)",
-        "Q5N5gxqjDFc": "התוכנית \"כביסת הרש\" (בצל ירוק)",
         "DATGdPiFqVA": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
-        "ZcKAuoZSzWQ": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
         "R1tJE7-evoQ": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
         "Kc3Z01Zqr24": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)",
         "9XgKm2xg3iA": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
         "3iQEC7mO3YY": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
         "jYVg9ERVMv0": "התוכנית \"השד יודע\" (תיאטרון הסמבטיון)",
-        "vrJcb0mauz8": "הסרט \"העיר הלבנה\" (1958)",
+        "eUam8viOqxs": "הסרט \"העיר הלבנה\" (1958)",
         "k8u50w4T-1g": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
         "L8jFWAH86Hw": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
         "jMlzihkguOU": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
         "SnARDknXrZQ": "הסאטירה \"עשרת הצדיקים\" (השעות הקטנות)",
-        "My9HiZIPsak": "המחזמר \"כיצד שוברים חמסין\"",
+        "_nDa2esEWJk": "המחזמר \"כיצד שוברים חמסין\"",
         "tWs6g7hg0BI": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "C-rohkw6OX8": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
-        "5Hz8UIWRADU": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "EEq9IuWDBlM": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "pUFhGuyD6j4": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "LYoIOT8VvK0": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
@@ -55628,22 +55569,15 @@ window.PLAYLIST_DATA = {
         "g-477LqGTr4": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "0IPY0etp8eE": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "UwhEUsWVdPg": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
-        "VCDKtBt4xb4": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
         "SfPOduJnKvk": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
-        "xdj8UWyGpFg": "התוכנית \"שמש במדבר\" (להקת הנח\"ל)",
-        "AvJZwh25uZ4": "הסרט \"דליה והמלחים\" (1964)",
         "MFrjlagc8rE": "הסרט \"דליה והמלחים\" (1964)",
         "NhX0XzGmv9A": "הסרט \"דליה והמלחים\" (1964)",
         "XKbvfLzHms4": "הסרט \"מורדי האור\" (1964)",
-        "tk3zQs8gDTM": "הסרט \"מורדי האור\" (1964)",
         "cAOakJcPmGs": "ההצגה \"שייקספיר איננו\"",
         "Y5aCrfJLjIM": "ההצגה \"שייקספיר איננו\"",
-        "CJ8_MISsRxg": "ההצגה \"שייקספיר איננו\"",
         "xypLh9F1IXk": "ההצגה \"שייקספיר איננו\"",
-        "VsVv0OOIARQ": "ההצגה \"שייקספיר איננו\"",
         "GMvIdyO0Poc": "ההצגה \"שייקספיר איננו\"",
         "yWVoMYXeBpM": "ההצגה \"שייקספיר איננו\"",
-        "CLDelMZYKC8": "ההצגה \"שייקספיר איננו\"",
         "t_qzuM6V2Co": "ההצגה \"שייקספיר איננו\"",
         "rGRBY2iPjpk": "ההצגה \"שייקספיר איננו\"",
         "bnl-cjqYOwk": "המחזמר \"המלך ואני\"",
@@ -55658,18 +55592,16 @@ window.PLAYLIST_DATA = {
         "zUWmMkqQMQg": "המחזמר \"המלך ואני\"",
         "t6jXzPCR0NA": "המחזמר \"המלך ואני\"",
         "L7_tsGSLGTs": "המחזמר \"המלך ואני\"",
-        "2aQJz8v_KkU": "הסרט \"הלהקה\" (1978)",
+        "8UcwA-Zk3JQ": "הסרט \"הלהקה\" (1978)",
         "xam-JFkXggk": "ההצגה \"אני פשוש\"",
         "hZirnyIx1Tw": "המחזמר \"מסעות בנימין השלישי\"",
-        "GgYxh_MoCDA": "המחזמר \"מסעות בנימין השלישי\"",
         "VeeEHBwsyQw": "המחזמר \"מסעות בנימין השלישי\"",
+        "kA1Gl5w3ydI": "המחזמר \"מסעות בנימין השלישי\"",
         "Ti6nFst0JaE": "המחזמר \"מסעות בנימין השלישי\"",
         "P35Ek5tTy4I": "המחזמר \"מסעות בנימין השלישי\"",
-        "Xe4H1sCCAJo": "המחזמר \"מסעות בנימין השלישי\"",
         "DLilbBb5C-k": "המחזמר \"מסעות בנימין השלישי\"",
         "sdqrr4rdUPA": "המחזמר \"מסעות בנימין השלישי\"",
         "jk6lOLldgT4": "המחזמר \"מסעות בנימין השלישי\"",
-        "BgpoI6q79Lw": "המחזמר \"מסעות בנימין השלישי\"",
         "0yT4idCIsSE": "המחזמר \"מסעות בנימין השלישי\"",
         "qiWE67WQSBY": "המחזמר \"מסעות בנימין השלישי\"",
         "1D4_GtYfmUE": "המחזמר \"מסעות בנימין השלישי\"",
@@ -55684,7 +55616,7 @@ window.PLAYLIST_DATA = {
       "title": "נעמי שמר - שירי ילדים",
       "short": "שירי ילדים",
       "desc": "שירי הילדים האהובים של נעמי שמר - מהטיול הקטן ושירים מכנרת ועד אלף בית, שלום כיתה א' וכיצד שוברים חמסין.",
-      "dur": "1:51 שע'",
+      "dur": "1:54 שע'",
       "vids": [
         "dZtHel6cUW8",
         "tz4ISVJyEfI",
@@ -55702,10 +55634,10 @@ window.PLAYLIST_DATA = {
         "_lds9E6qEQg",
         "vczM9eWy1yw",
         "85QDrN6FB8Q",
+        "_nDa2esEWJk",
         "qrvKQtQgb2s",
         "04AcSZS8K3s",
         "dDXngW-5jV0",
-        "My9HiZIPsak",
         "R-oz2dlpbvY",
         "UgXcD55HXzc",
         "49G3RbluTLU",
