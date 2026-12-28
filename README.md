@@ -7,7 +7,7 @@
 ## 📂 אוספים זמינים
 
 <!-- AUTO:CREATORS_START -->
-* **[נעמי שמר (`naomi-shemer/`)](naomi-shemer/README.md)** - `719` ביצועי יוטיוב על פני `371` שירים + `78` שירי ארכיון משלימים (`449` שירים בקטלוג).
+* **[נעמי שמר (`naomi-shemer/`)](naomi-shemer/README.md)** - `720` ביצועי יוטיוב על פני `371` שירים + `78` שירי ארכיון משלימים (`449` שירים בקטלוג).
   * 🌐 **הנגן האינטראקטיבי:** https://dmtsurel.github.io/playlists/naomi-shemer/
   * ▶️ **פלייליסט ב-YouTube:** https://www.youtube.com/playlist?list=PLFHErlX6i22g
   * 🎧 **פלייליסט ב-Spotify:** https://open.spotify.com/playlist/3gBqaKJNaSURTDOyyZ2EMH
