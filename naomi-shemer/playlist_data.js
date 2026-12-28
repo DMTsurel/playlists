@@ -22339,8 +22339,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
-      "orig_lang": "בנגלית",
-      "note": "במקור Oli Bar Bar Phire Jay (בנגלית, 1888, מתוך Mayar Khela) מאת רבינדרנת טאגור. תורגם לאנגלית כ-Amina's Song למחזה The Maharani of Arakan (לונדון, 1912) והודפס ב-Botsford Collection (1929). בית ב' נוסף בעברית"
+      "orig_lang": "בנגלית"
     },
     {
       "n": 293,
@@ -49791,8 +49790,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
-      "orig_lang": "בנגלית",
-      "note": "במקור Oli Bar Bar Phire Jay (בנגלית, 1888, מתוך Mayar Khela) מאת רבינדרנת טאגור. תורגם לאנגלית כ-Amina's Song למחזה The Maharani of Arakan (לונדון, 1912) והודפס ב-Botsford Collection (1929). בית ב' נוסף בעברית"
+      "orig_lang": "בנגלית"
     },
     {
       "n": 648,
