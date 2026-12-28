@@ -90001,8 +90001,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום ולחן: נעמי שמר · מילים במקור: מרסל פרוסט",
-      "co_creators_heb": "מילים במקור: מרסל פרוסט · לחן: נעמי שמר",
+      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר ושמעון בר · מילים במקור: מרסל פרוסט",
+      "co_creators_heb": "מילים במקור: מרסל פרוסט · תרגום שותף: שמעון בר",
       "archive_links": [
         {
           "source": "nli",
@@ -90029,7 +90029,8 @@
       "song_year": "1979",
       "recording_year": "",
       "original_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
-      "original_language": "צרפתית"
+      "original_language": "צרפתית",
+      "display_note": "תרגום ספרותי בפרוזה ללא לחן (פרק מ\"בעקבות הזמן האבוד\", פורסם ב\"הארץ\", 1979)"
     },
     {
       "index": 740,
@@ -90078,8 +90079,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום ולחן: נעמי שמר · מילים במקור: ו. ה. אודן",
-      "co_creators_heb": "מילים במקור: ו. ה. אודן · לחן: נעמי שמר",
+      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר · מילים במקור: ו. ה. אודן",
+      "co_creators_heb": "מילים במקור: ו. ה. אודן",
       "archive_links": [
         {
           "source": "nli",
@@ -90106,7 +90107,8 @@
       "song_year": "1995",
       "recording_year": "",
       "original_title": "Funeral Blues (Stop All the Clocks)",
-      "original_language": "אנגלית"
+      "original_language": "אנגלית",
+      "display_note": "תרגום שיר ללא לחן (Funeral Blues, פורסם במדור \"תרבות וספרות\")"
     },
     {
       "index": 742,

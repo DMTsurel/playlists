@@ -54509,8 +54509,8 @@ window.PLAYLIST_DATA = {
       "year": "1979",
       "song_year": "1979",
       "role_cat": "translation",
-      "role_label": "תרגום ולחן: נעמי שמר · מילים במקור: מרסל פרוסט",
-      "co_creators": "מילים במקור: מרסל פרוסט · לחן: נעמי שמר",
+      "role_label": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר ושמעון בר · מילים במקור: מרסל פרוסט",
+      "co_creators": "מילים במקור: מרסל פרוסט · תרגום שותף: שמעון בר",
       "perfs": "",
       "albums": "",
       "opening_line": "",
@@ -54531,7 +54531,8 @@ window.PLAYLIST_DATA = {
         }
       ],
       "orig_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
-      "orig_lang": "צרפתית"
+      "orig_lang": "צרפתית",
+      "note": "תרגום ספרותי בפרוזה ללא לחן (פרק מ\"בעקבות הזמן האבוד\", פורסם ב\"הארץ\", 1979)"
     },
     {
       "n": 740,
@@ -54564,8 +54565,8 @@ window.PLAYLIST_DATA = {
       "year": "1995",
       "song_year": "1995",
       "role_cat": "translation",
-      "role_label": "תרגום ולחן: נעמי שמר · מילים במקור: ו. ה. אודן",
-      "co_creators": "מילים במקור: ו. ה. אודן · לחן: נעמי שמר",
+      "role_label": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר · מילים במקור: ו. ה. אודן",
+      "co_creators": "מילים במקור: ו. ה. אודן",
       "perfs": "",
       "albums": "",
       "opening_line": "עצר את על השעונים ואת הטלפון נתק",
@@ -54586,7 +54587,8 @@ window.PLAYLIST_DATA = {
         }
       ],
       "orig_title": "Funeral Blues (Stop All the Clocks)",
-      "orig_lang": "אנגלית"
+      "orig_lang": "אנגלית",
+      "note": "תרגום שיר ללא לחן (Funeral Blues, פורסם במדור \"תרבות וספרות\")"
     },
     {
       "n": 742,
