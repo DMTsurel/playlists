@@ -22320,8 +22320,8 @@ window.PLAYLIST_DATA = {
         },
         {
           "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (Srabani Sen, בנגלית)",
-          "url": "https://www.youtube.com/watch?v=SbVHekr-Uuk"
+          "label": "ביצוע מקורי ביוטיוב (Sagar Sen, בנגלית)",
+          "url": "https://www.youtube.com/watch?v=rAzOP2al27U"
         },
         {
           "source": "maharani",
@@ -49770,8 +49770,8 @@ window.PLAYLIST_DATA = {
         },
         {
           "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (Srabani Sen, בנגלית)",
-          "url": "https://www.youtube.com/watch?v=SbVHekr-Uuk"
+          "label": "ביצוע מקורי ביוטיוב (Sagar Sen, בנגלית)",
+          "url": "https://www.youtube.com/watch?v=rAzOP2al27U"
         },
         {
           "source": "maharani",
