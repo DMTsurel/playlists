@@ -798,6 +798,9 @@ def _build_songs_and_archive_payloads(
                 seen_src_groups.add(src_key)
         for sg in seen_src_groups:
             arch_src_counts[sg] = arch_src_counts.get(sg, 0) + 1
+        raw_perfs = item.get("catalog_performers", [])
+        if rcat == "performance_only":
+            raw_perfs = [p for p in raw_perfs if cfg.name_he in p] or [cfg.name_he]
         arch_obj: dict[str, Any] = {
             "n": item["index"],
             "title": item["title"],
@@ -807,7 +810,7 @@ def _build_songs_and_archive_payloads(
             "role_cat": rcat,
             "role_label": item.get("role_label_heb", cfg.default_role_label_heb),
             "co_creators": item.get("co_creators_heb", ""),
-            "perfs": ", ".join(item.get("catalog_performers", [])[:5]),
+            "perfs": ", ".join(raw_perfs[:5]),
             "albums": ", ".join(item.get("catalog_albums", [])[:3]),
             "opening_line": item.get("opening_line", ""),
             "sources": item.get("sources", []),
