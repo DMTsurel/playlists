@@ -89270,12 +89270,11 @@
       "album_track_number": "",
       "roles": [
         "author",
-        "composer",
         "performer"
       ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר · לחן: לא ידוע",
+      "co_creators_heb": "לחן: לא ידוע (לפי לחן \"שיר הכייסים\")",
       "archive_links": [
         {
           "source": "zemereshet_audio",
