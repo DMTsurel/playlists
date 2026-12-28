@@ -80052,7 +80052,8 @@
       "ver_total": 3,
       "song_year": "1958",
       "recording_year": "1958",
-      "year_source": "video_title"
+      "year_source": "video_title",
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)"
     },
     {
       "index": 623,
@@ -80269,7 +80270,8 @@
       "ver_total": 2,
       "song_year": "1956",
       "recording_year": "1956",
-      "year_source": "video_title"
+      "year_source": "video_title",
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)"
     },
     {
       "index": 625,
@@ -87241,7 +87243,8 @@
       "song_year": "",
       "recording_year": "1956",
       "year_source": "manual_verified",
-      "chrono_index": 10
+      "chrono_index": 10,
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)"
     },
     {
       "index": 688,

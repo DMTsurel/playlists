@@ -47954,6 +47954,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)",
       "perf_detail": "סולנית: מזל שמור"
     },
     {
@@ -48099,7 +48100,8 @@ window.PLAYLIST_DATA = {
           "dur": "1:44",
           "src": "direct_alternative"
         }
-      ]
+      ],
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)"
     },
     {
       "n": 625,
@@ -52694,6 +52696,7 @@ window.PLAYLIST_DATA = {
       "opening_line": "",
       "links": [],
       "alts": [],
+      "musical": "תוכנית \"פשיטה בכפר\" (להקת פיקוד המרכז, 1956)",
       "perf_detail": "הוקלט בקול ישראל, 28 בפברואר 1956"
     },
     {
