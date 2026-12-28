@@ -33845,104 +33845,6 @@
     },
     {
       "index": 263,
-      "title": "שיר עם סיאמי",
-      "alt_titles": [
-        "באה הדבורה",
-        "באה הדבורה ומזמזמת שירה עד יצא הלב",
-        "שיר אהבה סיאמי"
-      ],
-      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
-      "year": "1960",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
-      "co_creators_heb": "מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
-        },
-        {
-          "source": "botsford",
-          "label": "Botsford 1929, עמ' 175-176 (מילים ותווים)",
-          "url": "https://archive.org/details/botsfordcollecti01unse/page/n186/mode/2up"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "discogs",
-        "nli"
-      ],
-      "catalog_performers": [
-        "עליזה עזיקרי וחמישיית גלבוע",
-        "עליזה עזיקרי",
-        "הדסה סיגלוב",
-        "להקת גייסות השריון",
-        "חוג הזמר, גורן גולדשטיין ונוגה אשד"
-      ],
-      "catalog_albums": [
-        "ההיסטוריה מזמרת",
-        "חיילים יצאו לזמר-ג",
-        "שירת רבים",
-        "הקלטות נדירות",
-        "שיע\"מ 1, (עמ' 3)"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "YMdqSo7wMUk",
-        "url": "https://www.youtube.com/watch?v=YMdqSo7wMUk",
-        "video_title": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
-        "channel": "רחל פרומן קומלוש",
-        "duration": "4:44",
-        "description": "עברית ועיבוד נעמי שמר חברי להקת השריון.",
-        "tier": "4_original_performance",
-        "tier_label": "4. ביצוע מקורי",
-        "matched_performer": "עליזה עזיקרי וחמישיית גלבוע",
-        "matched_album": "",
-        "score": 1840
-      },
-      "alternative_videos": [
-        {
-          "video_id": "F-tHf-vPBxQ",
-          "url": "https://www.youtube.com/watch?v=F-tHf-vPBxQ",
-          "video_title": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
-          "channel": "Shir Yafe",
-          "duration": "3:28",
-          "views": "",
-          "source": "direct_alternative"
-        }
-      ],
-      "chrono_index": 83,
-      "canonical_score": 20.9,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 5,
-      "dual_role": "original_performance",
-      "ver_idx": 1,
-      "ver_total": 2,
-      "song_year": "1960",
-      "recording_year": "1960",
-      "year_source": "video_title",
-      "layer2_chapter": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
-      "original_title": "Amina's Song (Song of a Burmese girl)",
-      "original_language": "אנגלית",
-      "display_note": "במקור שיר של נערה בורמזית (לא סיאמי): Amina's Song מאת רבינדרנת טאגור, מתוך Botsford Collection of Folk-Songs (1929). בית ב' נוסף בעברית"
-    },
-    {
-      "index": 264,
       "title": "שיר פורח",
       "alt_titles": [],
       "opening_line": "שוב פורח החצב וזה סימן שבא הסתיו",
@@ -34020,7 +33922,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 265,
+      "index": 264,
       "title": "אשרוק לי שיר עליז",
       "alt_titles": [
         "I WHISTLE A HAPPY TUNE",
@@ -34136,7 +34038,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 266,
+      "index": 265,
       "title": "אדון ומלך",
       "alt_titles": [],
       "opening_line": "הוא מביט אלי אדון ומלך והוא אומר יפה היא בעיני",
@@ -34223,7 +34125,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 267,
+      "index": 266,
       "title": "אקרא שלום",
       "alt_titles": [
         "אקרא לשלום",
@@ -34312,7 +34214,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 268,
+      "index": 267,
       "title": "חידתיות",
       "alt_titles": [
         "לפעמים אני בטוח כבר ששום דבר"
@@ -34400,7 +34302,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 269,
+      "index": 268,
       "title": "להתוודע",
       "alt_titles": [
         "להתודע",
@@ -34490,7 +34392,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 270,
+      "index": 269,
       "title": "בצל ובאופל",
       "alt_titles": [],
       "opening_line": "בצל הרחק מן האור אותך אנשק חמדת לבבי",
@@ -34579,7 +34481,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 271,
+      "index": 270,
       "title": "שפחה שפחה",
       "alt_titles": [],
       "opening_line": "שפחה שפחה אני איני שפחה",
@@ -34665,7 +34567,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 272,
+      "index": 271,
       "title": "דבר מה נפלא כל כך",
       "alt_titles": [
         "דבר מה נפלא"
@@ -34754,7 +34656,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 273,
+      "index": 272,
       "title": "שלא נהיה ברברים",
       "alt_titles": [
         "WESTERN PEOPLE FUNN"
@@ -34835,7 +34737,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 274,
+      "index": 273,
       "title": "בחלום",
       "alt_titles": [],
       "opening_line": "בחלום את קולך שמעתי בחלום לי נגלית כולך",
@@ -34923,7 +34825,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 275,
+      "index": 274,
       "title": "משל סיאמי",
       "alt_titles": [
         "אשה היא הנקבה של הגבר",
@@ -35013,7 +34915,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 276,
+      "index": 275,
       "title": "הנרקוד",
       "alt_titles": [
         "הנרקד",
@@ -35108,7 +35010,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 277,
+      "index": 276,
       "title": "לרקוד איתך",
       "alt_titles": [
         "לרקוד אתך"
@@ -35180,7 +35082,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 278,
+      "index": 277,
       "title": "לא לא לא",
       "alt_titles": [],
       "opening_line": "",
@@ -35245,7 +35147,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 279,
+      "index": 278,
       "title": "חידות",
       "alt_titles": [
         "נתתי דובדבן"
@@ -35338,7 +35240,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 280,
+      "index": 279,
       "title": "אין בגני שקדיה",
       "alt_titles": [],
       "opening_line": "אם עוד יש בגני שקדיה אם עוד ישנו איזה דקל עזוב",
@@ -35445,7 +35347,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 281,
+      "index": 280,
       "title": "סוזאן",
       "alt_titles": [
         "סוזן"
@@ -35560,7 +35462,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 282,
+      "index": 281,
       "title": "הנישואין",
       "alt_titles": [
         "הרי את מקודשת לי"
@@ -35630,7 +35532,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 283,
+      "index": 282,
       "title": "קולך מן הסופה",
       "alt_titles": [
         "כמה דרכים תעבור בן אדם",
@@ -35735,7 +35637,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 284,
+      "index": 283,
       "title": "שיר ערבי נחל",
       "alt_titles": [
         "שירה של דסדמונה",
@@ -35837,7 +35739,7 @@
       "original_language": "אנגלית"
     },
     {
-      "index": 285,
+      "index": 284,
       "title": "הללויה",
       "alt_titles": [],
       "opening_line": "אם בשבת אחים יחד הללויה",
@@ -35923,7 +35825,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 286,
+      "index": 285,
       "title": "מדוע לי",
       "alt_titles": [],
       "opening_line": "הו מה יפית ומה נעמת אהבת עלומי",
@@ -36016,7 +35918,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 287,
+      "index": 286,
       "title": "אישה על החוף",
       "alt_titles": [
         "אשה על החוף"
@@ -36144,7 +36046,7 @@
       "original_language": "יוונית"
     },
     {
-      "index": 288,
+      "index": 287,
       "title": "שלג בצפת",
       "alt_titles": [
         "כאן בצפת",
@@ -36239,7 +36141,7 @@
       "original_language": "גרמנית"
     },
     {
-      "index": 289,
+      "index": 288,
       "title": "מוזיקה",
       "alt_titles": [
         "מוסיקה"
@@ -36346,7 +36248,7 @@
       "original_language": "ספרדית"
     },
     {
-      "index": 290,
+      "index": 289,
       "title": "למבדה על החוף",
       "alt_titles": [
         "ילד של אמא",
@@ -36442,7 +36344,7 @@
       "original_language": "ספרדית"
     },
     {
-      "index": 291,
+      "index": 290,
       "title": "יש לי מנגינה בלב",
       "alt_titles": [
         "טלפונדו",
@@ -36517,7 +36419,7 @@
       "original_language": "פורטוגזית"
     },
     {
-      "index": 292,
+      "index": 291,
       "title": "חד גדיא",
       "alt_titles": [],
       "opening_line": "גדי אחד גדי אחד קנה אבינו בשני זוזים",
@@ -36601,6 +36503,114 @@
       "layer2_chapter": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
       "original_title": "Alla fiera dell'est",
       "original_language": "איטלקית"
+    },
+    {
+      "index": 292,
+      "title": "שיר עם סיאמי",
+      "alt_titles": [
+        "באה הדבורה",
+        "באה הדבורה ומזמזמת שירה עד יצא הלב",
+        "שיר אהבה סיאמי"
+      ],
+      "opening_line": "באה הדבורה ומזמזמת שירה עד יצא לב",
+      "year": "1960",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: רבינדרנת טאגור",
+      "co_creators_heb": "מילים ולחן במקור: רבינדרנת טאגור",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990038347110205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1033828"
+        },
+        {
+          "source": "botsford",
+          "label": "Botsford 1929, עמ' 175-176 (מילים ותווים)",
+          "url": "https://archive.org/details/botsfordcollecti01unse/page/n186/mode/2up"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (Srabani Sen, בנגלית)",
+          "url": "https://www.youtube.com/watch?v=SbVHekr-Uuk"
+        },
+        {
+          "source": "maharani",
+          "label": "The Maharani of Arakan (1915, מילים ותווים)",
+          "url": "https://archive.org/details/maharaniofarakan00caldiala/page/n94/mode/2up"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "discogs",
+        "nli"
+      ],
+      "catalog_performers": [
+        "עליזה עזיקרי וחמישיית גלבוע",
+        "עליזה עזיקרי",
+        "הדסה סיגלוב",
+        "להקת גייסות השריון",
+        "חוג הזמר, גורן גולדשטיין ונוגה אשד"
+      ],
+      "catalog_albums": [
+        "ההיסטוריה מזמרת",
+        "חיילים יצאו לזמר-ג",
+        "שירת רבים",
+        "הקלטות נדירות",
+        "שיע\"מ 1, (עמ' 3)"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "YMdqSo7wMUk",
+        "url": "https://www.youtube.com/watch?v=YMdqSo7wMUk",
+        "video_title": "שיר עם סיאמי - באה הדבורה  עליזה עזיקרי- שיר עם אפריקני אי הא שה יגאל גרוס ואלה גדרון  1960",
+        "channel": "רחל פרומן קומלוש",
+        "duration": "4:44",
+        "description": "עברית ועיבוד נעמי שמר חברי להקת השריון.",
+        "tier": "4_original_performance",
+        "tier_label": "4. ביצוע מקורי",
+        "matched_performer": "עליזה עזיקרי וחמישיית גלבוע",
+        "matched_album": "",
+        "score": 1840
+      },
+      "alternative_videos": [
+        {
+          "video_id": "F-tHf-vPBxQ",
+          "url": "https://www.youtube.com/watch?v=F-tHf-vPBxQ",
+          "video_title": "הדסה סיגלוב - שיר אהבה סיאמי (באה הדבורה) / נעמי שמר (תרגום ועיבוד) (1962)",
+          "channel": "Shir Yafe",
+          "duration": "3:28",
+          "views": "",
+          "source": "direct_alternative"
+        }
+      ],
+      "chrono_index": 83,
+      "canonical_score": 20.9,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 5,
+      "dual_role": "original_performance",
+      "ver_idx": 1,
+      "ver_total": 2,
+      "song_year": "1960",
+      "recording_year": "1960",
+      "year_source": "video_title",
+      "layer2_chapter": "פרק 3: שירים מתורגמים, שנסונים ומחזות זמר מחו\"ל",
+      "original_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
+      "original_language": "בנגלית",
+      "display_note": "במקור Oli Bar Bar Phire Jay (בנגלית, 1888, מתוך Mayar Khela) מאת רבינדרנת טאגור. תורגם לאנגלית כ-Amina's Song למחזה The Maharani of Arakan (לונדון, 1912) והודפס ב-Botsford Collection (1929). בית ב' נוסף בעברית"
     },
     {
       "index": 293,
@@ -82665,8 +82675,8 @@
         "translator"
       ],
       "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
-      "co_creators_heb": "מילים במקור: רבינדרנת טאגור · לחן במקור: עממי",
+      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: רבינדרנת טאגור",
+      "co_creators_heb": "מילים ולחן במקור: רבינדרנת טאגור",
       "archive_links": [
         {
           "source": "nli",
@@ -82682,6 +82692,16 @@
           "source": "botsford",
           "label": "Botsford 1929, עמ' 175-176 (מילים ותווים)",
           "url": "https://archive.org/details/botsfordcollecti01unse/page/n186/mode/2up"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (Srabani Sen, בנגלית)",
+          "url": "https://www.youtube.com/watch?v=SbVHekr-Uuk"
+        },
+        {
+          "source": "maharani",
+          "label": "The Maharani of Arakan (1915, מילים ותווים)",
+          "url": "https://archive.org/details/maharaniofarakan00caldiala/page/n94/mode/2up"
         }
       ],
       "notes": "",
@@ -82741,9 +82761,9 @@
       "song_year": "1960",
       "recording_year": "1962",
       "year_source": "video_title",
-      "original_title": "Amina's Song (Song of a Burmese girl)",
-      "original_language": "אנגלית",
-      "display_note": "במקור שיר של נערה בורמזית (לא סיאמי): Amina's Song מאת רבינדרנת טאגור, מתוך Botsford Collection of Folk-Songs (1929). בית ב' נוסף בעברית"
+      "original_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
+      "original_language": "בנגלית",
+      "display_note": "במקור Oli Bar Bar Phire Jay (בנגלית, 1888, מתוך Mayar Khela) מאת רבינדרנת טאגור. תורגם לאנגלית כ-Amina's Song למחזה The Maharani of Arakan (לונדון, 1912) והודפס ב-Botsford Collection (1929). בית ב' נוסף בעברית"
     },
     {
       "index": 648,

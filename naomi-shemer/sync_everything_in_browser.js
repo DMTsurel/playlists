@@ -279,7 +279,6 @@
       "3H9EF4ZzVy8",
       "Hv0SuDUsjyc",
       "6xpROKMcQus",
-      "YMdqSo7wMUk",
       "R-oz2dlpbvY",
       "bnl-cjqYOwk",
       "E-jZMuDEvLQ",
@@ -309,6 +308,7 @@
       "wcy425HOqro",
       "9o-4qxrv584",
       "KXjJoVHJsQw",
+      "YMdqSo7wMUk",
       "LR_zCS48QV0",
       "dZtHel6cUW8",
       "Brq81oCuNKc",
@@ -1001,7 +1001,6 @@
       "3H9EF4ZzVy8",
       "Hv0SuDUsjyc",
       "6xpROKMcQus",
-      "YMdqSo7wMUk",
       "R-oz2dlpbvY",
       "bnl-cjqYOwk",
       "E-jZMuDEvLQ",
@@ -1035,6 +1034,7 @@
       "wcy425HOqro",
       "9o-4qxrv584",
       "KXjJoVHJsQw",
+      "YMdqSo7wMUk",
       "LR_zCS48QV0"
     ]
   },
@@ -1395,7 +1395,7 @@
   {
     "id": "translated_originals_pairs",
     "title": "נעמי שמר - תרגומים מול המקור",
-    "description": "60 זוגות של שירים מתורגמים של נעמי שמר: בכל זוג מופיע הביצוע המקורי/הקאנוני בשפת המקור ומיד אחריו התרגום העברי. מסודר לפי שפת מקור.",
+    "description": "61 זוגות של שירים מתורגמים של נעמי שמר: בכל זוג מופיע הביצוע המקורי/הקאנוני בשפת המקור ומיד אחריו התרגום העברי. מסודר לפי שפת מקור.",
     "playlistId": "PLY_LQ2rSoJ-w",
     "videoIds": [
       "O0JJ5oBW1vY",
@@ -1516,6 +1516,8 @@
       "9o-4qxrv584",
       "n1oKv_Yaaeo",
       "KXjJoVHJsQw",
+      "SbVHekr-Uuk",
+      "YMdqSo7wMUk",
       "RCejssOYXKg",
       "LR_zCS48QV0"
     ]
