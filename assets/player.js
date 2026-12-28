@@ -799,7 +799,7 @@ function syncStickyOffsets() {
   rootStyle.setProperty("--th-h", thH + "px");
   if (archCtrlH > 0) rootStyle.setProperty("--arch-ctrl-h", archCtrlH + "px");
   if (archThH > 0) rootStyle.setProperty("--arch-th-h", archThH + "px");
-  rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + ctrlH - 6) + "px");
+  rootStyle.setProperty("--sticky-list-top", Math.max(0, hdrH + searchH + ctrlH - 6) + "px");
 }
 
 const tabScrollY = { yt: 0, arch: 0, sp: 0 };

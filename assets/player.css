@@ -1586,6 +1586,8 @@ tr.song-row.active .playing-ind { display: inline; }
     margin-bottom: 0;
   }
   .player-layout {
+    grid-template-areas: "player list";
+    grid-template-rows: auto;
     row-gap: 0;
   }
   .sticky-player {
@@ -1600,11 +1602,17 @@ tr.song-row.active .playing-ind { display: inline; }
   .sticky-player::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.22); border-radius: 999px; }
 
   .player-search-area {
-    position: relative;
+    grid-area: list;
+    align-self: start;
+    position: sticky;
+    top: var(--hdr-h, 64px);
     z-index: 30;
     background: var(--bg);
-    padding: 14px 0 12px;
+    padding: 14px 0 10px;
     margin-bottom: 0;
+  }
+  .playlist-card {
+    margin-top: var(--search-h, 70px);
   }
   .playlist-card,
   #tabArchContent > .card {
@@ -1616,7 +1624,7 @@ tr.song-row.active .playing-ind { display: inline; }
   }
   .list-sticky-controls {
     position: sticky;
-    top: calc(var(--hdr-h, 64px) - 2px);
+    top: calc(var(--hdr-h, 64px) + var(--search-h, 70px) - 2px);
     z-index: 20;
     background: transparent;
     margin: -1px -17px 0;
