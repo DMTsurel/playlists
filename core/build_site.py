@@ -611,7 +611,7 @@ def _build_songs_and_archive_payloads(
         else:
             role_suffix = ""
 
-        yr_title_suffix = f" ({rec_yr})" if rec_yr else (f" (שיר מ־{song_yr})" if song_yr else "")
+        yr_title_suffix = f" ({rec_yr})" if rec_yr else ""
         display_title = f"{item['title']}{role_suffix}{yr_title_suffix}"
         tier = item["tier"]
         tier_counts[tier] = tier_counts.get(tier, 0) + 1

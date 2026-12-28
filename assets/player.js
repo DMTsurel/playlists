@@ -401,9 +401,7 @@ function getSongYear(s) {
 
 function formatYearShort(s) {
   const ry = getRecYear(s);
-  if (ry) return `(${ry})`;
-  const sy = getSongYear(s);
-  return sy ? `(שיר מ־${sy})` : "";
+  return ry ? `(${ry})` : "";
 }
 
 function formatTableYearHtml(s) {
@@ -413,9 +411,6 @@ function formatTableYearHtml(s) {
     return `<span class="song-year" title="שנת ביצוע: ${esc(ry)} · שנת השיר המקורי: ${esc(sy)}">(${esc(ry)})</span>`;
   }
   if (ry) return `<span class="song-year">(${esc(ry)})</span>`;
-  if (sy) {
-    return `<span class="song-year song-year-orig-only" title="שנת ההקלטה של ביצוע זה טרם אומתה - מוצגת שנת השיר המקורי">(שיר מ־${esc(sy)})</span>`;
-  }
   return "";
 }
 
