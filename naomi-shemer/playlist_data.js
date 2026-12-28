@@ -6164,7 +6164,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891288"
         },
         {
           "source": "nli",
@@ -40708,7 +40708,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891288"
         },
         {
           "source": "nli",
@@ -40804,7 +40804,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891288"
         },
         {
           "source": "nli",
