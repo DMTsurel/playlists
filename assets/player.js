@@ -1378,6 +1378,8 @@ function buildArchivePillsInner(links, stopProp = false) {
       label = formatOrigLangLabel(label);
     } else if (src === "nli_manuscript") {
       label = "כתב יד (הספרייה הלאומית)";
+    } else if (src === "nli_manuscript_extra") {
+      label = l.label || "כתב יד נוסף (הספרייה הלאומית)";
     } else if (src.startsWith("nli")) {
       label = "הספרייה הלאומית";
     } else if (src === "acum") {

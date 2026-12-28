@@ -126,6 +126,11 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -230,6 +235,11 @@ window.PLAYLIST_DATA = {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
+        },
+        {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
         },
         {
           "source": "nli",
@@ -31474,6 +31484,11 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31580,6 +31595,11 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31684,6 +31704,11 @@ window.PLAYLIST_DATA = {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
+        },
+        {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
         },
         {
           "source": "nli",
@@ -31793,6 +31818,11 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31900,6 +31930,11 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -32005,6 +32040,11 @@ window.PLAYLIST_DATA = {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
           "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
+        },
+        {
+          "source": "nli_manuscript_extra",
+          "label": "כתב יד הבית הנוסף (הספרייה הלאומית)",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034286280205171/NLI#$FL92918520"
         },
         {
           "source": "nli",
