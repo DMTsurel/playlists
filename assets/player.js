@@ -1853,7 +1853,7 @@ function renderTable(skipSync = false) {
     return a.n - b.n;
   });
 
-  currentIndex = activeVid ? filteredSongs.findIndex(x => x.vid === activeVid) : -1;
+  currentIndex = playingSong ? filteredSongs.indexOf(playingSong) : -1;
 
   const ytChip = document.getElementById("ytCountChip");
   if (ytChip) {
@@ -2673,7 +2673,7 @@ function copyReportText() {
   }
   if (SONGS.length > 0) {
     if (!playingSong) playingSong = filteredSongs[0] || SONGS[0];
-    currentIndex = filteredSongs.findIndex(x => x.vid === playingSong.vid);
+    currentIndex = filteredSongs.indexOf(playingSong);
     currentAltIdx = -1;
     updateNowPlayingCard(playingSong);
     syncBlockJumpHighlight();

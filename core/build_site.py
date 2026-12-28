@@ -199,13 +199,23 @@ def validate_and_normalize_playlist(data: dict[str, Any], cfg: ComposerConfig) -
 
     errors = []
     bad_ids = set((load_overrides(cfg.slug).get("bad_video_ids") or {}).keys())
+    seen_primary_entries: dict[str, dict[str, Any]] = {}
     for it in matched_entries:
         vid = it["selected_video"]["video_id"]
         if vid in bad_ids:
             errors.append(f"Blacklisted video_id {vid} selected at #{it['index']} ({it['title']})")
-        if vid in seen_primary_vids:
-            errors.append(f"Duplicate primary video_id {vid} at #{it['index']} and #{seen_primary_vids[vid]}")
-        seen_primary_vids[vid] = it["index"]
+        if vid in seen_primary_entries:
+            prev = seen_primary_entries[vid]
+            prev_sel = prev.get("selected_video") or {}
+            cur_sel = it.get("selected_video") or {}
+            is_clip_and_tv = (
+                (bool(prev_sel.get("start_sec") or prev_sel.get("end_sec")) and it.get("album_group") == cfg.tv_album_group)
+                or (bool(cur_sel.get("start_sec") or cur_sel.get("end_sec")) and prev.get("album_group") == cfg.tv_album_group)
+            )
+            if not is_clip_and_tv:
+                errors.append(f"Duplicate primary video_id {vid} at #{it['index']} and #{prev['index']}")
+        else:
+            seen_primary_entries[vid] = it
         if it.get("tier") not in valid_matched_tiers:
             errors.append(f"Invalid tier '{it.get('tier')}' at #{it['index']} ({it['title']})")
         for a in it.get("alternative_videos", []):
@@ -441,7 +451,7 @@ def sync_all_secondary_exports(data: dict[str, Any], cfg: ComposerConfig) -> lis
 def generate_browser_scripts(matched_entries: list[dict[str, Any]], cfg: ComposerConfig) -> list[Path]:
     """Generate browser console scripts for creating and syncing the YouTube playlist."""
     total_videos = len(matched_entries)
-    video_ids = [item["selected_video"]["video_id"] for item in matched_entries]
+    video_ids = list(dict.fromkeys(item["selected_video"]["video_id"] for item in matched_entries))
     fn_suffix = cfg.js_function_suffix
     desc_literal = json.dumps(cfg.playlist_description_he, ensure_ascii=False)
     title_literal = json.dumps(cfg.playlist_title_he, ensure_ascii=False)
@@ -679,6 +689,8 @@ def _build_songs_and_archive_payloads(
                     break
 
         tb = trim_bounds.get(sel["video_id"]) or {}
+        if sel.get("start_sec") is not None or sel.get("end_sec") is not None:
+            tb = {"start": sel.get("start_sec") or 0, "end": sel.get("end_sec") or 0}
         start_sec = int(tb.get("start") or 0)
         end_sec = int(tb.get("end") or 0)
         disp_dur = sel.get("duration", "")
