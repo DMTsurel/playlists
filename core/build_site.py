@@ -451,7 +451,20 @@ def sync_all_secondary_exports(data: dict[str, Any], cfg: ComposerConfig) -> lis
 def generate_browser_scripts(matched_entries: list[dict[str, Any]], cfg: ComposerConfig) -> list[Path]:
     """Generate browser console scripts for creating and syncing the YouTube playlist."""
     total_videos = len(matched_entries)
-    video_ids = list(dict.fromkeys(item["selected_video"]["video_id"] for item in matched_entries))
+    tv_vids = {
+        item["selected_video"]["video_id"]
+        for item in matched_entries
+        if item.get("album_group") == cfg.tv_album_group
+    }
+    video_ids = list(dict.fromkeys(
+        item["selected_video"]["video_id"]
+        for item in matched_entries
+        if not (
+            item.get("album_group") != cfg.tv_album_group
+            and item["selected_video"]["video_id"] in tv_vids
+            and (item["selected_video"].get("start_sec") or item["selected_video"].get("end_sec"))
+        )
+    ))
     fn_suffix = cfg.js_function_suffix
     desc_literal = json.dumps(cfg.playlist_description_he, ensure_ascii=False)
     title_literal = json.dumps(cfg.playlist_title_he, ensure_ascii=False)

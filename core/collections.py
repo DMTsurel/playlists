@@ -356,7 +356,16 @@ def _render_collection_create_js(
     col: dict[str, Any],
     cfg: ComposerConfig,
 ) -> str:
-    video_ids = [sjs["vid"] for _, sjs in col["items"]]
+    tv_vids = {
+        sjs["vid"]
+        for _, sjs in col["items"]
+        if sjs.get("blk") == "tv" and sjs.get("vid")
+    }
+    video_ids = [
+        sjs["vid"]
+        for _, sjs in col["items"]
+        if not (sjs.get("blk") != "tv" and (sjs.get("start") or sjs.get("end")) and sjs["vid"] in tv_vids)
+    ]
     fn_name = "createCollection_" + re.sub(r"[^A-Za-z0-9_]", "_", col["id"])
     full_title = _format_collection_yt_title(col, cfg)
     desc_literal = json.dumps(col["description"], ensure_ascii=False)
@@ -475,14 +484,25 @@ def _render_sync_all_collections_js(
             "videoIds": main_playlist["videoIds"],
             "protectExisting": True,
         })
+    all_tv_vids = {
+        sjs["vid"]
+        for col in resolved
+        for _, sjs in col["items"]
+        if sjs.get("blk") == "tv" and sjs.get("vid")
+    }
     for col in resolved:
         full_title = _format_collection_yt_title(col, cfg)
+        col_vids = [
+            sjs["vid"]
+            for _, sjs in col["items"]
+            if not (sjs.get("blk") != "tv" and (sjs.get("start") or sjs.get("end")) and sjs["vid"] in all_tv_vids)
+        ]
         entries.append({
             "id": col["id"],
             "title": full_title,
             "description": col["description"],
             "playlistId": col.get("youtube_playlist_id", ""),
-            "videoIds": [sjs["vid"] for _, sjs in col["items"]],
+            "videoIds": col_vids,
         })
     composer_cfg_path = cfg.dir / "composer.json"
     if composer_cfg_path.exists():
@@ -943,11 +963,17 @@ def export_collections(
     ]
 
     if cfg.youtube_playlist_id:
+        tv_vids_main = {sjs["vid"] for sjs in songs_js if sjs.get("blk") == "tv" and sjs.get("vid")}
         main_spec = {
             "title": cfg.playlist_title_he,
             "description": cfg.playlist_description_he,
             "playlistId": cfg.youtube_playlist_id,
-            "videoIds": [sjs["vid"] for sjs in songs_js if sjs.get("vid")],
+            "videoIds": list(dict.fromkeys(
+                sjs["vid"]
+                for sjs in songs_js
+                if sjs.get("vid")
+                and not (sjs.get("blk") != "tv" and (sjs.get("start") or sjs.get("end")) and sjs["vid"] in tv_vids_main)
+            )),
         }
         sync_everything_path = cfg.dir / "sync_everything_in_browser.js"
         sync_everything_path.write_text(
