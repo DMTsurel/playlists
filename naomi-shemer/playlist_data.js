@@ -53934,6 +53934,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997011899419005171/NLI"
+        },
+        {
           "source": "youtube_original",
           "label": "ביצוע במקור ביוטיוב (ניקולאי גדה)",
           "url": "https://www.youtube.com/watch?v=FPlH7GmqIp4"
