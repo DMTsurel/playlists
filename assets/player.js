@@ -2287,7 +2287,7 @@ function renderArchiveTable(skipSync = false) {
         <td class="col-arch-perf">
           ${perfsHtml}
           <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
-          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">שותפים ליצירה: ${esc(s.co_creators)}</div>` : ""}
+          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">${s.role_cat === "performance_only" ? "יוצרי השיר" : "שותפים ליצירה"}: ${esc(s.co_creators)}</div>` : ""}
         </td>
         <td class="col-arch-links">${renderArchivePills(archOtherLinks, false)}</td>
       </tr>`;
