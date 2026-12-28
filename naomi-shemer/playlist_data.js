@@ -121,6 +121,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -222,6 +227,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -319,6 +329,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -418,6 +433,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI"
@@ -512,6 +532,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -608,6 +633,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037026720205171/NLI"
@@ -702,6 +732,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -1828,6 +1863,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -2007,6 +2047,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "ראיתי ת'כנרת סוערת בטורקיז",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704540205171/NLI#$FL92925535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -2502,6 +2547,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041330205171/NLI"
@@ -2976,6 +3026,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "שלומית בונה סכה מוארת וירקה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686390205171/NLI#$FL92892677"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042420205171/NLI"
@@ -3069,6 +3124,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "שלומית בונה סכה מוארת וירקה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686390205171/NLI#$FL92892677"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -3739,6 +3799,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -4522,6 +4587,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אם תרצי שאראה לך את העיר באפר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682110205171/NLI#$FL92905206"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -5646,6 +5716,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בחלון הכי גבוה כבר כבה האור",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707640205171/NLI#$FL92928715"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041410205171/NLI"
@@ -5719,6 +5794,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706920205171/NLI#$FL92916164"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -5979,6 +6059,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697200205171/NLI#$FL92920048"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
@@ -6076,6 +6161,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "לשיר זה כמו להיות ירדן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -6344,6 +6434,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675990205171/NLI#$FL92901240"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041270205171/NLI"
@@ -6442,6 +6537,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675990205171/NLI#$FL92901240"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -6706,6 +6806,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043140205171/NLI"
@@ -6804,6 +6909,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -6985,6 +7095,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043160205171/NLI"
@@ -7088,6 +7203,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -8494,6 +8614,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "ליל אביב מלא ירח עוד מעט ויגמר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699200205171/NLI#$FL92923391"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043050205171/NLI"
@@ -8574,6 +8699,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "ליל אביב מלא ירח עוד מעט ויגמר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699200205171/NLI#$FL92923391"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -8753,6 +8883,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "על כנפי הכסף רכובים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686050205171/NLI#$FL92907593"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -9343,6 +9478,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בכל שנה בסתו גיורא הרוח המטורפת בגני",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686490205171/NLI#$FL92907831"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043490205171/NLI"
@@ -9433,6 +9573,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בכל שנה בסתו גיורא הרוח המטורפת בגני",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686490205171/NLI#$FL92907831"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -9850,6 +9995,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "עצוב למות באמצע התמוז",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033711850205171/NLI#$FL92929093"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042270205171/NLI"
@@ -9918,6 +10068,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הרחק בהרים אספו אכרים את כל עוללות הכרם",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707520205171/NLI#$FL92904175"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -10009,6 +10164,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הרחק בהרים אספו אכרים את כל עוללות הכרם",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707520205171/NLI#$FL92904175"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -10274,6 +10434,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "יומי עלה בהיר וקר השחר לי האיר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681560205171/NLI#$FL92912389"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042240205171/NLI"
@@ -10352,6 +10517,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "יומי עלה בהיר וקר השחר לי האיר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681560205171/NLI#$FL92912389"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -11009,6 +11179,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "דיוקן אמי על הפסנתר ידע ימים יפים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699760205171/NLI#$FL92925356"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042850205171/NLI"
@@ -11091,6 +11266,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "דיוקן אמי על הפסנתר ידע ימים יפים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699760205171/NLI#$FL92925356"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -11769,6 +11949,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אדם בונה ביתו מחומר ולבנים ובינתיים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686860205171/NLI#$FL92906591"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042540205171/NLI"
@@ -11845,6 +12030,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אדם בונה ביתו מחומר ולבנים ובינתיים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686860205171/NLI#$FL92906591"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -11927,6 +12117,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדאר בא היום באוטו האדם ולי נתן מכתב",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033680700205171/NLI#$FL92959086"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -12016,6 +12211,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדאר בא היום באוטו האדם ולי נתן מכתב",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033680700205171/NLI#$FL92959086"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -12479,6 +12679,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "לו היתה לי קרן סהר קרן סהר שלי",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682290205171/NLI#$FL92890879"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -13593,6 +13798,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "לחן: לא ידוע (לפי לחן \"שיר הכייסים\")",
       "opening_line": "אנחנו נוער האיחוד כולם ביחד וגם לחוד",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034324410205171/NLI#$FL92892908"
+        },
         {
           "source": "zemereshet_audio",
           "label": "🎧 האזנה להקלטה בזמרשת",
@@ -15624,6 +15834,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704690205171/NLI#$FL92926567"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041950205171/NLI"
@@ -16415,6 +16630,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אם יבשו שלוליות ואם פרחו הפרדסים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682120205171/NLI#$FL92912418"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -17793,6 +18013,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בארץ להדם נשמע תמיד הדם של נבל וקתרוס",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686690205171/NLI#$FL92890974"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -24014,6 +24239,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על הדשא טל וגשם ושנה טובה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704610205171/NLI#$FL92925589"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041710205171/NLI"
@@ -24607,6 +24837,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "ימי הענבים ימי הענבים לי אין ולא יהיו ימים יותר טובים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707450205171/NLI#$FL92926287"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491780205171/NLI"
@@ -24787,6 +25022,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "מילים: מן המקורות",
       "opening_line": "בצאתך משעיר בצעדך משדה אדום",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699730205171/NLI#$FL92921878"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -26965,6 +27205,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "כאשר הגברת זרש מזומנת לקוקטיל אז נשארת",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712250205171/NLI#$FL92929164"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043300205171/NLI"
@@ -27498,6 +27743,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אנחנו מנגנות ברחוב מקום שלנו דוקא טוב",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704580205171/NLI#$FL92926462"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043510205171/NLI"
@@ -27628,6 +27878,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "יחזקאל בן בוזי יושב לו בג'קוזי",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706350205171/NLI#$FL92925425"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -28164,6 +28419,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682790205171/NLI#$FL92905548"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043290205171/NLI"
@@ -28239,6 +28499,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "קח את בנך את יחידך אשר אהבת",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686450205171/NLI#$FL92894301"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -28323,6 +28588,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "שיר נולד הקשיבו שיר נולד הלילה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685910205171/NLI#$FL92907542"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042750205171/NLI"
@@ -28397,6 +28667,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אסוני הצעיר הוא עלם דק בשחורים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686090205171/NLI#$FL92893131"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043040205171/NLI"
@@ -28458,6 +28733,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "החטא שלי הוא...אני אוהבת",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706980205171/NLI#$FL92925408"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -29285,6 +29565,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "ילדה ברבור היא בת דקה או שתים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699660205171/NLI#$FL92923429"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042370205171/NLI"
@@ -29474,6 +29759,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כמו מתוך באר של חשך",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699430205171/NLI#$FL92923407"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -30592,6 +30882,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בוא אתי בוא אתי אל גן עדן אמתי",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704940205171/NLI#$FL92928022"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042760205171/NLI"
@@ -30859,6 +31154,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בדרך לכאן פגשתי איש מאד מוזר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707610205171/NLI#$FL92928462"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491750205171/NLI"
@@ -30913,6 +31213,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "החברים שלי עשו לי מעיל",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706200205171/NLI#$FL92928376"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -31174,6 +31479,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31275,6 +31585,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31375,6 +31690,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -31478,6 +31798,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31579,6 +31904,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -31682,6 +32012,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אויר הרים צלול כיין וריח אורנים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041220205171/NLI"
@@ -31781,6 +32116,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI"
@@ -31878,6 +32218,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -31977,6 +32322,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI"
@@ -32069,6 +32419,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על הדבש ועל העוקץ על המר והמתוק",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697410205171/NLI#$FL92918612"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041320205171/NLI"
@@ -32157,6 +32512,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -32253,6 +32613,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037026720205171/NLI"
@@ -32313,6 +32678,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "עוד יש מפרש לבן באפק מול ענן שחור",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686820205171/NLI#$FL92895535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -34202,6 +34572,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -34305,6 +34680,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -34410,6 +34790,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -34499,6 +34884,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -34665,6 +35055,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "ראיתי ת'כנרת סוערת בטורקיז",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704540205171/NLI#$FL92925535"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -35096,6 +35491,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041330205171/NLI"
@@ -35194,6 +35594,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -35294,6 +35699,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041330205171/NLI"
@@ -35384,6 +35794,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -36136,6 +36551,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "שלומית בונה סכה מוארת וירקה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686390205171/NLI#$FL92892677"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042420205171/NLI"
@@ -36229,6 +36649,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "שלומית בונה סכה מוארת וירקה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686390205171/NLI#$FL92892677"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -37069,6 +37494,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
@@ -37165,6 +37595,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -37264,6 +37699,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
@@ -37361,6 +37801,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041920205171/NLI"
@@ -37423,6 +37868,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "מקצף גל ועננה בניתי עיר לי לבנה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033681210205171/NLI#$FL92912288"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -38370,6 +38820,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אם תרצי שאראה לך את העיר באפר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682110205171/NLI#$FL92905206"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041400205171/NLI"
@@ -38441,6 +38896,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אם תרצי שאראה לך את העיר באפר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682110205171/NLI#$FL92905206"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -39472,6 +39932,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706920205171/NLI#$FL92916164"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042030205171/NLI"
@@ -39552,6 +40017,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כאשר אני הולך בלי אין ובלי אן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706920205171/NLI#$FL92916164"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -39963,6 +40433,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697200205171/NLI#$FL92920048"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
@@ -40058,6 +40533,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697200205171/NLI#$FL92920048"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041390205171/NLI"
@@ -40132,6 +40612,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "מי זוכר ומי יודע את הדרך אל ביתי",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697200205171/NLI#$FL92920048"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -40231,6 +40716,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "לשיר זה כמו להיות ירדן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042130205171/NLI"
@@ -40321,6 +40811,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "לשיר זה כמו להיות ירדן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685900205171/NLI#$FL92891262"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -40582,6 +41077,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675990205171/NLI#$FL92901240"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041270205171/NLI"
@@ -40680,6 +41180,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675990205171/NLI#$FL92901240"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041270205171/NLI"
@@ -40763,6 +41268,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "דרך רב הגדוד הלך אל המדבר",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675990205171/NLI#$FL92901240"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -41031,6 +41541,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043140205171/NLI"
@@ -41128,6 +41643,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -41227,6 +41747,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043140205171/NLI"
@@ -41324,6 +41849,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -41423,6 +41953,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043140205171/NLI"
@@ -41521,6 +42056,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "נעה נולדה בשדה בין דשא לאבן",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033676300205171/NLI#$FL92901326"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -41625,6 +42165,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043160205171/NLI"
@@ -41727,6 +42272,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -41832,6 +42382,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043160205171/NLI"
@@ -41934,6 +42489,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -42039,6 +42599,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043160205171/NLI"
@@ -42141,6 +42706,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הדרך ארוכה היא ורבה רבה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033675820205171/NLI#$FL92904896"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -43911,6 +44481,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "ליל אביב מלא ירח עוד מעט ויגמר",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033699200205171/NLI#$FL92923391"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043050205171/NLI"
@@ -44258,6 +44833,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "על כנפי הכסף רכובים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686050205171/NLI#$FL92907593"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041640205171/NLI"
@@ -44325,6 +44905,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "על כנפי הכסף רכובים",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686050205171/NLI#$FL92907593"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -44781,6 +45366,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בכל שנה בסתו גיורא הרוח המטורפת בגני",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686490205171/NLI#$FL92907831"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043490205171/NLI"
@@ -44872,6 +45462,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בכל שנה בסתו גיורא הרוח המטורפת בגני",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686490205171/NLI#$FL92907831"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043490205171/NLI"
@@ -44962,6 +45557,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בכל שנה בסתו גיורא הרוח המטורפת בגני",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686490205171/NLI#$FL92907831"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -45705,6 +46305,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "הרחק בהרים אספו אכרים את כל עוללות הכרם",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707520205171/NLI#$FL92904175"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041360205171/NLI"
@@ -45794,6 +46399,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "הרחק בהרים אספו אכרים את כל עוללות הכרם",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033707520205171/NLI#$FL92904175"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -47078,6 +47688,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "לו היתה לי קרן סהר קרן סהר שלי",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682290205171/NLI#$FL92890879"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042000205171/NLI"
@@ -47161,6 +47776,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "לו היתה לי קרן סהר קרן סהר שלי",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682290205171/NLI#$FL92890879"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -47901,6 +48521,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704690205171/NLI#$FL92926567"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041950205171/NLI"
@@ -47974,6 +48599,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "מי שאוהב אוהב מי ששונא שונא",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704690205171/NLI#$FL92926567"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -48877,6 +49507,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אם יבשו שלוליות ואם פרחו הפרדסים",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682120205171/NLI#$FL92912418"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041590205171/NLI"
@@ -49561,6 +50196,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "בארץ להדם נשמע תמיד הדם של נבל וקתרוס",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686690205171/NLI#$FL92890974"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042040205171/NLI"
@@ -50178,6 +50818,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אנחנו מנגנות ברחוב מקום שלנו דוקא טוב",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704580205171/NLI#$FL92926462"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043510205171/NLI"
@@ -50307,6 +50952,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "יחזקאל בן בוזי יושב לו בג'קוזי",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706350205171/NLI#$FL92925425"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -51082,6 +51732,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "קח את בנך את יחידך אשר אהבת",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033686450205171/NLI#$FL92894301"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041800205171/NLI"
@@ -51463,6 +52118,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "על הדשא טל וגשם ושנה טובה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704610205171/NLI#$FL92925589"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -52012,6 +52672,11 @@ window.PLAYLIST_DATA = {
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682790205171/NLI#$FL92905548"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043290205171/NLI"
@@ -52085,6 +52750,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "אל תשאלו אותי איך הגיטרה אל אבנים הכתה ונשברה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682790205171/NLI#$FL92905548"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -52161,6 +52831,11 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "שיר נולד הקשיבו שיר נולד הלילה",
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033685910205171/NLI#$FL92907542"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -54177,6 +54852,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL997008918572005171/NLI#$FL146874376"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008918572005171/NLI"
@@ -54611,6 +55291,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706320205171/NLI#$FL92925455"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043680205171/NLI"
@@ -54832,6 +55517,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033711880205171/NLI#$FL92928979"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491720205171/NLI"
@@ -54903,6 +55593,11 @@ window.PLAYLIST_DATA = {
       ],
       "has_audio": false,
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712850205171/NLI#$FL92945663"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -55000,6 +55695,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712110205171/NLI#$FL92929046"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491700205171/NLI"
@@ -55023,6 +55723,11 @@ window.PLAYLIST_DATA = {
       ],
       "has_audio": false,
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706780205171/NLI#$FL92926863"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -55171,6 +55876,11 @@ window.PLAYLIST_DATA = {
       ],
       "has_audio": false,
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712200205171/NLI#$FL92945355"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -55399,6 +56109,11 @@ window.PLAYLIST_DATA = {
       ],
       "has_audio": false,
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697510205171/NLI#$FL92918643"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -55925,6 +56640,11 @@ window.PLAYLIST_DATA = {
       "has_audio": false,
       "links": [
         {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706850205171/NLI#$FL92926797"
+        },
+        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491800205171/NLI"
@@ -55983,6 +56703,11 @@ window.PLAYLIST_DATA = {
       ],
       "has_audio": false,
       "links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033704510205171/NLI#$FL92925419"
+        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",

@@ -1376,6 +1376,8 @@ function buildArchivePillsInner(links, stopProp = false) {
     } else if (src === "youtube_original") {
       cls += " orig-lang-pill";
       label = formatOrigLangLabel(label);
+    } else if (src === "nli_manuscript") {
+      label = "כתב יד (הספרייה הלאומית)";
     } else if (src.startsWith("nli")) {
       label = "הספרייה הלאומית";
     } else if (src === "acum") {
