@@ -22338,7 +22338,7 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         }
       ],
-      "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
+      "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়)",
       "orig_lang": "בנגלית"
     },
     {
@@ -49841,7 +49841,7 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         }
       ],
-      "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়) / Amina's Song",
+      "orig_title": "Oli Bar Bar Phire Jay (অলি বার বার ফিরে যায়)",
       "orig_lang": "בנגלית"
     },
     {
