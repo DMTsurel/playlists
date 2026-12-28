@@ -54690,8 +54690,8 @@ window.PLAYLIST_DATA = {
       "alt_titles": [
         "אותלו ודסדמונה"
       ],
-      "year": "ללא שנה",
-      "song_year": "",
+      "year": "1964",
+      "song_year": "1964",
       "role_cat": "music_only",
       "role_label": "לחן: נעמי שמר",
       "co_creators": "",
@@ -54708,7 +54708,8 @@ window.PLAYLIST_DATA = {
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045380205171/NLI"
         }
-      ]
+      ],
+      "musical": "ההצגה \"שייקספיר איננו\""
     },
     {
       "n": 746,
