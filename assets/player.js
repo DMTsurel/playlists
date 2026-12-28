@@ -1433,8 +1433,17 @@ function updateNowPlayingCard(s) {
           : `<span>${esc(npRoleInfo.text)}</span>`
       );
     }
-    if (s.co_creators && (!s.role_label || !s.role_label.includes(s.co_creators))) {
-      creditParts.push(`<span>שותפים ליצירה: ${esc(s.co_creators)}</span>`);
+    if (s.co_creators) {
+      const rl = s.role_label || "";
+      const rem = s.co_creators.split("·").map(p => p.trim()).filter(p => {
+        if (!p) return false;
+        if (rl.includes(p)) return false;
+        const val = p.includes(":") ? p.split(":").slice(1).join(":").trim() : p;
+        return !val || !rl.includes(val);
+      });
+      if (rem.length) {
+        creditParts.push(`<span>שותפים ליצירה: ${esc(rem.join(" · "))}</span>`);
+      }
     }
     if (s.musical) {
       creditParts.push(renderMusicalBadge(s.musical, "filterBySongTitle", ""));

@@ -992,9 +992,6 @@ tr.song-row.active .playing-ind { display: inline; }
   font-weight: 400;
   font-size: 12.5px;
 }
-.song-year-orig-only {
-  opacity: 0.78;
-}
 .perf-primary {
   font-weight: 500;
   color: var(--text-secondary);

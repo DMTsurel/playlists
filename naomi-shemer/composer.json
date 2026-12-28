@@ -1025,7 +1025,8 @@
       "exclude_video_ids": [
         "He8KKInGwAE",
         "mpPxqJrum-M",
-        "ud8TFvfUJ8M"
+        "ud8TFvfUJ8M",
+        "oo8IRR00H30"
       ]
     },
     {
@@ -1143,7 +1144,8 @@
         "הפסנתר",
         "אורחים לקיץ",
         "הופה היי",
-        "הטיול הקטן"
+        "הטיול הקטן",
+        "אביב בתל אביב (שיר יפני)"
       ],
       "exclude_titles": [
         "גיא",
@@ -1151,7 +1153,6 @@
         "חד גדיא",
         "כיתה בארץ",
         "כריש",
-        "צירצורים",
         "שבחי מעוז",
         "תישן חמודי תישן"
       ],
@@ -1261,8 +1262,7 @@
       ],
       "order": "canonical",
       "export_spotify": false,
-      "youtube_playlist_id": "PLQRVWsgIkmVM",
-      "main_block": "tv"
+      "youtube_playlist_id": "PLQRVWsgIkmVM"
     }
   ],
   "extra_youtube_playlists": [
