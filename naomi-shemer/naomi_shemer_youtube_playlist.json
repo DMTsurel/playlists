@@ -89400,8 +89400,8 @@
       "co_creators_heb": "מילים במקור: הלן דויטש · לחן במקור: ברוניסלב קפר",
       "archive_links": [
         {
-          "source": "nli_audio",
-          "label": "🎧 האזנה להקלטה בספרייה הלאומית",
+          "source": "nli",
+          "label": "הקלטה באנגלית בספרייה הלאומית (שמשון בר-נוי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002466590205171/NLI"
         },
         {
@@ -89434,7 +89434,8 @@
       "song_year": "1955",
       "recording_year": "",
       "original_title": "Take My Love",
-      "original_language": "אנגלית"
+      "original_language": "אנגלית",
+      "display_note": "הקלטת שמשון בר-נוי בספרייה הלאומית היא באנגלית (Take My Love); לא נמצאה הקלטה זמינה של הנוסח העברי"
     },
     {
       "index": 727,

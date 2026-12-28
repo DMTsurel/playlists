@@ -54103,11 +54103,11 @@ window.PLAYLIST_DATA = {
       "sources": [
         "nli"
       ],
-      "has_audio": true,
+      "has_audio": false,
       "links": [
         {
-          "source": "nli_audio",
-          "label": "🎧 האזנה להקלטה בספרייה הלאומית",
+          "source": "nli",
+          "label": "הקלטה באנגלית בספרייה הלאומית (שמשון בר-נוי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002466590205171/NLI"
         },
         {
@@ -54122,7 +54122,8 @@ window.PLAYLIST_DATA = {
         }
       ],
       "orig_title": "Take My Love",
-      "orig_lang": "אנגלית"
+      "orig_lang": "אנגלית",
+      "note": "הקלטת שמשון בר-נוי בספרייה הלאומית היא באנגלית (Take My Love); לא נמצאה הקלטה זמינה של הנוסח העברי"
     },
     {
       "n": 727,
