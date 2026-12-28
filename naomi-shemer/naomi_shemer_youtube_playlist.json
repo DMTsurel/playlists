@@ -39910,6 +39910,84 @@
     },
     {
       "index": 323,
+      "title": "העוזרת של זרש",
+      "alt_titles": [],
+      "opening_line": "כאשר הגברת זרש מזומנת לקוקטיל אז נשארת",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712250205171/NLI#$FL92929164"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043300205171/NLI"
+        },
+        {
+          "source": "shironet",
+          "label": "מילים בשירונט",
+          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43089"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044225"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "shironet",
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "דיין תיקי ונעמי שמר",
+        "רבקה מיכאלי"
+      ],
+      "catalog_albums": [
+        "הספרייה הלאומית"
+      ],
+      "tier": "4_original_performance",
+      "tier_label": "4. ביצוע מקורי",
+      "selected_video": {
+        "video_id": "4MJ1vA3znA4",
+        "url": "https://www.youtube.com/watch?v=4MJ1vA3znA4",
+        "video_title": "העוזרת של זרש מאת נעמי שמר שרה רבקה מיכאלי",
+        "channel": "ללי שמר",
+        "duration": "2:16",
+        "description": "",
+        "tier": "4_original_performance",
+        "score": 950,
+        "matched_performer": "רבקה מיכאלי",
+        "matched_album": "",
+        "tier_label": "4. ביצוע מקורי"
+      },
+      "alternative_videos": [],
+      "chrono_index": 686,
+      "canonical_score": 25.3,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 3,
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1971",
+      "recording_year": "",
+      "year_source": "",
+      "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
+    },
+    {
+      "index": 324,
       "title": "מחרוזת שירי אביב",
       "alt_titles": [
         "אביב",
@@ -39969,7 +40047,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 324,
+      "index": 325,
       "title": "פסח כאן",
       "alt_titles": [
         "ריח שיבולים ירוקות ועוגות אגוז מתוקות",
@@ -40057,7 +40135,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 325,
+      "index": 326,
       "title": "נצא השדה",
       "alt_titles": [
         "נצאה השדה",
@@ -40181,7 +40259,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 326,
+      "index": 327,
       "title": "גדי מן ההגדה",
       "alt_titles": [
         "גדי אחד",
@@ -40273,7 +40351,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 327,
+      "index": 328,
       "title": "ימי הענבים",
       "alt_titles": [
         "ימי ענבים"
@@ -40351,7 +40429,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 328,
+      "index": 329,
       "title": "הכלייזמרים בצפת",
       "alt_titles": [
         "הכלייזמרים מצפת",
@@ -40451,7 +40529,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 329,
+      "index": 330,
       "title": "ט\"ו באב",
       "alt_titles": [
         "טו באב"
@@ -40531,7 +40609,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 330,
+      "index": 331,
       "title": "ארץ רעשה",
       "alt_titles": [],
       "opening_line": "בצאתך משעיר בצעדך משדה אדום",
@@ -40637,7 +40715,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 331,
+      "index": 332,
       "title": "פקדת הארץ (קטע פתיחה)",
       "alt_titles": [
         "פקדת הארץ",
@@ -40695,7 +40773,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 332,
+      "index": 333,
       "title": "פקדת הארץ",
       "alt_titles": [
         "פקדת הארץ",
@@ -40754,7 +40832,7 @@
       "layer2_chapter": "פרק 5: חגים, שבת ומקורות"
     },
     {
-      "index": 333,
+      "index": 334,
       "title": "בניך מרחוק",
       "alt_titles": [
         "בנייך מרחוק",
@@ -40873,7 +40951,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 334,
+      "index": 335,
       "title": "והוא יושיעני",
       "alt_titles": [
         "והוא יושיענו",
@@ -40987,7 +41065,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 335,
+      "index": 336,
       "title": "האם השלישית",
       "alt_titles": [],
       "opening_line": "אמהות שרות אמהות שרות אגרוף רעם נתך",
@@ -41097,7 +41175,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 336,
+      "index": 337,
       "title": "עוד חוזר הניגון",
       "alt_titles": [
         "עוד חוזר הנגון",
@@ -41200,7 +41278,7 @@
       "year_source": "video_title"
     },
     {
-      "index": 337,
+      "index": 338,
       "title": "האיר השחר",
       "alt_titles": [],
       "opening_line": "ומבעד לחג חמשים ומבעד לרשעות מגליו של הזמן הקוצר",
@@ -41315,7 +41393,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 338,
+      "index": 339,
       "title": "הכל שטיח",
       "alt_titles": [],
       "opening_line": "כאשר מחשיכים שמים על חוצות של מרכז מסחרי",
@@ -41400,7 +41478,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 339,
+      "index": 340,
       "title": "העלמה",
       "alt_titles": [
         "דם טוותה העלמה בפלך חוט שני כרמון",
@@ -41487,7 +41565,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 340,
+      "index": 341,
       "title": "פרחי אולי",
       "alt_titles": [],
       "opening_line": "על ערוגות הלב בנוף טלול וחם",
@@ -41569,7 +41647,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 341,
+      "index": 342,
       "title": "צבעים",
       "alt_titles": [
         "שיר לצבעים"
@@ -41643,7 +41721,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 342,
+      "index": 343,
       "title": "האחרת",
       "alt_titles": [],
       "opening_line": "האחרת הזאת, שתשכון אחרי בפינת הסתר בלב",
@@ -41740,7 +41818,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 343,
+      "index": 344,
       "title": "בזכותם",
       "alt_titles": [
         "בזכותם קיים",
@@ -41859,7 +41937,7 @@
       "year_source": "topic_album"
     },
     {
-      "index": 344,
+      "index": 345,
       "title": "בעלייתי שם יפתי",
       "alt_titles": [
         "יללת הרוח",
@@ -41970,7 +42048,7 @@
       "year_source": "stereo_ve_mono"
     },
     {
-      "index": 345,
+      "index": 346,
       "title": "יום זה יום יולד בו שיר",
       "alt_titles": [
         "יום זה יולד בו שיר",
@@ -42054,7 +42132,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 346,
+      "index": 347,
       "title": "כיתה בארץ",
       "alt_titles": [
         "כתה בארץ"
@@ -42125,7 +42203,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 347,
+      "index": 348,
       "title": "לבנות שפיה",
       "alt_titles": [],
       "opening_line": "אם אין לבותיכם ערלים ויש בקדקדכם מעט דעה",
@@ -42191,7 +42269,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 348,
+      "index": 349,
       "title": "עמוק בטל",
       "alt_titles": [
         "עמוק בטל (טנא מלא כוכבים)",
@@ -42290,7 +42368,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 349,
+      "index": 350,
       "title": "האומנם",
       "alt_titles": [
         "האמנם",
@@ -42361,7 +42439,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 350,
+      "index": 351,
       "title": "בשלו הפירות בגני",
       "alt_titles": [
         "אחותי",
@@ -42439,7 +42517,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 351,
+      "index": 352,
       "title": "שלום על הגלים",
       "alt_titles": [],
       "opening_line": "מול כוכב הזהב בצלצול הכבלים",
@@ -42521,7 +42599,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 352,
+      "index": 353,
       "title": "בתכול השמים",
       "alt_titles": [
         "בתכול השמיים",
@@ -42613,7 +42691,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 353,
+      "index": 354,
       "title": "היה היתה עיר",
       "alt_titles": [
         "שכב הירדם",
@@ -42684,7 +42762,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 354,
+      "index": 355,
       "title": "כי לא יהיה להם יום",
       "alt_titles": [],
       "opening_line": "כמה יפה השלג בחרמון",
@@ -42784,7 +42862,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 355,
+      "index": 356,
       "title": "מותי בא לי פתע",
       "alt_titles": [],
       "opening_line": "מותי בא לי פתע כאחד האדם ידעתי כי קרב",
@@ -42867,7 +42945,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 356,
+      "index": 357,
       "title": "תישן חמודי תישן",
       "alt_titles": [
         "תישן חמודי"
@@ -42934,7 +43012,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 357,
+      "index": 358,
       "title": "יומן החדשות",
       "alt_titles": [
         "יומן השבוע",
@@ -43011,7 +43089,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 358,
+      "index": 359,
       "title": "כפות רגליך לבנות",
       "alt_titles": [
         "שיר כפות רגלייך",
@@ -43120,7 +43198,7 @@
       "layer2_chapter": "פרק 6: שירי משוררים בלחן נעמי שמר"
     },
     {
-      "index": 359,
+      "index": 360,
       "title": "הילדה איילת",
       "alt_titles": [
         "הילדה אילת",
@@ -43184,7 +43262,7 @@
       "ver_total": 1
     },
     {
-      "index": 360,
+      "index": 361,
       "title": "קפה שחור",
       "alt_titles": [],
       "opening_line": "כשאספו עצים למדורה החיל הביט בנערה",
@@ -43306,7 +43384,7 @@
       "year_source": "canonical_album"
     },
     {
-      "index": 361,
+      "index": 362,
       "title": "הגברת ישראלה",
       "alt_titles": [
         "גברת ישראלה חוגגת חג עשור תגידו"
@@ -43378,7 +43456,7 @@
       "layer2_chapter": "פרק 7: הומור, סאטירה וקברט"
     },
     {
-      "index": 362,
+      "index": 363,
       "title": "תחביב מיוחד במינו",
       "alt_titles": [
         "אני מגדלת בעל"
@@ -43475,7 +43553,7 @@
       "layer2_chapter": "פרק 7: הומור, סאטירה וקברט"
     },
     {
-      "index": 363,
+      "index": 364,
       "title": "למה צחקה מיכל",
       "alt_titles": [],
       "opening_line": "כשהחג היה בארץ והשמש בערה",
@@ -43571,7 +43649,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 364,
+      "index": 365,
       "title": "המכונית האדומה",
       "alt_titles": [
         "המכונית האדמה",
@@ -43636,84 +43714,6 @@
       "song_year": "1971",
       "recording_year": "1971",
       "year_source": "video_title",
-      "layer2_chapter": "פרק 7: הומור, סאטירה וקברט"
-    },
-    {
-      "index": 365,
-      "title": "העוזרת של זרש",
-      "alt_titles": [],
-      "opening_line": "כאשר הגברת זרש מזומנת לקוקטיל אז נשארת",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712250205171/NLI#$FL92929164"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043300205171/NLI"
-        },
-        {
-          "source": "shironet",
-          "label": "מילים בשירונט",
-          "url": "https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=43089"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1044225"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "shironet",
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "דיין תיקי ונעמי שמר",
-        "רבקה מיכאלי"
-      ],
-      "catalog_albums": [
-        "הספרייה הלאומית"
-      ],
-      "tier": "4_original_performance",
-      "tier_label": "4. ביצוע מקורי",
-      "selected_video": {
-        "video_id": "4MJ1vA3znA4",
-        "url": "https://www.youtube.com/watch?v=4MJ1vA3znA4",
-        "video_title": "העוזרת של זרש מאת נעמי שמר שרה רבקה מיכאלי",
-        "channel": "ללי שמר",
-        "duration": "2:16",
-        "description": "",
-        "tier": "4_original_performance",
-        "score": 950,
-        "matched_performer": "רבקה מיכאלי",
-        "matched_album": "",
-        "tier_label": "4. ביצוע מקורי"
-      },
-      "alternative_videos": [],
-      "chrono_index": 686,
-      "canonical_score": 25.3,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 3,
-      "ver_idx": 1,
-      "ver_total": 1,
-      "song_year": "1971",
-      "recording_year": "",
-      "year_source": "",
       "layer2_chapter": "פרק 7: הומור, סאטירה וקברט"
     },
     {
