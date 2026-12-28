@@ -670,7 +670,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 7,
-      "chrono_n": 684,
+      "chrono_n": 683,
       "canon_score": 1797.4,
       "acum_v": 289,
       "layer": 1,
@@ -2836,10 +2836,10 @@ window.PLAYLIST_DATA = {
           "src": "direct_alternative"
         },
         {
-          "vid": "q4zRVBV0010",
-          "vtitle": "אל בורות המים",
-          "ch": "Amir Benayoun - Topic",
-          "dur": "3:02",
+          "vid": "aFqHSgB3zLQ",
+          "vtitle": "עמיר בניון אל בורות המים Amir Benayoun",
+          "ch": "nevelasorpr",
+          "dur": "3:32",
           "src": "same_song_performance"
         }
       ],
@@ -4315,7 +4315,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 48,
-      "chrono_n": 678,
+      "chrono_n": 677,
       "canon_score": 622.5,
       "acum_v": 2,
       "layer": 1,
@@ -5687,7 +5687,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 64,
-      "chrono_n": 691,
+      "chrono_n": 690,
       "canon_score": 513.7,
       "acum_v": 39,
       "layer": 1,
@@ -7048,7 +7048,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 79,
-      "chrono_n": 668,
+      "chrono_n": 667,
       "canon_score": 418.2,
       "acum_v": 83,
       "layer": 1,
@@ -7769,7 +7769,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 87,
-      "chrono_n": 672,
+      "chrono_n": 671,
       "canon_score": 363.8,
       "acum_v": 43,
       "layer": 1,
@@ -11810,7 +11810,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 135,
-      "chrono_n": 687,
+      "chrono_n": 686,
       "canon_score": 200.4,
       "acum_v": 22,
       "layer": 1,
@@ -13512,7 +13512,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 157,
-      "chrono_n": 657,
+      "chrono_n": 656,
       "canon_score": 12.2,
       "acum_v": 0,
       "layer": 2,
@@ -14396,7 +14396,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 173,
-      "chrono_n": 670,
+      "chrono_n": 669,
       "canon_score": 75.5,
       "acum_v": 17,
       "layer": 2,
@@ -14775,7 +14775,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 179,
-      "chrono_n": 671,
+      "chrono_n": 670,
       "canon_score": 46.3,
       "acum_v": 7,
       "layer": 2,
@@ -16994,7 +16994,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 211,
-      "chrono_n": 673,
+      "chrono_n": 672,
       "canon_score": 48.9,
       "acum_v": 7,
       "layer": 2,
@@ -24086,7 +24086,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 319,
-      "chrono_n": 662,
+      "chrono_n": 661,
       "canon_score": 17.4,
       "acum_v": 2,
       "layer": 2,
@@ -24649,7 +24649,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 328,
-      "chrono_n": 674,
+      "chrono_n": 673,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -25934,7 +25934,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 348,
-      "chrono_n": 685,
+      "chrono_n": 684,
       "canon_score": 58.7,
       "acum_v": 2,
       "layer": 2,
@@ -26292,7 +26292,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 354,
-      "chrono_n": 686,
+      "chrono_n": 685,
       "canon_score": 23.4,
       "acum_v": 2,
       "layer": 2,
@@ -26836,7 +26836,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 363,
-      "chrono_n": 682,
+      "chrono_n": 681,
       "canon_score": 25.3,
       "acum_v": 3,
       "layer": 2,
@@ -27020,7 +27020,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 366,
-      "chrono_n": 692,
+      "chrono_n": 691,
       "canon_score": 14.5,
       "acum_v": 1,
       "layer": 2,
@@ -30970,7 +30970,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 428,
-      "chrono_n": 653,
+      "chrono_n": 652,
       "canon_score": 20.3,
       "acum_v": 2,
       "layer": 2,
@@ -31937,7 +31937,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 438,
-      "chrono_n": 655,
+      "chrono_n": 654,
       "canon_score": 2280.2,
       "acum_v": 262,
       "layer": 1,
@@ -32551,7 +32551,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 445,
-      "chrono_n": 666,
+      "chrono_n": 665,
       "canon_score": 1746.4,
       "acum_v": 157,
       "layer": 1,
@@ -33431,7 +33431,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 455,
-      "chrono_n": 652,
+      "chrono_n": 651,
       "canon_score": 1455.1,
       "acum_v": 117,
       "layer": 1,
@@ -33815,7 +33815,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 459,
-      "chrono_n": 651,
+      "chrono_n": 650,
       "canon_score": 1432.1,
       "acum_v": 210,
       "layer": 1,
@@ -33907,7 +33907,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 460,
-      "chrono_n": 659,
+      "chrono_n": 658,
       "canon_score": 1272.9,
       "acum_v": 66,
       "layer": 1,
@@ -34619,7 +34619,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 468,
-      "chrono_n": 658,
+      "chrono_n": 657,
       "canon_score": 1042.4,
       "acum_v": 284,
       "layer": 1,
@@ -34873,7 +34873,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 471,
-      "chrono_n": 656,
+      "chrono_n": 655,
       "canon_score": 1038.1,
       "acum_v": 175,
       "layer": 1,
@@ -35544,7 +35544,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 478,
-      "chrono_n": 660,
+      "chrono_n": 659,
       "canon_score": 832.0,
       "acum_v": 103,
       "layer": 1,
@@ -35701,10 +35701,10 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         },
         {
-          "vid": "q4zRVBV0010",
-          "vtitle": "אל בורות המים",
-          "ch": "Amir Benayoun - Topic",
-          "dur": "3:02",
+          "vid": "aFqHSgB3zLQ",
+          "vtitle": "עמיר בניון אל בורות המים Amir Benayoun",
+          "ch": "nevelasorpr",
+          "dur": "3:32",
           "src": "same_song_performance"
         }
       ]
@@ -35775,37 +35775,37 @@ window.PLAYLIST_DATA = {
           "src": "same_song_performance"
         },
         {
-          "vid": "q4zRVBV0010",
-          "vtitle": "אל בורות המים",
-          "ch": "Amir Benayoun - Topic",
-          "dur": "3:02",
+          "vid": "aFqHSgB3zLQ",
+          "vtitle": "עמיר בניון אל בורות המים Amir Benayoun",
+          "ch": "nevelasorpr",
+          "dur": "3:32",
           "src": "same_song_performance"
         }
       ]
     },
     {
       "n": 481,
-      "chrono_n": 650,
+      "chrono_n": 692,
       "canon_score": 826.2,
       "acum_v": 80,
       "layer": 1,
       "layer_label": "שכבה א': קלאסיקות",
       "blk": "e1",
       "ch_lbl": "",
-      "title": "אל בורות המים [ביצוע: עמיר בניון] (2019)",
+      "title": "אל בורות המים [ביצוע: עמיר בניון]",
       "raw_title": "אל בורות המים",
       "alt_titles": [],
       "ver_idx": 4,
       "ver_total": 4,
-      "year": "2019",
-      "rec_year": "2019",
+      "year": "",
+      "rec_year": "",
       "song_year": "1982",
-      "year_src": "topic_album",
-      "decade": "1990s+",
-      "vid": "q4zRVBV0010",
-      "vtitle": "אל בורות המים",
-      "ch": "Amir Benayoun - Topic",
-      "dur": "3:02",
+      "year_src": "",
+      "decade": "unknown",
+      "vid": "aFqHSgB3zLQ",
+      "vtitle": "עמיר בניון אל בורות המים Amir Benayoun",
+      "ch": "nevelasorpr",
+      "dur": "3:32",
       "tier": "5_cover",
       "tier_label": "5. ביצוע מחודש / קאבר",
       "perf": "עמיר בניון",
@@ -37241,7 +37241,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 498,
-      "chrono_n": 664,
+      "chrono_n": 663,
       "canon_score": 635.5,
       "acum_v": 58,
       "layer": 1,
@@ -39690,7 +39690,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 527,
-      "chrono_n": 681,
+      "chrono_n": 680,
       "canon_score": 504.9,
       "acum_v": 90,
       "layer": 1,
@@ -39952,7 +39952,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 530,
-      "chrono_n": 663,
+      "chrono_n": 662,
       "canon_score": 504.0,
       "acum_v": 58,
       "layer": 1,
@@ -40756,7 +40756,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 539,
-      "chrono_n": 654,
+      "chrono_n": 653,
       "canon_score": 466.0,
       "acum_v": 39,
       "layer": 1,
@@ -41338,7 +41338,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 545,
-      "chrono_n": 667,
+      "chrono_n": 666,
       "canon_score": 450.5,
       "acum_v": 57,
       "layer": 1,
@@ -44145,7 +44145,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 576,
-      "chrono_n": 679,
+      "chrono_n": 678,
       "canon_score": 312.1,
       "acum_v": 52,
       "layer": 1,
@@ -44289,7 +44289,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 578,
-      "chrono_n": 677,
+      "chrono_n": 676,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -44359,7 +44359,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 579,
-      "chrono_n": 665,
+      "chrono_n": 664,
       "canon_score": 297.6,
       "acum_v": 41,
       "layer": 1,
@@ -44513,7 +44513,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 581,
-      "chrono_n": 689,
+      "chrono_n": 688,
       "canon_score": 292.5,
       "acum_v": 32,
       "layer": 1,
@@ -44779,7 +44779,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 584,
-      "chrono_n": 690,
+      "chrono_n": 689,
       "canon_score": 279.6,
       "acum_v": 23,
       "layer": 1,
@@ -45446,7 +45446,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 592,
-      "chrono_n": 661,
+      "chrono_n": 660,
       "canon_score": 266.2,
       "acum_v": 30,
       "layer": 1,
@@ -45612,7 +45612,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 594,
-      "chrono_n": 669,
+      "chrono_n": 668,
       "canon_score": 254.7,
       "acum_v": 31,
       "layer": 1,
@@ -47216,7 +47216,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 613,
-      "chrono_n": 676,
+      "chrono_n": 675,
       "canon_score": 70.0,
       "acum_v": 9,
       "layer": 1,
@@ -49447,7 +49447,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 643,
-      "chrono_n": 683,
+      "chrono_n": 682,
       "canon_score": 42.7,
       "acum_v": 5,
       "layer": 2,
@@ -50975,7 +50975,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 664,
-      "chrono_n": 688,
+      "chrono_n": 687,
       "canon_score": 76.5,
       "acum_v": 16,
       "layer": 2,
@@ -51499,7 +51499,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 671,
-      "chrono_n": 680,
+      "chrono_n": 679,
       "canon_score": 126.7,
       "acum_v": 5,
       "layer": 2,
@@ -51691,7 +51691,7 @@ window.PLAYLIST_DATA = {
     },
     {
       "n": 674,
-      "chrono_n": 675,
+      "chrono_n": 674,
       "canon_score": 6.2,
       "acum_v": 0,
       "layer": 2,
@@ -61063,7 +61063,7 @@ window.PLAYLIST_DATA = {
       "isrc": "FRX201928660",
       "prov": "deezer_isrc",
       "purl": "https://www.deezer.com/track/807917182",
-      "yt_vid": "q4zRVBV0010",
+      "yt_vid": "aFqHSgB3zLQ",
       "arch": false
     },
     {
