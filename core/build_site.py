@@ -795,6 +795,8 @@ def _build_songs_and_archive_payloads(
             arch_obj["orig_title"] = item["original_title"]
         if item.get("original_language"):
             arch_obj["orig_lang"] = item["original_language"]
+        if item.get("display_note"):
+            arch_obj["note"] = item["display_note"]
         archive_songs_js.append(arch_obj)
 
     counts = {

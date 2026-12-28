@@ -2282,6 +2282,7 @@ function renderArchiveTable(skipSync = false) {
             ${archOrigBlockHtml}
           </div>
           ${s.alt_titles && s.alt_titles.length ? `<div class="perf-album">שמות נוספים: ${esc(s.alt_titles.join(", "))}</div>` : ""}
+          ${s.note ? `<div class="perf-album" style="margin-top:3px;">${esc(s.note)}</div>` : ""}
         </td>
         <td class="col-arch-perf">
           ${perfsHtml}
