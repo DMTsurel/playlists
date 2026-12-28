@@ -123,7 +123,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -229,7 +229,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -1863,11 +1863,6 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -2546,11 +2541,6 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
-        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -31481,7 +31471,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -31587,7 +31577,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -31693,7 +31683,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -31800,7 +31790,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -31907,7 +31897,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -32014,7 +32004,7 @@ window.PLAYLIST_DATA = {
         {
           "source": "nli_manuscript",
           "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034270320205171/NLI#$FL92910745"
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033682360205171/NLI#$FL92890676"
         },
         {
           "source": "nli",
@@ -34572,11 +34562,6 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -34680,11 +34665,6 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
-        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -34790,11 +34770,6 @@ window.PLAYLIST_DATA = {
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041430205171/NLI"
@@ -34884,11 +34859,6 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "בתשרי נתן הדקל פרי שחום נחמד",
       "links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034482530205171/NLI#$FL92903184"
-        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -35491,11 +35461,6 @@ window.PLAYLIST_DATA = {
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041330205171/NLI"
@@ -35594,11 +35559,6 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
-        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
@@ -35699,11 +35659,6 @@ window.PLAYLIST_DATA = {
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041330205171/NLI"
@@ -35794,11 +35749,6 @@ window.PLAYLIST_DATA = {
       "co_creators": "",
       "opening_line": "כבר פורחים נרקיסים בשמורות הטבע",
       "links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990034474030205171/NLI#$FL92892964"
-        },
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
