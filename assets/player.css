@@ -1186,11 +1186,6 @@ tr.song-row.active .playing-ind { display: inline; }
   font-size: 11px;
   font-weight: 600;
 }
-.audio-avail-badge {
-  background: rgba(16, 185, 129, 0.14);
-  color: #6ee7b7;
-  border: 1px solid rgba(52, 211, 153, 0.32);
-}
 
 /* Archive Header */
 .arch-header-row {

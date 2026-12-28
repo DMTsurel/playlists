@@ -2277,7 +2277,6 @@ function renderArchiveTable(skipSync = false) {
             <span class="arch-mobile-num">#${idx + 1}</span>
             <span>${titleHtml}</span>
             ${s.year && s.year !== "ללא שנה" ? `<span class="song-year">(${esc(s.year)})</span>` : ""}
-            ${s.has_audio ? `<span class="badge audio-avail-badge">${SVG_ICONS.headphones} הקלטה להאזנה</span>` : ""}
             ${archMusicalSub}
             ${archOrigBlockHtml}
           </div>
