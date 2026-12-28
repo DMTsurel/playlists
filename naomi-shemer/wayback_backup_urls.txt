@@ -1366,7 +1366,6 @@ https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042300205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5882
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491630205171/NLI
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044010205171/NLI
-https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=40272
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990033738640205171/NLI
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045580205171/NLI
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990033737690205171/NLI
