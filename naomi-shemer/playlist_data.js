@@ -54142,11 +54142,11 @@ window.PLAYLIST_DATA = {
       "sources": [
         "nli"
       ],
-      "has_audio": true,
+      "has_audio": false,
       "links": [
         {
-          "source": "nli_audio",
-          "label": "🎧 האזנה להקלטה בספרייה הלאומית",
+          "source": "nli",
+          "label": "הספרייה הלאומית (פשיטה בכפר)",
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002522910205171/NLI"
         },
         {
