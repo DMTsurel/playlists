@@ -501,7 +501,7 @@ function syncPlayButtonUI() {
   }
   const st = ytPlayer.getPlayerState();
   if (st === 1) {
-    if (btn) btn.innerHTML = `${SVG_ICONS.pause} <span>השהה</span>`;
+    if (btn) btn.innerHTML = `${SVG_ICONS.pause} <span>עצור</span>`;
     if (miniBtn) miniBtn.innerHTML = SVG_ICONS.pause;
     if (mainBtn) mainBtn.innerHTML = SVG_ICONS.pause;
     if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing";
