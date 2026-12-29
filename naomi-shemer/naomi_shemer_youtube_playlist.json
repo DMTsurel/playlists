@@ -3,27 +3,27 @@
     "total_songs": 449,
     "matched_songs": 373,
     "dual_performance_songs": 157,
-    "total_playlist_videos": 721,
+    "total_playlist_videos": 725,
     "unmatched_songs": 76,
     "by_tier": {
       "4. ביצוע מקורי": 195,
       "1. אלבום של נעמי שמר": 62,
       "2. אלבום של המבצע המקורי / אוסף רשמי": 230,
       "3. ביצוע של נעמי שמר": 80,
-      "5. ביצוע מחודש / קאבר": 151,
+      "5. ביצוע מחודש / קאבר": 155,
       "3. ביצוע נעמי שמר": 3,
       "6. לא נמצא סרטון תואם": 76
     },
-    "total_videos": 721,
-    "total_playlist_entries": 797,
-    "matched_videos": 721,
+    "total_videos": 725,
+    "total_playlist_entries": 801,
+    "matched_videos": 725,
     "total_catalog_songs": 449,
     "tier_breakdown": {
       "4_original_performance": 195,
       "1_album_naomi": 62,
       "2_album_original": 230,
       "3_naomi_performance": 83,
-      "5_cover": 151,
+      "5_cover": 155,
       "6_not_found": 76
     }
   },
@@ -1472,7 +1472,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 691,
+      "chrono_index": 694,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -3131,7 +3131,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 702,
+      "chrono_index": 705,
       "canonical_score": 1272.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -3749,7 +3749,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 584,
+      "chrono_index": 585,
       "canonical_score": 1049.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -8036,7 +8036,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 683,
+      "chrono_index": 686,
       "canonical_score": 622.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -10410,7 +10410,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 698,
+      "chrono_index": 701,
       "canonical_score": 513.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -11977,7 +11977,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 593,
+      "chrono_index": 594,
       "canonical_score": 466.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -12946,7 +12946,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 673,
+      "chrono_index": 676,
       "canonical_score": 418.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -14317,7 +14317,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 677,
+      "chrono_index": 680,
       "canonical_score": 363.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -18847,7 +18847,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 612,
+      "chrono_index": 613,
       "canonical_score": 238.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -21194,7 +21194,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 694,
+      "chrono_index": 697,
       "canonical_score": 200.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -23965,7 +23965,7 @@
         "score": 840
       },
       "alternative_videos": [],
-      "chrono_index": 661,
+      "chrono_index": 664,
       "canonical_score": 12.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -24038,7 +24038,7 @@
         "score": 1000
       },
       "alternative_videos": [],
-      "chrono_index": 671,
+      "chrono_index": 674,
       "song_year": "1953",
       "recording_year": "",
       "canonical_layer": 2,
@@ -25408,7 +25408,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 675,
+      "chrono_index": 678,
       "canonical_score": 75.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -25964,7 +25964,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 676,
+      "chrono_index": 679,
       "canonical_score": 46.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -27158,7 +27158,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 601,
+      "chrono_index": 602,
       "canonical_score": 198.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -29271,7 +29271,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 678,
+      "chrono_index": 681,
       "canonical_score": 48.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -33594,7 +33594,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 590,
+      "chrono_index": 591,
       "canonical_score": 20.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -33707,7 +33707,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 626,
+      "chrono_index": 627,
       "canonical_score": 25.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -33786,7 +33786,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 717,
+      "chrono_index": 720,
       "canonical_score": 19.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -36084,7 +36084,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 721,
+      "chrono_index": 724,
       "song_year": "",
       "recording_year": "",
       "original_title": "The Octopus",
@@ -39543,7 +39543,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 592,
+      "chrono_index": 593,
       "canonical_score": 155.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -39756,7 +39756,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 666,
+      "chrono_index": 669,
       "canonical_score": 17.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -40040,7 +40040,7 @@
         "tier_label": "4. ביצוע מקורי"
       },
       "alternative_videos": [],
-      "chrono_index": 687,
+      "chrono_index": 690,
       "canonical_score": 25.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -40660,7 +40660,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 679,
+      "chrono_index": 682,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -42322,7 +42322,7 @@
         "performer_detail": "ביצוע ביתי"
       },
       "alternative_videos": [],
-      "chrono_index": 638,
+      "chrono_index": 641,
       "canonical_score": 10.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -42492,7 +42492,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 692,
+      "chrono_index": 695,
       "canonical_score": 58.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -42997,7 +42997,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 693,
+      "chrono_index": 696,
       "canonical_score": 23.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -43314,7 +43314,7 @@
         "score": 1800
       },
       "alternative_videos": [],
-      "chrono_index": 688,
+      "chrono_index": 691,
       "song_year": "1971",
       "recording_year": "",
       "original_title": "אלקע מיט דער בלויער פאראסאלקע",
@@ -43763,7 +43763,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 622,
+      "chrono_index": 623,
       "canonical_score": 107.6,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44014,7 +44014,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 623,
+      "chrono_index": 624,
       "canonical_score": 25.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44088,7 +44088,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 699,
+      "chrono_index": 702,
       "canonical_score": 14.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44584,7 +44584,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 585,
+      "chrono_index": 586,
       "canonical_score": 27.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44680,7 +44680,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 589,
+      "chrono_index": 590,
       "canonical_score": 23.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44802,7 +44802,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 605,
+      "chrono_index": 606,
       "canonical_score": 181.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -44860,7 +44860,7 @@
         "performer_detail": "זמריר המועצה לשיווק פרי הדר"
       },
       "alternative_videos": [],
-      "chrono_index": 716,
+      "chrono_index": 719,
       "canonical_score": 10.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49169,7 +49169,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 586,
+      "chrono_index": 587,
       "canonical_score": 34.1,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49247,7 +49247,7 @@
         "score": 1840
       },
       "alternative_videos": [],
-      "chrono_index": 599,
+      "chrono_index": 600,
       "canonical_score": 26.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49357,7 +49357,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 598,
+      "chrono_index": 599,
       "canonical_score": 88.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49481,7 +49481,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 704,
+      "chrono_index": 707,
       "canonical_score": 104.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49566,7 +49566,7 @@
         "performer_detail": "ליווי קולי: להקת \"אלף שירים ושיר\""
       },
       "alternative_videos": [],
-      "chrono_index": 608,
+      "chrono_index": 609,
       "canonical_score": 144.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49645,7 +49645,7 @@
         "performer_detail": "דקלום · מוזיקה: רמי הראל"
       },
       "alternative_videos": [],
-      "chrono_index": 607,
+      "chrono_index": 608,
       "canonical_score": 31.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49767,7 +49767,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 613,
+      "chrono_index": 614,
       "canonical_score": 178.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49838,7 +49838,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 620,
+      "chrono_index": 621,
       "canonical_score": 15.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -49918,7 +49918,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 643,
+      "chrono_index": 646,
       "canonical_score": 10.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -50012,7 +50012,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 657,
+      "chrono_index": 660,
       "canonical_score": 20.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -50717,7 +50717,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 595,
+      "chrono_index": 596,
       "canonical_score": 2941.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -51396,7 +51396,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 587,
+      "chrono_index": 588,
       "canonical_score": 2941.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -51784,7 +51784,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 616,
+      "chrono_index": 617,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -51965,7 +51965,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 652,
+      "chrono_index": 655,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -52146,7 +52146,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 659,
+      "chrono_index": 662,
       "canonical_score": 2280.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -52631,7 +52631,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 617,
+      "chrono_index": 618,
       "canonical_score": 1797.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -53269,7 +53269,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 670,
+      "chrono_index": 673,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -53669,7 +53669,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 618,
+      "chrono_index": 619,
       "canonical_score": 1682.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -53827,7 +53827,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 610,
+      "chrono_index": 611,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -54003,7 +54003,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 627,
+      "chrono_index": 628,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -54161,7 +54161,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 648,
+      "chrono_index": 651,
       "canonical_score": 1601.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -54656,7 +54656,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 654,
+      "chrono_index": 657,
       "canonical_score": 1455.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -54809,7 +54809,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 656,
+      "chrono_index": 659,
       "canonical_score": 1455.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
@@ -55368,7 +55368,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 603,
+      "chrono_index": 604,
       "canonical_score": 1432.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -55542,7 +55542,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 655,
+      "chrono_index": 658,
       "canonical_score": 1432.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -55667,7 +55667,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 663,
+      "chrono_index": 666,
       "canonical_score": 1272.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -56963,7 +56963,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 662,
+      "chrono_index": 665,
       "canonical_score": 1042.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -57114,7 +57114,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 703,
+      "chrono_index": 706,
       "canonical_score": 1038.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -57266,7 +57266,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 632,
+      "chrono_index": 635,
       "canonical_score": 1038.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -57418,7 +57418,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 660,
+      "chrono_index": 663,
       "canonical_score": 1038.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
@@ -57926,7 +57926,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 594,
+      "chrono_index": 595,
       "canonical_score": 847.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -58083,7 +58083,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 639,
+      "chrono_index": 642,
       "canonical_score": 847.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -58581,7 +58581,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 664,
+      "chrono_index": 667,
       "canonical_score": 832.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -58858,7 +58858,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 647,
+      "chrono_index": 650,
       "canonical_score": 826.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -59001,7 +59001,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 700,
+      "chrono_index": 703,
       "canonical_score": 826.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -59107,7 +59107,7 @@
         "score": 1000
       },
       "alternative_videos": [],
-      "chrono_index": 701,
+      "chrono_index": 704,
       "canonical_score": 826.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -60493,7 +60493,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 646,
+      "chrono_index": 649,
       "canonical_score": 710.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -60920,7 +60920,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 591,
+      "chrono_index": 592,
       "canonical_score": 701.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -61779,7 +61779,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 668,
+      "chrono_index": 671,
       "canonical_score": 635.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -64210,7 +64210,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 645,
+      "chrono_index": 648,
       "canonical_score": 601.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -64521,7 +64521,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 637,
+      "chrono_index": 640,
       "canonical_score": 594.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -64944,7 +64944,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 609,
+      "chrono_index": 610,
       "canonical_score": 563.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -65563,7 +65563,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 651,
+      "chrono_index": 654,
       "canonical_score": 513.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66152,7 +66152,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 686,
+      "chrono_index": 689,
       "canonical_score": 504.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66323,7 +66323,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 630,
+      "chrono_index": 633,
       "canonical_score": 504.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66460,7 +66460,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 649,
+      "chrono_index": 652,
       "canonical_score": 504.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66622,7 +66622,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 667,
+      "chrono_index": 670,
       "canonical_score": 504.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -66959,7 +66959,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 636,
+      "chrono_index": 639,
       "canonical_score": 497.8,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -67258,7 +67258,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 611,
+      "chrono_index": 612,
       "canonical_score": 489.9,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -67910,7 +67910,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 641,
+      "chrono_index": 644,
       "canonical_score": 466.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -68054,7 +68054,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 658,
+      "chrono_index": 661,
       "canonical_score": 466.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -69012,7 +69012,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 644,
+      "chrono_index": 647,
       "canonical_score": 450.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -69204,7 +69204,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 672,
+      "chrono_index": 675,
       "canonical_score": 450.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -70934,7 +70934,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 629,
+      "chrono_index": 632,
       "canonical_score": 417.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -71203,7 +71203,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 640,
+      "chrono_index": 643,
       "canonical_score": 417.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -71610,7 +71610,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 633,
+      "chrono_index": 636,
       "canonical_score": 409.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -72000,7 +72000,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 635,
+      "chrono_index": 638,
       "canonical_score": 375.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -74572,7 +74572,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 684,
+      "chrono_index": 687,
       "canonical_score": 312.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -74823,7 +74823,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 682,
+      "chrono_index": 685,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -74949,7 +74949,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 669,
+      "chrono_index": 672,
       "canonical_score": 297.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -75254,7 +75254,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 696,
+      "chrono_index": 699,
       "canonical_score": 292.5,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -75722,7 +75722,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 697,
+      "chrono_index": 700,
       "canonical_score": 279.6,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -75821,7 +75821,7 @@
         "score": 1000
       },
       "alternative_videos": [],
-      "chrono_index": 689,
+      "chrono_index": 692,
       "canonical_score": 276.1,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -76977,7 +76977,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 653,
+      "chrono_index": 656,
       "canonical_score": 266.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
@@ -77106,7 +77106,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 665,
+      "chrono_index": 668,
       "canonical_score": 266.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': הקלאסיקות הגדולות",
@@ -77416,7 +77416,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 674,
+      "chrono_index": 677,
       "canonical_score": 254.7,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -78250,7 +78250,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 642,
+      "chrono_index": 645,
       "canonical_score": 238.3,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -80040,7 +80040,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 681,
+      "chrono_index": 684,
       "canonical_score": 70.0,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -80862,7 +80862,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 602,
+      "chrono_index": 603,
       "canonical_score": 198.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -80986,7 +80986,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 600,
+      "chrono_index": 601,
       "canonical_score": 198.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -81951,7 +81951,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 628,
+      "chrono_index": 631,
       "canonical_score": 125.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -83452,7 +83452,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 690,
+      "chrono_index": 693,
       "canonical_score": 42.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -84237,7 +84237,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 624,
+      "chrono_index": 625,
       "canonical_score": 27.4,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -84331,7 +84331,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 625,
+      "chrono_index": 626,
       "canonical_score": 23.8,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -84452,7 +84452,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 705,
+      "chrono_index": 708,
       "canonical_score": 181.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -85827,7 +85827,7 @@
           "source": "direct_alternative"
         }
       ],
-      "chrono_index": 695,
+      "chrono_index": 698,
       "canonical_score": 76.5,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -85951,7 +85951,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 634,
+      "chrono_index": 637,
       "canonical_score": 108.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86205,7 +86205,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 588,
+      "chrono_index": 589,
       "canonical_score": 71.3,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86316,7 +86316,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 596,
+      "chrono_index": 597,
       "canonical_score": 155.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86627,7 +86627,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 685,
+      "chrono_index": 688,
       "canonical_score": 126.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86866,7 +86866,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 680,
+      "chrono_index": 683,
       "canonical_score": 6.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -86991,7 +86991,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 631,
+      "chrono_index": 634,
       "canonical_score": 137.7,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -87792,7 +87792,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 597,
+      "chrono_index": 598,
       "canonical_score": 104.2,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -88234,7 +88234,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 606,
+      "chrono_index": 607,
       "canonical_score": 629.2,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -88306,7 +88306,7 @@
           "source": "same_song_performance"
         }
       ],
-      "chrono_index": 650,
+      "chrono_index": 653,
       "canonical_score": 15.0,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -88530,7 +88530,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 706,
+      "chrono_index": 709,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -88642,7 +88642,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 707,
+      "chrono_index": 710,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -88754,7 +88754,7 @@
         "performer_detail": "החתול שמיל"
       },
       "alternative_videos": [],
-      "chrono_index": 715,
+      "chrono_index": 718,
       "canonical_score": 151.9,
       "canonical_layer": 2,
       "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
@@ -88809,7 +88809,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 708,
+      "chrono_index": 711,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89194,7 +89194,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 709,
+      "chrono_index": 712,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89249,7 +89249,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 604,
+      "chrono_index": 605,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89313,7 +89313,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 615
+      "chrono_index": 616
     },
     {
       "alt_titles": [],
@@ -89371,7 +89371,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 714
+      "chrono_index": 717
     },
     {
       "alt_titles": [],
@@ -89429,7 +89429,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 614
+      "chrono_index": 615
     },
     {
       "alt_titles": [],
@@ -89485,7 +89485,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 621
+      "chrono_index": 622
     },
     {
       "index": 714,
@@ -89531,7 +89531,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 619,
+      "chrono_index": 620,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89586,7 +89586,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 710,
+      "chrono_index": 713,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89641,7 +89641,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 711,
+      "chrono_index": 714,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89696,7 +89696,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 712,
+      "chrono_index": 715,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89751,7 +89751,7 @@
         "score": 1500
       },
       "alternative_videos": [],
-      "chrono_index": 713,
+      "chrono_index": 716,
       "canonical_score": 1746.4,
       "canonical_layer": 1,
       "canonical_layer_label": "שכבה א': קלאסיקות",
@@ -89809,7 +89809,7 @@
       "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
       "ver_idx": 1,
       "ver_total": 1,
-      "chrono_index": 718
+      "chrono_index": 721
     },
     {
       "index": 720,
@@ -89860,7 +89860,7 @@
       "song_year": "",
       "recording_year": "",
       "year_source": "",
-      "chrono_index": 719
+      "chrono_index": 722
     },
     {
       "index": 721,
@@ -89911,10 +89911,202 @@
       "song_year": "",
       "recording_year": "",
       "year_source": "",
-      "chrono_index": 720
+      "chrono_index": 723
     },
     {
       "index": 722,
+      "title": "נעמי שמר - הקלטות נדירות (מספריית קול ישראל)",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1993",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [],
+      "role_category": "other",
+      "role_label_heb": "אוסף הקלטות ארכיון (הד ארצי / קול ישראל)",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [
+        "נעמי שמר ואמנים שונים"
+      ],
+      "catalog_albums": [],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "Zq1LsQ6jFXA",
+        "url": "https://www.youtube.com/watch?v=Zq1LsQ6jFXA",
+        "video_title": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive - נעמי שמר הקלטות נדירות 1993",
+        "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+        "duration": "1:14:51",
+        "description": "אלבום האוסף 'נעמי שמר - הקלטות נדירות' (הד ארצי, 1993) מספריית קול ישראל, 25 שירים.",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "נעמי שמר ואמנים שונים",
+        "performer_detail": "25 הקלטות נדירות מספריית קול ישראל (1993)",
+        "matched_album": "",
+        "score": 1000
+      },
+      "alternative_videos": [],
+      "canonical_score": 0,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "1993",
+      "recording_year": "1993",
+      "year_source": "video_description",
+      "chrono_index": 584
+    },
+    {
+      "index": 723,
+      "title": "נעמי שמר וחברים - שירים נדירים",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [],
+      "role_category": "other",
+      "role_label_heb": "לקט ביצועי ארכיון נדירים",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [
+        "נעמי שמר, אושיק לוי, חנן יובל, נורית גלרון, שלומית אהרון, יהודית רביץ וצילה דגן"
+      ],
+      "catalog_albums": [],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "si7eByK-wB8",
+        "url": "https://www.youtube.com/watch?v=si7eByK-wB8",
+        "video_title": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive - נעמי שמר וחברים - שירים נדירים",
+        "channel": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
+        "duration": "27:46",
+        "description": "לקט 10 ביצועים נדירים לשירי נעמי שמר מתוך אוצרות הארכיון (עשור נעים, ימי הענבים, גדי אחד, אצלנו בחצר, שנינו מאותו הכפר, אמצע התמוז, מותי בא לי פתע, בכל שנה בסתיו גיורא, האם השלישית, אסוף את המעשים).",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "נעמי שמר, אושיק לוי, חנן יובל, נורית גלרון, שלומית אהרון, יהודית רביץ וצילה דגן",
+        "performer_detail": "לקט 10 ביצועי ארכיון נדירים",
+        "matched_album": "",
+        "score": 1000
+      },
+      "alternative_videos": [],
+      "canonical_score": 0,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "",
+      "recording_year": "",
+      "year_source": "",
+      "chrono_index": 725
+    },
+    {
+      "index": 724,
+      "title": "כך היה - ראיון על הספר \"מדרש נעמי\"",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "2009",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [],
+      "role_category": "other",
+      "role_label_heb": "תוכנית טלוויזיה על יצירתה של נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [
+        "אברהם זיגמן, ללי שמר ויגאל רביד"
+      ],
+      "catalog_albums": [],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "2P6ZjdlrAdk",
+        "url": "https://www.youtube.com/watch?v=2P6ZjdlrAdk",
+        "video_title": "ראיון על הספר \"מדרש נעמי\" בתוכנית \"כך היה\" בהגשת יגאל רביד (2009)",
+        "channel": "2121Archive",
+        "duration": "59:15",
+        "description": "ראיון עם אברהם זיגמן (מחבר הספר \"מדרש נעמי\") וללי שמר בתוכנית \"כך היה\" בהגשת יגאל רביד, על המקורות היהודיים בשירת נעמי שמר, מלווה בקטעי ארכיון.",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "אברהם זיגמן, ללי שמר ויגאל רביד",
+        "performer_detail": "הערוץ הראשון (2009), כולל קטעי ארכיון",
+        "matched_album": "",
+        "score": 1000
+      },
+      "alternative_videos": [],
+      "canonical_score": 0,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "2009",
+      "recording_year": "2009",
+      "year_source": "video_description",
+      "chrono_index": 629
+    },
+    {
+      "index": 725,
+      "title": "חיילים יצאו לזמר - מופע משירי נעמי שמר (צוותא)",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "2010",
+      "album_group": "תוכניות טלוויזיה ומופעים מלאים",
+      "album_track_number": "",
+      "roles": [],
+      "role_category": "other",
+      "role_label_heb": "מופע מחווה משירי הלהקות הצבאיות של נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [],
+      "notes": "",
+      "sources": [
+        "youtube"
+      ],
+      "catalog_performers": [
+        "שולה חן, אופירה גלוסקא, דודו זכאי, מיכל טל, רונית אופיר ולהקת הנח\"ל"
+      ],
+      "catalog_albums": [],
+      "tier": "5_cover",
+      "tier_label": "5. ביצוע מחודש / קאבר",
+      "selected_video": {
+        "video_id": "KlNMKmj6x1I",
+        "url": "https://www.youtube.com/watch?v=KlNMKmj6x1I",
+        "video_title": "חיילים יצאו לַזמר | מופע משירי נעמי שמר",
+        "channel": "2121Archive",
+        "duration": "1:36:01",
+        "description": "חלק ראשון בסדרת המופעים משירי נעמי שמר בעריכת אברהם זיגמן בצוותא (5.1.2010), מוקדש לשירי הלהקות הצבאיות.",
+        "tier": "5_cover",
+        "tier_label": "5. ביצוע מחודש / קאבר",
+        "matched_performer": "שולה חן, אופירה גלוסקא, דודו זכאי, מיכל טל, רונית אופיר ולהקת הנח\"ל",
+        "performer_detail": "צוותא תל-אביב (5.1.2010), עריכה: אברהם זיגמן, הנחיה: דרור קרן",
+        "matched_album": "",
+        "score": 1000
+      },
+      "alternative_videos": [],
+      "canonical_score": 0,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "ver_idx": 1,
+      "ver_total": 1,
+      "song_year": "2010",
+      "recording_year": "2010",
+      "year_source": "video_description",
+      "chrono_index": 630
+    },
+    {
+      "index": 726,
       "title": "מקהלת ילדי החייל",
       "alt_titles": [
         "מקהלת ילדי החיל"
@@ -89954,12 +90146,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 726,
       "song_year": "1967",
       "recording_year": ""
     },
     {
-      "index": 723,
+      "index": 727,
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "opening_line": "",
@@ -89996,14 +90188,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 727,
       "song_year": "1967",
       "recording_year": "",
       "original_title": "",
       "original_language": "בוכרית"
     },
     {
-      "index": 724,
+      "index": 728,
       "title": "שם חם ויפת",
       "alt_titles": [],
       "opening_line": "נעים מאוד שמי שם ושמי הוא חם",
@@ -90060,12 +90252,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 728,
       "song_year": "1971",
       "recording_year": ""
     },
     {
-      "index": 725,
+      "index": 729,
       "title": "א\"ב של הבריאות",
       "alt_titles": [],
       "opening_line": "",
@@ -90097,12 +90289,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 729,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 726,
+      "index": 730,
       "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
       "alt_titles": [
         "אוי דארטן... איבער דעם וואסערל"
@@ -90139,14 +90331,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 730,
       "song_year": "",
       "recording_year": "",
       "original_title": "אוי דארטן, איבער דעם וואסערל",
       "original_language": "יידיש"
     },
     {
-      "index": 727,
+      "index": 731,
       "title": "אופרטה",
       "alt_titles": [
         "אותלו ודסדמונה"
@@ -90178,13 +90370,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 731,
       "song_year": "1964",
       "recording_year": "",
       "musical": "ההצגה \"שייקספיר איננו\""
     },
     {
-      "index": 728,
+      "index": 732,
       "title": "אחד אפס",
       "alt_titles": [],
       "opening_line": "",
@@ -90214,12 +90406,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 732,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 729,
+      "index": 733,
       "title": "אחרי השיעורים",
       "alt_titles": [],
       "opening_line": "אחרי השיעורים רכבת ארכה",
@@ -90254,14 +90446,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 733,
       "song_year": "",
       "recording_year": "",
       "original_title": "En sortant de l'école",
       "original_language": "צרפתית"
     },
     {
-      "index": 730,
+      "index": 734,
       "title": "אל הכפר",
       "alt_titles": [],
       "opening_line": "",
@@ -90292,12 +90484,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 734,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 731,
+      "index": 735,
       "title": "אשכבה",
       "alt_titles": [],
       "opening_line": "",
@@ -90329,12 +90521,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 735,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 732,
+      "index": 736,
       "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
       "alt_titles": [],
       "opening_line": "",
@@ -90369,12 +90561,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 736,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 733,
+      "index": 737,
       "title": "בואה נא",
       "alt_titles": [],
       "opening_line": "שוב נצעד יד ביד לא תלך דודי",
@@ -90419,7 +90611,7 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 737,
       "song_year": "1955",
       "recording_year": "",
       "original_title": "Take My Love",
@@ -90427,7 +90619,7 @@
       "display_note": "הקלטת שמשון בר-נוי בספרייה הלאומית היא באנגלית (Take My Love); לא נמצאה הקלטה זמינה של הנוסח העברי"
     },
     {
-      "index": 734,
+      "index": 738,
       "title": "בוקר בגן",
       "alt_titles": [],
       "opening_line": "",
@@ -90457,12 +90649,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 738,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 735,
+      "index": 739,
       "title": "בים בם בום",
       "alt_titles": [],
       "opening_line": "",
@@ -90504,12 +90696,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 739,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 736,
+      "index": 740,
       "title": "בירח שבט",
       "alt_titles": [],
       "opening_line": "בירח שבט שמזלו הוא דלי",
@@ -90547,12 +90739,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 740,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 737,
+      "index": 741,
       "title": "בכל דור ודור",
       "alt_titles": [],
       "opening_line": "",
@@ -90584,12 +90776,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 741,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 738,
+      "index": 742,
       "title": "בלוז ללויה",
       "alt_titles": [],
       "opening_line": "עצר את על השעונים ואת הטלפון נתק",
@@ -90624,7 +90816,7 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 742,
       "song_year": "1995",
       "recording_year": "",
       "original_title": "Funeral Blues (Stop All the Clocks)",
@@ -90632,7 +90824,7 @@
       "display_note": "תרגום שיר ללא לחן (Funeral Blues, פורסם במדור \"תרבות וספרות\")"
     },
     {
-      "index": 739,
+      "index": 743,
       "title": "בקול הזה",
       "alt_titles": [],
       "opening_line": "",
@@ -90665,12 +90857,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 743,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 740,
+      "index": 744,
       "title": "ברחוב בתל-אביב",
       "alt_titles": [],
       "opening_line": "",
@@ -90700,12 +90892,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 744,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 741,
+      "index": 745,
       "title": "ברכת הפרדה לנחל עז",
       "alt_titles": [],
       "opening_line": "שירה של חג עודה פועמת",
@@ -90742,12 +90934,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 745,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 742,
+      "index": 746,
       "title": "דבורת הדבש",
       "alt_titles": [],
       "opening_line": "דבורת הדבש היא גם מלכה וגם פועלת",
@@ -90784,12 +90976,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 746,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 743,
+      "index": 747,
       "title": "האדון אופה",
       "alt_titles": [
         "אדון אופה"
@@ -90824,12 +91016,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 747,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 744,
+      "index": 748,
       "title": "הבובה הצטננה",
       "alt_titles": [],
       "opening_line": "",
@@ -90864,12 +91056,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 748,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 745,
+      "index": 749,
       "title": "הד",
       "alt_titles": [
         "זכר אזכר מעברים נצבו הרים כנד"
@@ -90903,12 +91095,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 749,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 746,
+      "index": 750,
       "title": "הולדת השיר",
       "alt_titles": [],
       "opening_line": "",
@@ -90938,12 +91130,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 750,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 747,
+      "index": 751,
       "title": "היה היה פעם מלך",
       "alt_titles": [
         "הנה היה פעם מלך",
@@ -90994,7 +91186,7 @@
       "display_note": "מתוך התוכנית \"עוד חוזר הניגון מס' 40\" (1976, בביצוע יהורם גאון). ברשומת הספרייה הלאומית הלחן קוטלג תחת פרנץ שוברט, אך שוברט לא הלחין טקסט זה וזהות המלחין לא אומתה בהאזנה"
     },
     {
-      "index": 748,
+      "index": 752,
       "title": "הלילה השנים עשר",
       "alt_titles": [],
       "opening_line": "",
@@ -91027,12 +91219,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 752,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 749,
+      "index": 753,
       "title": "הנחל זורם",
       "alt_titles": [],
       "opening_line": "",
@@ -91067,12 +91259,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 753,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 750,
+      "index": 754,
       "title": "העולם העגול",
       "alt_titles": [
         "העולם עגול",
@@ -91105,12 +91297,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 754,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 751,
+      "index": 755,
       "title": "העסקן",
       "alt_titles": [],
       "opening_line": "הוא אמר לי בואי נערוך חוג בית יחד",
@@ -91142,12 +91334,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 755,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 752,
+      "index": 756,
       "title": "וריאציות על קורל",
       "alt_titles": [],
       "opening_line": "",
@@ -91180,12 +91372,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 756,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 753,
+      "index": 757,
       "title": "זמר עם",
       "alt_titles": [],
       "opening_line": "",
@@ -91215,12 +91407,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 757,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 754,
+      "index": 758,
       "title": "זמרת האש",
       "alt_titles": [],
       "opening_line": "",
@@ -91252,12 +91444,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 758,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 755,
+      "index": 759,
       "title": "חופש",
       "alt_titles": [],
       "opening_line": "",
@@ -91290,12 +91482,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 759,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 756,
+      "index": 760,
       "title": "כחול ים המים, ימך אילת כפליים",
       "alt_titles": [],
       "opening_line": "כחול ים המים ימך אילת כפליים",
@@ -91326,12 +91518,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 760,
       "song_year": "1947",
       "recording_year": ""
     },
     {
-      "index": 757,
+      "index": 761,
       "title": "כל דבר פריו נותן",
       "alt_titles": [
         "כל דבר נותן פריו",
@@ -91375,13 +91567,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 761,
       "song_year": "1962",
       "recording_year": "",
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 758,
+      "index": 762,
       "title": "לשנה הבאה בירושלים",
       "alt_titles": [],
       "opening_line": "",
@@ -91418,13 +91610,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 762,
       "song_year": "1970",
       "recording_year": "",
       "year_source": "manual_verified"
     },
     {
-      "index": 759,
+      "index": 763,
       "title": "מדינת נדמה לי",
       "alt_titles": [
         "וכששרו איזה פלא על המון במות בידור"
@@ -91459,13 +91651,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 763,
       "song_year": "1958",
       "recording_year": "",
       "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
     },
     {
-      "index": 760,
+      "index": 764,
       "title": "מטריות שרבורג",
       "alt_titles": [],
       "opening_line": "",
@@ -91501,14 +91693,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 764,
       "song_year": "",
       "recording_year": "",
       "original_title": "Je ne pourrai jamais vivre sans toi (I Will Wait for You)",
       "original_language": "צרפתית"
     },
     {
-      "index": 761,
+      "index": 765,
       "title": "מכתב אל איש צבא המצולם מגבו",
       "alt_titles": [],
       "opening_line": "שלום גב אמרתי אל לבי",
@@ -91543,12 +91735,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 765,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 762,
+      "index": 766,
       "title": "מקי הסכינאי",
       "alt_titles": [
         "מקי סכינאי",
@@ -91598,7 +91790,7 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 766,
       "song_year": "",
       "recording_year": "",
       "original_title": "Die Moritat von Mackie Messer",
@@ -91606,7 +91798,7 @@
       "display_note": "ייחוס התרגום לנעמי שמר אינו ודאי (מופיע ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). התרגום המוכר בעברית הוא של אברהם שלונסקי"
     },
     {
-      "index": 763,
+      "index": 767,
       "title": "מרק של שום",
       "alt_titles": [],
       "opening_line": "",
@@ -91643,14 +91835,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 767,
       "song_year": "1970",
       "recording_year": "",
       "original_title": "קארטאפל זופ מיט שוואמען",
       "original_language": "יידיש"
     },
     {
-      "index": 764,
+      "index": 768,
       "title": "משחק",
       "alt_titles": [],
       "opening_line": "",
@@ -91680,12 +91872,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 768,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 765,
+      "index": 769,
       "title": "ניר מה לבן",
       "alt_titles": [
         "ניר מה לבן הוא ודיו מה שחורה",
@@ -91735,14 +91927,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 769,
       "song_year": "",
       "recording_year": "",
       "original_title": "פאפיר איז דאך ווייס",
       "original_language": "יידיש"
     },
     {
-      "index": 766,
+      "index": 770,
       "title": "סביבון סב סב",
       "alt_titles": [
         "באנו חושך לגרש",
@@ -91800,10 +91992,11 @@
       "acum_versions_count": 497,
       "song_year": "",
       "recording_year": "",
-      "display_note": "מחרוזת שירי חנוכה בהשתתפות נעמי שמר כמבצעת בלבד (לא נכתבה ולא הולחנה על ידה)"
+      "display_note": "מחרוזת שירי חנוכה בהשתתפות נעמי שמר כמבצעת בלבד (לא נכתבה ולא הולחנה על ידה)",
+      "chrono_index": 770
     },
     {
-      "index": 767,
+      "index": 771,
       "title": "סוסון קטן",
       "alt_titles": [],
       "opening_line": "ידע ידעתי סוסון קטן",
@@ -91833,12 +92026,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 771,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 768,
+      "index": 772,
       "title": "סופת ליל חורף",
       "alt_titles": [],
       "opening_line": "",
@@ -91870,12 +92063,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 772,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 769,
+      "index": 773,
       "title": "סטניסלא",
       "alt_titles": [],
       "opening_line": "אין מקום לשחוק ואין מקום גם לבני",
@@ -91910,14 +92103,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 773,
       "song_year": "",
       "recording_year": "",
       "original_title": "Stanislas",
       "original_language": "צרפתית"
     },
     {
-      "index": 770,
+      "index": 774,
       "title": "על החכה",
       "alt_titles": [],
       "opening_line": "ענן שחור שט בשמים",
@@ -91949,12 +92142,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 774,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 771,
+      "index": 775,
       "title": "עת דודים",
       "alt_titles": [
         "כף עת דודים וחן באה סוף סוף"
@@ -91995,13 +92188,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 775,
       "song_year": "1956",
       "recording_year": "",
       "musical": "המחזמר \"חמש חמש\""
     },
     {
-      "index": 772,
+      "index": 776,
       "title": "פורה ומעכה",
       "alt_titles": [],
       "opening_line": "תאנה חנטה פגיה והפתי משתגע",
@@ -92032,12 +92225,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 776,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 773,
+      "index": 777,
       "title": "פלאי פלאים",
       "alt_titles": [
         "פלאי פלאים נבקע ענן טיפות טיפות"
@@ -92071,12 +92264,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 777,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 774,
+      "index": 778,
       "title": "פלוגת יסמין",
       "alt_titles": [],
       "opening_line": "פלוגת יסמין עוטפת חקי",
@@ -92134,12 +92327,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 778,
       "song_year": "2000",
       "recording_year": ""
     },
     {
-      "index": 775,
+      "index": 779,
       "title": "פרולוג",
       "alt_titles": [],
       "opening_line": "",
@@ -92183,7 +92376,7 @@
       "tier_label": "6. לא נמצא סרטון תואם"
     },
     {
-      "index": 776,
+      "index": 780,
       "title": "פרשת וינשל",
       "alt_titles": [],
       "opening_line": "",
@@ -92213,13 +92406,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 780,
       "song_year": "1979",
       "recording_year": "",
       "year_source": "manual_verified"
     },
     {
-      "index": 777,
+      "index": 781,
       "title": "ציפורים נודדות",
       "alt_titles": [],
       "opening_line": "",
@@ -92252,12 +92445,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 781,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 778,
+      "index": 782,
       "title": "צפון",
       "alt_titles": [],
       "opening_line": "",
@@ -92288,12 +92481,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 782,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 779,
+      "index": 783,
       "title": "צרות נהדרות",
       "alt_titles": [
         "אוי איך שאני בצרות"
@@ -92333,13 +92526,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 783,
       "song_year": "1990",
       "recording_year": "",
       "year_source": "manual_verified"
     },
     {
-      "index": 780,
+      "index": 784,
       "title": "קומה אחא סבה סב",
       "alt_titles": [],
       "opening_line": "",
@@ -92369,12 +92562,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 784,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 781,
+      "index": 785,
       "title": "רביעייה",
       "alt_titles": [
         "קוארטט",
@@ -92411,12 +92604,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 785,
       "song_year": "1963",
       "recording_year": ""
     },
     {
-      "index": 782,
+      "index": 786,
       "title": "שבעים שנה לדבר",
       "alt_titles": [],
       "opening_line": "",
@@ -92446,12 +92639,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 786,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 783,
+      "index": 787,
       "title": "שיח נקבות",
       "alt_titles": [],
       "opening_line": "שלי איננו מציאה גדולה אולי להיפך",
@@ -92481,12 +92674,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 787,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 784,
+      "index": 788,
       "title": "שיר אקטואלי",
       "alt_titles": [],
       "opening_line": "",
@@ -92518,12 +92711,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 788,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 785,
+      "index": 789,
       "title": "שיר הכלולות",
       "alt_titles": [],
       "opening_line": "קול דודים וקול כלות קול כנור ומקהלות",
@@ -92553,12 +92746,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 789,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 786,
+      "index": 790,
       "title": "שיר הפעמון",
       "alt_titles": [
         "כבר שש כבר בוקר כבר אור אפור"
@@ -92593,13 +92786,13 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 790,
       "song_year": "1962",
       "recording_year": "",
       "musical": "המחזמר \"כיצד שוברים חמסין\""
     },
     {
-      "index": 787,
+      "index": 791,
       "title": "שיר הרועה",
       "alt_titles": [],
       "opening_line": "היה היה רועה ואפילו עז לא היתה לו",
@@ -92631,12 +92824,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 791,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 788,
+      "index": 792,
       "title": "שיר חדש",
       "alt_titles": [],
       "opening_line": "שירו להשם שיר חדש",
@@ -92666,12 +92859,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 792,
       "song_year": "1985",
       "recording_year": ""
     },
     {
-      "index": 789,
+      "index": 793,
       "title": "שיר חוק חינוך חובה",
       "alt_titles": [
         "וביום הראשון בבוקר כשהשמש תצחק טובה"
@@ -92705,12 +92898,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 793,
       "song_year": "1975",
       "recording_year": ""
     },
     {
-      "index": 790,
+      "index": 794,
       "title": "שיר לא רציני יצאתי לדרכי",
       "alt_titles": [
         "שיר לא רציני",
@@ -92744,12 +92937,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 794,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 791,
+      "index": 795,
       "title": "שיר לגפן",
       "alt_titles": [],
       "opening_line": "",
@@ -92780,12 +92973,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 795,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 792,
+      "index": 796,
       "title": "שיר לנטשה",
       "alt_titles": [],
       "opening_line": "דו דה זאת נטשה חמודה רה רה ילדתי התעוררה",
@@ -92820,12 +93013,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 796,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 793,
+      "index": 797,
       "title": "שיר על כפר בדרום",
       "alt_titles": [
         "שממה וחוחים ושמים שממה ומישור"
@@ -92863,12 +93056,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 797,
       "song_year": "1957",
       "recording_year": ""
     },
     {
-      "index": 794,
+      "index": 798,
       "title": "שירו לי שירו לי הוי כלי זמר ולי נגון",
       "alt_titles": [
         "דער נייער שער",
@@ -92908,14 +93101,14 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 798,
       "song_year": "",
       "recording_year": "",
       "original_title": "דער נייער שער",
       "original_language": "יידיש"
     },
     {
-      "index": 795,
+      "index": 799,
       "title": "שלום אידה נודל",
       "alt_titles": [],
       "opening_line": "נולדנו באותה שנה ולאותו העם",
@@ -92960,12 +93153,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 799,
       "song_year": "1979",
       "recording_year": ""
     },
     {
-      "index": 796,
+      "index": 800,
       "title": "שלוש פעמים איל",
       "alt_titles": [],
       "opening_line": "",
@@ -92995,12 +93188,12 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 800,
       "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 797,
+      "index": 801,
       "title": "שמות המקומות",
       "alt_titles": [
         "שמותיהם של מקומות"
@@ -93037,7 +93230,7 @@
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
+      "chrono_index": 801,
       "song_year": "1979",
       "recording_year": "",
       "original_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
