@@ -1336,17 +1336,18 @@ function buildOrigLinkOrTagHtml(s, opts = {}) {
   const langAlreadyShown = Boolean(opts.langAlreadyShown);
   const showLang = Boolean(lang && !langAlreadyShown);
   const hasSearchQ = Boolean(opts.hasSearchQ && opts.rawInput);
+  const isLtrTitle = /^[A-Za-zÀ-ÖØ-öø-ÿ\u0370-\u03ff]/.test(title);
   const titleHtml = title
-    ? `<bdi dir="auto">${hasSearchQ ? highlightText(title, opts.rawInput) : esc(title)}</bdi>`
+    ? `<bdi dir="${isLtrTitle ? "ltr" : "auto"}">${hasSearchQ ? highlightText(title, opts.rawInput) : esc(title)}</bdi>`
     : "";
   if (orig) {
     const fullLabel = formatOrigLangLabel(orig.label);
     const stopAttr = opts.stopProp ? 'onclick="event.stopPropagation()"' : "";
     let inner = titleHtml || esc(fullLabel);
     if (showLang && titleHtml) {
-      inner = `${esc(lang)}: ${titleHtml}`;
+      inner = `<span>${esc(lang)} ·</span> ${titleHtml}`;
     } else if (showLang && !titleHtml) {
-      inner = `${esc(lang)} · ${esc(fullLabel)}`;
+      inner = `<span>${esc(lang)} ·</span> <span>${esc(fullLabel)}</span>`;
     }
     return `<a class="arch-pill orig-lang-pill" href="${esc(orig.url)}" target="_blank" rel="noopener noreferrer" ${stopAttr} title="${esc(fullLabel)}">${inner} ↗</a>`;
   }
@@ -2259,10 +2260,17 @@ function renderArchiveTable(skipSync = false) {
       }
       const titleHtml = hasSearchQ ? highlightText(s.title, rawInput) : esc(s.title);
       const archMusicalSub = renderMusicalBadge(s.musical, "filterArchiveByText", hasSearchQ ? rawInput : "");
+      let archCoCreators = s.co_creators || "";
       const archRoleInfo = injectOrigLangIntoRoleLabel(compactRole, s.orig_lang);
       compactRole = archRoleInfo.text;
+      let langShownInArch = archRoleInfo.injected;
+      if (!langShownInArch && archCoCreators && s.orig_lang) {
+        const coInfo = injectOrigLangIntoRoleLabel(archCoCreators, s.orig_lang);
+        archCoCreators = coInfo.text;
+        langShownInArch = coInfo.injected;
+      }
       const archOrigBlockHtml = buildOrigLinkOrTagHtml(s, {
-        langAlreadyShown: archRoleInfo.injected,
+        langAlreadyShown: langShownInArch,
         stopProp: false,
         hasSearchQ,
         rawInput,
@@ -2272,7 +2280,7 @@ function renderArchiveTable(skipSync = false) {
       const perfsHtml = s.perfs
         ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
         : "";
-      const showArchCo = Boolean(s.co_creators && (!compactRole || !compactRole.includes(s.co_creators)));
+      const showArchCo = Boolean(archCoCreators && (!compactRole || !compactRole.includes(s.co_creators)));
       return `
       <tr>
         <td class="row-num">${idx + 1}</td>
@@ -2290,7 +2298,7 @@ function renderArchiveTable(skipSync = false) {
         <td class="col-arch-perf">
           ${perfsHtml}
           <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
-          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">${s.role_cat === "performance_only" ? "יוצרי השיר" : "שותפים ליצירה"}: ${esc(s.co_creators)}</div>` : ""}
+          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">${s.role_cat === "performance_only" ? "יוצרי השיר" : "שותפים ליצירה"}: ${esc(archCoCreators)}</div>` : ""}
         </td>
         <td class="col-arch-links">${renderArchivePills(archOtherLinks, false)}</td>
       </tr>`;
