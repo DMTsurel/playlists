@@ -26997,7 +26997,7 @@ window.PLAYLIST_DATA = {
       "vid": "A0Gr0L_E3UQ",
       "vtitle": "עוד חוזר הניגון עם ללי שמר - נעמי שמר אברהם זיגמן - אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
       "ch": "אוצרות ארכיון ישראלי - רון בכר - Israeli archive",
-      "dur": "3:26",
+      "dur": "5:40",
       "tier": "3_naomi_performance",
       "tier_label": "3. ביצוע נעמי שמר",
       "perf": "נעמי שמר",
@@ -27007,7 +27007,7 @@ window.PLAYLIST_DATA = {
       "role_cat": "words_and_music",
       "role_label": "מילים ולחן: נעמי שמר",
       "co_creators": "",
-      "opening_line": "זו הסיבה שהסירה מפליגה",
+      "opening_line": "הכרתי פעם איש נחמד חרוץ מאוד ומלומד",
       "links": [
         {
           "source": "nli",
@@ -27016,7 +27016,7 @@ window.PLAYLIST_DATA = {
         }
       ],
       "alts": [],
-      "start": 1199,
+      "start": 1065,
       "end": 1405
     },
     {
