@@ -89837,617 +89837,6 @@
     },
     {
       "index": 721,
-      "title": "הבית הקטן",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "1958",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer",
-        "performer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (עוד חוזר הניגון מס' 56 ג')",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997011900164305171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "stereo_ve_mono"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [],
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": 35,
-      "canonical_score": 6.2,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 0,
-      "song_year": "1958",
-      "recording_year": "",
-      "year_source": "video_title",
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם"
-    },
-    {
-      "index": 722,
-      "title": "פרולוג",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "1964",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045640205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [
-        "משתתפי התכנית שייקספיר איננו"
-      ],
-      "catalog_albums": [],
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": 138,
-      "canonical_score": 6.1,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 0,
-      "song_year": "1964",
-      "recording_year": "",
-      "year_source": "video_title",
-      "musical": "ההצגה \"שייקספיר איננו\"",
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם"
-    },
-    {
-      "index": 723,
-      "title": "היה היה פעם מלך",
-      "alt_titles": [
-        "הנה היה פעם מלך",
-        "שיר הפרעוש",
-        "Es war einmal ein König"
-      ],
-      "opening_line": "היה היה פעם מלך ולו פרעוש גדול",
-      "year": "1976",
-      "album_group": "עוד חוזר הניגון (תוכנית רדיו משירי פרנץ שוברט, 1976)",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה",
-      "co_creators_heb": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997011899419005171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [
-        "יהורם גאון"
-      ],
-      "catalog_albums": [
-        "עוד חוזר הניגון (1976)"
-      ],
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": 391,
-      "canonical_score": 6.5,
-      "canonical_layer": 2,
-      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
-      "acum_versions_count": 1,
-      "song_year": "1976",
-      "recording_year": "",
-      "year_source": "video_title",
-      "original_title": "Es war einmal ein König (שיר הפרעוש)",
-      "original_language": "גרמנית",
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "display_note": "מתוך התוכנית \"עוד חוזר הניגון מס' 40\" (1976, בביצוע יהורם גאון). ברשומת הספרייה הלאומית הלחן קוטלג תחת פרנץ שוברט, אך שוברט לא הלחין טקסט זה וזהות המלחין לא אומתה בהאזנה"
-    },
-    {
-      "index": 724,
-      "title": "סביבון סב סב",
-      "alt_titles": [
-        "באנו חושך לגרש",
-        "ימי החנוכה",
-        "כד קטן"
-      ],
-      "opening_line": "סביבון סוב סוב סוב חנוכה הוא חג טוב",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע בלבד (מחרוזת): נעמי שמר · מילים: לוין קיפניס, אברהם אברונין · לחן: עממי, יואל ולבה",
-      "co_creators_heb": "מילים: לוין קיפניס, אברהם אברונין · לחן: עממי, יואל ולבה",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1005404"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [
-        "05     1 חגיגה של חגים",
-        "05    חגיגה של חגים א",
-        "1 זמר לך לגיל הרך",
-        "1 חג לי",
-        "1 צלילי המוסיקה",
-        "1 שירי חגים",
-        "100 שירי פעוטות",
-        "2 שירי חגים",
-        "2017 השתלמות קצב לחנוכה",
-        "(בתוך ערכה CD)ערכת פעילות לחנוכה",
-        "1  עוד מעט ירד אלינו",
-        "1 שירי חגים מספר",
-        "2 חגיגה בצלילים מס",
-        "100 שירים ראשונים",
-        "2 -מכללת לוינסקי"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "canonical_score": 45.0,
-      "canonical_layer": 3,
-      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
-      "acum_versions_count": 497,
-      "song_year": "",
-      "recording_year": "",
-      "display_note": "מחרוזת שירי חנוכה בהשתתפות נעמי שמר כמבצעת בלבד (לא נכתבה ולא הולחנה על ידה)"
-    },
-    {
-      "index": 725,
-      "title": "כחול ים המים, ימך אילת כפליים",
-      "alt_titles": [],
-      "opening_line": "כחול ים המים ימך אילת כפליים",
-      "year": "1947",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "zemereshet",
-          "label": "מידע ומילים בזמרשת",
-          "url": "https://www.zemereshet.co.il/m/song.asp?id=17440"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "zemereshet"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1947",
-      "recording_year": ""
-    },
-    {
-      "index": 726,
-      "title": "מקי הסכינאי",
-      "alt_titles": [
-        "מקי סכינאי",
-        "שיר מזמור על מקי סכינאי",
-        "מכי סכינאי",
-        "מקי סכין",
-        "כלב מים לו שיניים לו שיניים שני טורים",
-        "שיר של מקי",
-        "הכריש מלא שנים הוא גאה במלתעות"
-      ],
-      "opening_line": "כלב מים לו שיניים",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ברטולט ברכט · לחן במקור: קורט וייל",
-      "co_creators_heb": "מילים במקור: ברטולט ברכט · לחן במקור: קורט וייל",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037739650205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2026081"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (לוטה לניה)",
-          "url": "https://www.youtube.com/watch?v=4I05FMQi_Qs"
-        }
-      ],
-      "notes": "התיעוד לתרגום של נעמי שמר אינו ודאי (מופיע בשדה המתרגמים ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). קיימים תרגומים עבריים קאנוניים מוכרים, בעיקר של אברהם שלונסקי (בביצוע אריק לביא), וכן של שמעון זנדבנק, אהוד מנור, אברהם עוז, דן אלמגור ודורי פרנס.",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "שירונט"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": "",
-      "original_title": "Die Moritat von Mackie Messer",
-      "original_language": "גרמנית",
-      "display_note": "ייחוס התרגום לנעמי שמר אינו ודאי (מופיע ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). התרגום המוכר בעברית הוא של אברהם שלונסקי"
-    },
-    {
-      "index": 727,
-      "title": "בואה נא",
-      "alt_titles": [],
-      "opening_line": "שוב נצעד יד ביד לא תלך דודי",
-      "year": "1955",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: הלן דויטש · לחן במקור: ברוניסלב קפר",
-      "co_creators_heb": "מילים במקור: הלן דויטש · לחן במקור: ברוניסלב קפר",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הקלטה באנגלית בספרייה הלאומית (שמשון בר-נוי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002466590205171/NLI"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046520205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (The Glass Slipper)",
-          "url": "https://www.youtube.com/watch?v=-_Myj07n2gQ"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [
-        "שמשון בר-נוי",
-        "תזמורת מוריס"
-      ],
-      "catalog_albums": [
-        "ספר פה [048"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1955",
-      "recording_year": "",
-      "original_title": "Take My Love",
-      "original_language": "אנגלית",
-      "display_note": "הקלטת שמשון בר-נוי בספרייה הלאומית היא באנגלית (Take My Love); לא נמצאה הקלטה זמינה של הנוסח העברי"
-    },
-    {
-      "index": 728,
-      "title": "עת דודים",
-      "alt_titles": [
-        "כף עת דודים וחן באה סוף סוף"
-      ],
-      "opening_line": "עת דודים וחן באה סוף סוף",
-      "year": "1956",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר · לחן: יוחנן זראי",
-      "co_creators_heb": "לחן: יוחנן זראי",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (פשיטה בכפר)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002522910205171/NLI"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045930205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [
-        "להקת פיקוד המרכז"
-      ],
-      "catalog_albums": [
-        "ח\"ח 2"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1956",
-      "recording_year": "",
-      "musical": "המחזמר \"חמש חמש\""
-    },
-    {
-      "index": 729,
-      "title": "שיר על כפר בדרום",
-      "alt_titles": [
-        "שממה וחוחים ושמים שממה ומישור"
-      ],
-      "opening_line": "שממה וחוחים ושמיים שממה ומישור",
-      "year": "1957",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL997008918572005171/NLI#$FL146874376"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008918572005171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1957",
-      "recording_year": ""
-    },
-    {
-      "index": 730,
-      "title": "מדינת נדמה לי",
-      "alt_titles": [
-        "וכששרו איזה פלא על המון במות בידור"
-      ],
-      "opening_line": "וכששרו איזה פלא על המון בימות בידור",
-      "year": "1958",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046100205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "דא\"ה"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1958",
-      "recording_year": "",
-      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
-    },
-    {
-      "index": 731,
-      "title": "כל דבר פריו נותן",
-      "alt_titles": [
-        "כל דבר נותן פריו",
-        "כל דבר את פריו נותן"
-      ],
-      "opening_line": "בכפרנו על חוף ירדן כל דבר את פריו",
-      "year": "1962",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045220205171/NLI"
-        },
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1331698"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "nli"
-      ],
-      "catalog_performers": [
-        "קבוצת כנרת"
-      ],
-      "catalog_albums": [
-        "נעמי שמר - הכל פתוח"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1962",
-      "recording_year": "",
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
-    },
-    {
-      "index": 732,
-      "title": "שיר הפעמון",
-      "alt_titles": [
-        "כבר שש כבר בוקר כבר אור אפור"
-      ],
-      "opening_line": "כבר שש כבר בקר כבר אור אפור",
-      "year": "1962",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043090205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "שמר - הפ (א), 54"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1962",
-      "recording_year": "",
-      "musical": "המחזמר \"כיצד שוברים חמסין\""
-    },
-    {
-      "index": 733,
-      "title": "רביעייה",
-      "alt_titles": [
-        "קוארטט",
-        "רביעיה",
-        "קופה שובבת דוב בטלן חמור ותיש"
-      ],
-      "opening_line": "כבר מזמן חלפו ימי הזהר של המוסיקה הקאמרית",
-      "year": "1963",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר (עם איון אנדריביץ' קרילוב)",
-      "co_creators_heb": "עם איון אנדריביץ' קרילוב",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491650205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "MUS 0250 A 094"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1963",
-      "recording_year": ""
-    },
-    {
-      "index": 734,
       "title": "מקהלת ילדי החייל",
       "alt_titles": [
         "מקהלת ילדי החיל"
@@ -90492,7 +89881,7 @@
       "recording_year": ""
     },
     {
-      "index": 735,
+      "index": 722,
       "title": "עבדולו אהוב שלי בלילות קראת לי",
       "alt_titles": [],
       "opening_line": "",
@@ -90536,51 +89925,7 @@
       "original_language": "בוכרית"
     },
     {
-      "index": 736,
-      "title": "מרק של שום",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "1970",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: מרדכי גבירטיג",
-      "co_creators_heb": "מילים ולחן במקור: מרדכי גבירטיג",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1255875"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע במקור ביוטיוב (בנטה קאהן)",
-          "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "אופירה גלוסקא וחבורת רננים"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1970",
-      "recording_year": "",
-      "original_title": "Kartofl-zup mit shvomen",
-      "original_language": "יידיש"
-    },
-    {
-      "index": 737,
+      "index": 723,
       "title": "שם חם ויפת",
       "alt_titles": [],
       "opening_line": "נעים מאוד שמי שם ושמי הוא חם",
@@ -90642,7 +89987,1708 @@
       "recording_year": ""
     },
     {
+      "index": 724,
+      "title": "א\"ב של הבריאות",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: דלית אורמיאן",
+      "co_creators_heb": "מילים: דלית אורמיאן",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1049085"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "אפי בן ישראל ושולה חן"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 725,
+      "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
+      "alt_titles": [
+        "אוי דארטן... איבער דעם וואסערל"
+      ],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם יידי (נחלת הכלל)",
+      "co_creators_heb": "מילים ולחן במקור: שיר עם יידי (נחלת הכלל)",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491610205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (רות רובין)",
+          "url": "https://www.youtube.com/watch?v=mQ2LmH5nzfg"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": "",
+      "original_title": "אוי דארטן, איבער דעם וואסערל",
+      "original_language": "יידיש"
+    },
+    {
+      "index": 726,
+      "title": "אופרטה",
+      "alt_titles": [
+        "אותלו ודסדמונה"
+      ],
+      "opening_line": "",
+      "year": "1964",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045380205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1964",
+      "recording_year": "",
+      "musical": "ההצגה \"שייקספיר איננו\""
+    },
+    {
+      "index": 727,
+      "title": "אחד אפס",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: שולמית הראבן",
+      "co_creators_heb": "מילים: שולמית הראבן",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001536"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 728,
+      "title": "אחרי השיעורים",
+      "alt_titles": [],
+      "opening_line": "אחרי השיעורים רכבת ארכה",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
+      "co_creators_heb": "מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713350205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (איב מונטאן)",
+          "url": "https://www.youtube.com/watch?v=UlD0nBLvrcE"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": "",
+      "original_title": "En sortant de l'école",
+      "original_language": "צרפתית"
+    },
+    {
+      "index": 729,
+      "title": "אל הכפר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1002553"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 730,
+      "title": "אשכבה",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע: נעמי שמר (מילים: תרצה אתר)",
+      "co_creators_heb": "מילים: תרצה אתר",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004899"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 731,
+      "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033711880205171/NLI#$FL92928979"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491720205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 732,
+      "title": "בואה נא",
+      "alt_titles": [],
+      "opening_line": "שוב נצעד יד ביד לא תלך דודי",
+      "year": "1955",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: הלן דויטש · לחן במקור: ברוניסלב קפר",
+      "co_creators_heb": "מילים במקור: הלן דויטש · לחן במקור: ברוניסלב קפר",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הקלטה באנגלית בספרייה הלאומית (שמשון בר-נוי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002466590205171/NLI"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046520205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (The Glass Slipper)",
+          "url": "https://www.youtube.com/watch?v=-_Myj07n2gQ"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [
+        "שמשון בר-נוי",
+        "תזמורת מוריס"
+      ],
+      "catalog_albums": [
+        "ספר פה [048"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1955",
+      "recording_year": "",
+      "original_title": "Take My Love",
+      "original_language": "אנגלית",
+      "display_note": "הקלטת שמשון בר-נוי בספרייה הלאומית היא באנגלית (Take My Love); לא נמצאה הקלטה זמינה של הנוסח העברי"
+    },
+    {
+      "index": 733,
+      "title": "בוקר בגן",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1537577"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 734,
+      "title": "בים בם בום",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע: נעמי שמר (מילים: יורם טהרלב · לחן: משה וילנסקי)",
+      "co_creators_heb": "מילים: יורם טהרלב · לחן: משה וילנסקי",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1006273"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [
+        "1 רוקדים בגיל",
+        "2 אין כבר דרך חזרה",
+        "2 ילאדינו",
+        "3 רוקדים בגיל",
+        "3 ריצ' רץ",
+        "4 הגן הרוקד",
+        "504 מוזיקה לקטנטנים",
+        "KANTI GEFRATOJ KUNE 2",
+        "אובה בא למסיבה בגונגל"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 735,
+      "title": "בירח שבט",
+      "alt_titles": [],
+      "opening_line": "בירח שבט שמזלו הוא דלי",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712850205171/NLI#$FL92945663"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045240205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "MUS 0250 A 093"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 736,
+      "title": "בכל דור ודור",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: מסורתי",
+      "co_creators_heb": "מילים: מסורתי",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1006522"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "2 שירת נעמי דיסק"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 737,
+      "title": "בלוז ללויה",
+      "alt_titles": [],
+      "opening_line": "עצר את על השעונים ואת הטלפון נתק",
+      "year": "1995",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר · מילים במקור: ו. ה. אודן",
+      "co_creators_heb": "מילים במקור: ו. ה. אודן",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033737690205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (אודן)",
+          "url": "https://www.youtube.com/watch?v=V92erwrD7yI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1995",
+      "recording_year": "",
+      "original_title": "Funeral Blues (Stop All the Clocks)",
+      "original_language": "אנגלית",
+      "display_note": "תרגום שיר ללא לחן (Funeral Blues, פורסם במדור \"תרבות וספרות\")"
+    },
+    {
       "index": 738,
+      "title": "בקול הזה",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1272576"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "חבורת שחפים"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 739,
+      "title": "ברחוב בתל-אביב",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046230205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 740,
+      "title": "ברכת הפרדה לנחל עז",
+      "alt_titles": [],
+      "opening_line": "שירה של חג עודה פועמת",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712110205171/NLI#$FL92929046"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491700205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "ד\"ר מרדכי נאור"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 741,
+      "title": "דבורת הדבש",
+      "alt_titles": [],
+      "opening_line": "דבורת הדבש היא גם מלכה וגם פועלת",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706780205171/NLI#$FL92926863"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491810205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "הארץ"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 742,
+      "title": "האדון אופה",
+      "alt_titles": [
+        "אדון אופה"
+      ],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1414759"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "אריאל הורוביץ"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 743,
+      "title": "הבובה הצטננה",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר · לחן: נחלת הכלל",
+      "co_creators_heb": "לחן: נחלת הכלל",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1086647"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "שירולי"
+      ],
+      "catalog_albums": [
+        "1 שירולי",
+        "3 שירולי"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 744,
+      "title": "הבית הקטן",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1958",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer",
+        "performer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (עוד חוזר הניגון מס' 56 ג')",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997011900164305171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "stereo_ve_mono"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [],
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": 35,
+      "canonical_score": 6.2,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 0,
+      "song_year": "1958",
+      "recording_year": "",
+      "year_source": "video_title",
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם"
+    },
+    {
+      "index": 745,
+      "title": "הד",
+      "alt_titles": [
+        "זכר אזכר מעברים נצבו הרים כנד"
+      ],
+      "opening_line": "זכור אזכור מעברים נצבו הרים כנד על ראש",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: רחל המשוררת",
+      "co_creators_heb": "מילים: רחל המשוררת",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045080205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "פרויקט בן-יהודה"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 746,
+      "title": "הולדת השיר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1229033"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 747,
+      "title": "היה היה פעם מלך",
+      "alt_titles": [
+        "הנה היה פעם מלך",
+        "שיר הפרעוש",
+        "Es war einmal ein König"
+      ],
+      "opening_line": "היה היה פעם מלך ולו פרעוש גדול",
+      "year": "1976",
+      "album_group": "עוד חוזר הניגון (תוכנית רדיו משירי פרנץ שוברט, 1976)",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר וחנה הכהן · מילים: יוהאן וולפגנג פון גתה",
+      "co_creators_heb": "מילים: יוהאן וולפגנג פון גתה · תרגום שותף: חנה הכהן",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997011899419005171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [
+        "יהורם גאון"
+      ],
+      "catalog_albums": [
+        "עוד חוזר הניגון (1976)"
+      ],
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": 391,
+      "canonical_score": 6.5,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 1,
+      "song_year": "1976",
+      "recording_year": "",
+      "year_source": "video_title",
+      "original_title": "Es war einmal ein König (שיר הפרעוש)",
+      "original_language": "גרמנית",
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "display_note": "מתוך התוכנית \"עוד חוזר הניגון מס' 40\" (1976, בביצוע יהורם גאון). ברשומת הספרייה הלאומית הלחן קוטלג תחת פרנץ שוברט, אך שוברט לא הלחין טקסט זה וזהות המלחין לא אומתה בהאזנה"
+    },
+    {
+      "index": 748,
+      "title": "הלילה השנים עשר",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1175485"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "החמאם"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 749,
+      "title": "הנחל זורם",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712200205171/NLI#$FL92945355"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491690205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 750,
+      "title": "העולם העגול",
+      "alt_titles": [
+        "העולם עגול",
+        "עולם עגול עגול ושירים בו יש כמו חול"
+      ],
+      "opening_line": "העולם עגול עגול ושירים בו יש כמו חול",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491670205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 751,
+      "title": "העסקן",
+      "alt_titles": [],
+      "opening_line": "הוא אמר לי בואי נערוך חוג בית יחד",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491660205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "MUS 0250 A 094"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 752,
+      "title": "וריאציות על קורל",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר (לחן נוסף: דניאל שליט)",
+      "co_creators_heb": "לחן נוסף: דניאל שליט",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1113517"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "רביעיית מיתרים"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 753,
+      "title": "זמר עם",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046070205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 754,
+      "title": "זמרת האש",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר · לחן: אריאל הורוביץ",
+      "co_creators_heb": "לחן: אריאל הורוביץ",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014657"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "רבקה מיכאלי"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 755,
+      "title": "חופש",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1015105"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "רבקה מיכאלי וטוביה צפיר"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 756,
+      "title": "כחול ים המים, ימך אילת כפליים",
+      "alt_titles": [],
+      "opening_line": "כחול ים המים ימך אילת כפליים",
+      "year": "1947",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "zemereshet",
+          "label": "מידע ומילים בזמרשת",
+          "url": "https://www.zemereshet.co.il/m/song.asp?id=17440"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "zemereshet"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1947",
+      "recording_year": ""
+    },
+    {
+      "index": 757,
+      "title": "כל דבר פריו נותן",
+      "alt_titles": [
+        "כל דבר נותן פריו",
+        "כל דבר את פריו נותן"
+      ],
+      "opening_line": "בכפרנו על חוף ירדן כל דבר את פריו",
+      "year": "1962",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045220205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1331698"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "nli"
+      ],
+      "catalog_performers": [
+        "קבוצת כנרת"
+      ],
+      "catalog_albums": [
+        "נעמי שמר - הכל פתוח"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1962",
+      "recording_year": "",
+      "musical": "המחזמר \"כיצד שוברים חמסין\""
+    },
+    {
+      "index": 758,
+      "title": "לשנה הבאה בירושלים",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1970",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע: נעמי שמר (מילים: נחלת הכלל · לחן: דפנה אילת)",
+      "co_creators_heb": "מילים: נחלת הכלל · לחן: דפנה אילת",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021368"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum",
+        "stereo_ve_mono"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [
+        "2 פסח",
+        "ירושלים לנצח",
+        "פסח"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1970",
+      "recording_year": "",
+      "year_source": "manual_verified"
+    },
+    {
+      "index": 759,
+      "title": "מדינת נדמה לי",
+      "alt_titles": [
+        "וכששרו איזה פלא על המון במות בידור"
+      ],
+      "opening_line": "וכששרו איזה פלא על המון בימות בידור",
+      "year": "1958",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046100205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "דא\"ה"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1958",
+      "recording_year": "",
+      "musical": "התוכנית \"דבר אל הקיר\" (תיאטרון הסמבטיון)"
+    },
+    {
+      "index": 760,
+      "title": "מטריות שרבורג",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ז'ק דמי · לחן במקור: מישל לגראן",
+      "co_creators_heb": "מילים במקור: ז'ק דמי · לחן במקור: מישל לגראן",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1480980"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (דניאל ליקארי)",
+          "url": "https://www.youtube.com/watch?v=vFnwLYLivLE"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "wikipedia",
+        "acum"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": "",
+      "original_title": "Je ne pourrai jamais vivre sans toi (I Will Wait for You)",
+      "original_language": "צרפתית"
+    },
+    {
+      "index": 761,
+      "title": "מכתב אל איש צבא המצולם מגבו",
+      "alt_titles": [],
+      "opening_line": "שלום גב אמרתי אל לבי",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697510205171/NLI#$FL92918643"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491830205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 762,
+      "title": "מקי הסכינאי",
+      "alt_titles": [
+        "מקי סכינאי",
+        "שיר מזמור על מקי סכינאי",
+        "מכי סכינאי",
+        "מקי סכין",
+        "כלב מים לו שיניים לו שיניים שני טורים",
+        "שיר של מקי",
+        "הכריש מלא שנים הוא גאה במלתעות"
+      ],
+      "opening_line": "כלב מים לו שיניים",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ברטולט ברכט · לחן במקור: קורט וייל",
+      "co_creators_heb": "מילים במקור: ברטולט ברכט · לחן במקור: קורט וייל",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037739650205171/NLI"
+        },
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=2026081"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (לוטה לניה)",
+          "url": "https://www.youtube.com/watch?v=4I05FMQi_Qs"
+        }
+      ],
+      "notes": "התיעוד לתרגום של נעמי שמר אינו ודאי (מופיע בשדה המתרגמים ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). קיימים תרגומים עבריים קאנוניים מוכרים, בעיקר של אברהם שלונסקי (בביצוע אריק לביא), וכן של שמעון זנדבנק, אהוד מנור, אברהם עוז, דן אלמגור ודורי פרנס.",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "שירונט"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": "",
+      "original_title": "Die Moritat von Mackie Messer",
+      "original_language": "גרמנית",
+      "display_note": "ייחוס התרגום לנעמי שמר אינו ודאי (מופיע ברשומת הספרייה הלאומית בלבד, ללא הקלטה או מקור נוסף). התרגום המוכר בעברית הוא של אברהם שלונסקי"
+    },
+    {
+      "index": 763,
+      "title": "מרבה רגלים",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע / עיבוד: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "stereo_ve_mono",
+          "label": "סטריאו ומונו (דיסקוגרפיה)",
+          "url": "https://stereo-ve-mono.com/12715"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "stereo_ve_mono"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 764,
+      "title": "מרק של שום",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "1970",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: מרדכי גבירטיג",
+      "co_creators_heb": "מילים ולחן במקור: מרדכי גבירטיג",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1255875"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע במקור ביוטיוב (בנטה קאהן)",
+          "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "אופירה גלוסקא וחבורת רננים"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1970",
+      "recording_year": "",
+      "original_title": "Kartofl-zup mit shvomen",
+      "original_language": "יידיש"
+    },
+    {
+      "index": 765,
+      "title": "משחק",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "arranger"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "עיבוד מוזיקלי: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033754370205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 766,
       "title": "ניר מה לבן",
       "alt_titles": [
         "ניר מה לבן הוא ודיו מה שחורה",
@@ -90699,26 +91745,199 @@
       "original_language": "יידיש"
     },
     {
-      "index": 739,
-      "title": "שיר חוק חינוך חובה",
+      "index": 767,
+      "title": "סביבון סב סב",
       "alt_titles": [
-        "וביום הראשון בבוקר כשהשמש תצחק טובה"
+        "באנו חושך לגרש",
+        "ימי החנוכה",
+        "כד קטן"
       ],
-      "opening_line": "וביום הראשון בבקר כשהשמש תצחק טובה",
-      "year": "1975",
+      "opening_line": "סביבון סוב סוב סוב חנוכה הוא חג טוב",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע בלבד (מחרוזת): נעמי שמר · מילים: לוין קיפניס, אברהם אברונין · לחן: עממי, יואל ולבה",
+      "co_creators_heb": "מילים: לוין קיפניס, אברהם אברונין · לחן: עממי, יואל ולבה",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1005404"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [
+        "05     1 חגיגה של חגים",
+        "05    חגיגה של חגים א",
+        "1 זמר לך לגיל הרך",
+        "1 חג לי",
+        "1 צלילי המוסיקה",
+        "1 שירי חגים",
+        "100 שירי פעוטות",
+        "2 שירי חגים",
+        "2017 השתלמות קצב לחנוכה",
+        "(בתוך ערכה CD)ערכת פעילות לחנוכה",
+        "1  עוד מעט ירד אלינו",
+        "1 שירי חגים מספר",
+        "2 חגיגה בצלילים מס",
+        "100 שירים ראשונים",
+        "2 -מכללת לוינסקי"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "canonical_score": 45.0,
+      "canonical_layer": 3,
+      "canonical_layer_label": "שכבה ג': פנינים נדירות וארכיון",
+      "acum_versions_count": 497,
+      "song_year": "",
+      "recording_year": "",
+      "display_note": "מחרוזת שירי חנוכה בהשתתפות נעמי שמר כמבצעת בלבד (לא נכתבה ולא הולחנה על ידה)"
+    },
+    {
+      "index": 768,
+      "title": "סוסון קטן",
+      "alt_titles": [],
+      "opening_line": "ידע ידעתי סוסון קטן",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author"
+      ],
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044130205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 769,
+      "title": "סופת ליל חורף",
+      "alt_titles": [],
+      "opening_line": "",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "performer"
+      ],
+      "role_category": "performance_only",
+      "role_label_heb": "ביצוע: נעמי שמר (מילים: נתן אלתרמן)",
+      "co_creators_heb": "מילים: נתן אלתרמן",
+      "archive_links": [
+        {
+          "source": "acum",
+          "label": "אקו\"ם",
+          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026153"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "acum"
+      ],
+      "catalog_performers": [
+        "נעמי שמר"
+      ],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": ""
+    },
+    {
+      "index": 770,
+      "title": "סטניסלא",
+      "alt_titles": [],
+      "opening_line": "אין מקום לשחוק ואין מקום גם לבני",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ריסה בארייה · לחן: ריסה בארייה וברנאר ללו",
+      "co_creators_heb": "מילים במקור: ריסה בארייה · לחן: ריסה בארייה וברנאר ללו",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713410205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "ביצוע מקורי ביוטיוב (ריסה בארייה)",
+          "url": "https://www.youtube.com/watch?v=dQ8y64JIgqs"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "",
+      "recording_year": "",
+      "original_title": "Stanislas",
+      "original_language": "צרפתית"
+    },
+    {
+      "index": 771,
+      "title": "על החכה",
+      "alt_titles": [],
+      "opening_line": "ענן שחור שט בשמים",
+      "year": "",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
         "composer"
       ],
       "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: נתן אלתרמן",
-      "co_creators_heb": "מילים: נתן אלתרמן",
+      "role_label_heb": "לחן: נעמי שמר · מילים: עמוס אטינגר",
+      "co_creators_heb": "מילים: עמוס אטינגר",
       "archive_links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044010205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044070205171/NLI"
         }
       ],
       "notes": "",
@@ -90727,42 +91946,83 @@
       ],
       "catalog_performers": [],
       "catalog_albums": [
-        "הד 7, 129"
+        "הד 3, 3"
       ],
       "tier": "6_not_found",
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
       "chrono_index": null,
-      "song_year": "1975",
+      "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 740,
-      "title": "שמות המקומות",
+      "index": 772,
+      "title": "עת דודים",
       "alt_titles": [
-        "שמותיהם של מקומות"
+        "כף עת דודים וחן באה סוף סוף"
       ],
-      "opening_line": "",
-      "year": "1979",
+      "opening_line": "עת דודים וחן באה סוף סוף",
+      "year": "1956",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
-        "translator"
+        "author"
       ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר ושמעון בר · מילים במקור: מרסל פרוסט",
-      "co_creators_heb": "מילים במקור: מרסל פרוסט · תרגום שותף: שמעון בר",
+      "role_category": "words_only",
+      "role_label_heb": "מילים: נעמי שמר · לחן: יוחנן זראי",
+      "co_creators_heb": "לחן: יוחנן זראי",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (פשיטה בכפר)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990002522910205171/NLI"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045930205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [
+        "להקת פיקוד המרכז"
+      ],
+      "catalog_albums": [
+        "ח\"ח 2"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1956",
+      "recording_year": "",
+      "musical": "המחזמר \"חמש חמש\""
+    },
+    {
+      "index": 773,
+      "title": "פורה ומעכה",
+      "alt_titles": [],
+      "opening_line": "תאנה חנטה פגיה והפתי משתגע",
+      "year": "",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
       "archive_links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033738640205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "הקראה במקור ביוטיוב (פרוסט)",
-          "url": "https://www.youtube.com/watch?v=vU_jLrZM6E4"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044690205171/NLI"
         }
       ],
       "notes": "",
@@ -90776,31 +92036,30 @@
       "selected_video": null,
       "alternative_videos": [],
       "chrono_index": null,
-      "song_year": "1979",
-      "recording_year": "",
-      "original_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
-      "original_language": "צרפתית",
-      "display_note": "תרגום ספרותי בפרוזה ללא לחן (פרק מ\"בעקבות הזמן האבוד\", פורסם ב\"הארץ\", 1979)"
+      "song_year": "",
+      "recording_year": ""
     },
     {
-      "index": 741,
-      "title": "שיר חדש",
-      "alt_titles": [],
-      "opening_line": "שירו להשם שיר חדש",
-      "year": "1985",
+      "index": 774,
+      "title": "פלאי פלאים",
+      "alt_titles": [
+        "פלאי פלאים נבקע ענן טיפות טיפות"
+      ],
+      "opening_line": "פלאי פלאים נבקע ענן טפות טפות",
+      "year": "",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
         "composer"
       ],
       "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר",
-      "co_creators_heb": "",
+      "role_label_heb": "לחן: נעמי שמר · מילים: מרים שניד-אופזיהר",
+      "co_creators_heb": "מילים: מרים שניד-אופזיהר",
       "archive_links": [
         {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045580205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042770205171/NLI"
         }
       ],
       "notes": "",
@@ -90808,60 +92067,19 @@
         "nli"
       ],
       "catalog_performers": [],
-      "catalog_albums": [],
+      "catalog_albums": [
+        "מוז - הריאלי 14"
+      ],
       "tier": "6_not_found",
       "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
       "chrono_index": null,
-      "song_year": "1985",
+      "song_year": "",
       "recording_year": ""
     },
     {
-      "index": 742,
-      "title": "בלוז ללויה",
-      "alt_titles": [],
-      "opening_line": "עצר את על השעונים ואת הטלפון נתק",
-      "year": "1995",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר · מילים במקור: ו. ה. אודן",
-      "co_creators_heb": "מילים במקור: ו. ה. אודן",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033737690205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "הקראה במקור ביוטיוב (אודן)",
-          "url": "https://www.youtube.com/watch?v=V92erwrD7yI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1995",
-      "recording_year": "",
-      "original_title": "Funeral Blues (Stop All the Clocks)",
-      "original_language": "אנגלית",
-      "display_note": "תרגום שיר ללא לחן (Funeral Blues, פורסם במדור \"תרבות וספרות\")"
-    },
-    {
-      "index": 743,
+      "index": 775,
       "title": "פלוגת יסמין",
       "alt_titles": [],
       "opening_line": "פלוגת יסמין עוטפת חקי",
@@ -90924,405 +92142,14 @@
       "recording_year": ""
     },
     {
-      "index": 744,
-      "title": "א\"ב של הבריאות",
+      "index": 776,
+      "title": "פרולוג",
       "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: דלית אורמיאן",
-      "co_creators_heb": "מילים: דלית אורמיאן",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1049085"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "אפי בן ישראל ושולה חן"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 745,
-      "title": "אוי שמה שמה ישנו נחל ועל הנחל שם גשר יש",
-      "alt_titles": [
-        "אוי דארטן... איבער דעם וואסערל"
-      ],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים ולחן במקור: שיר עם יידי (נחלת הכלל)",
-      "co_creators_heb": "מילים ולחן במקור: שיר עם יידי (נחלת הכלל)",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491610205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע במקור ביוטיוב (רות רובין)",
-          "url": "https://www.youtube.com/watch?v=mQ2LmH5nzfg"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": "",
-      "original_title": "אוי דארטן, איבער דעם וואסערל",
-      "original_language": "יידיש"
-    },
-    {
-      "index": 746,
-      "title": "אופרטה",
-      "alt_titles": [
-        "אותלו ודסדמונה"
-      ],
       "opening_line": "",
       "year": "1964",
       "album_group": "סינגל / ביצוע בודד",
       "album_track_number": "",
       "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045380205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1964",
-      "recording_year": "",
-      "musical": "ההצגה \"שייקספיר איננו\""
-    },
-    {
-      "index": 747,
-      "title": "אחד אפס",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: שולמית הראבן",
-      "co_creators_heb": "מילים: שולמית הראבן",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1001536"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 748,
-      "title": "אחרי השיעורים",
-      "alt_titles": [],
-      "opening_line": "אחרי השיעורים רכבת ארכה",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
-      "co_creators_heb": "מילים במקור: ז'ק פרוור · לחן במקור: ז'וזף קוסמה",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713350205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע במקור ביוטיוב (איב מונטאן)",
-          "url": "https://www.youtube.com/watch?v=UlD0nBLvrcE"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": "",
-      "original_title": "En sortant de l'école",
-      "original_language": "צרפתית"
-    },
-    {
-      "index": 749,
-      "title": "אל הכפר",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1002553"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 750,
-      "title": "אשכבה",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע: נעמי שמר (מילים: תרצה אתר)",
-      "co_creators_heb": "מילים: תרצה אתר",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1004899"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 751,
-      "title": "בדירתי הלא גדולה אשר ברחוב אמיל זולא",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033711880205171/NLI#$FL92928979"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491720205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 752,
-      "title": "בוקר בגן",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1537577"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 753,
-      "title": "בים בם בום",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע: נעמי שמר (מילים: יורם טהרלב · לחן: משה וילנסקי)",
-      "co_creators_heb": "מילים: יורם טהרלב · לחן: משה וילנסקי",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1006273"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [
-        "1 רוקדים בגיל",
-        "2 אין כבר דרך חזרה",
-        "2 ילאדינו",
-        "3 רוקדים בגיל",
-        "3 ריצ' רץ",
-        "4 הגן הרוקד",
-        "504 מוזיקה לקטנטנים",
-        "KANTI GEFRATOJ KUNE 2",
-        "אובה בא למסיבה בגונגל"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 754,
-      "title": "בירח שבט",
-      "alt_titles": [],
-      "opening_line": "בירח שבט שמזלו הוא דלי",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
         "composer",
         "author"
       ],
@@ -91331,1107 +92158,35 @@
       "co_creators_heb": "",
       "archive_links": [
         {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712850205171/NLI#$FL92945663"
-        },
-        {
           "source": "nli",
           "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045240205171/NLI"
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045640205171/NLI"
         }
       ],
       "notes": "",
       "sources": [
         "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "MUS 0250 A 093"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 755,
-      "title": "בכל דור ודור",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: מסורתי",
-      "co_creators_heb": "מילים: מסורתי",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1006522"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "2 שירת נעמי דיסק"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 756,
-      "title": "בקול הזה",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1272576"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
       ],
       "catalog_performers": [
-        "חבורת שחפים"
+        "משתתפי התכנית שייקספיר איננו"
       ],
       "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
       "selected_video": null,
       "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 757,
-      "title": "ברחוב בתל-אביב",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046230205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 758,
-      "title": "ברכת הפרדה לנחל עז",
-      "alt_titles": [],
-      "opening_line": "שירה של חג עודה פועמת",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712110205171/NLI#$FL92929046"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491700205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "ד\"ר מרדכי נאור"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 759,
-      "title": "דבורת הדבש",
-      "alt_titles": [],
-      "opening_line": "דבורת הדבש היא גם מלכה וגם פועלת",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033706780205171/NLI#$FL92926863"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491810205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "הארץ"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 760,
-      "title": "האדון אופה",
-      "alt_titles": [
-        "אדון אופה"
-      ],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1414759"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "אריאל הורוביץ"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 761,
-      "title": "הבובה הצטננה",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר · לחן: נחלת הכלל",
-      "co_creators_heb": "לחן: נחלת הכלל",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1086647"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "שירולי"
-      ],
-      "catalog_albums": [
-        "1 שירולי",
-        "3 שירולי"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 762,
-      "title": "הד",
-      "alt_titles": [
-        "זכר אזכר מעברים נצבו הרים כנד"
-      ],
-      "opening_line": "זכור אזכור מעברים נצבו הרים כנד על ראש",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: רחל המשוררת",
-      "co_creators_heb": "מילים: רחל המשוררת",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045080205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "פרויקט בן-יהודה"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 763,
-      "title": "הולדת השיר",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1229033"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 764,
-      "title": "הלילה השנים עשר",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1175485"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "החמאם"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 765,
-      "title": "הנחל זורם",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033712200205171/NLI#$FL92945355"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491690205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 766,
-      "title": "העולם העגול",
-      "alt_titles": [
-        "העולם עגול",
-        "עולם עגול עגול ושירים בו יש כמו חול"
-      ],
-      "opening_line": "העולם עגול עגול ושירים בו יש כמו חול",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491670205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 767,
-      "title": "העסקן",
-      "alt_titles": [],
-      "opening_line": "הוא אמר לי בואי נערוך חוג בית יחד",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491660205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "MUS 0250 A 094"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 768,
-      "title": "וריאציות על קורל",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר (לחן נוסף: דניאל שליט)",
-      "co_creators_heb": "לחן נוסף: דניאל שליט",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1113517"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "רביעיית מיתרים"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 769,
-      "title": "זמר עם",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037046070205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 770,
-      "title": "זמרת האש",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר · לחן: אריאל הורוביץ",
-      "co_creators_heb": "לחן: אריאל הורוביץ",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1014657"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "רבקה מיכאלי"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 771,
-      "title": "חופש",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author",
-        "composer"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1015105"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "רבקה מיכאלי וטוביה צפיר"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 772,
-      "title": "לשנה הבאה בירושלים",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "1970",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע: נעמי שמר (מילים: נחלת הכלל · לחן: דפנה אילת)",
-      "co_creators_heb": "מילים: נחלת הכלל · לחן: דפנה אילת",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1021368"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum",
-        "stereo_ve_mono"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [
-        "2 פסח",
-        "ירושלים לנצח",
-        "פסח"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "1970",
+      "chrono_index": 138,
+      "canonical_score": 6.1,
+      "canonical_layer": 2,
+      "canonical_layer_label": "שכבה ב': פרקים לפי נושא",
+      "acum_versions_count": 0,
+      "song_year": "1964",
       "recording_year": "",
-      "year_source": "manual_verified"
-    },
-    {
-      "index": 773,
-      "title": "מטריות שרבורג",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ז'ק דמי · לחן במקור: מישל לגראן",
-      "co_creators_heb": "מילים במקור: ז'ק דמי · לחן במקור: מישל לגראן",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1480980"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (דניאל ליקארי)",
-          "url": "https://www.youtube.com/watch?v=vFnwLYLivLE"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "wikipedia",
-        "acum"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
+      "year_source": "video_title",
+      "musical": "ההצגה \"שייקספיר איננו\"",
       "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": "",
-      "original_title": "Je ne pourrai jamais vivre sans toi (I Will Wait for You)",
-      "original_language": "צרפתית"
-    },
-    {
-      "index": 774,
-      "title": "מכתב אל איש צבא המצולם מגבו",
-      "alt_titles": [],
-      "opening_line": "שלום גב אמרתי אל לבי",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli_manuscript",
-          "label": "כתב יד בספרייה הלאומית",
-          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL990033697510205171/NLI#$FL92918643"
-        },
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491830205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 775,
-      "title": "מרבה רגלים",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע / עיבוד: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "stereo_ve_mono",
-          "label": "סטריאו ומונו (דיסקוגרפיה)",
-          "url": "https://stereo-ve-mono.com/12715"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "stereo_ve_mono"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 776,
-      "title": "משחק",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "arranger"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "עיבוד מוזיקלי: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033754370205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
+      "tier_label": "6. לא נמצא סרטון תואם"
     },
     {
       "index": 777,
-      "title": "סוסון קטן",
-      "alt_titles": [],
-      "opening_line": "ידע ידעתי סוסון קטן",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "author"
-      ],
-      "role_category": "words_only",
-      "role_label_heb": "מילים: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044130205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 778,
-      "title": "סופת ליל חורף",
-      "alt_titles": [],
-      "opening_line": "",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "performer"
-      ],
-      "role_category": "performance_only",
-      "role_label_heb": "ביצוע: נעמי שמר (מילים: נתן אלתרמן)",
-      "co_creators_heb": "מילים: נתן אלתרמן",
-      "archive_links": [
-        {
-          "source": "acum",
-          "label": "אקו\"ם",
-          "url": "https://nocs.acum.org.il/acumsitesearchdb/work?workid=1026153"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "acum"
-      ],
-      "catalog_performers": [
-        "נעמי שמר"
-      ],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 779,
-      "title": "סטניסלא",
-      "alt_titles": [],
-      "opening_line": "אין מקום לשחוק ואין מקום גם לבני",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "translator"
-      ],
-      "role_category": "translation",
-      "role_label_heb": "תרגום: נעמי שמר · מילים במקור: ריסה בארייה · לחן: ריסה בארייה וברנאר ללו",
-      "co_creators_heb": "מילים במקור: ריסה בארייה · לחן: ריסה בארייה וברנאר ללו",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033713410205171/NLI"
-        },
-        {
-          "source": "youtube_original",
-          "label": "ביצוע מקורי ביוטיוב (ריסה בארייה)",
-          "url": "https://www.youtube.com/watch?v=dQ8y64JIgqs"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": "",
-      "original_title": "Stanislas",
-      "original_language": "צרפתית"
-    },
-    {
-      "index": 780,
-      "title": "על החכה",
-      "alt_titles": [],
-      "opening_line": "ענן שחור שט בשמים",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: עמוס אטינגר",
-      "co_creators_heb": "מילים: עמוס אטינגר",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044070205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "הד 3, 3"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 781,
-      "title": "פורה ומעכה",
-      "alt_titles": [],
-      "opening_line": "תאנה חנטה פגיה והפתי משתגע",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer",
-        "author"
-      ],
-      "role_category": "words_and_music",
-      "role_label_heb": "מילים ולחן: נעמי שמר",
-      "co_creators_heb": "",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044690205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 782,
-      "title": "פלאי פלאים",
-      "alt_titles": [
-        "פלאי פלאים נבקע ענן טיפות טיפות"
-      ],
-      "opening_line": "פלאי פלאים נבקע ענן טפות טפות",
-      "year": "",
-      "album_group": "סינגל / ביצוע בודד",
-      "album_track_number": "",
-      "roles": [
-        "composer"
-      ],
-      "role_category": "music_only",
-      "role_label_heb": "לחן: נעמי שמר · מילים: מרים שניד-אופזיהר",
-      "co_creators_heb": "מילים: מרים שניד-אופזיהר",
-      "archive_links": [
-        {
-          "source": "nli",
-          "label": "הספרייה הלאומית (בית לזמר העברי)",
-          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037042770205171/NLI"
-        }
-      ],
-      "notes": "",
-      "sources": [
-        "nli"
-      ],
-      "catalog_performers": [],
-      "catalog_albums": [
-        "מוז - הריאלי 14"
-      ],
-      "tier": "6_not_found",
-      "tier_label": "6. לא נמצא סרטון תואם",
-      "selected_video": null,
-      "alternative_videos": [],
-      "chrono_index": null,
-      "song_year": "",
-      "recording_year": ""
-    },
-    {
-      "index": 783,
       "title": "פרשת וינשל",
       "alt_titles": [],
       "opening_line": "",
@@ -92467,7 +92222,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 784,
+      "index": 778,
       "title": "ציפורים נודדות",
       "alt_titles": [],
       "opening_line": "",
@@ -92505,7 +92260,7 @@
       "recording_year": ""
     },
     {
-      "index": 785,
+      "index": 779,
       "title": "צפון",
       "alt_titles": [],
       "opening_line": "",
@@ -92541,7 +92296,7 @@
       "recording_year": ""
     },
     {
-      "index": 786,
+      "index": 780,
       "title": "צרות נהדרות",
       "alt_titles": [
         "אוי איך שאני בצרות"
@@ -92587,7 +92342,7 @@
       "year_source": "manual_verified"
     },
     {
-      "index": 787,
+      "index": 781,
       "title": "קומה אחא סבה סב",
       "alt_titles": [],
       "opening_line": "",
@@ -92622,7 +92377,49 @@
       "recording_year": ""
     },
     {
-      "index": 788,
+      "index": 782,
+      "title": "רביעייה",
+      "alt_titles": [
+        "קוארטט",
+        "רביעיה",
+        "קופה שובבת דוב בטלן חמור ותיש"
+      ],
+      "opening_line": "כבר מזמן חלפו ימי הזהר של המוסיקה הקאמרית",
+      "year": "1963",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "author",
+        "composer"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר (עם איון אנדריביץ' קרילוב)",
+      "co_creators_heb": "עם איון אנדריביץ' קרילוב",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037491650205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "MUS 0250 A 094"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1963",
+      "recording_year": ""
+    },
+    {
+      "index": 783,
       "title": "שבעים שנה לדבר",
       "alt_titles": [],
       "opening_line": "",
@@ -92657,7 +92454,7 @@
       "recording_year": ""
     },
     {
-      "index": 789,
+      "index": 784,
       "title": "שיח נקבות",
       "alt_titles": [],
       "opening_line": "שלי איננו מציאה גדולה אולי להיפך",
@@ -92692,7 +92489,7 @@
       "recording_year": ""
     },
     {
-      "index": 790,
+      "index": 785,
       "title": "שיר אקטואלי",
       "alt_titles": [],
       "opening_line": "",
@@ -92729,7 +92526,7 @@
       "recording_year": ""
     },
     {
-      "index": 791,
+      "index": 786,
       "title": "שיר הכלולות",
       "alt_titles": [],
       "opening_line": "קול דודים וקול כלות קול כנור ומקהלות",
@@ -92764,7 +92561,48 @@
       "recording_year": ""
     },
     {
-      "index": 792,
+      "index": 787,
+      "title": "שיר הפעמון",
+      "alt_titles": [
+        "כבר שש כבר בוקר כבר אור אפור"
+      ],
+      "opening_line": "כבר שש כבר בקר כבר אור אפור",
+      "year": "1962",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043090205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "שמר - הפ (א), 54"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1962",
+      "recording_year": "",
+      "musical": "המחזמר \"כיצד שוברים חמסין\""
+    },
+    {
+      "index": 788,
       "title": "שיר הרועה",
       "alt_titles": [],
       "opening_line": "היה היה רועה ואפילו עז לא היתה לו",
@@ -92801,7 +92639,81 @@
       "recording_year": ""
     },
     {
-      "index": 793,
+      "index": 789,
+      "title": "שיר חדש",
+      "alt_titles": [],
+      "opening_line": "שירו להשם שיר חדש",
+      "year": "1985",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037045580205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1985",
+      "recording_year": ""
+    },
+    {
+      "index": 790,
+      "title": "שיר חוק חינוך חובה",
+      "alt_titles": [
+        "וביום הראשון בבוקר כשהשמש תצחק טובה"
+      ],
+      "opening_line": "וביום הראשון בבקר כשהשמש תצחק טובה",
+      "year": "1975",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer"
+      ],
+      "role_category": "music_only",
+      "role_label_heb": "לחן: נעמי שמר · מילים: נתן אלתרמן",
+      "co_creators_heb": "מילים: נתן אלתרמן",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037044010205171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [
+        "הד 7, 129"
+      ],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1975",
+      "recording_year": ""
+    },
+    {
+      "index": 791,
       "title": "שיר לא רציני יצאתי לדרכי",
       "alt_titles": [
         "שיר לא רציני",
@@ -92840,7 +92752,7 @@
       "recording_year": ""
     },
     {
-      "index": 794,
+      "index": 792,
       "title": "שיר לגפן",
       "alt_titles": [],
       "opening_line": "",
@@ -92876,7 +92788,7 @@
       "recording_year": ""
     },
     {
-      "index": 795,
+      "index": 793,
       "title": "שיר לנטשה",
       "alt_titles": [],
       "opening_line": "דו דה זאת נטשה חמודה רה רה ילדתי התעוררה",
@@ -92916,7 +92828,50 @@
       "recording_year": ""
     },
     {
-      "index": 796,
+      "index": 794,
+      "title": "שיר על כפר בדרום",
+      "alt_titles": [
+        "שממה וחוחים ושמים שממה ומישור"
+      ],
+      "opening_line": "שממה וחוחים ושמיים שממה ומישור",
+      "year": "1957",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "composer",
+        "author"
+      ],
+      "role_category": "words_and_music",
+      "role_label_heb": "מילים ולחן: נעמי שמר",
+      "co_creators_heb": "",
+      "archive_links": [
+        {
+          "source": "nli_manuscript",
+          "label": "כתב יד בספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/manuscripts/NNL_MUSIC_AL997008918572005171/NLI#$FL146874376"
+        },
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL997008918572005171/NLI"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1957",
+      "recording_year": ""
+    },
+    {
+      "index": 795,
       "title": "שירו לי שירו לי הוי כלי זמר ולי נגון",
       "alt_titles": [
         "דער נייער שער",
@@ -92963,7 +92918,7 @@
       "original_language": "יידיש"
     },
     {
-      "index": 797,
+      "index": 796,
       "title": "שלום אידה נודל",
       "alt_titles": [],
       "opening_line": "נולדנו באותה שנה ולאותו העם",
@@ -93013,7 +92968,7 @@
       "recording_year": ""
     },
     {
-      "index": 798,
+      "index": 797,
       "title": "שלוש פעמים איל",
       "alt_titles": [],
       "opening_line": "",
@@ -93046,6 +93001,51 @@
       "chrono_index": null,
       "song_year": "",
       "recording_year": ""
+    },
+    {
+      "index": 798,
+      "title": "שמות המקומות",
+      "alt_titles": [
+        "שמותיהם של מקומות"
+      ],
+      "opening_line": "",
+      "year": "1979",
+      "album_group": "סינגל / ביצוע בודד",
+      "album_track_number": "",
+      "roles": [
+        "translator"
+      ],
+      "role_category": "translation",
+      "role_label_heb": "תרגום (טקסט בלבד, ללא לחן): נעמי שמר ושמעון בר · מילים במקור: מרסל פרוסט",
+      "co_creators_heb": "מילים במקור: מרסל פרוסט · תרגום שותף: שמעון בר",
+      "archive_links": [
+        {
+          "source": "nli",
+          "label": "הספרייה הלאומית (בית לזמר העברי)",
+          "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990033738640205171/NLI"
+        },
+        {
+          "source": "youtube_original",
+          "label": "הקראה במקור ביוטיוב (פרוסט)",
+          "url": "https://www.youtube.com/watch?v=vU_jLrZM6E4"
+        }
+      ],
+      "notes": "",
+      "sources": [
+        "nli"
+      ],
+      "catalog_performers": [],
+      "catalog_albums": [],
+      "tier": "6_not_found",
+      "tier_label": "6. לא נמצא סרטון תואם",
+      "selected_video": null,
+      "alternative_videos": [],
+      "chrono_index": null,
+      "song_year": "1979",
+      "recording_year": "",
+      "original_title": "Noms de pays : le nom (בעקבות הזמן האבוד)",
+      "original_language": "צרפתית",
+      "display_note": "תרגום ספרותי בפרוזה ללא לחן (פרק מ\"בעקבות הזמן האבוד\", פורסם ב\"הארץ\", 1979)"
     }
   ]
 }
