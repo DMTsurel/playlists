@@ -55080,7 +55080,6 @@ window.PLAYLIST_DATA = {
           "url": "https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492470205171/NLI"
         }
       ],
-      "orig_title": "שיר עם מסורתי",
       "orig_lang": "בוכרית"
     },
     {
@@ -55111,7 +55110,7 @@ window.PLAYLIST_DATA = {
           "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
         }
       ],
-      "orig_title": "שיר מאת מרדכי גבירטיג",
+      "orig_title": "Kartofl-zup mit shvomen",
       "orig_lang": "יידיש"
     },
     {
