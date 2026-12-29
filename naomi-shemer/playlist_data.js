@@ -55844,7 +55844,7 @@ window.PLAYLIST_DATA = {
           "url": "https://www.youtube.com/watch?v=X7RgqMm1vHo"
         }
       ],
-      "orig_title": "Kartofl-zup mit shvomen",
+      "orig_title": "קארטאפל זופ מיט שוואמען",
       "orig_lang": "יידיש"
     },
     {

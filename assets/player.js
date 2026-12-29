@@ -2251,24 +2251,17 @@ function renderArchiveTable(skipSync = false) {
   } else {
     const hasSearchQ = qRaw.length >= 2;
     tbody.innerHTML = filteredArch.map((s, idx) => {
-      let compactRole = s.role_label || "";
-      if (s.co_creators) {
-        compactRole = compactRole
-          .replace(` (${s.co_creators})`, "")
-          .replace(` · ${s.co_creators}`, "")
-          .trim();
-      }
       const titleHtml = hasSearchQ ? highlightText(s.title, rawInput) : esc(s.title);
       const archMusicalSub = renderMusicalBadge(s.musical, "filterArchiveByText", hasSearchQ ? rawInput : "");
-      let archCoCreators = s.co_creators || "";
-      const archRoleInfo = injectOrigLangIntoRoleLabel(compactRole, s.orig_lang);
-      compactRole = archRoleInfo.text;
-      let langShownInArch = archRoleInfo.injected;
-      if (!langShownInArch && archCoCreators && s.orig_lang) {
-        const coInfo = injectOrigLangIntoRoleLabel(archCoCreators, s.orig_lang);
-        archCoCreators = coInfo.text;
-        langShownInArch = coInfo.injected;
+      const archRoleInfo = injectOrigLangIntoRoleLabel(s.role_label || "", s.orig_lang);
+      let fullRole = archRoleInfo.text;
+      if (s.co_creators && fullRole && !fullRole.includes(s.co_creators)) {
+        const coInfo = injectOrigLangIntoRoleLabel(s.co_creators, s.orig_lang);
+        const coPart = coInfo.text;
+        const alreadyHasCo = coPart.split(" · ").every(p => fullRole.includes(p.trim()));
+        if (!alreadyHasCo) fullRole = `${fullRole} · ${coPart}`;
       }
+      const langShownInArch = archRoleInfo.injected || Boolean(s.orig_lang && fullRole.includes(`(${s.orig_lang})`));
       const archOrigBlockHtml = buildOrigLinkOrTagHtml(s, {
         langAlreadyShown: langShownInArch,
         stopProp: false,
@@ -2280,7 +2273,6 @@ function renderArchiveTable(skipSync = false) {
       const perfsHtml = s.perfs
         ? `<div class="perf-primary">${hasSearchQ ? highlightText(s.perfs, rawInput) : esc(s.perfs)}</div>`
         : "";
-      const showArchCo = Boolean(archCoCreators && (!compactRole || !compactRole.includes(s.co_creators)));
       return `
       <tr>
         <td class="row-num">${idx + 1}</td>
@@ -2297,8 +2289,7 @@ function renderArchiveTable(skipSync = false) {
         </td>
         <td class="col-arch-perf">
           ${perfsHtml}
-          <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(compactRole)}</span></div>
-          ${showArchCo ? `<div class="perf-album" style="margin-top:3px;">${s.role_cat === "performance_only" ? "יוצרי השיר" : "שותפים ליצירה"}: ${esc(archCoCreators)}</div>` : ""}
+          <div${perfsHtml ? ' style="margin-top:3px;"' : ""}><span class="row-tag">${esc(fullRole)}</span></div>
         </td>
         <td class="col-arch-links">${renderArchivePills(archOtherLinks, false)}</td>
       </tr>`;
