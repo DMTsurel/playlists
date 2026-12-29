@@ -677,6 +677,8 @@ https://www.nli.org.il/he/items/NNL_MUSIC_AL990037735520205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27056
 https://www.youtube.com/watch?v=F6syH8W0EGA
 https://www.nli.org.il/he/items/NNL_MUSIC_AL997012124959805171/NLI
+https://www.youtube.com/watch?v=k_zZebapVsw
+https://www.nli.org.il/he/items/NNL_MUSIC_AL997011900165005171/NLI
 https://www.youtube.com/watch?v=EikdgimAjd8
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037492500205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=27055
@@ -729,7 +731,6 @@ https://www.youtube.com/watch?v=UgXcD55HXzc
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037041670205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=5897
 https://www.youtube.com/watch?v=OkWKy3URsDg
-https://www.nli.org.il/he/items/NNL_MUSIC_AL997011900165005171/NLI
 https://www.youtube.com/watch?v=m58C3mRgm5E
 https://www.nli.org.il/he/items/NNL_MUSIC_AL990037043660205171/NLI
 https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=738&wrkid=23532
@@ -1341,7 +1342,6 @@ https://www.youtube.com/watch?v=TJne24h78rU
 https://www.youtube.com/watch?v=6C9I3fgIhK4
 https://www.youtube.com/watch?v=QPObZFbUQj0
 https://www.youtube.com/watch?v=n5HghZ-V9yQ
-https://www.youtube.com/watch?v=k_zZebapVsw
 https://www.youtube.com/watch?v=A0Gr0L_E3UQ
 https://www.youtube.com/watch?v=pzcuXadJHQA
 https://www.youtube.com/watch?v=xAMVQ4B0l0M
